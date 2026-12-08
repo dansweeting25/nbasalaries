@@ -1,0 +1,57 @@
+---
+// Salary by season as an SVG line chart, drawn at build time. Points are focusable; the tooltip text comes from
+// each point's data-tip (see src/scripts/profile.ts). Upcoming seasons are dashed.
+import { parseMoney, short } from '../lib/format';
+import { teamBySlug } from '../lib/data';
+
+interface Point { season: string; team: string; teamSlug: string; salary: string; cap: string; payroll: string; draft?: string; status?: string; delta: { salary: number | null; cap: number | null; previous: string } }
+interface Props { points: Point[]; title: string; name: string }
+const { points, title, name } = Astro.props;
+
+const W = 1000, H = 360, L = 64, R = 20, T = 24, B = 40;
+const vals = points.map((p) => parseMoney(p.salary) ?? 0);
+const niceMax = (v: number) => { const step = v > 40e6 ? 10e6 : v > 10e6 ? 5e6 : v > 2e6 ? 1e6 : 250e3; return Math.ceil((v * 1.08) / step) * step; };
+const max = niceMax(Math.max(...vals, 1));
+const x = (i: number) => L + (points.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (points.length - 1));
+const y = (v: number) => T + (1 - v / max) * (H - T - B);
+const ticks = [0, .25, .5, .75, 1].map((k) => k * max);
+const firstFuture = points.findIndex((p) => p.status);
+const past = firstFuture === -1 ? points.length : firstFuture;
+const seg = (from: number, to: number) => points.slice(from, to).map((_, j) => `${j ? 'L' : 'M'}${x(from + j).toFixed(1)} ${y(vals[from + j]).toFixed(1)}`).join('');
+const solid = seg(0, past);
+const dashed = firstFuture > 0 ? seg(past - 1, points.length) : firstFuture === 0 ? seg(0, points.length) : '';
+const area = past > 1 ? `${solid}L${x(past - 1).toFixed(1)} ${H - B}L${x(0).toFixed(1)} ${H - B}Z` : '';
+const len = Math.round(points.slice(1).reduce((s, _, i) => s + Math.hypot(x(i + 1) - x(i), y(vals[i + 1]) - y(vals[i])), 0)) + 10;
+const fmtDelta = (d: number | null, kind: 'usd' | 'pp') => d == null ? null : { text: (d > 0 ? '+' : d < 0 ? '−' : '±') + (kind === 'usd' ? short(Math.abs(d)) : Math.abs(d).toFixed(2) + ' pp'), dir: d > 0 ? 'up' : d < 0 ? 'down' : 'none' };
+const tips = points.map((p) => JSON.stringify({
+  s: p.season, t: p.team, l: teamBySlug[p.teamSlug]?.nbaTeamId || '', v: p.salary, c: p.cap, p: p.payroll, f: p.status || '', d: p.draft || '',
+  ds: fmtDelta(p.delta?.salary ?? null, 'usd'), dc: fmtDelta(p.delta?.cap ?? null, 'pp'), pv: p.delta?.previous || '',
+}));
+const lastPast = points[past - 1];
+const summary = `${name}'s salary rose from ${points[0]?.salary} in ${points[0]?.season} to ${lastPast?.salary} in ${lastPast?.season}.`;
+---
+<figure class="chart draw" data-chart style={`--len:${len}`}>
+  <div class="chart-box">
+    <div class="chart-top">
+      <figcaption class="chart-title" style="margin:0">{title}</figcaption>
+      <ul class="legend">
+        <li><i></i>Salary</li>
+        {dashed && <li><i class="dot"></i>Upcoming</li>}
+      </ul>
+    </div>
+    <div class="chart-scroll">
+      <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={summary}>
+        <defs><linearGradient id="areaGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--team-ink)" stop-opacity=".35" /><stop offset="1" stop-color="var(--team-ink)" stop-opacity="0" /></linearGradient></defs>
+        {ticks.map((t) => <g><line class="grid-l" x1={L} x2={W - R} y1={y(t)} y2={y(t)} /><text class="axis" x={L - 10} y={y(t) + 4} text-anchor="end">{t === 0 ? '$0' : short(t, t % 1e6 ? 1 : 0)}</text></g>)}
+        {points.map((p, i) => <text class="axis" x={x(i)} y={H - 12} text-anchor="middle">{p.season.replace(/^20/, '’').replace(/-20?/, '–')}</text>)}
+        {area && <path class="area" d={area} />}
+        <path class="line" d={solid} />
+        {dashed && <path class="line future" d={dashed} />}
+        {points.map((p, i) => (
+          <circle class:list={['pt', p.status && 'future']} cx={x(i)} cy={y(vals[i])} r="5.5" tabindex="0" role="button" aria-label={`${p.season}: ${p.salary}${p.status ? ' (' + p.status + ')' : ''}, ${p.team}`} data-tip={tips[i]} style={`--i:${i}`} />
+        ))}
+      </svg>
+    </div>
+  </div>
+  <div class="tip" role="status" aria-live="polite"></div>
+</figure>

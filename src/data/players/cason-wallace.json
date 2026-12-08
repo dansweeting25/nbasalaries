@@ -1,0 +1,677 @@
+{
+ "slug": "cason-wallace",
+ "meta": {
+  "title": "Cason Wallace Salary and Contract 2026 | Thunder Pay",
+  "description": "Cason Wallace earns a $7,420,806 salary at the Oklahoma City Thunder in 2026-27, and a five-year, $135m extension keeps him there through 2031-32.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/cason-wallace/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cason Wallace Salary and Contract 2026 | Thunder Pay",
+   "og:description": "Cason Wallace earns a $7,420,806 salary at the Oklahoma City Thunder in 2026-27, and a five-year, $135m extension keeps him there through 2031-32.",
+   "og:url": "https://nbasalaries.com/players/cason-wallace/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:14:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641717.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641717.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/cason-wallace/",
+     "url": "https://nbasalaries.com/players/cason-wallace/",
+     "name": "Cason Wallace Salary and Contract 2026 | Thunder Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:56:28+00:00",
+     "dateModified": "2026-12-02T00:14:40+00:00",
+     "description": "Cason Wallace earns a $7,420,806 salary at the Oklahoma City Thunder in 2026-27, and a five-year, $135m extension keeps him there through 2031-32.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/cason-wallace/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/cason-wallace/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/cason-wallace/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/cason-wallace/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cason Wallace"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/oklahoma-city-thunder/#team",
+     "name": "Oklahoma City Thunder",
+     "url": "https://nbasalaries.com/teams/oklahoma-city-thunder/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/cason-wallace/#player",
+     "name": "Cason Wallace",
+     "url": "https://nbasalaries.com/players/cason-wallace/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641717.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641717/"
+     ],
+     "birthDate": "2003-11-07",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 7420806
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/oklahoma-city-thunder/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Cason Wallace",
+ "wpId": 1375,
+ "accent": "#007AC1",
+ "accentText": "#0070B1",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641717.png",
+ "nbaId": "1641717",
+ "team": {
+  "slug": "oklahoma-city-thunder",
+  "name": "Oklahoma City Thunder"
+ },
+ "identity": [
+  "Guard",
+  "#22"
+ ],
+ "ticker": {
+  "rate": 0.23531221461187,
+  "base": 24088326,
+  "annual": 7420806,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Cason Wallace Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$24,088,326",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $24,088,326 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/cason-wallace",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Cason Wallace’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$7.42M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#212 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.50%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Oklahoma City Thunder"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$24.09M",
+    "change": {
+     "text": "+$7,420,806",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Cason Wallace’s Salary Trajectory",
+ "graphIntro": "<p>See how Wallace's pay has moved from <strong>$5.29m</strong> as a rookie in 2023-24 to <strong>$7.42m</strong> this season. Every rise is written into the rookie scale.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$5,291,400",
+   "cap": "3.89%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 10 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$5,555,880",
+   "cap": "3.95%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264480,
+    "cap": 0.061753174018920554,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$5,820,240",
+   "cap": "3.76%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264360,
+    "cap": -0.18832302196329165,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$7,420,806",
+   "cap": "4.50%",
+   "payroll": "3.41%",
+   "delta": {
+    "salary": 1600566,
+    "cap": 0.7349567050878254,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Oklahoma City Thunder Salaries",
+  "cta": {
+   "href": "/teams/oklahoma-city-thunder/",
+   "text": "Oklahoma City Thunder"
+  },
+  "players": [
+   "jalen-williams",
+   "chet-holmgren",
+   "shai-gilgeous-alexander",
+   "isaiah-hartenstein",
+   "alex-caruso",
+   "jaylin-williams",
+   "aday-mara",
+   "nikola-topic",
+   "kenrich-williams",
+   "thomas-sorber",
+   "bennett-stirtz",
+   "jared-mccain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Cason Wallace’s Career Earnings Since 2023",
+  "intro": "<p>Wallace has signed two contracts, both with Oklahoma City: the rookie deal in 2023 and a five-year extension in October 2026.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2023 Rookie",
+    "range": "$5,291,400 – $7,420,806",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$24,088,326"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$5,291,400",
+       "n": 5291400,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.89%",
+       "n": 3.8901346115673,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "20",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$5,555,880",
+       "n": 5555880,
+       "ch": {
+        "text": "+$264,480",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "3.95%",
+       "n": 3.9518877855863,
+       "ch": {
+        "text": "+0.06 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$5,820,240",
+       "n": 5820240,
+       "ch": {
+        "text": "+$264,360",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.76%",
+       "n": 3.763564763623,
+       "ch": {
+        "text": "−0.19 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$7,420,806",
+       "n": 7420806,
+       "ch": {
+        "text": "+$1,600,566",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "4.50%",
+       "n": 4.4985214687108,
+       "ch": {
+        "text": "+0.73 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "3.41%",
+       "n": 3.4111921248156,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Cason Wallace’s Salary at Oklahoma City?",
+  "html": "<p>Wallace earns <strong>$7.42m</strong> in 2026-27, seventh at <a href=\"/teams/oklahoma-city-thunder/\">Oklahoma City</a> and the last year of his rookie contract. It rises from <strong>$5.82m</strong> last season.</p><p>His career earnings come to <strong>$24.09m</strong> across four seasons, all at Oklahoma City. The salary is <strong>3.41%</strong> of the club’s <strong>$217.54m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Cason Wallace Beyond 2026?",
+  "html": "<p>The rookie contract ends after this season, but he will not reach free agency in 2027. Oklahoma City agreed a five-year extension with him on October 18, 2026, worth <strong>$135m</strong> with up to <strong>$4m</strong> more in incentives, which runs from 2027-28 through 2031-32. The per-season split has not been reported.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Cason Wallace Earn Over Time?",
+  "intro": "<p>A <strong>$7.42m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$618,401"
+   },
+   {
+    "label": "Per Week",
+    "value": "$142,708"
+   },
+   {
+    "label": "Per Day",
+    "value": "$20,331"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$847"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$14"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Cason Wallace’s Contract With the Thunder?",
+  "html": "<p>Wallace signed the rookie scale with Oklahoma City in 2023, four years and <strong>$24.09m</strong> fully guaranteed. This is the final season of it.</p><p>The club exercised both of its options early, in October 2024 and October 2025. Oklahoma City then agreed a five-year rookie scale extension with him on October 18, 2026, announced the next day, worth <strong>$135m</strong> with up to <strong>$4m</strong> more in incentives. It starts in 2027-28 and runs through 2031-32, and the per-season figures have not been reported.</p>"
+ },
+ "proportions": {
+  "heading": "Cason Wallace’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.4985214687108,
+    "value": "4.50%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.4111921248156,
+    "value": "3.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wallace's <strong>$7.42m</strong> takes up <strong>4.5%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.41%</strong> of the Thunder's <strong>$217.54m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie2026 Rookie Extension",
+   "value": "$24,088,326$135,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$24,088,326"
+    ],
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "19 Oct 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2032"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2031-32"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Cason Wallace",
+   "value": "#22",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 10"
+    ],
+    [
+     "Team",
+     "Oklahoma City Thunder"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Cason Wallace Worth?",
+  "html": "<p>Wallace’s net worth is estimated at around <strong>$9.64m</strong>, taken from his <strong>$24.09m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Kentucky and went 10th in the 2023 draft, four months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$10M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Cason Wallace Paid on the Rookie Scale?",
+  "html": "<p>Wallace is paid <strong>$7.42m</strong> because the rookie scale fixes the number by draft position, and the tenth pick is paid what the tenth pick is paid.</p><ul><li>He went 10th in 2023 and all four years are worth <strong>$24.09m</strong>.</li><li>Every dollar of it is guaranteed.</li><li>Oklahoma City exercised both options ahead of their deadlines.</li><li>The final year is the largest, at <strong>$7.42m</strong>.</li><li>He signed a five-year extension worth <strong>$135m</strong>, plus up to <strong>$4m</strong> in incentives, in October 2026.</li></ul><p>He has never been paid by another club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

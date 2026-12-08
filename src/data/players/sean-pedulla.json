@@ -1,0 +1,578 @@
+{
+ "slug": "sean-pedulla",
+ "meta": {
+  "title": "Sean Pedulla Salary 2026 | Sacramento Two-Way Contract",
+  "description": "Sean Pedulla's salary is $667,177 on a prorated two-way contract with the Sacramento Kings in 2026-27, signed after Houston waived him on October 19, 2026.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/sean-pedulla/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Sean Pedulla Salary 2026 | Sacramento Two-Way Contract",
+   "og:description": "Sean Pedulla's salary is $667,177 on a prorated two-way contract with the Sacramento Kings in 2026-27, signed after Houston waived him on October 19, 2026.",
+   "og:url": "https://nbasalaries.com/players/sean-pedulla/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:27:07+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/sean-pedulla/",
+     "url": "https://nbasalaries.com/players/sean-pedulla/",
+     "name": "Sean Pedulla Salary 2026 | Sacramento Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:38:16+00:00",
+     "dateModified": "2026-12-02T23:27:07+00:00",
+     "description": "Sean Pedulla's salary is $667,177 on a prorated two-way contract with the Sacramento Kings in 2026-27, signed after Houston waived him on October 19, 2026.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/sean-pedulla/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/sean-pedulla/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/sean-pedulla/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/sean-pedulla/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sean Pedulla"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/sean-pedulla/#player",
+     "name": "Sean Pedulla",
+     "url": "https://nbasalaries.com/players/sean-pedulla/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642951/"
+     ],
+     "birthDate": "2002-10-10",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 667177
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Sean Pedulla",
+ "wpId": 1104,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
+ "nbaId": "1642951",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Guard",
+  "#"
+ ],
+ "ticker": {
+  "rate": 0.021156043886352,
+  "base": 861034,
+  "annual": 667177,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Sean Pedulla Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$861,034",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $861,034 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/sean-pedulla",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Sean Pedulla’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.67M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#515 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#18 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.86M",
+    "change": {
+     "text": "+$667,177",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Sean Pedulla’s Salary Trajectory",
+ "graphIntro": "<p>See how Pedulla's pay has moved from <strong>$194k</strong> in a partial 2025-26 to <strong>$667k</strong> this season. Two-way salaries are fixed by rule, so the only thing that changes is how much of the season a player is signed for.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "LA Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$193,857",
+   "cap": "0.13%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$667,177",
+   "cap": "0.40%",
+   "payroll": "0.34%",
+   "delta": {
+    "salary": 473320,
+    "cap": 0.27909077606845467,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Sean Pedulla’s Career Earnings",
+  "intro": "<p>Pedulla has signed four contracts in two seasons, at Portland, the Clippers, Houston and Sacramento.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Two-way (October 23)",
+    "range": "$667,177 – $667,177",
+    "facts": [
+     [
+      "Signed",
+      "23 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$667,177"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$667,177",
+       "n": 667177,
+       "ch": {
+        "text": "+$473,320",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.40%",
+       "n": 0.40444529312989,
+       "ch": {
+        "text": "+0.28 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.34250396732038,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "LA Clippers",
+    "short": "LAC",
+    "tagline": "2026 Two-way (February 19)",
+    "range": "$193,857 – $193,857",
+    "facts": [
+     [
+      "Signed",
+      "19 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$193,857",
+       "n": 193857,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.13%",
+       "n": 0.12535451706144,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Sean Pedulla’s Salary With the Kings?",
+  "html": "<p>Pedulla earns <strong>$667k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/sacramento-kings/\">Sacramento</a>, the league-wide two-way rate prorated from the day he signed. He joined after <a href=\"/teams/houston-rockets/\">Houston</a> waived him from an earlier two-way deal on October 19, 2026, before the season started.</p><p>His career earnings come to <strong>$861k</strong> across two seasons. Two-way contracts sit outside the salary cap, so it is not counted in the Kings’ <strong>$194.79m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Sean Pedulla Beyond 2026?",
+  "html": "<p>Sacramento can convert the two-way contract to a standard deal at any point this season, which would pay him at least the rookie minimum. The length of the two-way deal was not reported.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Sean Pedulla Earn Over Time?",
+  "intro": "<p>A <strong>$667k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$55,598"
+   },
+   {
+    "label": "Per Week",
+    "value": "$12,830"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,828"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$76"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Sean Pedulla’s Contract With the Kings?",
+  "html": "<p>Pedulla signed a two-way contract with Sacramento on October 23, 2026, after clearing waivers. It pays <strong>$667,177</strong> for 2026-27, the <strong>$678,882</strong> two-way rate prorated from the day he signed. The length of the deal was not reported.</p><p>A two-way contract pays half the rookie minimum and limits how many games a player can spend with the NBA club. It does not count against the salary cap and can be converted to a standard deal at any point.</p>"
+ },
+ "proportions": {
+  "heading": "Sean Pedulla’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.40444529312989,
+    "value": "0.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.34250396732038,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Pedulla's <strong>$667k</strong> takes up <strong>0.4%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way (October 23)",
+   "value": "$667,177",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "23 Oct 2026"
+    ],
+    [
+     "Starts",
+     "23 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Sean Pedulla",
+   "value": "#",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-1"
+    ],
+    [
+     "College",
+     "Ole Miss"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Sean Pedulla’s Net Worth in 2026?",
+  "html": "<p>Pedulla’s net worth is estimated at around <strong>$344k</strong>, taken from his <strong>$861k</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played four seasons at Virginia Tech and a fifth at Ole Miss, went undrafted in 2025, and has now been on the books of four NBA clubs in just over a year.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$344k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Sean Pedulla on a Two-Way Contract?",
+  "html": "<p>Pedulla is paid <strong>$667k</strong> because the two-way salary is fixed by the collective agreement and prorated from the day a player signs.</p><ul><li>He went undrafted in 2025 after five college seasons.</li><li>A training camp contract at <a href=\"/teams/portland-trail-blazers/\">Portland</a> ended before the season started, which is the usual outcome of those.</li><li>The <a href=\"/teams/los-angeles-clippers/\">Clippers</a> gave him a two-way deal in February that paid him <strong>$194k</strong>.</li><li><a href=\"/teams/houston-rockets/\">Houston</a> signed him to a two-way contract in August and waived him on October 19, before the season.</li><li>A two-way contract can be converted to a standard one at any time, which is the whole point of signing it.</li></ul><p>He has signed four NBA contracts in just over a year and none of them has been guaranteed past a season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

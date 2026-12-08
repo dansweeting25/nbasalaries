@@ -1,0 +1,677 @@
+{
+ "slug": "brandin-podziemski",
+ "meta": {
+  "title": "Brandin Podziemski Salary 2026 | Golden State Warriors",
+  "description": "Brandin Podziemski's 2026-27 salary at the Golden State Warriors is $5,679,459, before his five-year, $110,000,000 extension starts in 2027-28.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/brandin-podziemski/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Brandin Podziemski Salary 2026 | Golden State Warriors",
+   "og:description": "Brandin Podziemski's 2026-27 salary at the Golden State Warriors is $5,679,459, before his five-year, $110,000,000 extension starts in 2027-28.",
+   "og:url": "https://nbasalaries.com/players/brandin-podziemski/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T00:10:34+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641764.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641764.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/brandin-podziemski/",
+     "url": "https://nbasalaries.com/players/brandin-podziemski/",
+     "name": "Brandin Podziemski Salary 2026 | Golden State Warriors",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:42:54+00:00",
+     "dateModified": "2026-10-12T00:10:34+00:00",
+     "description": "Brandin Podziemski's 2026-27 salary at the Golden State Warriors is $5,679,459, before his five-year, $110,000,000 extension starts in 2027-28.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/brandin-podziemski/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/brandin-podziemski/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/brandin-podziemski/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/brandin-podziemski/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Brandin Podziemski"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/brandin-podziemski/#player",
+     "name": "Brandin Podziemski",
+     "url": "https://nbasalaries.com/players/brandin-podziemski/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641764.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641764/"
+     ],
+     "birthDate": "2003-02-25",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 5679459
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Brandin Podziemski",
+ "wpId": 918,
+ "accent": "#1D428A",
+ "accentText": "#1D428A",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641764.png",
+ "nbaId": "1641764",
+ "team": {
+  "slug": "golden-state-warriors",
+  "name": "Golden State Warriors"
+ },
+ "identity": [
+  "Guard",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.18009446347032,
+  "base": 16239819,
+  "annual": 5679459,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Brandin Podziemski Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$16,239,819",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $16,239,819 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/brandin-podziemski",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Brandin Podziemski’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$5.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#249 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Golden State Warriors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$16.24M",
+    "change": {
+     "text": "+$5,679,459",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Brandin Podziemski’s Salary Trajectory",
+ "graphIntro": "<p>See how Podziemski's pay has climbed from <strong>$3.35m</strong> as a rookie in 2023-24 to <strong>$5.68m</strong> this season. Rookie scale contracts rise by a set percentage each year, which is why the line is almost straight.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$3,352,440",
+   "cap": "2.46%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 19 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$3,519,960",
+   "cap": "2.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 167520,
+    "cap": 0.03909258786815917,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$3,687,960",
+   "cap": "2.38%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 168000,
+    "cap": -0.11898129771858335,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$5,679,459",
+   "cap": "3.44%",
+   "payroll": "2.57%",
+   "delta": {
+    "salary": 1991499,
+    "cap": 1.0581500112599294,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Golden State Warriors Salaries",
+  "cta": {
+   "href": "/teams/golden-state-warriors/",
+   "text": "Golden State Warriors"
+  },
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "al-horford",
+   "yaxel-lendeborg",
+   "deanthony-melton",
+   "gui-santos",
+   "gary-payton-ii",
+   "georges-niang",
+   "charles-bassey"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Brandin Podziemski’s Career Earnings Since 2023",
+  "intro": "<p>Podziemski has signed two contracts, the rookie deal Golden State gave him in July 2023 and a five-year extension in October 2026.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2023 Rookie",
+    "range": "$3,352,440 – $5,679,459",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$16,239,819"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$3,352,440",
+       "n": 3352440,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.46%",
+       "n": 2.4646488409878,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$3,519,960",
+       "n": 3519960,
+       "ch": {
+        "text": "+$167,520",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "2.50%",
+       "n": 2.5037414288559,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$3,687,960",
+       "n": 3687960,
+       "ch": {
+        "text": "+$168,000",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "2.38%",
+       "n": 2.3847601311374,
+       "ch": {
+        "text": "−0.12 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$5,679,459",
+       "n": 5679459,
+       "ch": {
+        "text": "+$1,991,499",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.44%",
+       "n": 3.4429101423973,
+       "ch": {
+        "text": "+1.06 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.57%",
+       "n": 2.5717711127382,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Brandin Podziemski’s Salary in 2026-27?",
+  "html": "<p>Podziemski earns <strong>$5.68m</strong> in 2026-27, up from <strong>$3.69m</strong> last season and the last year of his rookie contract. He’s ninth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>His career earnings come to <strong>$16.24m</strong> across four seasons, which is the full value of the deal because he’s played every year of it with the club that drafted him. This season takes up <strong>2.57%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Brandin Podziemski Beyond 2026?",
+  "html": "<p>The rookie contract ends after this season, and the five-year, <strong>$110m</strong> extension he signed on October 10 takes over in 2027-28. The final season, 2031-32, is a mutual option.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Brandin Podziemski Earn Over Time?",
+  "intro": "<p>A <strong>$5.68m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$473,288"
+   },
+   {
+    "label": "Per Week",
+    "value": "$109,220"
+   },
+   {
+    "label": "Per Day",
+    "value": "$15,560"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$648"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$11"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Brandin Podziemski’s Contract With the Warriors?",
+  "html": "<p>Podziemski signed his rookie contract on July 3, 2023, four years and <strong>$16.24m</strong>, fully guaranteed. Golden State exercised the club options on both the third and fourth seasons, each a day before the deadline.</p><p>On October 10, 2026 he signed a five-year extension worth <strong>$110m</strong> that runs from 2027-28 to 2031-32 and includes a trade bonus. The fifth season is a mutual option, so he could reach free agency in 2031 at 28 or in 2032 at 29.</p>"
+ },
+ "proportions": {
+  "heading": "Brandin Podziemski’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.4429101423973,
+    "value": "3.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.5717711127382,
+    "value": "2.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Podziemski's <strong>$5.68m</strong> takes up <strong>3.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.57%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie2026 Rookie Extension",
+   "value": "$16,239,819$110,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$16,239,819"
+    ],
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Oct 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2032"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2031-32"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie-scale extension"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Brandin Podziemski",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Illinois; Santa Clara"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 19"
+    ],
+    [
+     "Team",
+     "Golden State Warriors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Brandin Podziemski’s Net Worth Today?",
+  "html": "<p>Podziemski’s net worth is estimated at around <strong>$6.5m</strong>, derived from his <strong>$16.24m</strong> in career earnings. Nobody publishes a figure for a player in his fourth season.</p><p>Rookie contracts for picks in the late teens pay between <strong>$3m</strong> and <strong>$6m</strong> a year, so four seasons of it adds up to less than a single year of what the players above him on this roster earn. His <strong>$110m</strong> extension, which starts next season, is where the real money starts.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$7M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Brandin Podziemski on a Rookie Contract?",
+  "html": "<p>Podziemski is paid <strong>$5.68m</strong> because he was the 19th pick in 2023, and this is the last season of the rookie scale before his <strong>$110m</strong> extension starts.</p><ul><li>First-round salaries are fixed by slot, so his production over four seasons hasn’t moved the number by a dollar.</li><li>He rebounds at a rate almost no guard matches, which creates possessions and lets Golden State play smaller lineups without giving up the glass.</li><li>He passes well enough to run an offense in stretches, and that has kept him in the rotation through three seasons of a club with championship expectations.</li><li>Golden State exercised both club option years, which is the club saying it valued him above what the option cost.</li><li>The extension he signed on October 10 takes him past restricted free agency, which he would otherwise have reached next summer at 24.</li></ul><p>He goes into the new deal with four seasons of starts behind him.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,674 @@
+{
+ "slug": "aj-green",
+ "meta": {
+  "title": "AJ Green Salary 2026: Milwaukee Bucks Pay in 2026-27",
+  "description": "AJ Green's salary at the Bucks is $10,044,644 for 2026-27, due for free agency in 2030. The deal is worth $45,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/aj-green/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "AJ Green Salary 2026: Milwaukee Bucks Pay in 2026-27",
+   "og:description": "AJ Green's salary at the Bucks is $10,044,644 for 2026-27, due for free agency in 2030. The deal is worth $45,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/aj-green/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:47:19+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631260.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631260.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/aj-green/",
+     "url": "https://nbasalaries.com/players/aj-green/",
+     "name": "AJ Green Salary 2026: Milwaukee Bucks Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:18:36+00:00",
+     "dateModified": "2026-10-22T01:47:19+00:00",
+     "description": "AJ Green's salary at the Bucks is $10,044,644 for 2026-27, due for free agency in 2030. The deal is worth $45,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/aj-green/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/aj-green/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/aj-green/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/aj-green/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "AJ Green"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team",
+     "name": "Milwaukee Bucks",
+     "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/aj-green/#player",
+     "name": "AJ Green",
+     "url": "https://nbasalaries.com/players/aj-green/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631260.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631260/"
+     ],
+     "birthDate": "1999-09-27",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 10044644
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "AJ Green",
+ "wpId": 1304,
+ "accent": "#00471B",
+ "accentText": "#00471B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631260.png",
+ "nbaId": "1631260",
+ "team": {
+  "slug": "milwaukee-bucks",
+  "name": "Milwaukee Bucks"
+ },
+ "identity": [
+  "Guard",
+  "#20"
+ ],
+ "ticker": {
+  "rate": 0.31851357179097,
+  "base": 16368693,
+  "annual": 10044644,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, AJ Green Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$16,368,693",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $16,368,693 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/aj-green",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "AJ Green’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$10.04M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#171 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "6.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "6.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Milwaukee Bucks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$16.37M",
+    "change": {
+     "text": "+$10,044,644",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing AJ Green’s Salary Trajectory",
+ "graphIntro": "<p>See how Green's pay has moved from <strong>$1.9m</strong> in 2023-24 to <strong>$10.04m</strong> this season. His first year was a two-way contract and published no figure, and the step this season is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$1,901,769",
+   "cap": "1.40%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$2,120,693",
+   "cap": "1.51%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 218924,
+    "cap": 0.11030157526753515,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$2,301,587",
+   "cap": "1.49%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 180894,
+    "cap": -0.020160958111368865,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$10,044,644",
+   "cap": "6.09%",
+   "payroll": "6.26%",
+   "delta": {
+    "salary": 7743057,
+    "cap": 4.600817986509932,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Milwaukee Bucks Salaries",
+  "cta": {
+   "href": "/teams/milwaukee-bucks/",
+   "text": "Milwaukee Bucks"
+  },
+  "players": [
+   "tyler-herro",
+   "myles-turner",
+   "kyle-kuzma",
+   "gary-trent-jr",
+   "caris-levert",
+   "brayden-burries",
+   "jaime-jaquez-jr",
+   "ousmane-dieng",
+   "nate-ament",
+   "kelel-ware",
+   "ryan-rollins",
+   "kasparas-jakucionis"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "AJ Green’s Career Earnings",
+  "intro": "<p>Green has signed three contracts in five seasons, every one of them at Milwaukee.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2025 Veteran Extension",
+    "range": "$10,044,644 – $10,044,644",
+    "facts": [
+     [
+      "Signed",
+      "17 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$45,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$10,044,644",
+       "n": 10044644,
+       "ch": {
+        "text": "+$7,743,057",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "6.09%",
+       "n": 6.0891022726584,
+       "ch": {
+        "text": "+4.60 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "6.26%",
+       "n": 6.2625447831465,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2023 Free Agent",
+    "range": "$1,901,769 – $2,301,587",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$6,324,049"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$1,901,769",
+       "n": 1901769,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.40%",
+       "n": 1.3981436689923,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$2,120,693",
+       "n": 2120693,
+       "ch": {
+        "text": "+$218,924",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.51%",
+       "n": 1.5084452442598,
+       "ch": {
+        "text": "+0.11 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$2,301,587",
+       "n": 2301587,
+       "ch": {
+        "text": "+$180,894",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.49%",
+       "n": 1.4882842861485,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Bucks Paying AJ Green in 2026-27?",
+  "html": "<p>Green earns <strong>$10.04m</strong> in 2026-27, sixth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the first year of his extension. It rises from <strong>$2.3m</strong> last season.</p><p>His published career earnings come to <strong>$16.37m</strong> across five seasons, all of them at Milwaukee. The salary is <strong>6.26%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for AJ Green Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$34.96m</strong> between them and all of it guaranteed. He reaches unrestricted free agency in 2030 at 30.</p>"
+ },
+ "time": {
+  "heading": "How Much Does AJ Green Earn Over Time?",
+  "intro": "<p>A <strong>$10.04m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$837,054"
+   },
+   {
+    "label": "Per Week",
+    "value": "$193,166"
+   },
+   {
+    "label": "Per Day",
+    "value": "$27,520"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,147"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$19"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is AJ Green’s Contract Worth?",
+  "html": "<p>Green signed a four-year extension worth <strong>$45m</strong> with Milwaukee in 2025 under Bird rights, fully guaranteed, and it starts this season.</p><p>There are no options in it. He becomes an unrestricted free agent in 2030 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "AJ Green’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 6.0891022726584,
+    "value": "6.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 6.2625447831465,
+    "value": "6.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Green's <strong>$10.04m</strong> takes up <strong>6.09%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.26%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Veteran Extension",
+   "value": "$45,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "17 Oct 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$45,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "AJ Green",
+   "value": "#20",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Northern Iowa"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Milwaukee Bucks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is AJ Green’s Net Worth in 2026?",
+  "html": "<p>Green’s net worth is estimated at around <strong>$6.55m</strong>, taken from his <strong>$16.37m</strong> in published career earnings. His first NBA season published no figure.</p><p>He played four seasons at Northern Iowa and went undrafted in 2022 at 22. Milwaukee is the only club he has played for.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$7M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is AJ Green Worth $10.04m to the Bucks?",
+  "html": "<p>Green is paid <strong>$10.04m</strong> because he shoots from distance at a rate almost nobody matches, and four seasons of doing it cheaply is what earned the extension.</p><ul><li>He went undrafted in 2022 and started on a two-way contract that published no salary.</li><li>His first four seasons paid him <strong>$6.32m</strong> in total.</li><li>Two of those seasons started out unprotected.</li><li>His pay has more than quadrupled this season, from <strong>$2.3m</strong> to <strong>$10.04m</strong>.</li><li>He is 6’4″ and 190 pounds, and shooting is almost the whole of the job.</li></ul><p>He went undrafted and Milwaukee has now committed <strong>$45m</strong> to him.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

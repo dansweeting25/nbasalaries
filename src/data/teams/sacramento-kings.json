@@ -1,0 +1,1907 @@
+{
+ "slug": "sacramento-kings",
+ "meta": {
+  "title": "Sacramento Kings Salaries 2026-27, $194.8M Total Payroll",
+  "description": "The Sacramento Kings rank seventeenth in the NBA for payroll at $194,793,948 in 2026-27. See all 18 Sacramento Kings salaries, led by Zach LaVine.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/sacramento-kings/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Sacramento Kings Salaries 2026-27, $194.8M Total Payroll",
+   "og:description": "The Sacramento Kings rank seventeenth in the NBA for payroll at $194,793,948 in 2026-27. See all 18 Sacramento Kings salaries, led by Zach LaVine.",
+   "og:url": "https://nbasalaries.com/teams/sacramento-kings/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:17:12+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/sacramento-kings-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "name": "Sacramento Kings Salaries 2026-27, $194.8M Total Payroll",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/sacramento-kings-logo.png",
+     "datePublished": "2026-09-14T04:53:45+00:00",
+     "dateModified": "2026-12-02T23:17:12+00:00",
+     "description": "The Sacramento Kings rank seventeenth in the NBA for payroll at $194,793,948 in 2026-27. See all 18 Sacramento Kings salaries, led by Zach LaVine.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/sacramento-kings/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/sacramento-kings-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/sacramento-kings-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sacramento Kings"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612758/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612758/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/alex-karaban/#player",
+       "name": "Alex Karaban",
+       "url": "https://nbasalaries.com/players/alex-karaban/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/ben-simmons/#player",
+       "name": "Ben Simmons",
+       "url": "https://nbasalaries.com/players/ben-simmons/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/daeqwon-plowden/#player",
+       "name": "Daeqwon Plowden",
+       "url": "https://nbasalaries.com/players/daeqwon-plowden/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/darius-acuff-jr/#player",
+       "name": "Darius Acuff Jr.",
+       "url": "https://nbasalaries.com/players/darius-acuff-jr/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/deandre-hunter/#player",
+       "name": "De&#8217;Andre Hunter",
+       "url": "https://nbasalaries.com/players/deandre-hunter/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/domantas-sabonis/#player",
+       "name": "Domantas Sabonis",
+       "url": "https://nbasalaries.com/players/domantas-sabonis/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/dylan-cardwell/#player",
+       "name": "Dylan Cardwell",
+       "url": "https://nbasalaries.com/players/dylan-cardwell/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/emanuel-sharp/#player",
+       "name": "Emanuel Sharp",
+       "url": "https://nbasalaries.com/players/emanuel-sharp/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/gabe-vincent/#player",
+       "name": "Gabe Vincent",
+       "url": "https://nbasalaries.com/players/gabe-vincent/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jonathan-mogbo/#player",
+       "name": "Jonathan Mogbo",
+       "url": "https://nbasalaries.com/players/jonathan-mogbo/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/keegan-murray/#player",
+       "name": "Keegan Murray",
+       "url": "https://nbasalaries.com/players/keegan-murray/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/leaky-black/#player",
+       "name": "Leaky Black",
+       "url": "https://nbasalaries.com/players/leaky-black/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/malik-monk/#player",
+       "name": "Malik Monk",
+       "url": "https://nbasalaries.com/players/malik-monk/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/mason-plumlee/#player",
+       "name": "Mason Plumlee",
+       "url": "https://nbasalaries.com/players/mason-plumlee/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/maxime-raynaud/#player",
+       "name": "Maxime Raynaud",
+       "url": "https://nbasalaries.com/players/maxime-raynaud/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/precious-achiuwa/#player",
+       "name": "Precious Achiuwa",
+       "url": "https://nbasalaries.com/players/precious-achiuwa/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/sean-pedulla/#player",
+       "name": "Sean Pedulla",
+       "url": "https://nbasalaries.com/players/sean-pedulla/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/zach-lavine/#player",
+       "name": "Zach LaVine",
+       "url": "https://nbasalaries.com/players/zach-lavine/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 1151,
+ "accent": "#5A2D81",
+ "name": "Sacramento Kings",
+ "h1": "Sacramento Kings Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Western Conference · Pacific Division",
+ "nbaTeamId": "1610612758",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$194.79M",
+   "note": "#17 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$198.13M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "+$10.28M",
+    "dir": "up"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "120.11%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−1.36 pp",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "61.27%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "How Much Have the Kings Spent Each Season?",
+  "intro": "<p>Track Sacramento Kings payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 134929166,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 148693550,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 148693550,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 168720998,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 172670782,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 187847559,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 214017095,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 198127281,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/sacramento-kings/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "+$13.76M",
+     "dir": "up",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "+$20.03M",
+     "dir": "up",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$19.13M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "Sacramento Kings Salaries by Player in 2026-27",
+  "intro": "<p>Sacramento Kings have 15 standard contracts in this snapshot, with $194.79M in active cap charges. Zach LaVine carries the largest cap hit at $48.97M.</p>",
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden",
+   "maxime-raynaud",
+   "dylan-cardwell",
+   "emanuel-sharp"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "jonathan-mogbo",
+     "name": "Jonathan Mogbo",
+     "pos": "C",
+     "nba": "1642367",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "leaky-black",
+     "name": "Leaky Black",
+     "pos": "SF",
+     "nba": "1641778",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "sean-pedulla",
+     "name": "Sean Pedulla",
+     "pos": "PG",
+     "nba": "1642951",
+     "type": "Two-way",
+     "salary": "$667,177"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "How Do the Kings Spend Against the Pacific?",
+  "intro": "<p>Explore the other Pacific Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "How Much Are the Kings Paying in Total Salary?",
+  "prose": "<p>For 2026–27, Sacramento Kings salaries add up to <strong>$198.13 million</strong> in cap payroll, $33.17 million above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$3.33 million</strong> in dead cap on top of a standard roster of <strong>$194.79 million</strong>.</p><p>Zach LaVine leads the roster on <strong>$48.97 million</strong>, with Domantas Sabonis at <strong>$45.47 million</strong> and De’Andre Hunter at <strong>$24.91 million</strong>, roughly 61.3% of the roster total. Their tax salary is $2.30 million below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits $7.04 million under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Sacramento Kings standard roster accounts for $194.79M. Add $3.33M in dead cap to reach $198.13M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$33.17M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 98.852097012393,
+    "status": "$2.30M below",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 96.632911991962,
+    "status": "$7.04M below",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 91.109623972646,
+    "status": "$19.71M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$0.00M",
+   "rate": "Standard tax rates",
+   "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Below tax"
+    ],
+    [
+     "2023–24",
+     "Below tax"
+    ],
+    [
+     "2024–25",
+     "Below tax"
+    ],
+    [
+     "2025–26",
+     "Below tax"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "",
+   "bands": []
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $21.52M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "Which Eras Cost the Kings the Most?",
+  "items": [
+   {
+    "title": "1951 · The Rochester Championship",
+    "html": "<p>The franchise won the 1951 title as the Rochester Royals.</p>"
+   },
+   {
+    "title": "1985 · Sacramento Era Begins",
+    "html": "<p>The Kings moved from Kansas City to Sacramento in 1985.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $134.93M to $187.85M. The current roster puts 61.27% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "Which Kings Contracts Expire Next?",
+  "prose": "<p>Which Kings contracts expire next matters more than most: LaVine, De’Andre Hunter and Ben Simmons are the three big deals coming off the books after this season, along with the one-year minimum contracts of Mason Plumlee and Gabe Vincent, and LaVine alone is a quarter of the payroll.</p><p>Sabonis is signed through 2027–28 on a deal worth <strong>$186.02 million</strong>. Keegan Murray runs furthest of anyone on the roster, to <strong>2030–31</strong>, with Darius Acuff Jr. and Alex Karaban on the books to 2029–30.</p><p>For each player’s 2026–27 figure, see the full list of Sacramento Kings salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "zach-lavine",
+    "name": "Zach LaVine",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$48.97M",
+      "badge": "",
+      "detail": [
+       "$48,967,380 scheduled cap charge.",
+       "Protected salary: $48,967,380"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "domantas-sabonis",
+    "name": "Domantas Sabonis",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$45.47M",
+      "badge": "",
+      "detail": [
+       "$45,472,000 scheduled cap charge.",
+       "Protected salary: $45,472,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$48.61M",
+      "badge": "",
+      "detail": [
+       "$48,608,000 scheduled cap charge.",
+       "Protected salary: $48,608,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "deandre-hunter",
+    "name": "De'Andre Hunter",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$24.91M",
+      "badge": "",
+      "detail": [
+       "$24,910,714 scheduled cap charge.",
+       "Protected salary: $24,910,714"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "keegan-murray",
+    "name": "Keegan Murray",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$24.14M",
+      "badge": "",
+      "detail": [
+       "$24,137,936 scheduled cap charge.",
+       "Protected salary: $24,137,936"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$26.07M",
+      "badge": "",
+      "detail": [
+       "$26,068,965 scheduled cap charge.",
+       "Protected salary: $26,068,965"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$28.00M",
+      "badge": "",
+      "detail": [
+       "$27,999,999 scheduled cap charge.",
+       "Protected salary: $27,999,999"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$29.93M",
+      "badge": "",
+      "detail": [
+       "$29,931,033 scheduled cap charge.",
+       "Protected salary: $29,931,033"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$31.86M",
+      "badge": "",
+      "detail": [
+       "$31,862,067 scheduled cap charge.",
+       "Protected salary: $31,862,067"
+      ]
+     },
+     null
+    ]
+   },
+   {
+    "slug": "malik-monk",
+    "name": "Malik Monk",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$20.19M",
+      "badge": "",
+      "detail": [
+       "$20,190,035 scheduled cap charge.",
+       "Protected salary: $20,190,035"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$21.58M",
+      "badge": "PO",
+      "detail": [
+       "$21,582,451 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $21,582,451"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "darius-acuff-jr",
+    "name": "Darius Acuff Jr.",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$8.02M",
+      "badge": "",
+      "detail": [
+       "$8,021,640 scheduled cap charge.",
+       "Protected salary: $8,021,640"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$8.42M",
+      "badge": "",
+      "detail": [
+       "$8,422,920 scheduled cap charge.",
+       "Protected salary: $8,422,920"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.82M",
+      "badge": "TO",
+      "detail": [
+       "$8,823,600 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$11.21M",
+      "badge": "TO",
+      "detail": [
+       "$11,205,972 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "precious-achiuwa",
+    "name": "Precious Achiuwa",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.48M",
+      "badge": "",
+      "detail": [
+       "$5,477,000 scheduled cap charge.",
+       "Protected salary: $5,477,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.75M",
+      "badge": "",
+      "detail": [
+       "$5,750,850 scheduled cap charge.",
+       "Protected salary: $5,750,850"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "alex-karaban",
+    "name": "Alex Karaban",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.95M",
+      "badge": "",
+      "detail": [
+       "$2,948,280 scheduled cap charge.",
+       "Protected salary: $2,948,280"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$3.10M",
+      "badge": "",
+      "detail": [
+       "$3,095,640 scheduled cap charge.",
+       "Protected salary: $3,095,640"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$3.24M",
+      "badge": "TO",
+      "detail": [
+       "$3,243,120 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$5.85M",
+      "badge": "TO",
+      "detail": [
+       "$5,853,832 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "daeqwon-plowden",
+    "name": "Daeqwon Plowden",
+    "pos": "G",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $2,449,421"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.66M",
+      "badge": "",
+      "detail": [
+       "$2,664,401 scheduled cap charge.",
+       "Protected salary: $2,664,401"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "ben-simmons",
+    "name": "Ben Simmons",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $3,524,115"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "maxime-raynaud",
+    "name": "Maxime Raynaud",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.15M",
+      "badge": "",
+      "detail": [
+       "$2,150,918 scheduled cap charge.",
+       "Protected salary: $2,150,918"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$2.53M",
+      "badge": "TO",
+      "detail": [
+       "$2,525,901 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "dylan-cardwell",
+    "name": "Dylan Cardwell",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.15M",
+      "badge": "",
+      "detail": [
+       "$2,150,917 scheduled cap charge.",
+       "Protected salary: $2,150,917"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.53M",
+      "badge": "",
+      "detail": [
+       "$2,525,901 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$2.74M",
+      "badge": "TO",
+      "detail": [
+       "$2,735,698 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "emanuel-sharp",
+    "name": "Emanuel Sharp",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$1.36M",
+      "badge": "",
+      "detail": [
+       "$1,357,763 scheduled cap charge.",
+       "Protected salary: $1,357,763"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.29M",
+      "badge": "",
+      "detail": [
+       "$2,294,370 scheduled cap charge.",
+       "Protected salary: $2,294,370"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$2.69M",
+      "badge": "TO",
+      "detail": [
+       "$2,694,363 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "mason-plumlee",
+    "name": "Mason Plumlee",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$2.14M",
+      "badge": "",
+      "detail": [
+       "$2,139,724 scheduled cap charge.",
+       "Protected salary: $0"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "gabe-vincent",
+    "name": "Gabe Vincent",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$1.97M",
+      "badge": "",
+      "detail": [
+       "$1,970,799 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$123.54M",
+    "rank": "#27 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$45.50M",
+    "rank": "#28 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$46.99M",
+    "rank": "#19 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "How Does the Sacramento Kings’ Payroll Compare With the Rest of the NBA?",
+  "intro": "<p>Sacramento Kings rank #18 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "Sacramento Kings Salary Questions",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the Sacramento Kings?",
+    "a": "<p>Zach LaVine has the largest current cap hit at $48,967,380. His listed cash salary is $48,967,380.</p>"
+   },
+   {
+    "q": "What Is the Sacramento Kings Payroll?",
+    "a": "<p>The active roster cap payroll is $194,793,948 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 118.08% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/sacramento-kings/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/news/most-championships-nba-history\">www.nba.com</a></li><li><a href=\"https://www.nba.com/kings/history-franchise-timeline\">www.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/sacramento-kings/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/news/most-championships-nba-history",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/kings/history-franchise-timeline",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

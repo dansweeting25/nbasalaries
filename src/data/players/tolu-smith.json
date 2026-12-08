@@ -1,0 +1,506 @@
+{
+ "slug": "tolu-smith",
+ "meta": {
+  "title": "Tolu Smith Salary 2026: Detroit Pistons Deal Explained",
+  "description": "Tolu Smith's 2026-27 salary at the Pistons is $2,411,090, before free agency in 2027. See the full contract, worth $2,481,728, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/tolu-smith/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Tolu Smith Salary 2026: Detroit Pistons Deal Explained",
+   "og:description": "Tolu Smith's 2026-27 salary at the Pistons is $2,411,090, before free agency in 2027. See the full contract, worth $2,481,728, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/tolu-smith/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:13:41+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642449.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642449.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/tolu-smith/",
+     "url": "https://nbasalaries.com/players/tolu-smith/",
+     "name": "Tolu Smith Salary 2026: Detroit Pistons Deal Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:30:43+00:00",
+     "dateModified": "2026-10-12T02:13:41+00:00",
+     "description": "Tolu Smith's 2026-27 salary at the Pistons is $2,411,090, before free agency in 2027. See the full contract, worth $2,481,728, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/tolu-smith/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/tolu-smith/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/tolu-smith/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/tolu-smith/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Tolu Smith"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/tolu-smith/#player",
+     "name": "Tolu Smith",
+     "url": "https://nbasalaries.com/players/tolu-smith/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642449.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642449/"
+     ],
+     "birthDate": "2000-07-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2411090
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Tolu Smith",
+ "wpId": 1255,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642449.png",
+ "nbaId": "1642449",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Forward",
+  "#35"
+ ],
+ "ticker": {
+  "rate": 0.076455162354135,
+  "base": 2411090,
+  "annual": 2411090,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Tolu Smith Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,411,090",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,411,090 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/tolu-smith",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Tolu Smith’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.41M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#392 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#14 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.41M",
+    "change": {
+     "text": "+$2,411,090",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Tolu Smith’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$2,411,090",
+   "cap": "1.46%",
+   "payroll": "1.26%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Tolu Smith’s Career Earnings",
+  "intro": "<p>Smith has signed three contracts in three seasons, every one of them at Detroit.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2026 Rest-of-season",
+    "range": "$2,411,090 – $2,411,090",
+    "facts": [
+     [
+      "Signed",
+      "8 Apr 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,481,728"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$2,411,090",
+       "n": 2411090,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.46%",
+       "n": 1.4616121386267,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.26%",
+       "n": 1.2644539031902,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Tolu Smith’s Salary With the Pistons?",
+  "html": "<p>Smith earns <strong>$2.41m</strong> in 2026-27, fourteenth at <a href=\"/teams/detroit-pistons/\">Detroit</a> and the first standard salary of his career.</p><p>None of his earlier seasons published a figure, so this is the whole of his published career earnings. The salary is <strong>1.26%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Tolu Smith Beyond 2026?",
+  "html": "<p>The contract ends after this season and becomes fully guaranteed on January 10, 2027. He reaches restricted free agency that summer at 26.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Tolu Smith Earn Over Time?",
+  "intro": "<p>A <strong>$2.41m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$200,924"
+   },
+   {
+    "label": "Per Week",
+    "value": "$46,367"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,606"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$275"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Tolu Smith’s Contract With the Pistons?",
+  "html": "<p>Smith is in the second year of a two-year contract worth <strong>$2.48m</strong> that he signed with Detroit in 2026 at the veteran minimum, of which only <strong>$71k</strong> was guaranteed at signing.</p><p>Detroit exercised the club option on this season on June 29, 2026 and it becomes fully guaranteed on January 10, 2027. He reaches restricted free agency that summer at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Tolu Smith’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.4616121386267,
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.2644539031902,
+    "value": "1.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Smith's <strong>$2.41m</strong> takes up <strong>1.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.26%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rest-of-season",
+   "value": "$2,481,728",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Apr 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$70,638"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Tolu Smith",
+   "value": "#35",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Mississippi State"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Tolu Smith’s Net Worth in 2026?",
+  "html": "<p>Smith’s net worth is estimated at around <strong>$964k</strong>, taken from the <strong>$2.41m</strong> he is contracted to earn this season. Nothing he was paid before this year was published.</p><p>He played at Western Kentucky before moving to Mississippi State, and went undrafted in 2024 at 23. Detroit is the only club he has been on.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$964k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Pistons Sign Tolu Smith for the Rest of the Season?",
+  "html": "<p>Smith is paid <strong>$2.41m</strong> because the veteran minimum is what a club offers a player it has already had on a camp deal and a two-way, and guarantee dates do the rest.</p><ul><li>He went undrafted in 2024, so no club owed him a guaranteed dollar.</li><li>Only <strong>$71k</strong> of this contract was protected when he signed it.</li><li>Neither of his first two seasons published a salary figure.</li><li>He is 6’11” and plays close to the basket, behind Duren and Reed on this roster.</li><li>He arrived in the league at 24 after five college seasons.</li></ul><p>He has signed three contracts with Detroit and no other club has signed him at all.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

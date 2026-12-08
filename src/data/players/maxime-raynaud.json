@@ -1,0 +1,554 @@
+{
+ "slug": "maxime-raynaud",
+ "meta": {
+  "title": "Maxime Raynaud Salary 2026: Sacramento Pay in 2026-27",
+  "description": "See Maxime Raynaud's $2,150,918 salary at the Sacramento Kings for 2026-27, running to free agency in 2028, plus the $5,949,689 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/maxime-raynaud/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Maxime Raynaud Salary 2026: Sacramento Pay in 2026-27",
+   "og:description": "See Maxime Raynaud's $2,150,918 salary at the Sacramento Kings for 2026-27, running to free agency in 2028, plus the $5,949,689 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/maxime-raynaud/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:11:16+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642875.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642875.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/maxime-raynaud/",
+     "url": "https://nbasalaries.com/players/maxime-raynaud/",
+     "name": "Maxime Raynaud Salary 2026: Sacramento Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:50:21+00:00",
+     "dateModified": "2026-12-02T00:11:16+00:00",
+     "description": "See Maxime Raynaud's $2,150,918 salary at the Sacramento Kings for 2026-27, running to free agency in 2028, plus the $5,949,689 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/maxime-raynaud/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/maxime-raynaud/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/maxime-raynaud/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/maxime-raynaud/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Maxime Raynaud"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/maxime-raynaud/#player",
+     "name": "Maxime Raynaud",
+     "url": "https://nbasalaries.com/players/maxime-raynaud/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642875.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642875/"
+     ],
+     "birthDate": "2003-04-07",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2150918
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Maxime Raynaud",
+ "wpId": 1475,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642875.png",
+ "nbaId": "1642875",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Center",
+  "#42"
+ ],
+ "ticker": {
+  "rate": 0.068205162354135,
+  "base": 3423788,
+  "annual": 2150918,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Maxime Raynaud Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,423,788",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,423,788 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/maxime-raynaud",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Maxime Raynaud’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.15M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#417 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.42M",
+    "change": {
+     "text": "+$2,150,918",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Maxime Raynaud’s Salary Trajectory",
+ "graphIntro": "<p>See how Raynaud's pay has moved from <strong>$1.27m</strong> as a rookie in 2025-26 to <strong>$2.15m</strong> this season. The rise is written into the contract.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$1,272,870",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2025 round 2, 42 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$2,150,918",
+   "cap": "1.30%",
+   "payroll": "1.10%",
+   "delta": {
+    "salary": 878048,
+    "cap": 0.48081390789338796,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Maxime Raynaud’s Career Earnings Since 2025",
+  "intro": "<p>Raynaud has signed one contract in two seasons, with Sacramento.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2025 Rookie",
+    "range": "$1,272,870 – $2,150,918",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$5,949,689"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$1,272,870",
+       "n": 1272870,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308095210382,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$2,150,918",
+       "n": 2150918,
+       "ch": {
+        "text": "+$878,048",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.30%",
+       "n": 1.3038948599972,
+       "ch": {
+        "text": "+0.48 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.10%",
+       "n": 1.1042016562034,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Maxime Raynaud’s Salary in 2026-27?",
+  "html": "<p>Raynaud earns <strong>$2.15m</strong> in 2026-27, thirteenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the second year of his rookie contract. It rises from <strong>$1.27m</strong> last season.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, both at Sacramento. The salary is <strong>1.1%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Maxime Raynaud Beyond 2026?",
+  "html": "<p>One more season follows this one, a club option on 2027-28 with a June 29, 2027 deadline that guarantees fully on January 10, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Maxime Raynaud Earn Over Time?",
+  "intro": "<p>A <strong>$2.15m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$179,243"
+   },
+   {
+    "label": "Per Week",
+    "value": "$41,364"
+   },
+   {
+    "label": "Per Day",
+    "value": "$5,893"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$246"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Maxime Raynaud’s Contract Worth at Sacramento?",
+  "html": "<p>Raynaud signed a three-year contract worth <strong>$5.95m</strong> with Sacramento in 2025 under the second-round exception, of which <strong>$3.42m</strong> is guaranteed.</p><p>The final season is a club option with a June 29, 2027 deadline that guarantees fully on January 10, 2028. He would reach restricted free agency in 2028 at 25.</p>"
+ },
+ "proportions": {
+  "heading": "Maxime Raynaud’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.3038948599972,
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.1042016562034,
+    "value": "1.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Raynaud's <strong>$2.15m</strong> takes up <strong>1.3%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.1%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$5,949,689",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$3,423,788"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Maxime Raynaud",
+   "value": "#42",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-1"
+    ],
+    [
+     "College",
+     "Stanford"
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 42"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Maxime Raynaud’s Net Worth in 2026?",
+  "html": "<p>Raynaud’s net worth is estimated at around <strong>$1.37m</strong>, taken from his <strong>$3.42m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is French and played four seasons at Stanford. Sacramento took him 42nd in 2025, two months after he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Kings Pay Maxime Raynaud Rookie Money?",
+  "html": "<p>Raynaud is paid <strong>$2.15m</strong> because the second-round exception has no fixed scale, so the club sets the number and guarantees only part of it.</p><ul><li>He went 42nd in 2025, early in the second round.</li><li>The three years are worth <strong>$5.95m</strong> in total.</li><li><strong>$3.42m</strong> of that is guaranteed.</li><li>His salary rose by <strong>$880k</strong> between his first season and this one.</li><li>At 7 foot 1 he is the tallest player Sacramento is paying.</li></ul><p>He stayed four seasons at Stanford before turning professional.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

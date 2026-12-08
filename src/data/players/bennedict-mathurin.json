@@ -1,0 +1,722 @@
+{
+ "slug": "bennedict-mathurin",
+ "meta": {
+  "title": "Bennedict Mathurin Salary 2026 | New Orleans Pelicans",
+  "description": "What is Bennedict Mathurin's salary? He earns $7,804,878 at the Pelicans in 2026-27, due for free agency in 2028, on a $16,000,000 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/bennedict-mathurin/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Bennedict Mathurin Salary 2026 | New Orleans Pelicans",
+   "og:description": "What is Bennedict Mathurin's salary? He earns $7,804,878 at the Pelicans in 2026-27, due for free agency in 2028, on a $16,000,000 contract.",
+   "og:url": "https://nbasalaries.com/players/bennedict-mathurin/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:10:18+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631097.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631097.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/bennedict-mathurin/",
+     "url": "https://nbasalaries.com/players/bennedict-mathurin/",
+     "name": "Bennedict Mathurin Salary 2026 | New Orleans Pelicans",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:37:49+00:00",
+     "dateModified": "2026-09-21T23:10:18+00:00",
+     "description": "What is Bennedict Mathurin's salary? He earns $7,804,878 at the Pelicans in 2026-27, due for free agency in 2028, on a $16,000,000 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/bennedict-mathurin/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/bennedict-mathurin/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/bennedict-mathurin/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/bennedict-mathurin/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bennedict Mathurin"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
+     "name": "New Orleans Pelicans",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/bennedict-mathurin/#player",
+     "name": "Bennedict Mathurin",
+     "url": "https://nbasalaries.com/players/bennedict-mathurin/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631097.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631097/"
+     ],
+     "birthDate": "2002-06-19",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 7804878
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Bennedict Mathurin",
+ "wpId": 1342,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631097.png",
+ "nbaId": "1631097",
+ "team": {
+  "slug": "new-orleans-pelicans",
+  "name": "New Orleans Pelicans"
+ },
+ "identity": [
+  "Guard",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.24749105783866,
+  "base": 37741051,
+  "annual": 7804878,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Bennedict Mathurin Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$37,741,051",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $37,741,051 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/bennedict-mathurin",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Bennedict Mathurin’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$7.80M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#206 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.73%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.97%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within New Orleans Pelicans"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$37.74M",
+    "change": {
+     "text": "+$7,804,878",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Bennedict Mathurin’s Salary Trajectory",
+ "graphIntro": "<p>See how Mathurin's pay has moved from <strong>$6.59m</strong> as a rookie in 2022-23 to a peak of <strong>$9.19m</strong> in 2025-26 and <strong>$7.8m</strong> this season. The fall is a new contract paying less than the last year of the rookie one.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$6,586,800",
+   "cap": "5.33%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 6 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$6,916,080",
+   "cap": "5.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329280,
+    "cap": -0.24218806932713832,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$7,245,720",
+   "cap": "5.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329640,
+    "cap": 0.06930021586052337,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$9,187,573",
+   "cap": "5.94%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1941853,
+    "cap": 0.7871285522925886,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$7,804,878",
+   "cap": "4.73%",
+   "payroll": "3.97%",
+   "delta": {
+    "salary": -1382695,
+    "cap": -1.2096491828514253,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More New Orleans Pelicans Salaries",
+  "cta": {
+   "href": "/teams/new-orleans-pelicans/",
+   "text": "New Orleans Pelicans"
+  },
+  "players": [
+   "zion-williamson",
+   "jordan-poole",
+   "dejounte-murray",
+   "trey-murphy-iii",
+   "herbert-jones",
+   "jeremiah-fears",
+   "saddiq-bey",
+   "derik-queen",
+   "deandre-jordan",
+   "yves-missi",
+   "aj-johnson",
+   "trendon-watford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Bennedict Mathurin’s Career Earnings Since 2022",
+  "intro": "<p>Mathurin has signed two contracts in five seasons, the rookie deal at Indiana and this one at New Orleans.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2026 Free Agent",
+    "range": "$7,804,878 – $7,804,878",
+    "facts": [
+     [
+      "Signed",
+      "10 Sep 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$16,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$7,804,878",
+       "n": 7804878,
+       "ch": {
+        "text": "−$1,382,695",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "4.73%",
+       "n": 4.7313474093877,
+       "ch": {
+        "text": "−1.21 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "3.97%",
+       "n": 3.9714240859426,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2022 Rookie",
+    "range": "$6,586,800 – $9,187,573",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$29,936,173"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$6,586,800",
+       "n": 6586800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.33%",
+       "n": 5.3267558934131,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$6,916,080",
+       "n": 6916080,
+       "ch": {
+        "text": "+$329,280",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "5.08%",
+       "n": 5.084567824086,
+       "ch": {
+        "text": "−0.24 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$7,245,720",
+       "n": 7245720,
+       "ch": {
+        "text": "+$329,640",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "5.15%",
+       "n": 5.1538680399465,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$9,187,573",
+       "n": 9187573,
+       "ch": {
+        "text": "+$1,941,853",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.94%",
+       "n": 5.9409965922391,
+       "ch": {
+        "text": "+0.79 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Bennedict Mathurin’s Salary in 2026-27?",
+  "html": "<p>Mathurin earns <strong>$7.8m</strong> in 2026-27, seventh at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the first year of a new contract. It falls from <strong>$9.19m</strong> at the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> last season.</p><p>His career earnings reach <strong>$37.74m</strong> across five seasons. The salary is <strong>3.97%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Bennedict Mathurin Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth about <strong>$8.2m</strong> with a deadline of June 29, 2027. He would reach free agency in 2028 at 26.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Bennedict Mathurin Earn Over Time?",
+  "intro": "<p>A <strong>$7.8m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$650,407"
+   },
+   {
+    "label": "Per Week",
+    "value": "$150,094"
+   },
+   {
+    "label": "Per Day",
+    "value": "$21,383"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$891"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$15"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Bennedict Mathurin’s Contract Expire?",
+  "html": "<p>Mathurin signed a two-year contract worth <strong>$16m</strong> with New Orleans in 2026 out of the non-taxpayer mid-level exception, fully guaranteed.</p><p>The second season is a player option with a deadline of June 29, 2027. He would reach free agency in 2028 at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Bennedict Mathurin’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.7313474093877,
+    "value": "4.73%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.9714240859426,
+    "value": "3.97%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Mathurin's <strong>$7.8m</strong> takes up <strong>4.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.97%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$16,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Sep 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$16,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Bennedict Mathurin",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 6"
+    ],
+    [
+     "Team",
+     "New Orleans Pelicans"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Bennedict Mathurin’s Estimated Net Worth?",
+  "html": "<p>Mathurin’s net worth is estimated at around <strong>$15.1m</strong>, taken from his <strong>$37.74m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Canadian and played two seasons at Arizona. <a href=\"/teams/indiana-pacers/\">Indiana</a> took him sixth in 2022, days after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$15M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Bennedict Mathurin on $7.8m in 2026-27?",
+  "html": "<p>Mathurin is paid <strong>$7.8m</strong> because a sixth pick who scores but has not become a starter reaches the market with no Bird rights behind him, and the mid-level is what follows.</p><ul><li>He went sixth in 2022, and the rookie scale paid him <strong>$29.94m</strong> across four years.</li><li>This contract pays less this season than the last year of the rookie deal did.</li><li>He averaged above sixteen points a game as a rookie and was named to the All-Rookie first team.</li><li>He has been on three clubs in two years.</li><li>The second season is a player option, so nothing past 2026-27 is settled.</li></ul><p>He was the sixth pick in 2022 and earns less this season than the seventh pick from 2025 on the same roster.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

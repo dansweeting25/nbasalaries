@@ -1,0 +1,267 @@
+{
+ "name": "methodology",
+ "meta": {
+  "title": "Methodology | How We Source NBA Salary Data in 2026",
+  "description": "How NBA Salaries collects and checks every figure: base salary against cap hit, contract value, career earnings, plus sources and review dates for 2026-27.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/methodology/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Methodology | How We Source NBA Salary Data in 2026",
+   "og:description": "How NBA Salaries collects and checks every figure: base salary against cap hit, contract value, career earnings, plus sources and review dates for 2026-27.",
+   "og:url": "https://nbasalaries.com/methodology/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T08:41:28+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/methodology/",
+     "url": "https://nbasalaries.com/methodology/",
+     "name": "Methodology | How We Source NBA Salary Data in 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T13:19:18+00:00",
+     "dateModified": "2026-10-22T08:41:28+00:00",
+     "description": "How NBA Salaries collects and checks every figure: base salary against cap hit, contract value, career earnings, plus sources and review dates for 2026-27.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/methodology/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/methodology/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/methodology/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Methodology"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "h1",
+   "text": "Our Methodology"
+  },
+  {
+   "type": "html",
+   "html": "<p>What the numbers mean, how we compare them and where estimates fit into the picture.</p>"
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "#measures",
+     "text": "The measures"
+    },
+    {
+     "type": "button",
+     "href": "#calculations",
+     "text": "Our calculations"
+    },
+    {
+     "type": "button",
+     "href": "#contracts",
+     "text": "Contract history"
+    },
+    {
+     "type": "button",
+     "href": "#research",
+     "text": "Research & updates"
+    },
+    {
+     "type": "button",
+     "href": "#estimates",
+     "text": "Estimates"
+    },
+    {
+     "type": "button",
+     "href": "#corrections",
+     "text": "Corrections"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "measures"
+  },
+  {
+   "type": "h2",
+   "text": "Start With the Right Measure",
+   "id": "measures"
+  },
+  {
+   "type": "html",
+   "html": "<p>Salary</p><p>The player’s listed pay for a season. The label states whether a table uses base salary or a wider cash measure.</p><p>Cap hit</p><p>The amount counted against the salary cap under the applicable accounting rules. It can differ from the player’s cash salary.</p><p>Guaranteed money</p><p>Money protected under the terms of the contract. Partial guarantees, trigger dates and conditional protection need separate treatment.</p><p>Scheduled dollars</p><p>Amounts listed for future contract seasons. Options and non-guaranteed years are identified; the total is not necessarily guaranteed spending.</p><p>Cap holds</p><p>Accounting amounts that preserve certain rights or reserve cap space. They are not signed player salaries.</p><p>Luxury tax &amp; aprons</p><p>The tax threshold and the first and second aprons are different benchmarks. Tax estimates and apron comparisons use the relevant salary measure rather than assuming active payroll answers every question.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "calculations"
+  },
+  {
+   "type": "h2",
+   "text": "How We Calculate Comparisons",
+   "id": "calculations"
+  },
+  {
+   "type": "cards",
+   "items": [
+    {
+     "type": "card",
+     "title": "Percentage of the Cap",
+     "html": "<p>Player cap hit ÷ the salary cap for that season × 100. Team comparisons use the stated team salary measure and the same season’s cap.</p>"
+    },
+    {
+     "type": "card",
+     "title": "Percentage of Payroll",
+     "html": "<p>Player salary measure ÷ the corresponding roster total × 100. Cash salary and cap hit are kept on a consistent basis within a comparison.</p>"
+    },
+    {
+     "type": "card",
+     "title": "Season-To-Season Change",
+     "html": "<p>Current season minus previous season. Dollar changes show + or −. Changes in a cap percentage are shown in percentage points, not as percentage growth.</p>"
+    },
+    {
+     "type": "card",
+     "title": "League Rankings",
+     "html": "<p>Teams are compared within the same season and salary definition. Future-year rankings include only teams with usable figures for that year; the coverage count belongs alongside the rank.</p>"
+    }
+   ]
+  },
+  {
+   "type": "html",
+   "html": "<p>Dollar amounts are in US dollars. Compact labels may be rounded; totals and calculations should use the underlying figures.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "contracts"
+  },
+  {
+   "type": "h2",
+   "text": "History Follows the Contracts",
+   "id": "contracts"
+  },
+  {
+   "type": "html",
+   "html": "<p>Player history is organized around contracts, extensions and other meaningful changes in employment terms. A long career with one franchise can contain several distinct contract periods.</p><p>Annual figures remain available within those periods. An extension signing date and the first season it takes effect are separate facts. We avoid counting the same salary twice when a new agreement overlaps an existing deal.</p><p>Options and guarantee conditions stay attached to the relevant season. An option year is not automatically treated as an exercised year.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "research"
+  },
+  {
+   "type": "h2",
+   "text": "Research and Updates",
+   "id": "research"
+  },
+  {
+   "type": "html",
+   "html": "<p>Our research draws on league and team announcements, contract records, established salary databases and reporting that identifies the relevant terms. Financial records are reconciled by player, team and season.</p><p>Pages carry research dates where available. A research date describes the snapshot behind the figures; it does not imply that every figure updates in real time.</p><p>When a material detail cannot be established, we leave it unconfirmed. A blank amount does not mean zero. We retain supporting references so figures can be checked and corrected.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "estimates"
+  },
+  {
+   "type": "h2",
+   "text": "Estimates Need Context",
+   "id": "estimates"
+  },
+  {
+   "type": "html",
+   "html": "<h3>Net Worth</h3><p>Net worth estimates describe an estimated balance of assets and liabilities. They are not verified account balances, and career salary is not a substitute for net worth. Taxes, spending, investments, endorsements and liabilities can all change the picture.</p><h3>Tax Bills and Future Seasons</h3><p>Projected tax bills depend on the relevant taxable salary, the season’s tax bands and the team’s repeater status. A projection is not a confirmed payment. Future payroll can change through options, guarantees, trades, waivers and new contracts.</p><h3>Historical Comparisons</h3><p>Historical dollar figures are nominal unless stated otherwise. Payroll as a percentage of that season’s cap provides additional context without presenting it as an inflation adjustment.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "corrections"
+  },
+  {
+   "type": "h2",
+   "text": "Help Us Improve the Record",
+   "id": "corrections"
+  },
+  {
+   "type": "html",
+   "html": "<p>If something looks wrong, send the page, season and detail to check. A supporting link is welcome. Corrections should update the affected figure and any calculations that depend on it.</p>"
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "/contact/",
+     "text": "Submit a correction"
+    }
+   ]
+  }
+ ]
+}

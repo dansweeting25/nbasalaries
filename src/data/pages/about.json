@@ -1,0 +1,262 @@
+{
+ "name": "about",
+ "meta": {
+  "title": "About NBA Salaries | Who We Are and How We Research",
+  "description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 526 players and all 30 teams for the 2026-27 season.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/about/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "About NBA Salaries | Who We Are and How We Research",
+   "og:description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 526 players and all 30 teams for the 2026-27 season.",
+   "og:url": "https://nbasalaries.com/about/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T08:41:55+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/about/",
+     "url": "https://nbasalaries.com/about/",
+     "name": "About NBA Salaries | Who We Are and How We Research",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T13:19:14+00:00",
+     "dateModified": "2026-10-22T08:41:55+00:00",
+     "description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 526 players and all 30 teams for the 2026-27 season.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/about/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/about/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/about/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "About"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "h1",
+   "text": "About NBA Salaries"
+  },
+  {
+   "type": "html",
+   "html": "<p>The money behind the game. Player contracts, team payrolls and the decisions that shape NBA rosters.</p>"
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "#purpose",
+     "text": "What we do"
+    },
+    {
+     "type": "button",
+     "href": "#coverage",
+     "text": "Our coverage"
+    },
+    {
+     "type": "button",
+     "href": "#standards",
+     "text": "Our approach"
+    },
+    {
+     "type": "button",
+     "href": "#questions",
+     "text": "Questions"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "purpose"
+  },
+  {
+   "type": "h2",
+   "text": "Make the Numbers Make Sense",
+   "id": "purpose"
+  },
+  {
+   "type": "html",
+   "html": "<p>A salary figure is only the beginning. The useful questions are how a deal changes over time, what a team has committed to future seasons, and how those decisions affect the rest of its roster.</p><p>NBA Salaries brings those details together in player profiles, team pages and clear visual comparisons. Our aim is to make a complicated part of basketball easier to explore.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "coverage"
+  },
+  {
+   "type": "h2",
+   "text": "Follow the Player. Understand the Team",
+   "id": "coverage"
+  },
+  {
+   "type": "cards",
+   "items": [
+    {
+     "type": "card",
+     "title": "A Contract in Context",
+     "html": "<p>Annual salaries, contract periods, options and career earnings, with estimated net worth clearly labeled.</p>",
+     "eyebrow": "Players"
+    },
+    {
+     "type": "card",
+     "title": "The Whole Roster",
+     "html": "<p>Payroll distribution, cap percentages, future commitments and comparisons across the league.</p>",
+     "eyebrow": "Teams"
+    },
+    {
+     "type": "card",
+     "title": "More Than a Table",
+     "html": "<p>Understand the terms behind the figures, from player options to the luxury tax and aprons.</p>",
+     "eyebrow": "Explainers"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "standards"
+  },
+  {
+   "type": "h2",
+   "text": "Clarity Comes First",
+   "id": "standards"
+  },
+  {
+   "type": "cards",
+   "items": [
+    {
+     "type": "card",
+     "title": "Name the Number",
+     "html": "<p>Salary, cap hit, guaranteed money and net worth answer different questions. We identify which measure a figure represents.</p>"
+    },
+    {
+     "type": "card",
+     "title": "Keep the Season Visible",
+     "html": "<p>A future salary is not a past earning. Season labels and research dates put each figure in context.</p>"
+    },
+    {
+     "type": "card",
+     "title": "Be Clear About What Is Known",
+     "html": "<p>Estimates are labeled. Missing information remains unconfirmed rather than becoming a zero.</p>"
+    }
+   ]
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "/methodology/",
+     "text": "Read our methodology"
+    },
+    {
+     "type": "button",
+     "href": "/contact/",
+     "text": "Contact us"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "questions"
+  },
+  {
+   "type": "h2",
+   "text": "A Few Useful Answers",
+   "id": "questions"
+  },
+  {
+   "type": "faqs",
+   "items": [
+    {
+     "type": "faq",
+     "q": "Is This an Official NBA Website?",
+     "a": "<p>NBA Salaries is an independent publication and is not affiliated with the NBA, the NBPA or any team.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Can I Suggest a Correction?",
+     "a": "<p>Yes. Use the contact form and include the relevant player or team page, the season and any supporting link.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Why Are Some Figures Marked as Estimates?",
+     "a": "<p>Some figures, including net worth and projected tax bills, cannot be treated as confirmed amounts. We label them so you can judge them in the right context.</p>"
+    }
+   ]
+  }
+ ]
+}

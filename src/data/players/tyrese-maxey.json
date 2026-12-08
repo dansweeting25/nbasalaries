@@ -1,0 +1,818 @@
+{
+ "slug": "tyrese-maxey",
+ "meta": {
+  "title": "Tyrese Maxey Salary 2026: $40.77M, Philadelphia Pay",
+  "description": "Tyrese Maxey is paid a salary of $40,770,520 by the 76ers in 2026-27, running to free agency in 2029, as part of a contract worth $203,852,600.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/tyrese-maxey/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Tyrese Maxey Salary 2026: $40.77M, Philadelphia Pay",
+   "og:description": "Tyrese Maxey is paid a salary of $40,770,520 by the 76ers in 2026-27, running to free agency in 2029, as part of a contract worth $203,852,600.",
+   "og:url": "https://nbasalaries.com/players/tyrese-maxey/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:32:08+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630178.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630178.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/tyrese-maxey/",
+     "url": "https://nbasalaries.com/players/tyrese-maxey/",
+     "name": "Tyrese Maxey Salary 2026: $40.77M, Philadelphia Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:10:56+00:00",
+     "dateModified": "2026-09-21T20:32:08+00:00",
+     "description": "Tyrese Maxey is paid a salary of $40,770,520 by the 76ers in 2026-27, running to free agency in 2029, as part of a contract worth $203,852,600.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/tyrese-maxey/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/tyrese-maxey/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/tyrese-maxey/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/tyrese-maxey/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Tyrese Maxey"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team",
+     "name": "Philadelphia 76ers",
+     "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/tyrese-maxey/#player",
+     "name": "Tyrese Maxey",
+     "url": "https://nbasalaries.com/players/tyrese-maxey/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630178.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630178/"
+     ],
+     "birthDate": "2000-11-04",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 40770520
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Tyrese Maxey",
+ "wpId": 1406,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630178.png",
+ "nbaId": "1630178",
+ "team": {
+  "slug": "philadelphia-76ers",
+  "name": "Philadelphia 76ers"
+ },
+ "identity": [
+  "Guard",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 1.2928247082699,
+  "base": 126028840,
+  "annual": 40770520,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Tyrese Maxey Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$126,028,840",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $126,028,840 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/tyrese-maxey",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Tyrese Maxey’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$40.77M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#41 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "24.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "19.68%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Philadelphia 76ers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$126.03M",
+    "change": {
+     "text": "+$40,770,520",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Tyrese Maxey’s Salary Trajectory",
+ "graphIntro": "<p>See how Maxey's pay has moved from <strong>$2.48m</strong> as a rookie in 2020-21 to <strong>$40.77m</strong> this season. The jump in 2024-25 is the maximum contract starting.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$2,478,840",
+   "cap": "2.27%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 21 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$2,602,920",
+   "cap": "2.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 124080,
+    "cap": 0.044228781553789176,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$2,726,880",
+   "cap": "2.21%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 123960,
+    "cap": -0.11024442043841365,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$4,343,920",
+   "cap": "3.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1617040,
+    "cap": 0.9883333998709776,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$35,147,000",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 30803080,
+    "cap": 21.806434300585938,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$37,958,760",
+   "cap": "24.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2811760,
+    "cap": -0.45457719839376054,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$40,770,520",
+   "cap": "24.72%",
+   "payroll": "19.68%",
+   "delta": {
+    "salary": 2811760,
+    "cap": 0.16982504485443783,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Philadelphia 76ers Salaries",
+  "cta": {
+   "href": "/teams/philadelphia-76ers/",
+   "text": "Philadelphia 76ers"
+  },
+  "players": [
+   "joel-embiid",
+   "jaylen-brown",
+   "vj-edgecombe",
+   "dean-wade",
+   "anfernee-simons",
+   "lebron-james",
+   "kentavious-caldwell-pope",
+   "labaron-philon",
+   "dominick-barlow",
+   "ariel-hukporti",
+   "jabari-walker",
+   "justin-edwards"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Tyrese Maxey’s Career Earnings Since 2020",
+  "intro": "<p>Maxey has signed two contracts in seven seasons, both with Philadelphia.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2028-29",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2024 Maximum",
+    "range": "$35,147,000 – $40,770,520",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$203,852,600"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$35,147,000",
+       "n": 35147000,
+       "ch": {
+        "text": "+$30,803,080",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+21.81 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$37,958,760",
+       "n": 37958760,
+       "ch": {
+        "text": "+$2,811,760",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "24.55%",
+       "n": 24.545422801606,
+       "ch": {
+        "text": "−0.45 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$40,770,520",
+       "n": 40770520,
+       "ch": {
+        "text": "+$2,811,760",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "24.72%",
+       "n": 24.715247846461,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "19.68%",
+       "n": 19.678176671689,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2020 Rookie",
+    "range": "$2,478,840 – $4,343,920",
+    "facts": [
+     [
+      "Signed",
+      "2 Dec 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$12,152,560"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$2,478,840",
+       "n": 2478840,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.27%",
+       "n": 2.2712479384277,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$2,602,920",
+       "n": 2602920,
+       "ch": {
+        "text": "+$124,080",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "2.32%",
+       "n": 2.3154767199815,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$2,726,880",
+       "n": 2726880,
+       "ch": {
+        "text": "+$123,960",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "2.21%",
+       "n": 2.2052322995431,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$4,343,920",
+       "n": 4343920,
+       "ch": {
+        "text": "+$1,617,040",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.19%",
+       "n": 3.1935656994141,
+       "ch": {
+        "text": "+0.99 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Tyrese Maxey’s Salary at Philadelphia?",
+  "html": "<p>Maxey earns <strong>$40.77m</strong> in 2026-27, third at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> and the third year of a five-year maximum contract. It rises from <strong>$37.96m</strong> last season.</p><p>His career earnings come to <strong>$126.03m</strong> across seven seasons, all at Philadelphia. The salary is <strong>19.68%</strong> of the club’s <strong>$207.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Tyrese Maxey Beyond 2026?",
+  "html": "<p>Two more guaranteed seasons follow this one, running to 2028-29. He reaches free agency in 2029 at 28, with no option year in between.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Tyrese Maxey Earn Over Time?",
+  "intro": "<p>A <strong>$40.77m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,397,543"
+   },
+   {
+    "label": "Per Week",
+    "value": "$784,048"
+   },
+   {
+    "label": "Per Day",
+    "value": "$111,700"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,654"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$78"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Tyrese Maxey’s Contract With the 76ers?",
+  "html": "<p>Maxey signed a five-year maximum contract worth <strong>$203.85m</strong> with Philadelphia in 2024, all of it guaranteed.</p><p>There is no option year in it, so it runs the full five seasons. He reaches free agency in 2029 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Tyrese Maxey’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 24.715247846461,
+    "value": "24.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 19.678176671689,
+    "value": "19.68%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Maxey's <strong>$40.77m</strong> takes up <strong>24.72%</strong> of the <strong>$164.96m</strong> salary cap and <strong>19.68%</strong> of the 76ers' <strong>$207.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Maximum",
+   "value": "$203,852,600",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$203,852,600"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Tyrese Maxey",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 21"
+    ],
+    [
+     "Team",
+     "Philadelphia 76ers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Tyrese Maxey’s Estimated Net Worth?",
+  "html": "<p>Maxey’s net worth is estimated at around <strong>$50.41m</strong>, taken from his <strong>$126.03m</strong> in career earnings. One outlet puts him at <strong>$6m</strong>, which predates this contract and sits below a twentieth of what he has been paid.</p><p>He played one season at Kentucky and Philadelphia took him 21st in 2020, two weeks after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$50M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Tyrese Maxey Paid a Maximum Salary?",
+  "html": "<p>Maxey is paid <strong>$40.77m</strong> because he outgrew his draft position, and a club with Bird rights can pay a player the maximum however late he was picked.</p><ul><li>He went 21st in 2020 and his rookie contract was worth <strong>$12.15m</strong>.</li><li>He earned under <strong>$13m</strong> across his first four seasons.</li><li>The contract is <strong>$203.85m</strong> over five years, fully guaranteed.</li><li>His salary went from <strong>$4.34m</strong> to <strong>$35.15m</strong> in one year.</li><li>There is no option year, so neither side can end it early.</li></ul><p>He has never been paid by another club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

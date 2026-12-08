@@ -1,0 +1,650 @@
+{
+ "slug": "craig-porter-jr",
+ "meta": {
+  "title": "Craig Porter Jr. Salary 2026 | Cleveland Cavaliers",
+  "description": "Craig Porter Jr. is paid a salary of $2,406,205 by the Cavaliers in 2026-27, before free agency in 2027, as part of a contract worth $8,019,739.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/craig-porter-jr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Craig Porter Jr. Salary 2026 | Cleveland Cavaliers",
+   "og:description": "Craig Porter Jr. is paid a salary of $2,406,205 by the Cavaliers in 2026-27, before free agency in 2027, as part of a contract worth $8,019,739.",
+   "og:url": "https://nbasalaries.com/players/craig-porter-jr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641854.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641854.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/craig-porter-jr/",
+     "url": "https://nbasalaries.com/players/craig-porter-jr/",
+     "name": "Craig Porter Jr. Salary 2026 | Cleveland Cavaliers",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:11:14+00:00",
+     "dateModified": "2026-09-21T20:33:40+00:00",
+     "description": "Craig Porter Jr. is paid a salary of $2,406,205 by the Cavaliers in 2026-27, before free agency in 2027, as part of a contract worth $8,019,739.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/craig-porter-jr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/craig-porter-jr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/craig-porter-jr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/craig-porter-jr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Craig Porter Jr."
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team",
+     "name": "Cleveland Cavaliers",
+     "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/craig-porter-jr/#player",
+     "name": "Craig Porter Jr.",
+     "url": "https://nbasalaries.com/players/craig-porter-jr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641854.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641854/"
+     ],
+     "birthDate": "2000-02-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2406205
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Craig Porter Jr.",
+ "wpId": 1217,
+ "accent": "#860038",
+ "accentText": "#860038",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641854.png",
+ "nbaId": "1641854",
+ "team": {
+  "slug": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers"
+ },
+ "identity": [
+  "Guard",
+  "#9"
+ ],
+ "ticker": {
+  "rate": 0.076300260020294,
+  "base": 8019739,
+  "annual": 2406205,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Craig Porter Jr. Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$8,019,739",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $8,019,739 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/craig-porter-jr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Craig Porter Jr.’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.41M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#398 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Cleveland Cavaliers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$8.02M",
+    "change": {
+     "text": "+$2,406,205",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Craig Porter Jr.’s Salary Trajectory",
+ "graphIntro": "<p>See how Porter's pay has moved from <strong>$1.5m</strong> as a rookie in 2023-24 to <strong>$2.41m</strong> this season. Every rise is written into the contract.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$1,500,000",
+   "cap": "1.10%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$1,891,857",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 391857,
+    "cap": 0.24290369960076785,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$2,221,677",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329820,
+    "cap": 0.09093717217327812,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$2,406,205",
+   "cap": "1.46%",
+   "payroll": "1.16%",
+   "delta": {
+    "salary": 184528,
+    "cap": 0.022039065176476358,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Cleveland Cavaliers Salaries",
+  "cta": {
+   "href": "/teams/cleveland-cavaliers/",
+   "text": "Cleveland Cavaliers"
+  },
+  "players": [
+   "evan-mobley",
+   "donovan-mitchell",
+   "james-harden",
+   "jarrett-allen",
+   "peyton-watson",
+   "sam-merrill",
+   "jaylon-tyson",
+   "thomas-bryant",
+   "mario-hezonja",
+   "naeqwan-tomlin",
+   "tyrese-proctor",
+   "meleek-thomas"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Craig Porter Jr.’s Career Earnings",
+  "intro": "<p>Porter has signed two contracts in four seasons, both of them at Cleveland.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2024 Rest-of-season",
+    "range": "$1,500,000 – $2,406,205",
+    "facts": [
+     [
+      "Signed",
+      "14 Feb 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$8,019,739"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$1,500,000",
+       "n": 1500000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.10%",
+       "n": 1.1027708956705,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$1,891,857",
+       "n": 1891857,
+       "ch": {
+        "text": "+$391,857",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3456745952713,
+       "ch": {
+        "text": "+0.24 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$2,221,677",
+       "n": 2221677,
+       "ch": {
+        "text": "+$329,820",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4366117674446,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$2,406,205",
+       "n": 2406205,
+       "ch": {
+        "text": "+$184,528",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.46%",
+       "n": 1.458650832621,
+       "ch": {
+        "text": "+0.02 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.16%",
+       "n": 1.1639594402724,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Craig Porter Jr.’s Salary in 2026-27?",
+  "html": "<p>Porter earns <strong>$2.41m</strong> in 2026-27, eleventh at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> and the last year of his contract. It rises from <strong>$2.22m</strong> last season.</p><p>His career earnings come to <strong>$8.02m</strong> across four seasons, all of them at Cleveland. The salary is <strong>1.16%</strong> of the club’s <strong>$206.73m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Craig Porter Jr. Beyond 2026?",
+  "html": "<p>The contract ends after this season and the salary becomes fully guaranteed on January 10, 2027. He reaches restricted free agency that summer at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Craig Porter Jr. Earn Over Time?",
+  "intro": "<p>A <strong>$2.41m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$200,517"
+   },
+   {
+    "label": "Per Week",
+    "value": "$46,273"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,592"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$275"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Craig Porter Jr.’s Contract With the Cavaliers Include?",
+  "html": "<p>Porter is in the last year of a four-year contract worth <strong>$8.02m</strong> that he signed with Cleveland in 2024 out of the non-taxpayer mid-level exception, of which <strong>$3.39m</strong> is guaranteed.</p><p>Cleveland exercised the club option on this season on June 22, 2026 and it becomes fully guaranteed on January 10, 2027. He reaches restricted free agency that summer at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Craig Porter Jr.’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.458650832621,
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.1639594402724,
+    "value": "1.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Porter's <strong>$2.41m</strong> takes up <strong>1.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.16%</strong> of the Cavaliers' <strong>$206.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Rest-of-season",
+   "value": "$8,019,739",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "14 Feb 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$3,391,857"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Craig Porter Jr.",
+   "value": "#9",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-1"
+    ],
+    [
+     "College",
+     "Wichita State"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Cleveland Cavaliers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Craig Porter Jr.’s Net Worth Today?",
+  "html": "<p>Porter’s net worth is estimated at around <strong>$3.21m</strong>, taken from his <strong>$8.02m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played at Vincennes, a junior college, before two seasons at Wichita State. He went undrafted in 2023 at 23 and Cleveland is the only club he has played for.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Cavaliers Sign Craig Porter Jr. for the Rest of the Season?",
+  "html": "<p>Porter is paid <strong>$2.41m</strong> because an undrafted guard who earns a roster place gets paid out of whatever exception a club has left, and that figure was never going to be large.</p><ul><li>He went undrafted in 2023 and started on a two-way contract.</li><li>The whole four years are worth <strong>$8.02m</strong>, with <strong>$3.39m</strong> of it guaranteed.</li><li>Three separate seasons of the contract started out unprotected.</li><li>He is listed at 6’1″, which is small enough to limit what a club will commit.</li><li>He has played behind Mitchell and Garland for his whole career.</li></ul><p>He has been paid <strong>$8.02m</strong> across four seasons, which is under a fifth of what Mobley earns this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

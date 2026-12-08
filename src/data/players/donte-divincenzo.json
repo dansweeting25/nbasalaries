@@ -1,0 +1,938 @@
+{
+ "slug": "donte-divincenzo",
+ "meta": {
+  "title": "Donte DiVincenzo Salary 2026: Timberwolves Pay in 2026-27",
+  "description": "Donte DiVincenzo's 2026-27 salary at the Minnesota Timberwolves is $12,535,000. See the full contract, worth $46,870,000, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/donte-divincenzo/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Donte DiVincenzo Salary 2026: Timberwolves Pay in 2026-27",
+   "og:description": "Donte DiVincenzo's 2026-27 salary at the Minnesota Timberwolves is $12,535,000. See the full contract, worth $46,870,000, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/donte-divincenzo/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:30:23+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628978.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628978.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/donte-divincenzo/",
+     "url": "https://nbasalaries.com/players/donte-divincenzo/",
+     "name": "Donte DiVincenzo Salary 2026: Timberwolves Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:28:01+00:00",
+     "dateModified": "2026-09-21T22:30:23+00:00",
+     "description": "Donte DiVincenzo's 2026-27 salary at the Minnesota Timberwolves is $12,535,000. See the full contract, worth $46,870,000, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/donte-divincenzo/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/donte-divincenzo/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/donte-divincenzo/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/donte-divincenzo/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Donte DiVincenzo"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/donte-divincenzo/#player",
+     "name": "Donte DiVincenzo",
+     "url": "https://nbasalaries.com/players/donte-divincenzo/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628978.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628978/"
+     ],
+     "birthDate": "1997-01-31",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 12535000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Donte DiVincenzo",
+ "wpId": 1324,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628978.png",
+ "nbaId": "1628978",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Guard",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 0.39748224251649,
+  "base": 64476790,
+  "annual": 12535000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Donte DiVincenzo Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$64,476,790",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $64,476,790 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/donte-divincenzo",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Donte DiVincenzo’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$12.54M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#147 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "7.60%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.88%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$64.48M",
+    "change": {
+     "text": "+$12,535,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Donte DiVincenzo’s Salary Trajectory",
+ "graphIntro": "<p>See how DiVincenzo's pay has moved from <strong>$2.48m</strong> as a rookie in 2018-19 to <strong>$12.54m</strong> this season. The step at 2023-24 is the New York contract starting.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$2,481,000",
+   "cap": "2.44%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 17 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$2,905,800",
+   "cap": "2.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 424800,
+    "cap": 0.22697103396993468,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$3,044,160",
+   "cap": "2.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 138360,
+    "cap": 0.12677295217152285,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$4,675,830",
+   "cap": "4.16%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1631670,
+    "cap": 1.370248170556779,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$4,500,000",
+   "cap": "3.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -175830,
+    "cap": -0.5203156864727854,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$10,900,000",
+   "cap": "8.01%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6400000,
+    "cap": 4.374311175637097,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$11,445,000",
+   "cap": "8.14%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 545000,
+    "cap": 0.12734009532464974,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$11,990,000",
+   "cap": "7.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 545000,
+    "cap": -0.3876675794662745,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$12,535,000",
+   "cap": "7.60%",
+   "payroll": "5.88%",
+   "delta": {
+    "salary": 545000,
+    "cap": -0.1543752555187945,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "anthony-edwards",
+   "lamelo-ball",
+   "rudy-gobert",
+   "jaden-mcdaniels",
+   "ayo-dosunmu",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "trey-lyles",
+   "jaylen-clark",
+   "bones-hyland",
+   "terrence-shannon-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Donte DiVincenzo’s Career Earnings Since 2018",
+  "intro": "<p>DiVincenzo has signed three contracts in nine seasons, at Milwaukee, Golden State and New York.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2023 Free Agent",
+    "range": "$10,900,000 – $12,535,000",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$46,870,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "26",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$10,900,000",
+       "n": 10900000,
+       "ch": {
+        "text": "+$6,400,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "8.01%",
+       "n": 8.0134685085391,
+       "ch": {
+        "text": "+4.37 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "27",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$11,445,000",
+       "n": 11445000,
+       "ch": {
+        "text": "+$545,000",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.14%",
+       "n": 8.1408086038638,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "28",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$11,990,000",
+       "n": 11990000,
+       "ch": {
+        "text": "+$545,000",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "7.75%",
+       "n": 7.7531410243975,
+       "ch": {
+        "text": "−0.39 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "29",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$12,535,000",
+       "n": 12535000,
+       "ch": {
+        "text": "+$545,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "7.60%",
+       "n": 7.5987657688787,
+       "ch": {
+        "text": "−0.15 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.88%",
+       "n": 5.877459558577,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2023-24",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2022 Free Agent",
+    "range": "$4,500,000 – $4,500,000",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$9,225,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "25",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$4,500,000",
+       "n": 4500000,
+       "ch": {
+        "text": "−$175,830",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "3.64%",
+       "n": 3.639157332902,
+       "ch": {
+        "text": "−0.52 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2018 Rookie",
+    "range": "$2,481,000 – $4,675,830",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$13,106,790"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "21",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$2,481,000",
+       "n": 2481000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.44%",
+       "n": 2.4354808626766,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "22",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$2,905,800",
+       "n": 2905800,
+       "ch": {
+        "text": "+$424,800",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "2.66%",
+       "n": 2.6624518966465,
+       "ch": {
+        "text": "+0.23 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "23",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$3,044,160",
+       "n": 3044160,
+       "ch": {
+        "text": "+$138,360",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "2.79%",
+       "n": 2.789224848818,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "24",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$4,675,830",
+       "n": 4675830,
+       "ch": {
+        "text": "+$1,631,670",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "4.16%",
+       "n": 4.1594730193748,
+       "ch": {
+        "text": "+1.37 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Donte DiVincenzo’s Salary at Minnesota?",
+  "html": "<p>DiVincenzo earns <strong>$12.54m</strong> in 2026-27, sixth at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> and the last year of his contract. It rises from <strong>$11.99m</strong> last season.</p><p>His career earnings reach <strong>$64.48m</strong> across nine seasons. The salary is <strong>5.88%</strong> of the club’s <strong>$213.27m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Donte DiVincenzo Beyond 2026?",
+  "html": "<p>The contract ends after this season. He becomes an unrestricted free agent in the summer of 2027 at 30, with nine NBA seasons behind him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Donte DiVincenzo Earn Over Time?",
+  "intro": "<p>A <strong>$12.54m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,044,583"
+   },
+   {
+    "label": "Per Week",
+    "value": "$241,058"
+   },
+   {
+    "label": "Per Day",
+    "value": "$34,342"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,431"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$24"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Donte DiVincenzo’s Contract at Minnesota?",
+  "html": "<p>DiVincenzo is in the last year of a four-year contract worth <strong>$46.87m</strong> that he signed with <a href=\"/teams/new-york-knicks/\">New York</a> in 2023 out of the non-taxpayer mid-level exception, fully guaranteed, with <strong>$3m</strong> of incentives.</p><p>Minnesota has had the contract since 2024. He becomes an unrestricted free agent in 2027 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Donte DiVincenzo’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 7.5987657688787,
+    "value": "7.60%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.877459558577,
+    "value": "5.88%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>DiVincenzo's <strong>$12.54m</strong> takes up <strong>7.6%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.88%</strong> of the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Free Agent",
+   "value": "$46,870,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$46,870,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Donte DiVincenzo",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Villanova"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 17"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Donte DiVincenzo’s Net Worth in 2026?",
+  "html": "<p>DiVincenzo’s net worth is estimated at around <strong>$25.79m</strong>, taken from his <strong>$64.48m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Villanova and won two national titles there. <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> took him 17th in 2018, five months after he turned 21, and he won an NBA championship there in 2021.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$26M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Donte DiVincenzo on $12.54m in 2026-27?",
+  "html": "<p>DiVincenzo is paid <strong>$12.54m</strong> because a guard who shoots from distance and defends is worth the mid-level exception, and New York set that price in 2023.</p><ul><li>He won a championship with Milwaukee in 2021 on <strong>$3.04m</strong>.</li><li><a href=\"/teams/sacramento-kings/\">Sacramento</a> did not extend him a qualifying offer in 2022, which is what put him on the open market cheaply.</li><li>Golden State then paid him <strong>$4.5m</strong> for a season out of the taxpayer exception.</li><li>New York gave him <strong>$46.87m</strong> over four years and he was traded a year later.</li><li>The contract carries <strong>$750k</strong> of incentives in each season.</li></ul><p>He has won two college championships and one NBA championship, and has never been paid more than <strong>$12.54m</strong> in a season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "slug": "mo-bamba",
+ "meta": {
+  "title": "Mo Bamba Salary 2026: Full Utah Jazz Contract Breakdown",
+  "description": "Mo Bamba's salary at the Utah Jazz is $3,506,659 for 2026-27, running to free agency in 2028. The deal is worth $7,206,979 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/mo-bamba/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Mo Bamba Salary 2026: Full Utah Jazz Contract Breakdown",
+   "og:description": "Mo Bamba's salary at the Utah Jazz is $3,506,659 for 2026-27, running to free agency in 2028. The deal is worth $7,206,979 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/mo-bamba/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:20:29+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/mo-bamba/",
+     "url": "https://nbasalaries.com/players/mo-bamba/",
+     "name": "Mo Bamba Salary 2026: Full Utah Jazz Contract Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:14:51+00:00",
+     "dateModified": "2026-12-02T00:20:29+00:00",
+     "description": "Mo Bamba's salary at the Utah Jazz is $3,506,659 for 2026-27, running to free agency in 2028. The deal is worth $7,206,979 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/mo-bamba/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/mo-bamba/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/mo-bamba/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/mo-bamba/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Mo Bamba"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/utah-jazz/#team",
+     "name": "Utah Jazz",
+     "url": "https://nbasalaries.com/teams/utah-jazz/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/mo-bamba/#player",
+     "name": "Mo Bamba",
+     "url": "https://nbasalaries.com/players/mo-bamba/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628964/"
+     ],
+     "birthDate": "1998-05-12",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3506659
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/utah-jazz/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Mo Bamba",
+ "wpId": 1528,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628964.png",
+ "nbaId": "1628964",
+ "team": {
+  "slug": "utah-jazz",
+  "name": "Utah Jazz"
+ },
+ "identity": [
+  "Center",
+  "#44"
+ ],
+ "ticker": {
+  "rate": 0.111195427448,
+  "base": 39926787,
+  "annual": 3506659,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Mo Bamba Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$39,926,787",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $39,926,787 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/mo-bamba",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Mo Bamba’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.51M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#318 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.92%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within Utah Jazz"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$39.93M",
+    "change": {
+     "text": "+$3,506,659",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Mo Bamba’s Salary Trajectory",
+ "graphIntro": "<p>See how Bamba's pay has moved from <strong>$4.87m</strong> as a rookie in 2018-19 to a peak of <strong>$10.3m</strong> and <strong>$3.51m</strong> this season. Two seasons are missing because he was paid by more than one club.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$4,865,040",
+   "cap": "4.78%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 6 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$5,697,600",
+   "cap": "5.22%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 832560,
+    "cap": 0.44467013766686314,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$5,969,040",
+   "cap": "5.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 271440,
+    "cap": 0.24870808136338596,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$7,568,742",
+   "cap": "6.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1599702,
+    "cap": 1.2637587296224293,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$10,300,000",
+   "cap": "8.33%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2731258,
+    "cap": 1.5967091760708678,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$2,019,706",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -8280294,
+    "cap": -6.844778121123886,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$3,506,659",
+   "cap": "2.13%",
+   "payroll": "1.92%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Utah Jazz Salaries",
+  "cta": {
+   "href": "/teams/utah-jazz/",
+   "text": "Utah Jazz"
+  },
+  "players": [
+   "jaren-jackson-jr",
+   "lauri-markkanen",
+   "josh-green",
+   "darryn-peterson",
+   "jusuf-nurkic",
+   "ace-bailey",
+   "keyonte-george",
+   "josh-okogie",
+   "jaxson-hayes",
+   "brice-sensabaugh",
+   "svi-mykhailiuk",
+   "kyle-filipowski"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Mo Bamba’s Career Earnings Since 2018",
+  "intro": "<p>Bamba has signed ten contracts in nine seasons, at Orlando twice, Philadelphia, the Clippers, New Orleans, Portland, Toronto and Utah three times.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2026 Free Agent",
+    "range": "$3,506,659 – $3,506,659",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$7,206,979"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$3,506,659",
+       "n": 3506659,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.13%",
+       "n": 2.1257503288656,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.92%",
+       "n": 1.9194483388318,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2023 Free Agent",
+    "range": "$2,019,706 – $2,019,706",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,346,614"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$2,019,706",
+       "n": 2019706,
+       "ch": {
+        "text": "−$8,280,294",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848486630741,
+       "ch": {
+        "text": "−6.84 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2023-24",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2022 Free Agent",
+    "range": "$10,300,000 – $10,300,000",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$20,600,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$10,300,000",
+       "n": 10300000,
+       "ch": {
+        "text": "+$2,731,258",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "8.33%",
+       "n": 8.329626784198,
+       "ch": {
+        "text": "+1.60 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2018 Rookie",
+    "range": "$4,865,040 – $7,568,742",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$24,100,423"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$4,865,040",
+       "n": 4865040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.78%",
+       "n": 4.7757806594744,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$5,697,600",
+       "n": 5697600,
+       "ch": {
+        "text": "+$832,560",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "5.22%",
+       "n": 5.2204507971413,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$5,969,040",
+       "n": 5969040,
+       "ch": {
+        "text": "+$271,440",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "5.47%",
+       "n": 5.4691588785047,
+       "ch": {
+        "text": "+0.25 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$7,568,742",
+       "n": 7568742,
+       "ch": {
+        "text": "+$1,599,702",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "6.73%",
+       "n": 6.7329176081271,
+       "ch": {
+        "text": "+1.26 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Mo Bamba’s Salary in 2026-27?",
+  "html": "<p>Bamba earns <strong>$3.51m</strong> in 2026-27, twelfth at <a href=\"/teams/utah-jazz/\">Utah</a> on a new two-year contract with almost nothing guaranteed.</p><p>His published career earnings come to <strong>$39.93m</strong> across nine seasons. The salary is <strong>1.92%</strong> of the club’s <strong>$182.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Mo Bamba Beyond 2026?",
+  "html": "<p>The contract runs to 2027-28, but only <strong>$200k</strong> of the <strong>$7.21m</strong> is guaranteed. Utah can end it at almost no cost.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Mo Bamba Earn Over Time?",
+  "intro": "<p>A <strong>$3.51m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$292,222"
+   },
+   {
+    "label": "Per Week",
+    "value": "$67,436"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,607"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$400"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Mo Bamba’s Contract Worth at Utah?",
+  "html": "<p>Bamba signed a two-year contract worth <strong>$7.21m</strong> with Utah in 2026, of which only <strong>$200k</strong> is guaranteed.</p><p>That is under 3% of the total, so the club can step away at almost no cost. He would reach free agency in 2028 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Mo Bamba’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.1257503288656,
+    "value": "2.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.9194483388318,
+    "value": "1.92%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Bamba's <strong>$3.51m</strong> takes up <strong>2.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.92%</strong> of the Jazz's <strong>$182.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$7,206,979",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$200,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Mo Bamba",
+   "value": "#44",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Texas"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 6"
+    ],
+    [
+     "Team",
+     "Utah Jazz"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Mo Bamba Worth?",
+  "html": "<p>Bamba’s net worth is estimated at around <strong>$15.97m</strong>, taken from his <strong>$39.93m</strong> in published career earnings. Two of his seasons were split across clubs with no single figure published.</p><p>He played one season at Texas and <a href=\"/teams/orlando-magic/\">Orlando</a> took him sixth in 2018, a month after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$16M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Mo Bamba Paid $3.51m?",
+  "html": "<p>Bamba is paid <strong>$3.51m</strong> with almost none of it guaranteed, because a lottery pick who has signed ten contracts in nine seasons is in no position to ask for more.</p><ul><li>He went sixth in 2018 and his rookie contract was worth <strong>$24.1m</strong>.</li><li>Orlando then signed him for <strong>$20.6m</strong> across two years.</li><li>He has signed ten contracts in total, across seven clubs.</li><li>Three of them were ten-day or camp deals.</li><li>Only <strong>$200k</strong> of the current contract is guaranteed.</li></ul><p>He was the sixth pick in 2018 and is on a near-unguaranteed deal now.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "name": "articles",
+ "meta": {
+  "title": "NBA Salary and Contract Articles 2026 | NBA Salaries",
+  "description": "Analysis of NBA salaries, contracts and team payrolls for 2026-27. Explainers on maximum deals, the luxury tax and the aprons, from NBA Salaries.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/articles/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "NBA Salary and Contract Articles 2026 | NBA Salaries",
+   "og:description": "Analysis of NBA salaries, contracts and team payrolls for 2026-27. Explainers on maximum deals, the luxury tax and the aprons, from NBA Salaries.",
+   "og:url": "https://nbasalaries.com/articles/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T22:28:44+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/articles/",
+     "url": "https://nbasalaries.com/articles/",
+     "name": "NBA Salary and Contract Articles 2026 | NBA Salaries",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T13:19:20+00:00",
+     "dateModified": "2026-10-21T22:28:44+00:00",
+     "description": "Analysis of NBA salaries, contracts and team payrolls for 2026-27. Explainers on maximum deals, the luxury tax and the aprons, from NBA Salaries.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/articles/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/articles/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/articles/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Articles"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "h1",
+   "text": "NBA Salary Articles"
+  },
+  {
+   "type": "html",
+   "html": "<p>Contracts, roster building and the salary cap, explained with the numbers in view.</p>"
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "#latest",
+     "text": "Latest articles"
+    },
+    {
+     "type": "button",
+     "href": "#explore",
+     "text": "Keep exploring"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "latest"
+  },
+  {
+   "type": "h2",
+   "text": "Latest Articles",
+   "id": "latest"
+  },
+  {
+   "type": "html",
+   "html": "<ol><li><a href=\"/highest-paid-nba-players-2026-27/\"><figure></figure>Sep 20, 2026<em>·</em>2 Min Read<h3>The 10 Highest-Paid NBA Players in 2026-27</h3><p>Stephen Curry leads the NBA in 2026-27 earnings, with ten players above $56 million. See the full top…</p>Read Article</a></li></ol>"
+  },
+  {
+   "type": "anchor",
+   "id": "explore"
+  },
+  {
+   "type": "h2",
+   "text": "Keep Exploring",
+   "id": "explore"
+  },
+  {
+   "type": "cards",
+   "items": [
+    {
+     "type": "card",
+     "title": "Player Salaries",
+     "html": "<p>See annual pay, contract terms and career history.</p><p><a href=\"/\">Browse players</a></p>"
+    },
+    {
+     "type": "card",
+     "title": "Team Payrolls",
+     "html": "<p>Explore the roster and the money committed to it.</p><p><a href=\"/teams/\">Browse teams</a></p>"
+    },
+    {
+     "type": "card",
+     "title": "Behind the Figures",
+     "html": "<p>Understand the measures and our editorial approach.</p><p><a href=\"/methodology/\">Read the methodology</a></p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "slug": "carter-bryant",
+ "meta": {
+  "title": "Carter Bryant Salary and Contract 2026 | San Antonio Pay",
+  "description": "Carter Bryant is paid a salary of $5,145,360 by the San Antonio Spurs in 2026-27, with his 2027-28 option exercised, on a contract worth $23,419,859.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/carter-bryant/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Carter Bryant Salary and Contract 2026 | San Antonio Pay",
+   "og:description": "Carter Bryant is paid a salary of $5,145,360 by the San Antonio Spurs in 2026-27, with his 2027-28 option exercised, on a contract worth $23,419,859.",
+   "og:url": "https://nbasalaries.com/players/carter-bryant/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:48:14+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642868.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642868.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/carter-bryant/",
+     "url": "https://nbasalaries.com/players/carter-bryant/",
+     "name": "Carter Bryant Salary and Contract 2026 | San Antonio Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:57:22+00:00",
+     "dateModified": "2026-10-21T23:48:14+00:00",
+     "description": "Carter Bryant is paid a salary of $5,145,360 by the San Antonio Spurs in 2026-27, with his 2027-28 option exercised, on a contract worth $23,419,859.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/carter-bryant/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/carter-bryant/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/carter-bryant/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/carter-bryant/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Carter Bryant"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/carter-bryant/#player",
+     "name": "Carter Bryant",
+     "url": "https://nbasalaries.com/players/carter-bryant/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642868.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642868/"
+     ],
+     "birthDate": "2005-11-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 5145360
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Carter Bryant",
+ "wpId": 1490,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642868.png",
+ "nbaId": "1642868",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Forward",
+  "#11"
+ ],
+ "ticker": {
+  "rate": 0.16315829528158,
+  "base": 10045680,
+  "annual": 5145360,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Carter Bryant Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$10,045,680",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $10,045,680 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/carter-bryant",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Carter Bryant’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$5.15M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#263 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.59%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$10.05M",
+    "change": {
+     "text": "+$5,145,360",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Carter Bryant’s Salary Trajectory",
+ "graphIntro": "<p>See how Bryant's pay has moved from <strong>$4.9m</strong> as a rookie in 2025-26 to <strong>$5.15m</strong> this season. The rise is written into the rookie scale.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$4,900,320",
+   "cap": "3.17%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 14 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$5,145,360",
+   "cap": "3.12%",
+   "payroll": "2.59%",
+   "delta": {
+    "salary": 245040,
+    "cap": -0.04957601248601273,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "harrison-barnes",
+   "jayden-quaintance",
+   "jordan-mclaughlin"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Carter Bryant’s Career Earnings Since 2025",
+  "intro": "<p>Bryant has signed one contract in two seasons, with San Antonio.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2025 Rookie",
+    "range": "$4,900,320 – $5,145,360",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$23,419,859"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "19",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$4,900,320",
+       "n": 4900320,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.17%",
+       "n": 3.1687132631089,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "20",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$5,145,360",
+       "n": 5145360,
+       "ch": {
+        "text": "+$245,040",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.12%",
+       "n": 3.1191372506229,
+       "ch": {
+        "text": "−0.05 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.59%",
+       "n": 2.594997405865,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Carter Bryant’s Salary in 2026-27?",
+  "html": "<p>Bryant earns <strong>$5.15m</strong> in 2026-27, eleventh at <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> and the second year of his rookie contract. It rises from <strong>$4.9m</strong> last season.</p><p>His career earnings come to <strong>$10.05m</strong> across two seasons, both at San Antonio. The salary is <strong>2.59%</strong> of the club’s <strong>$198.28m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Carter Bryant Beyond 2026?",
+  "html": "<p>San Antonio exercised the 2027-28 club option, worth <strong>$5.39m</strong>, on October 17, 2026. The 2028-29 season is a club option worth <strong>$7.98m</strong> with a deadline of October 31, 2027. Of the <strong>$23.42m</strong> total, <strong>$15.44m</strong> is now guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Carter Bryant Earn Over Time?",
+  "intro": "<p>A <strong>$5.15m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$428,780"
+   },
+   {
+    "label": "Per Week",
+    "value": "$98,949"
+   },
+   {
+    "label": "Per Day",
+    "value": "$14,097"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$587"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$10"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Carter Bryant’s Contract With the Spurs?",
+  "html": "<p>Bryant signed the rookie scale with San Antonio in 2025, four years and <strong>$23.42m</strong> of which <strong>$15.44m</strong> is now guaranteed.</p><p>San Antonio exercised the club option on 2027-28, worth <strong>$5.39m</strong>, on October 17, 2026. The 2028-29 season is a club option with a deadline of October 31, 2027, and he would reach restricted free agency in 2029 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "Carter Bryant’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.1191372506229,
+    "value": "3.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.594997405865,
+    "value": "2.59%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Bryant's <strong>$5.15m</strong> takes up <strong>3.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.59%</strong> of the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$23,419,859",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$15,436,320"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Carter Bryant",
+   "value": "#11",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 14"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Carter Bryant Worth?",
+  "html": "<p>Bryant’s net worth is estimated at around <strong>$4.02m</strong>, taken from his <strong>$10.05m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Arizona and San Antonio took him 14th in 2025, five months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Spurs Pay Carter Bryant Rookie Money?",
+  "html": "<p>Bryant is paid <strong>$5.15m</strong> because the rookie scale pays by pick number, and the 14th pick sits in the middle of the first round.</p><ul><li>He went 14th in 2025 out of Arizona after one season.</li><li>The four years are worth <strong>$23.42m</strong> in total.</li><li><strong>$15.44m</strong> of that is now guaranteed, the first three seasons.</li><li>San Antonio exercised the 2027-28 option in October 2026, and the final year is still a club option.</li><li>He earns under half what the second pick from the same draft does.</li></ul><p>He has never been paid by another club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

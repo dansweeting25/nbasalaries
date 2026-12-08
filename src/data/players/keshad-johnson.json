@@ -1,0 +1,626 @@
+{
+ "slug": "keshad-johnson",
+ "meta": {
+  "title": "Keshad Johnson Salary 2026: Miami Contract in Full",
+  "description": "Keshad Johnson's salary is $678,882 with the Miami Heat in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/keshad-johnson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Keshad Johnson Salary 2026: Miami Contract in Full",
+   "og:description": "Keshad Johnson's salary is $678,882 with the Miami Heat in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/keshad-johnson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:33:08+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642352.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642352.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/keshad-johnson/",
+     "url": "https://nbasalaries.com/players/keshad-johnson/",
+     "name": "Keshad Johnson Salary 2026: Miami Contract in Full",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:50:30+00:00",
+     "dateModified": "2026-12-02T00:33:08+00:00",
+     "description": "Keshad Johnson's salary is $678,882 with the Miami Heat in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/keshad-johnson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/keshad-johnson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/keshad-johnson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/keshad-johnson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Keshad Johnson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/miami-heat/#team",
+     "name": "Miami Heat",
+     "url": "https://nbasalaries.com/teams/miami-heat/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/keshad-johnson/#player",
+     "name": "Keshad Johnson",
+     "url": "https://nbasalaries.com/players/keshad-johnson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642352.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642352/"
+     ],
+     "birthDate": "2001-06-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/miami-heat/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Keshad Johnson",
+ "wpId": 1296,
+ "accent": "#98002E",
+ "accentText": "#98002E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642352.png",
+ "nbaId": "1642352",
+ "team": {
+  "slug": "miami-heat",
+  "name": "Miami Heat"
+ },
+ "identity": [
+  "Forward",
+  "#16"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 3359142,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Keshad Johnson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,359,142",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,359,142 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/keshad-johnson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Keshad Johnson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Miami Heat"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.36M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Keshad Johnson’s Salary Trajectory",
+ "graphIntro": "<p>See how Johnson's pay has moved from <strong>$725k</strong> as a rookie in 2024-25 to a peak of <strong>$1.96m</strong> in 2025-26 and <strong>$679k</strong> this season. The fall is a move back onto a two-way contract.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$724,883",
+   "cap": "0.52%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$1,955,377",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1230494,
+    "cap": 0.7488051296074055,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.33%",
+   "delta": {
+    "salary": -1276495,
+    "cap": -0.8528722376918519,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Miami Heat Salaries",
+  "cta": {
+   "href": "/teams/miami-heat/",
+   "text": "Miami Heat"
+  },
+  "players": [
+   "giannis-antetokounmpo",
+   "bam-adebayo",
+   "andrew-wiggins",
+   "nikola-jovic",
+   "bobby-portis-jr",
+   "davion-mitchell",
+   "tim-hardaway-jr",
+   "klay-thompson",
+   "nick-richards",
+   "simone-fontecchio",
+   "myron-gardner",
+   "dru-smith"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Keshad Johnson’s Career Earnings",
+  "intro": "<p>Johnson has signed three contracts in three seasons, every one of them at Miami.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "28 Aug 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$1,276,495",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−0.85 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.33%",
+       "n": 0.32856090601932,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2025-26",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2024 Rest-of-season",
+    "range": "$724,883 – $1,955,377",
+    "facts": [
+     [
+      "Signed",
+      "26 Dec 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,680,260"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$724,883",
+       "n": 724883,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.52%",
+       "n": 0.515608017754,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$1,955,377",
+       "n": 1955377,
+       "ch": {
+        "text": "+$1,230,494",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644131473614,
+       "ch": {
+        "text": "+0.75 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Keshad Johnson’s Salary at Miami?",
+  "html": "<p>Johnson earns <strong>$679k</strong> in 2026-27 on a two-way contract, joint fifteenth at <a href=\"/teams/miami-heat/\">Miami</a>. He was paid <strong>$1.96m</strong> at the same club last season.</p><p>His career earnings come to <strong>$3.36m</strong> across three seasons, all of them at Miami. The salary is not counted in the club’s <strong>$206.62m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Keshad Johnson Beyond 2026?",
+  "html": "<p>The contract covers this season only, and half of it has been protected since opening night. Miami can convert it to a standard deal at any point.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Keshad Johnson Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Keshad Johnson’s Contract With the Heat?",
+  "html": "<p>Johnson signed a two-way contract with Miami in 2026 covering this season, of which <strong>$91k</strong> was protected at signing, rising to half the value when he was still on the roster on the first day of the regular season.</p><p>It follows two seasons on a standard contract at the same club. He is a free agent again next summer.</p>"
+ },
+ "proportions": {
+  "heading": "Keshad Johnson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.32856090601932,
+    "value": "0.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Johnson's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Heat's <strong>$206.62m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "28 Aug 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$339,441"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Keshad Johnson",
+   "value": "#16",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Miami Heat"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Keshad Johnson’s Net Worth Today?",
+  "html": "<p>Johnson’s net worth is estimated at around <strong>$1.34m</strong>, taken from his <strong>$3.36m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played four seasons at San Diego State and a fifth at Arizona, and went undrafted in 2024 at 23. Miami is the only club he has been on.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Keshad Johnson on a Two-Way Contract?",
+  "html": "<p>Johnson is paid <strong>$679k</strong> because the two-way rate is fixed for everyone on one, and having held a standard contract before makes no difference to it.</p><ul><li>He was paid <strong>$1.96m</strong> last season, so this is about a third of that.</li><li>He went undrafted in 2024 and started on a two-way contract.</li><li>Miami converted him once already and has now moved him back.</li><li>Only <strong>$91k</strong> was protected at signing, rising to half the contract on opening night.</li><li>He is 6’6″ and 225 pounds and defends, which is what keeps him on the roster at all.</li></ul><p>He has gone from a two-way contract to a standard one and back again inside three seasons.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

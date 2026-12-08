@@ -1,0 +1,578 @@
+{
+ "slug": "anthony-gill",
+ "meta": {
+  "title": "Anthony Gill Salary 2026 | Wizards Minimum Contract Details",
+  "description": "Anthony Gill's salary is $3,066,143 on a one-year minimum contract with the Washington Wizards in 2026-27, his seventh season with the club.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/anthony-gill/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Anthony Gill Salary 2026 | Wizards Minimum Contract Details",
+   "og:description": "Anthony Gill's salary is $3,066,143 on a one-year minimum contract with the Washington Wizards in 2026-27, his seventh season with the club.",
+   "og:url": "https://nbasalaries.com/players/anthony-gill/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:31:15+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630264.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630264.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/anthony-gill/",
+     "url": "https://nbasalaries.com/players/anthony-gill/",
+     "name": "Anthony Gill Salary 2026 | Wizards Minimum Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-22T00:28:32+00:00",
+     "dateModified": "2026-10-22T00:31:15+00:00",
+     "description": "Anthony Gill's salary is $3,066,143 on a one-year minimum contract with the Washington Wizards in 2026-27, his seventh season with the club.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/anthony-gill/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/anthony-gill/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/anthony-gill/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/anthony-gill/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Anthony Gill"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/anthony-gill/#player",
+     "name": "Anthony Gill",
+     "url": "https://nbasalaries.com/players/anthony-gill/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630264.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630264/"
+     ],
+     "birthDate": "1992-10-17",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3066143
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Anthony Gill",
+ "wpId": 2261,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630264.png",
+ "nbaId": "1630264",
+ "team": {
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
+ },
+ "identity": [
+  "Forward",
+  "#16"
+ ],
+ "ticker": {
+  "rate": 0.097226756722476,
+  "base": 13849727,
+  "annual": 3066143,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Anthony Gill Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$13,849,727",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $13,849,727 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/anthony-gill",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Anthony Gill’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.07M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#338 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Washington Wizards"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$13.85M",
+    "change": {
+     "text": "+$3,066,143",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Anthony Gill’s Salary Trajectory",
+ "graphIntro": "<p>Gill's chart shows <strong>$2.30m</strong> for 2025-26 and <strong>$3.07m</strong> this season. His first five seasons at Washington are counted in his career total but are not broken out here.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$2,296,274",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$3,066,143",
+   "cap": "1.86%",
+   "payroll": "1.58%",
+   "delta": {
+    "salary": 769869,
+    "cap": 0.37385909579865984,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Washington Wizards Salaries",
+  "cta": {
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
+  },
+  "players": [
+   "anthony-davis",
+   "trae-young",
+   "aj-dybantsa",
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley",
+   "kyshawn-george"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Anthony Gill’s Career Earnings",
+  "intro": "<p>Gill has signed five NBA contracts, all with Washington: in 2020, 2022, 2024, 2025 and 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2026 Exhibit 9",
+    "range": "$3,066,143 – $3,066,143",
+    "facts": [
+     [
+      "Signed",
+      "15 Sep 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "minimum salary exception"
+     ],
+     [
+      "Contract Base Value",
+      "$3,066,143"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "33",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$3,066,143",
+       "n": 3066143,
+       "ch": {
+        "text": "+$769,869",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.86%",
+       "n": 1.8587078157868,
+       "ch": {
+        "text": "+0.37 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.58%",
+       "n": 1.5767269297773,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2025 Free Agent",
+    "range": "$2,296,274 – $2,296,274",
+    "facts": [
+     [
+      "Signed",
+      "7 Aug 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "32",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$2,296,274",
+       "n": 2296274,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848487199881,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Anthony Gill’s Salary at Washington in 2026-27?",
+  "html": "<p>Gill earns <strong>$3.07m</strong> in 2026-27 on a one-year minimum contract at <a href=\"/teams/washington-wizards/\">Washington</a>, his seventh straight season with the club. None of it is guaranteed until January 10, 2027.</p><p>His cap hit is <strong>$2.45m</strong>, which is <strong>1.26%</strong> of the club’s <strong>$194.46m</strong> payroll. His NBA career earnings reach <strong>$13.85m</strong>, all of it at Washington.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Anthony Gill Beyond 2026?",
+  "html": "<p>The contract runs for this season only. If Washington keeps him past January 10, 2027, the full <strong>$3.07m</strong> is guaranteed, and he becomes an unrestricted free agent in 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Anthony Gill Earn Over Time?",
+  "intro": "<p>A <strong>$3.07m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$255,512"
+   },
+   {
+    "label": "Per Week",
+    "value": "$58,964"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,400"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$350"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Anthony Gill’s Contract?",
+  "html": "<p>Gill re-signed with Washington in September 2026 on an Exhibit 9 training camp contract, a one-year deal at the minimum for a player with six years of service. It became a standard contract when he made the regular-season roster.</p><p>If Washington keeps him past January 10, 2027, the full <strong>$3.07m</strong> is guaranteed. He becomes an unrestricted free agent in 2027.</p>"
+ },
+ "proportions": {
+  "heading": "Anthony Gill’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.8587078157868,
+    "value": "1.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.5767269297773,
+    "value": "1.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Gill's <strong>$3.07m</strong> takes up <strong>1.86%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$2.45m</strong> cap hit is <strong>1.26%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Exhibit 9",
+   "value": "$3,066,143",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "15 Sep 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "minimum salary exception"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Anthony Gill",
+   "value": "#16",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "South Carolina; Virginia"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Washington Wizards"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Anthony Gill’s Net Worth in 2026?",
+  "html": "<p>Gill’s net worth is estimated at around <strong>$5.54m</strong>, taken from his <strong>$13.85m</strong> in NBA career earnings. No outlet publishes a verified figure, and his pay from four seasons in Turkey and Russia is not included.</p><p>He played at South Carolina and Virginia, went undrafted in 2016, and joined Washington in December 2020 at 28.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$6M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Anthony Gill Paid the Veteran Minimum?",
+  "html": "<p>Gill is paid <strong>$3.07m</strong> because that is the league minimum for a player with six years of service, and every NBA contract he has signed has been close to that level.</p><ul><li>He went undrafted in 2016 and spent four seasons in Turkey and Russia.</li><li>Washington signed him in December 2020, and he has played six seasons there.</li><li>He re-signed in 2022, 2024, 2025 and again in 2026.</li><li>His cap hit is <strong>$2.45m</strong>, because a one-year minimum deal for a veteran counts at the two-year rate and the league covers the rest.</li><li>He is 34, one of the oldest players on the roster.</li></ul><p>He has never played for another NBA club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

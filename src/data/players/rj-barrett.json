@@ -1,0 +1,866 @@
+{
+ "slug": "rj-barrett",
+ "meta": {
+  "title": "RJ Barrett Salary 2026 and Toronto Contract Explained",
+  "description": "RJ Barrett's salary at the Raptors is $29,616,071 for 2026-27, before free agency in 2027. The deal is worth $107,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/rj-barrett/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "RJ Barrett Salary 2026 and Toronto Contract Explained",
+   "og:description": "RJ Barrett's salary at the Raptors is $29,616,071 for 2026-27, before free agency in 2027. The deal is worth $107,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/rj-barrett/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T00:33:13+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/rj-barrett/",
+     "url": "https://nbasalaries.com/players/rj-barrett/",
+     "name": "RJ Barrett Salary 2026 and Toronto Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:02:06+00:00",
+     "dateModified": "2026-10-12T00:33:13+00:00",
+     "description": "RJ Barrett's salary at the Raptors is $29,616,071 for 2026-27, before free agency in 2027. The deal is worth $107,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/rj-barrett/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/rj-barrett/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/rj-barrett/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/rj-barrett/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "RJ Barrett"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/toronto-raptors/#team",
+     "name": "Toronto Raptors",
+     "url": "https://nbasalaries.com/teams/toronto-raptors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/rj-barrett/#player",
+     "name": "RJ Barrett",
+     "url": "https://nbasalaries.com/players/rj-barrett/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629628/"
+     ],
+     "birthDate": "2000-06-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 29616071
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/toronto-raptors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "RJ Barrett",
+ "wpId": 1501,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629628.png",
+ "nbaId": "1629628",
+ "team": {
+  "slug": "toronto-raptors",
+  "name": "Toronto Raptors"
+ },
+ "identity": [
+  "Guard",
+  "#9"
+ ],
+ "ticker": {
+  "rate": 0.9391194507864,
+  "base": 142596275,
+  "annual": 29616071,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, RJ Barrett Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$142,596,275",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $142,596,275 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/rj-barrett",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "RJ Barrett’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$29.62M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#64 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "17.95%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "14.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Toronto Raptors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$142.60M",
+    "change": {
+     "text": "+$29,616,071",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing RJ Barrett’s Salary Trajectory",
+ "graphIntro": "<p>See how Barrett's pay has moved from <strong>$7.84m</strong> as a rookie in 2019-20 to <strong>$29.62m</strong> this season. The jump in 2023-24 is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$7,839,960",
+   "cap": "7.18%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 3 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$8,231,760",
+   "cap": "7.54%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 391800,
+    "cap": 0.35898845519516165,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$8,623,920",
+   "cap": "7.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 392160,
+    "cap": 0.12918523028435303,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$10,900,635",
+   "cap": "8.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2276715,
+    "cap": 1.143790130835491,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$23,883,929",
+   "cap": "17.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 12983294,
+    "cap": 8.743639896187766,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$25,794,643",
+   "cap": "18.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1910714,
+    "cap": 0.7886835405177735,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$27,705,357",
+   "cap": "17.92%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1910714,
+    "cap": -0.4324603745106259,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$29,616,071",
+   "cap": "17.95%",
+   "payroll": "14.72%",
+   "delta": {
+    "salary": 1910714,
+    "cap": 0.03815311532866161,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Toronto Raptors Salaries",
+  "cta": {
+   "href": "/teams/toronto-raptors/",
+   "text": "Toronto Raptors"
+  },
+  "players": [
+   "kawhi-leonard",
+   "scottie-barnes",
+   "immanuel-quickley",
+   "jakob-poeltl",
+   "collin-murray-boyles",
+   "allen-graves",
+   "kyle-anderson",
+   "jakobe-walter",
+   "trayce-jackson-davis",
+   "jamison-battle",
+   "jamal-shead",
+   "alijah-martin"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "RJ Barrett’s Career Earnings Since 2019",
+  "intro": "<p>Barrett has signed two contracts in eight seasons, both with New York. Toronto has paid the second since the trade.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2022 Rookie Extension",
+    "range": "$23,883,929 – $29,616,071",
+    "facts": [
+     [
+      "Signed",
+      "1 Sep 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$107,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$23,883,929",
+       "n": 23883929,
+       "ch": {
+        "text": "+$12,983,294",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "17.56%",
+       "n": 17.559001183641,
+       "ch": {
+        "text": "+8.74 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$25,794,643",
+       "n": 25794643,
+       "ch": {
+        "text": "+$1,910,714",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "18.35%",
+       "n": 18.347684724159,
+       "ch": {
+        "text": "+0.79 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$27,705,357",
+       "n": 27705357,
+       "ch": {
+        "text": "+$1,910,714",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "17.92%",
+       "n": 17.915224349648,
+       "ch": {
+        "text": "−0.43 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$29,616,071",
+       "n": 29616071,
+       "ch": {
+        "text": "+$1,910,714",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "17.95%",
+       "n": 17.953377464977,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "14.72%",
+       "n": 14.720530191508,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2019 Rookie",
+    "range": "$7,839,960 – $10,900,635",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$35,596,275"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "19",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$7,839,960",
+       "n": 7839960,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "7.18%",
+       "n": 7.183397471138,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$8,231,760",
+       "n": 8231760,
+       "ch": {
+        "text": "+$391,800",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "7.54%",
+       "n": 7.5423859263332,
+       "ch": {
+        "text": "+0.36 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$8,623,920",
+       "n": 8623920,
+       "ch": {
+        "text": "+$392,160",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "7.67%",
+       "n": 7.6715711566175,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$10,900,635",
+       "n": 10900635,
+       "ch": {
+        "text": "+$2,276,715",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "8.82%",
+       "n": 8.815361287453,
+       "ch": {
+        "text": "+1.14 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is RJ Barrett’s Salary in 2026-27?",
+  "html": "<p>Barrett earns <strong>$29.62m</strong> in 2026-27, fourth at <a href=\"/teams/toronto-raptors/\">Toronto</a> and the last year of a four-year extension. It rises from <strong>$27.71m</strong> last season.</p><p>His career earnings come to <strong>$142.6m</strong> across eight seasons. The salary is <strong>14.72%</strong> of the club’s <strong>$201.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for RJ Barrett Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 27. All of the <strong>$107m</strong> was guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does RJ Barrett Earn Over Time?",
+  "intro": "<p>A <strong>$29.62m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,468,006"
+   },
+   {
+    "label": "Per Week",
+    "value": "$569,540"
+   },
+   {
+    "label": "Per Day",
+    "value": "$81,140"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,381"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$56"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is RJ Barrett’s Contract Worth at Toronto?",
+  "html": "<p>Barrett signed a four-year extension worth <strong>$107m</strong> with <a href=\"/teams/new-york-knicks/\">New York</a> in 2022, all of it guaranteed. Toronto took it on when it traded for him.</p><p>Up to <strong>$13m</strong> in incentives sits on top, tied to All-NBA, All-Star and All-Defensive selections. He reaches free agency in 2027 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "RJ Barrett’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 17.953377464977,
+    "value": "17.95%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 14.720530191508,
+    "value": "14.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Barrett's <strong>$29.62m</strong> takes up <strong>17.95%</strong> of the <strong>$164.96m</strong> salary cap and <strong>14.72%</strong> of the Raptors' <strong>$201.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Rookie Extension",
+   "value": "$107,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Sep 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$107,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "RJ Barrett",
+   "value": "#9",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 3"
+    ],
+    [
+     "Team",
+     "Toronto Raptors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is RJ Barrett’s Estimated Net Worth?",
+  "html": "<p>Barrett’s net worth is estimated at around <strong>$57.04m</strong>, taken from his <strong>$142.6m</strong> in career earnings. One outlet puts him at <strong>$25m</strong>, which sits below a fifth of what he has been paid.</p><p>He is Canadian and played one season at Duke. New York took him third in 2019, a week after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$57M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is RJ Barrett Paid $29.62m on His Rookie Extension?",
+  "html": "<p>Barrett is paid <strong>$29.62m</strong> because New York extended him off his rookie contract, and a trade carries that contract across unchanged.</p><ul><li>He went third in 2019 and his rookie contract was worth <strong>$35.6m</strong>.</li><li>New York extended him in 2022 for <strong>$107m</strong> across four years.</li><li>Up to <strong>$13m</strong> in incentives sits on top of it.</li><li>Toronto traded for him in December 2023.</li><li>His salary rises every year of the deal.</li></ul><p>He is the only Duke player on the Toronto payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

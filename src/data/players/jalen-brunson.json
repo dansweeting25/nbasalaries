@@ -1,0 +1,938 @@
+{
+ "slug": "jalen-brunson",
+ "meta": {
+  "title": "Jalen Brunson Salary 2026: New York Knicks Pay in 2026-27",
+  "description": "Jalen Brunson's salary for 2026-27 is $37,739,521 at the Knicks, with 2027-28 also under contract. The contract is worth $156,549,124 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jalen-brunson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jalen Brunson Salary 2026: New York Knicks Pay in 2026-27",
+   "og:description": "Jalen Brunson's salary for 2026-27 is $37,739,521 at the Knicks, with 2027-28 also under contract. The contract is worth $156,549,124 across its full term.",
+   "og:url": "https://nbasalaries.com/players/jalen-brunson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:24:57+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628973.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628973.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jalen-brunson/",
+     "url": "https://nbasalaries.com/players/jalen-brunson/",
+     "name": "Jalen Brunson Salary 2026: New York Knicks Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:45:11+00:00",
+     "dateModified": "2026-10-22T02:24:57+00:00",
+     "description": "Jalen Brunson's salary for 2026-27 is $37,739,521 at the Knicks, with 2027-28 also under contract. The contract is worth $156,549,124 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jalen-brunson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jalen-brunson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jalen-brunson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jalen-brunson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jalen Brunson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-york-knicks/#team",
+     "name": "New York Knicks",
+     "url": "https://nbasalaries.com/teams/new-york-knicks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jalen-brunson/#player",
+     "name": "Jalen Brunson",
+     "url": "https://nbasalaries.com/players/jalen-brunson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628973.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628973/"
+     ],
+     "birthDate": "1996-08-31",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 37739521
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/new-york-knicks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jalen Brunson",
+ "wpId": 1358,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628973.png",
+ "nbaId": "1628973",
+ "team": {
+  "slug": "new-york-knicks",
+  "name": "New York Knicks"
+ },
+ "identity": [
+  "Guard",
+  "#11"
+ ],
+ "ticker": {
+  "rate": 1.1967123604769,
+  "base": 157836291,
+  "annual": 37739521,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jalen Brunson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$157,836,291",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $157,836,291 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jalen-brunson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jalen Brunson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$37.74M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#47 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "22.88%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "17.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within New York Knicks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$157.84M",
+    "change": {
+     "text": "+$37,739,521",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jalen Brunson’s Salary Trajectory",
+ "graphIntro": "<p>See how Brunson's pay has moved from <strong>$1.23m</strong> as a rookie in 2018-19 to <strong>$37.74m</strong> this season. The dip across 2023-24 and 2024-25 is the declining shape of his first New York contract, not a demotion.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$1,230,000",
+   "cap": "1.21%",
+   "payroll": "Not verified",
+   "draft": "2018 round 2, 33 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$1,416,852",
+   "cap": "1.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 186852,
+    "cap": 0.09076373562180029,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$1,663,861",
+   "cap": "1.52%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 247009,
+    "cap": 0.2263230712845885,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$1,802,057",
+   "cap": "1.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 138196,
+    "cap": 0.07853400736542215,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$27,733,332",
+   "cap": "22.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 25931275,
+    "cap": 20.824936890716558,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$26,346,666",
+   "cap": "19.37%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1386666,
+    "cap": -3.0584331389667057,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$24,960,001",
+   "cap": "17.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1386665,
+    "cap": -1.6155523213237224,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$34,944,001",
+   "cap": "22.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 9984000,
+    "cap": 4.841971969704787,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$37,739,521",
+   "cap": "22.88%",
+   "payroll": "17.09%",
+   "delta": {
+    "salary": 2795520,
+    "cap": 0.2818671699899653,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More New York Knicks Salaries",
+  "cta": {
+   "href": "/teams/new-york-knicks/",
+   "text": "New York Knicks"
+  },
+  "players": [
+   "karl-anthony-towns",
+   "og-anunoby",
+   "mikal-bridges",
+   "josh-hart",
+   "landry-shamet",
+   "jose-alvarado",
+   "miles-mcbride",
+   "andre-drummond",
+   "jordan-clarkson",
+   "james-wiseman",
+   "pacome-dadiet",
+   "mohamed-diawara"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jalen Brunson’s Career Earnings Since 2018",
+  "intro": "<p>Brunson has signed three contracts in nine seasons, one at Dallas and two at New York.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2024 Veteran Extension",
+    "range": "$34,944,001 – $37,739,521",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$156,549,124"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "29",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$34,944,001",
+       "n": 34944001,
+       "ch": {
+        "text": "+$9,984,000",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "22.60%",
+       "n": 22.595977290216,
+       "ch": {
+        "text": "+4.84 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$37,739,521",
+       "n": 37739521,
+       "ch": {
+        "text": "+$2,795,520",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "22.88%",
+       "n": 22.877844460206,
+       "ch": {
+        "text": "+0.28 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "17.09%",
+       "n": 17.087403126517,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2022 Free Agent",
+    "range": "$24,960,001 – $27,733,332",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$104,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$27,733,332",
+       "n": 27733332,
+       "ch": {
+        "text": "+$25,931,275",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "22.43%",
+       "n": 22.427990780801,
+       "ch": {
+        "text": "+20.82 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$26,346,666",
+       "n": 26346666,
+       "ch": {
+        "text": "−$1,386,666",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "19.37%",
+       "n": 19.369557641835,
+       "ch": {
+        "text": "−3.06 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$24,960,001",
+       "n": 24960001,
+       "ch": {
+        "text": "−$1,386,665",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "17.75%",
+       "n": 17.754005320511,
+       "ch": {
+        "text": "−1.62 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2018 Rookie",
+    "range": "$1,230,000 – $1,802,057",
+    "facts": [
+     [
+      "Signed",
+      "16 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$6,112,770"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "22",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$1,230,000",
+       "n": 1230000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.21%",
+       "n": 1.2074330758131,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "23",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$1,416,852",
+       "n": 1416852,
+       "ch": {
+        "text": "+$186,852",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "1.30%",
+       "n": 1.2981968114349,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$1,663,861",
+       "n": 1663861,
+       "ch": {
+        "text": "+$247,009",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "1.52%",
+       "n": 1.5245198827194,
+       "ch": {
+        "text": "+0.23 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$1,802,057",
+       "n": 1802057,
+       "ch": {
+        "text": "+$138,196",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.60%",
+       "n": 1.6030538900849,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jalen Brunson’s Salary in 2026-27?",
+  "html": "<p>Jalen Brunson’s salary for 2026-27 is <strong>$37.74m</strong>, third at <a href=\"/teams/new-york-knicks/\">New York</a> and the second year of a four-year extension. It rises from <strong>$34.94m</strong> last season.</p><p>His career earnings come to <strong>$157.84m</strong> across nine seasons. The salary is <strong>17.09%</strong> of the club’s <strong>$220.86m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jalen Brunson Beyond 2026?",
+  "html": "<p>One more guaranteed season follows this one, then a player option on 2028-29 he can decline by June 29, 2028. Declining it would put him in free agency at 31.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jalen Brunson Earn Over Time?",
+  "intro": "<p>A <strong>$37.74m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,144,960"
+   },
+   {
+    "label": "Per Week",
+    "value": "$725,760"
+   },
+   {
+    "label": "Per Day",
+    "value": "$103,396"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,308"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$72"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Jalen Brunson’s Contract With the Knicks?",
+  "html": "<p>Jalen Brunson’s contract is a four-year extension worth <strong>$156.55m</strong>, signed with New York in July 2024, all of it guaranteed and for less than the club was allowed to offer him.</p><p>It carries a player option on 2028-29 with a June 29, 2028 deadline, and a 15% trade bonus. He would reach free agency in 2029 at 32.</p>"
+ },
+ "proportions": {
+  "heading": "Jalen Brunson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 22.877844460206,
+    "value": "22.88%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 17.087403126517,
+    "value": "17.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Brunson's <strong>$37.74m</strong> takes up <strong>22.88%</strong> of the <strong>$164.96m</strong> salary cap and <strong>17.09%</strong> of the Knicks' <strong>$220.86m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Veteran Extension",
+   "value": "$156,549,124",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "12 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$156,549,124"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jalen Brunson",
+   "value": "#11",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "Villanova"
+    ],
+    [
+     "Draft",
+     "2018 · Round 2 · No. 33"
+    ],
+    [
+     "Team",
+     "New York Knicks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jalen Brunson’s Net Worth?",
+  "html": "<p>Jalen Brunson’s net worth is published at around <strong>$60m</strong>, against <strong>$157.84m</strong> in career salary. He earned under <strong>$7m</strong> across his first four seasons, so almost all of it has come since 2022.</p><p>He played three seasons at Villanova and <a href=\"/teams/dallas-mavericks/\">Dallas</a> took him 33rd in 2018, two months before he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$60M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did Jalen Brunson Take Less Than the Maximum?",
+  "html": "<p>Jalen Brunson is paid <strong>$37.74m</strong> because he signed an extension a year early and accepted a lower number to do it, which is unusual enough to be the whole story of this contract.</p><ul><li>He was a second-round pick, 33rd in 2018, on a rookie contract worth <strong>$6.11m</strong>.</li><li>Dallas let him leave in 2022 and New York signed him for <strong>$104m</strong>.</li><li>He declined the last year of that deal as part of extending in July 2024.</li><li>The extension is <strong>$156.55m</strong> over four years, below what the rules allowed.</li><li>His salary fell in 2023-24 and again in 2024-25 before this contract raised it.</li></ul><p>He is one of three Villanova players New York is paying this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

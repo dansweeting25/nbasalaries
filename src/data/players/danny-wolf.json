@@ -1,0 +1,554 @@
+{
+ "slug": "danny-wolf",
+ "meta": {
+  "title": "Danny Wolf Salary 2026 | Brooklyn Nets Contract Details",
+  "description": "Danny Wolf takes a $2,941,440 salary from the Nets this season, running to free agency in 2029. His current deal is worth $14,384,200 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/danny-wolf/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Danny Wolf Salary 2026 | Brooklyn Nets Contract Details",
+   "og:description": "Danny Wolf takes a $2,941,440 salary from the Nets this season, running to free agency in 2029. His current deal is worth $14,384,200 over its full term.",
+   "og:url": "https://nbasalaries.com/players/danny-wolf/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:02:18+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642874.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642874.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/danny-wolf/",
+     "url": "https://nbasalaries.com/players/danny-wolf/",
+     "name": "Danny Wolf Salary 2026 | Brooklyn Nets Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:00:37+00:00",
+     "dateModified": "2026-12-01T23:02:18+00:00",
+     "description": "Danny Wolf takes a $2,941,440 salary from the Nets this season, running to free agency in 2029. His current deal is worth $14,384,200 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/danny-wolf/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/danny-wolf/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/danny-wolf/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/danny-wolf/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Danny Wolf"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/danny-wolf/#player",
+     "name": "Danny Wolf",
+     "url": "https://nbasalaries.com/players/danny-wolf/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642874.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642874/"
+     ],
+     "birthDate": "2004-05-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2941440
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Danny Wolf",
+ "wpId": 962,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642874.png",
+ "nbaId": "1642874",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Forward",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.093272450532725,
+  "base": 5742720,
+  "annual": 2941440,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Danny Wolf Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,742,720",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,742,720 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/danny-wolf",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Danny Wolf’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.94M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#350 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.78%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.84%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.74M",
+    "change": {
+     "text": "+$2,941,440",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Danny Wolf’s Salary Trajectory",
+ "graphIntro": "<p>See how Wolf's pay has moved from <strong>$2.80m</strong> as a rookie in 2025-26 to <strong>$2.94m</strong> this season. Two years of a rookie scale contract makes for a short, flat chart.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$2,801,280",
+   "cap": "1.81%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 27 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$2,941,440",
+   "cap": "1.78%",
+   "payroll": "1.84%",
+   "delta": {
+    "salary": 140160,
+    "cap": -0.028290371005999404,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "michael-porter-jr",
+   "julius-randle",
+   "terance-mann",
+   "dayron-sharpe",
+   "moritz-wagner",
+   "keon-ellis",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "drake-powell"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Danny Wolf’s Career Earnings Since 2025",
+  "intro": "<p>Wolf has signed one contract, the rookie deal Brooklyn gave him in July 2025.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2025 Rookie",
+    "range": "$2,801,280 – $2,941,440",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$14,384,200"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$2,801,280",
+       "n": 2801280,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.81%",
+       "n": 1.8114027430212,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$2,941,440",
+       "n": 2941440,
+       "ch": {
+        "text": "+$140,160",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.78%",
+       "n": 1.7831123720152,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.84%",
+       "n": 1.8377526745923,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Danny Wolf’s 2026-27 Salary?",
+  "html": "<p>Wolf earns <strong>$2.94m</strong> in 2026-27, up from <strong>$2.80m</strong> as a rookie. He’s fifteenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll and the last player on it with a guaranteed standard contract.</p><p>His career earnings come to <strong>$5.74m</strong> across two seasons. The salary is <strong>1.84%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Danny Wolf Beyond 2026?",
+  "html": "<p>Brooklyn exercised the 2027-28 club option, worth <strong>$3.08m</strong>, before the November 2, 2026 deadline. Exercising the 2028-29 option as well takes him to restricted free agency in 2029 at 25, by which point a big man who can pass has either found a role or been priced as a backup.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Danny Wolf Earn Over Time?",
+  "intro": "<p>A <strong>$2.94m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$245,120"
+   },
+   {
+    "label": "Per Week",
+    "value": "$56,566"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,059"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$336"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Danny Wolf’s Contract With the Nets?",
+  "html": "<p>Wolf signed his rookie contract on July 3, 2025, four years and <strong>$14.38m</strong> with <strong>$5.74m</strong> guaranteed. The third and fourth seasons were club options, and Brooklyn exercised the first, worth <strong>$3.08m</strong>, before the November 2, 2026 deadline.</p><p>He was the 27th pick, one slot after <a href=\"/players/ben-saraf/\">Ben Saraf</a>, and the two contracts differ by about <strong>$423k</strong> in total value. That is how narrow the rookie scale gets at the end of the first round.</p>"
+ },
+ "proportions": {
+  "heading": "Danny Wolf’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.7831123720152,
+    "value": "1.78%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.8377526745923,
+    "value": "1.84%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wolf's <strong>$2.94m</strong> takes up <strong>1.78%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.84%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$14,384,200",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$8,824,560"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Danny Wolf",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Michigan"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 27"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Danny Wolf’s Net Worth in 2026?",
+  "html": "<p>Wolf’s net worth is estimated at around <strong>$2.3m</strong>, derived from his <strong>$5.74m</strong> in career earnings. Nobody publishes a figure for a player in his second season.</p><p>He played three college seasons, two at Yale and one at Michigan, before the draft. Transferring from the Ivy League to a major program is an unusual route, and it meant clubs had three years of evidence to look at.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Danny Wolf on a Rookie Contract?",
+  "html": "<p>Wolf is paid <strong>$2.94m</strong> because he went 27th in 2025, and first-round money is fixed by slot.</p><ul><li>Nothing he does across four seasons changes the figure, because the rookie scale decides it.</li><li>He’s a 6’11” big man who handles the ball and passes, which is rare enough at that size to get a player drafted in the first round.</li><li>He turns the ball over often, which is the cost of a seven-footer being asked to create, and it is the thing standing between him and real minutes.</li><li>He came through Yale before Michigan, so his development happened away from the usual scouting spotlight.</li><li>Brooklyn’s committed money is <strong>$8.82m</strong> after it exercised the 2027-28 option, and 2028-29 is still a club option.</li></ul><p>He was the fourth of Brooklyn’s first-round picks in the 2025 draft.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,1586 @@
+{
+ "slug": "kevin-durant",
+ "meta": {
+  "title": "Kevin Durant 2026 Salary and Houston Contract Details",
+  "description": "See Kevin Durant's $43,902,439 salary at the Houston Rockets for 2026-27, due for free agency in 2028, plus the $90,000,000 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/kevin-durant/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Kevin Durant 2026 Salary and Houston Contract Details",
+   "og:description": "See Kevin Durant's $43,902,439 salary at the Houston Rockets for 2026-27, due for free agency in 2028, plus the $90,000,000 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/kevin-durant/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:50:33+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201142.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201142.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/kevin-durant/",
+     "url": "https://nbasalaries.com/players/kevin-durant/",
+     "name": "Kevin Durant 2026 Salary and Houston Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:16:01+00:00",
+     "dateModified": "2026-09-21T22:50:33+00:00",
+     "description": "See Kevin Durant's $43,902,439 salary at the Houston Rockets for 2026-27, due for free agency in 2028, plus the $90,000,000 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/kevin-durant/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/kevin-durant/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/kevin-durant/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/kevin-durant/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Kevin Durant"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/kevin-durant/#player",
+     "name": "Kevin Durant",
+     "url": "https://nbasalaries.com/players/kevin-durant/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201142.png",
+     "sameAs": [
+      "https://www.nba.com/player/201142/"
+     ],
+     "birthDate": "1988-09-29",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 43902439
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Kevin Durant",
+ "wpId": 1088,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/201142.png",
+ "nbaId": "201142",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Forward",
+  "#7"
+ ],
+ "ticker": {
+  "rate": 1.3921372082699,
+  "base": 548945215,
+  "annual": 43902439,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Kevin Durant Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$548,945,215",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $548,945,215 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/kevin-durant",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Kevin Durant’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$43.90M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#28 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "26.61%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "21.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$548.95M",
+    "change": {
+     "text": "+$43,902,439",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Kevin Durant’s Salary Trajectory",
+ "graphIntro": "<p>See how Durant's pay has moved from <strong>$4.17m</strong> as a rookie in 2007-08 to a peak of <strong>$54.71m</strong> in 2025-26 and <strong>$43.90m</strong> this season. The line rises for eighteen years and then steps down once.</p>",
+ "graph": [
+  {
+   "season": "2007-08",
+   "team": "Seattle SuperSonics",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$4,171,200",
+   "cap": "7.50%",
+   "payroll": "Not verified",
+   "draft": "2007 round 1, 2 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2008-09",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$4,484,040",
+   "cap": "7.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 312840,
+    "cap": 0.14340076322268125,
+    "payroll": null,
+    "previous": "2007-08"
+   }
+  },
+  {
+   "season": "2009-10",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$4,796,880",
+   "cap": "8.31%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 312840,
+    "cap": 0.6719702430950569,
+    "payroll": null,
+    "previous": "2008-09"
+   }
+  },
+  {
+   "season": "2010-11",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$6,053,663",
+   "cap": "10.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1256783,
+    "cap": 2.1159544770136147,
+    "payroll": null,
+    "previous": "2009-10"
+   }
+  },
+  {
+   "season": "2011-12",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$15,506,632",
+   "cap": "26.72%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 9452969,
+    "cap": 16.28586761766935,
+    "payroll": null,
+    "previous": "2010-11"
+   }
+  },
+  {
+   "season": "2012-13",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$16,669,630",
+   "cap": "28.72%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1162998,
+    "cap": 2.0036489559644437,
+    "payroll": null,
+    "previous": "2011-12"
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$17,832,627",
+   "cap": "30.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1162997,
+    "cap": 1.6711798741931254,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$18,995,624",
+   "cap": "30.12%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1162997,
+    "cap": -0.2694272535190514,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$20,158,622",
+   "cap": "28.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1162998,
+    "cap": -1.3226757782786471,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$26,540,100",
+   "cap": "28.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6381478,
+    "cap": -0.6067691998342966,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$25,000,000",
+   "cap": "25.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1540100,
+    "cap": -2.9624367819346347,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$30,000,000",
+   "cap": "29.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5000000,
+    "cap": 4.220761768150037,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$37,199,000",
+   "cap": "34.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7199000,
+    "cap": 4.6341584328392855,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$39,058,950",
+   "cap": "35.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1859950,
+    "cap": 1.7041872823895972,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$40,918,900",
+   "cap": "36.40%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1859950,
+    "cap": 0.6122485418772214,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$44,119,845",
+   "cap": "35.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3200945,
+    "cap": -0.7203909257806913,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$47,649,433",
+   "cap": "35.03%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3529588,
+    "cap": -0.6488519412096139,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$51,179,021",
+   "cap": "36.40%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3529588,
+    "cap": 1.3726100619587243,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$54,708,609",
+   "cap": "35.38%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3529588,
+    "cap": -1.0271048950819193,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$43,902,439",
+   "cap": "26.61%",
+   "payroll": "21.91%",
+   "delta": {
+    "salary": -10806170,
+    "cap": -8.762614442588504,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "alperen-sengun",
+   "fred-vanvleet",
+   "jabari-smith-jr",
+   "tari-eason",
+   "steven-adams",
+   "amen-thompson",
+   "reed-sheppard",
+   "clint-capela",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate",
+   "isaiah-crawford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Kevin Durant’s Career Earnings Since 2007",
+  "intro": "<p>Durant has signed eight contracts in twenty seasons, at Seattle, Oklahoma City, Golden State, Brooklyn and now Houston.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2025 Veteran Extension",
+    "range": "$43,902,439 – $43,902,439",
+    "facts": [
+     [
+      "Signed",
+      "19 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$90,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "38",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$43,902,439",
+       "n": 43902439,
+       "ch": {
+        "text": "−$10,806,170",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "26.61%",
+       "n": 26.613829329357,
+       "ch": {
+        "text": "−8.76 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "21.91%",
+       "n": 21.905882756459,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2021 Maximum Veteran Extension",
+    "range": "$44,119,845 – $54,708,609",
+    "facts": [
+     [
+      "Signed",
+      "8 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$194,219,320"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "34",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$44,119,845",
+       "n": 44119845,
+       "ch": {
+        "text": "+$3,200,945",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "35.68%",
+       "n": 35.679790546278,
+       "ch": {
+        "text": "−0.72 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "35",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$47,649,433",
+       "n": 47649433,
+       "ch": {
+        "text": "+$3,529,588",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "35.03%",
+       "n": 35.030938605068,
+       "ch": {
+        "text": "−0.65 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "36",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$51,179,021",
+       "n": 51179021,
+       "ch": {
+        "text": "+$3,529,588",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "36.40%",
+       "n": 36.403548667027,
+       "ch": {
+        "text": "+1.37 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "37",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$54,708,609",
+       "n": 54708609,
+       "ch": {
+        "text": "+$3,529,588",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "35.38%",
+       "n": 35.376443771945,
+       "ch": {
+        "text": "−1.03 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2019 Maximum",
+    "range": "$37,199,000 – $40,918,900",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "sign-and-trade"
+     ],
+     [
+      "Contract Base Value",
+      "$164,255,700"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "31",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$37,199,000",
+       "n": 37199000,
+       "ch": {
+        "text": "+$7,199,000",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "34.08%",
+       "n": 34.083745647792,
+       "ch": {
+        "text": "+4.63 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "32",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$39,058,950",
+       "n": 39058950,
+       "ch": {
+        "text": "+$1,859,950",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "35.79%",
+       "n": 35.787932930181,
+       "ch": {
+        "text": "+1.70 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "33",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$40,918,900",
+       "n": 40918900,
+       "ch": {
+        "text": "+$1,859,950",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "36.40%",
+       "n": 36.400181472059,
+       "ch": {
+        "text": "+0.61 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2019-20",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2018 Free Agent",
+    "range": "$30,000,000 – $30,000,000",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$61,500,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "30",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$30,000,000",
+       "n": 30000000,
+       "ch": {
+        "text": "+$5,000,000",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "29.45%",
+       "n": 29.449587214953,
+       "ch": {
+        "text": "+4.22 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2018-19",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2017 Free Agent",
+    "range": "$25,000,000 – $25,000,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$51,250,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "29",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$25,000,000",
+       "n": 25000000,
+       "ch": {
+        "text": "−$1,540,100",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "25.23%",
+       "n": 25.228825446802,
+       "ch": {
+        "text": "−2.96 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2017-18",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2016 Maximum",
+    "range": "$26,540,100 – $26,540,100",
+    "facts": [
+     [
+      "Signed",
+      "4 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$54,274,505"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "28",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$26,540,100",
+       "n": 26540100,
+       "ch": {
+        "text": "+$6,381,478",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "28.19%",
+       "n": 28.191262228737,
+       "ch": {
+        "text": "−0.61 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2011-12 to 2015-16",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2010 Rookie-maximum-extension",
+    "range": "$15,506,632 – $20,158,622",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2010"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$89,163,134"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2011-12",
+      "age": "23",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$15,506,632",
+       "n": 15506632,
+       "ch": {
+        "text": "+$9,452,969",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "cap": {
+       "v": "26.72%",
+       "n": 26.715305630212,
+       "ch": {
+        "text": "+16.29 pp",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2012-13",
+      "age": "24",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$16,669,630",
+       "n": 16669630,
+       "ch": {
+        "text": "+$1,162,998",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "cap": {
+       "v": "28.72%",
+       "n": 28.718954586176,
+       "ch": {
+        "text": "+2.00 pp",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "25",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$17,832,627",
+       "n": 17832627,
+       "ch": {
+        "text": "+$1,162,997",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "30.39%",
+       "n": 30.390134460369,
+       "ch": {
+        "text": "+1.67 pp",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "26",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$18,995,624",
+       "n": 18995624,
+       "ch": {
+        "text": "+$1,162,997",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "30.12%",
+       "n": 30.12070720685,
+       "ch": {
+        "text": "−0.27 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "27",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$20,158,622",
+       "n": 20158622,
+       "ch": {
+        "text": "+$1,162,998",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "28.80%",
+       "n": 28.798031428571,
+       "ch": {
+        "text": "−1.32 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2007-08 to 2010-11",
+    "team": "Seattle SuperSonics",
+    "short": "SEA",
+    "tagline": "2007 Rookie",
+    "range": "$4,171,200 – $6,053,663",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2007"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$19,505,783"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2007-08",
+      "age": "19",
+      "team": "oklahoma-city-thunder",
+      "short": "SEA",
+      "salary": {
+       "v": "$4,171,200",
+       "n": 4171200,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "7.50%",
+       "n": 7.4981125292109,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2008-09",
+      "age": "20",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$4,484,040",
+       "n": 4484040,
+       "ch": {
+        "text": "+$312,840",
+        "dir": "up",
+        "title": "vs 2007-08"
+       }
+      },
+      "cap": {
+       "v": "7.64%",
+       "n": 7.6415132924335,
+       "ch": {
+        "text": "+0.14 pp",
+        "dir": "up",
+        "title": "vs 2007-08"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2009-10",
+      "age": "21",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$4,796,880",
+       "n": 4796880,
+       "ch": {
+        "text": "+$312,840",
+        "dir": "up",
+        "title": "vs 2008-09"
+       }
+      },
+      "cap": {
+       "v": "8.31%",
+       "n": 8.3134835355286,
+       "ch": {
+        "text": "+0.67 pp",
+        "dir": "up",
+        "title": "vs 2008-09"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2010-11",
+      "age": "22",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$6,053,663",
+       "n": 6053663,
+       "ch": {
+        "text": "+$1,256,783",
+        "dir": "up",
+        "title": "vs 2009-10"
+       }
+      },
+      "cap": {
+       "v": "10.43%",
+       "n": 10.429438012542,
+       "ch": {
+        "text": "+2.12 pp",
+        "dir": "up",
+        "title": "vs 2009-10"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Kevin Durant’s Salary at Houston in 2026-27?",
+  "html": "<p>Durant earns <strong>$43.90m</strong> in 2026-27, the largest salary on the <a href=\"/teams/houston-rockets/\">Houston</a> payroll. It falls from <strong>$54.71m</strong> last season, a cut of <strong>$10.81m</strong> taken to sign the extension.</p><p>His career earnings reach <strong>$548.95m</strong> across twenty seasons, more than any other player on this site. This year’s salary is <strong>21.91%</strong> of Houston’s <strong>$200.41m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Kevin Durant Beyond 2026?",
+  "html": "<p>One season remains after this one, worth about <strong>$46.10m</strong> on a player option with a deadline of June 29, 2027. He turned 38 in September, so each summer from here is a decision about whether to keep going.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Kevin Durant Earn Over Time?",
+  "intro": "<p>A <strong>$43.90m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,658,537"
+   },
+   {
+    "label": "Per Week",
+    "value": "$844,278"
+   },
+   {
+    "label": "Per Day",
+    "value": "$120,281"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$5,012"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$84"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Kevin Durant’s Contract at Houston?",
+  "html": "<p>Durant signed a two-year extension worth <strong>$90m</strong> with Houston on October 19, 2025, fully guaranteed, with a player option on 2027-28.</p><p>Taking <strong>$43.90m</strong> after a season at <strong>$54.71m</strong> is a deliberate reduction, and it left Houston room to keep the rest of the roster together. He reaches free agency in 2028 at 39 if he declines the option.</p>"
+ },
+ "proportions": {
+  "heading": "Kevin Durant’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 26.613829329357,
+    "value": "26.61%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 21.905882756459,
+    "value": "21.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Durant's <strong>$43.90m</strong> takes up <strong>26.61%</strong> of the <strong>$164.96m</strong> salary cap and <strong>21.91%</strong> of Houston's <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Veteran Extension",
+   "value": "$90,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "19 Oct 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$90,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Kevin Durant",
+   "value": "#7",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Texas"
+    ],
+    [
+     "Draft",
+     "2007 · Round 1 · No. 2"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Kevin Durant’s Net Worth?",
+  "html": "<p>Published estimates put Durant’s net worth at around <strong>$400m</strong>, against <strong>$548.95m</strong> in career earnings. His off-court income has been substantial for most of his career, which is why the ratio is higher here than for almost anyone else.</p><p>Seattle drafted him second in 2007 out of Texas, and he was 18 when the money started. The franchise moved to Oklahoma City a year later.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$400M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Rockets Extend Kevin Durant?",
+  "html": "<p>Durant is paid <strong>$43.90m</strong> because he is still one of the most efficient scorers in the league at 38, and the figure is lower than it might be because he agreed to take less.</p><ul><li>He has won two championships, two Finals Most Valuable Player awards and a regular season MVP award.</li><li>He has averaged above 25 points a game in almost every season of his career, including the most recent one.</li><li>The extension pays less than his previous contract did, which is unusual at any age and rare for a player of his standing.</li><li>He turned 38 in September, and clubs price two-year deals differently from five-year ones.</li><li>The last season is a player option, so the final decision about when to stop is his.</li></ul><p>He has earned more across his career than the whole Houston payroll for the next two seasons combined.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "slug": "koa-peat",
+ "meta": {
+  "title": "Koa Peat Salary 2026 | Phoenix Suns Contract and Pay",
+  "description": "Koa Peat takes a $2,926,800 salary from the Suns this season, due for free agency in 2030. His current deal is worth $15,031,531 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/koa-peat/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Koa Peat Salary 2026 | Phoenix Suns Contract and Pay",
+   "og:description": "Koa Peat takes a $2,926,800 salary from the Suns this season, due for free agency in 2030. His current deal is worth $15,031,531 over its full term.",
+   "og:url": "https://nbasalaries.com/players/koa-peat/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:03:52+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/koa-peat/",
+     "url": "https://nbasalaries.com/players/koa-peat/",
+     "name": "Koa Peat Salary 2026 | Phoenix Suns Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:28:26+00:00",
+     "dateModified": "2026-10-22T02:03:52+00:00",
+     "description": "Koa Peat takes a $2,926,800 salary from the Suns this season, due for free agency in 2030. His current deal is worth $15,031,531 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/koa-peat/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/koa-peat/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/koa-peat/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/koa-peat/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Koa Peat"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/koa-peat/#player",
+     "name": "Koa Peat",
+     "url": "https://nbasalaries.com/players/koa-peat/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643520/"
+     ],
+     "birthDate": "2007-01-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2926800
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Koa Peat",
+ "wpId": 1434,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643520.png",
+ "nbaId": "1643520",
+ "team": {
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
+ },
+ "identity": [
+  "Forward",
+  "#18"
+ ],
+ "ticker": {
+  "rate": 0.092808219178082,
+  "base": 2926800,
+  "annual": 2926800,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Koa Peat Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,926,800",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,926,800 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/koa-peat",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Koa Peat’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.93M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#351 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.77%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.54%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Phoenix Suns"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.93M",
+    "change": {
+     "text": "+$2,926,800",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Koa Peat’s Salary Trajectory",
+ "graphIntro": "<p>This is Peat's first NBA season, so there is one figure on the chart: the <strong>$2.93m</strong> his rookie contract pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$2,926,800",
+   "cap": "1.77%",
+   "payroll": "1.54%",
+   "draft": "2026 round 1, 30 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Phoenix Suns Salaries",
+  "cta": {
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
+  },
+  "players": [
+   "devin-booker",
+   "jalen-green",
+   "miles-bridges",
+   "dillon-brooks",
+   "mark-williams",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "jordan-goodwin",
+   "ryan-dunn",
+   "jamaree-bouyea",
+   "oso-ighodaro"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Koa Peat’s Career Earnings Since 2026",
+  "intro": "<p>Peat has signed one contract, with Phoenix in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2026 Rookie",
+    "range": "$2,926,800 – $2,926,800",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$15,031,531"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "19",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$2,926,800",
+       "n": 2926800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.77%",
+       "n": 1.7742375470566,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.54%",
+       "n": 1.5357408097682,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Koa Peat’s 2026-27 Salary?",
+  "html": "<p>Peat earns <strong>$2.93m</strong> in 2026-27, tenth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>1.54%</strong> of the club’s <strong>$190.58m</strong> payroll and <strong>1.77%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Koa Peat Beyond 2026?",
+  "html": "<p>Next season is guaranteed. The two after that are club options, with deadlines of October 31, 2027 and October 31, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Koa Peat Earn Over Time?",
+  "intro": "<p>A <strong>$2.93m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$243,900"
+   },
+   {
+    "label": "Per Week",
+    "value": "$56,285"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,019"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$334"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Koa Peat’s Contract Worth at Phoenix?",
+  "html": "<p>Peat signed the rookie scale with Phoenix in 2026, four years and <strong>$15.03m</strong> of which <strong>$6m</strong> is guaranteed.</p><p>The last two seasons are club options, with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "Koa Peat’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.7742375470566,
+    "value": "1.77%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.5357408097682,
+    "value": "1.54%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Peat's <strong>$2.93m</strong> takes up <strong>1.77%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.54%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$15,031,531",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$5,999,880"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Koa Peat",
+   "value": "#18",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 30"
+    ],
+    [
+     "Team",
+     "Phoenix Suns"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Koa Peat Worth?",
+  "html": "<p>Peat’s net worth is estimated at around <strong>$1.17m</strong>, taken from the <strong>$2.93m</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>Phoenix took him 30th in 2026, the last pick of the first round, five months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Koa Peat on a Rookie Contract?",
+  "html": "<p>Peat is paid <strong>$2.93m</strong> because the rookie scale pays by pick number, and the last pick of the first round is the cheapest first-round contract there is.</p><ul><li>He went 30th in 2026, the final pick of the first round.</li><li>The four years are worth <strong>$15.03m</strong> in total.</li><li>Only <strong>$6m</strong> of that is guaranteed, the first two seasons.</li><li>The last two years are club options Phoenix decides on.</li><li>At 19 he is the youngest player on the Phoenix payroll.</li></ul><p>He earns under a nineteenth of what <a href=\"/players/devin-booker/\">Devin Booker</a> does at the same club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,818 @@
+{
+ "slug": "isaac-okoro",
+ "meta": {
+  "title": "Isaac Okoro Salary 2026 and Chicago Bulls Contract Explained",
+  "description": "Isaac Okoro's salary at the Bulls is $11,814,814 for 2026-27, before free agency in 2027. The deal is worth $33,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/isaac-okoro/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Isaac Okoro Salary 2026 and Chicago Bulls Contract Explained",
+   "og:description": "Isaac Okoro's salary at the Bulls is $11,814,814 for 2026-27, before free agency in 2027. The deal is worth $33,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/isaac-okoro/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:34:36+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630171.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630171.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/isaac-okoro/",
+     "url": "https://nbasalaries.com/players/isaac-okoro/",
+     "name": "Isaac Okoro Salary 2026 and Chicago Bulls Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:05:07+00:00",
+     "dateModified": "2026-10-12T01:34:36+00:00",
+     "description": "Isaac Okoro's salary at the Bulls is $11,814,814 for 2026-27, before free agency in 2027. The deal is worth $33,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/isaac-okoro/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/isaac-okoro/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/isaac-okoro/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/isaac-okoro/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Isaac Okoro"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/isaac-okoro/#player",
+     "name": "Isaac Okoro",
+     "url": "https://nbasalaries.com/players/isaac-okoro/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630171.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630171/"
+     ],
+     "birthDate": "2001-01-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 11814814
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Isaac Okoro",
+ "wpId": 934,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630171.png",
+ "nbaId": "1630171",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Guard",
+  "#35"
+ ],
+ "ticker": {
+  "rate": 0.37464529426687,
+  "base": 62083315,
+  "annual": 11814814,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Isaac Okoro Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$62,083,315",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $62,083,315 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/isaac-okoro",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Isaac Okoro’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$11.81M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#154 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "7.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.17%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$62.08M",
+    "change": {
+     "text": "+$11,814,814",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Isaac Okoro’s Salary Trajectory",
+ "graphIntro": "<p>See how Okoro's pay has climbed from <strong>$6.40m</strong> as a rookie in 2020-21 to <strong>$11.81m</strong> this season. The rise has been steady rather than stepped, because his second contract paid close to what his rookie deal finished on.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$6,400,920",
+   "cap": "5.86%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 5 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$6,720,720",
+   "cap": "5.98%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 319800,
+    "cap": 0.11367278963618066,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$7,040,880",
+   "cap": "5.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 320160,
+    "cap": -0.28457246842069406,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$8,920,795",
+   "cap": "6.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1879915,
+    "cap": 0.8644242654769139,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$10,185,186",
+   "cap": "7.24%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1264391,
+    "cap": 0.6863097009120063,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$11,000,000",
+   "cap": "7.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 814814,
+    "cap": -0.13173167886230708,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$11,814,814",
+   "cap": "7.16%",
+   "payroll": "7.17%",
+   "delta": {
+    "salary": 814814,
+    "cap": 0.04921279683268054,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Isaac Okoro’s Career Earnings Since 2020",
+  "intro": "<p>Okoro has signed two contracts, and this section covers both.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2024 Free Agent",
+    "range": "$10,185,186 – $11,814,814",
+    "facts": [
+     [
+      "Signed",
+      "17 Sep 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$33,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$10,185,186",
+       "n": 10185186,
+       "ch": {
+        "text": "+$1,264,391",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "7.24%",
+       "n": 7.2447050957407,
+       "ch": {
+        "text": "+0.69 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$11,000,000",
+       "n": 11000000,
+       "ch": {
+        "text": "+$814,814",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "7.11%",
+       "n": 7.1129734168784,
+       "ch": {
+        "text": "−0.13 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$11,814,814",
+       "n": 11814814,
+       "ch": {
+        "text": "+$814,814",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "7.16%",
+       "n": 7.1621862137111,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.17%",
+       "n": 7.1737702865152,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2020 Rookie",
+    "range": "$6,400,920 – $8,920,795",
+    "facts": [
+     [
+      "Signed",
+      "21 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$29,083,315"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$6,400,920",
+       "n": 6400920,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.86%",
+       "n": 5.8648708081363,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$6,720,720",
+       "n": 6720720,
+       "ch": {
+        "text": "+$319,800",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "5.98%",
+       "n": 5.9785435977725,
+       "ch": {
+        "text": "+0.11 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$7,040,880",
+       "n": 7040880,
+       "ch": {
+        "text": "+$320,160",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "5.69%",
+       "n": 5.6939711293518,
+       "ch": {
+        "text": "−0.28 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$8,920,795",
+       "n": 8920795,
+       "ch": {
+        "text": "+$1,879,915",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "6.56%",
+       "n": 6.5583953948287,
+       "ch": {
+        "text": "+0.86 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Isaac Okoro’s Salary at Chicago in 2026-27?",
+  "html": "<p>Okoro earns <strong>$11.81m</strong> in 2026-27, up from <strong>$11m</strong> last season and the final year of his contract. He’s fifth on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll.</p><p>He’s been paid about <strong>$62.08m</strong> across seven seasons. This year’s salary is <strong>7.17%</strong> of Chicago’s <strong>$164.69m</strong> payroll, and it comes off the books entirely next summer.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Isaac Okoro Beyond 2026?",
+  "html": "<p>Okoro's contract expires after this season and he becomes an unrestricted free agent in the summer of 2027 at 26. Unrestricted means no club can match, so for the first time the open market sets his price. Defensive wings his age usually find a multi-year deal.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Isaac Okoro Earn Over Time?",
+  "intro": "<p>An <strong>$11.81m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$984,568"
+   },
+   {
+    "label": "Per Week",
+    "value": "$227,208"
+   },
+   {
+    "label": "Per Day",
+    "value": "$32,369"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,349"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$22"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Isaac Okoro’s Contract Worth?",
+  "html": "<p>Okoro signed a three-year contract on September 17, 2024 worth <strong>$33m</strong>, fully guaranteed, with no option on either side. This is its last season.</p><p>It was signed through Bird rights while he was a restricted free agent, which meant his club could match any outside offer. Agreeing it in mid-September, long after free agency opened, is what happens when a restricted player finds no market.</p>"
+ },
+ "proportions": {
+  "heading": "Isaac Okoro’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 7.1621862137111,
+    "value": "7.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.1737702865152,
+    "value": "7.17%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Okoro's <strong>$11.81m</strong> takes up <strong>7.16%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.17%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$33,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "17 Sep 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$33,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Isaac Okoro",
+   "value": "#35",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Auburn"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 5"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Isaac Okoro’s Net Worth?",
+  "html": "<p>Okoro’s net worth is estimated at around <strong>$24.8m</strong>, derived from his <strong>$62.08m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He was the fifth pick in 2020, so his rookie deal started at <strong>$6.40m</strong> and he’s never earned less than that in a season. Seven years of steady pay from the age of 19 builds a total that most players his age haven’t reached.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$25M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Bulls Pay Isaac Okoro $11.81m?",
+  "html": "<p>Okoro is paid <strong>$11.81m</strong> because he defends at a high level and scores at a low one, and the market prices that combination narrowly.</p><ul><li>He guards the opposing team’s best perimeter player, which is a role every club needs filled and few players can fill.</li><li>His outside shooting has improved but stayed low volume, so defenses can help off him and shrink the floor.</li><li>He was the fifth pick in 2020, and picks that high are expected to score, so the contract reads as a disappointment against the draft slot rather than against his actual role.</li><li>He was a restricted free agent in 2024 and no club made him an offer, which is why the deal was agreed in September.</li><li>The contract expires next summer, so its value to Chicago now includes the flexibility it creates rather than only what he does on the floor.</li></ul><p>He reaches unrestricted free agency at 26 with seven seasons behind him.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

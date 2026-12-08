@@ -1,0 +1,842 @@
+{
+ "slug": "jalen-smith",
+ "meta": {
+  "title": "Jalen Smith 2026 Salary and Bulls Contract Details",
+  "description": "Jalen Smith's salary for 2026-27 is $9,428,571 at the Chicago Bulls, the final season of the deal. The contract is worth $27,000,000 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jalen-smith/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jalen Smith 2026 Salary and Bulls Contract Details",
+   "og:description": "Jalen Smith's salary for 2026-27 is $9,428,571 at the Chicago Bulls, the final season of the deal. The contract is worth $27,000,000 across its full term.",
+   "og:url": "https://nbasalaries.com/players/jalen-smith/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:35:51+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630188.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630188.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jalen-smith/",
+     "url": "https://nbasalaries.com/players/jalen-smith/",
+     "name": "Jalen Smith 2026 Salary and Bulls Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:29:32+00:00",
+     "dateModified": "2026-10-12T01:35:51+00:00",
+     "description": "Jalen Smith's salary for 2026-27 is $9,428,571 at the Chicago Bulls, the final season of the deal. The contract is worth $27,000,000 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jalen-smith/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jalen-smith/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jalen-smith/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jalen-smith/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jalen Smith"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jalen-smith/#player",
+     "name": "Jalen Smith",
+     "url": "https://nbasalaries.com/players/jalen-smith/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630188.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630188/"
+     ],
+     "birthDate": "2000-03-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 9428571
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jalen Smith",
+ "wpId": 937,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630188.png",
+ "nbaId": "1630188",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Forward",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.29897802511416,
+  "base": 45417653,
+  "annual": 9428571,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jalen Smith Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$45,417,653",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $45,417,653 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jalen-smith",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jalen Smith’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$9.43M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#178 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#8 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$45.42M",
+    "change": {
+     "text": "+$9,428,571",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jalen Smith’s Salary Trajectory",
+ "graphIntro": "<p>See how Smith's pay has climbed from <strong>$4.25m</strong> as a rookie in 2020-21 to <strong>$9.43m</strong> this season. The step came in 2024-25, when his mid-level contract took him from <strong>$5.04m</strong> to <strong>$8.57m</strong>.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$4,245,720",
+   "cap": "3.89%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 10 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$4,458,000",
+   "cap": "3.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 212280,
+    "cap": 0.07553879438402378,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$4,670,160",
+   "cap": "3.78%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 212160,
+    "cap": -0.18893222045781366,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$5,043,773",
+   "cap": "3.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 373613,
+    "cap": -0.06868195633763241,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$8,571,429",
+   "cap": "6.10%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3527656,
+    "cap": 2.3887585011709533,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$9,000,000",
+   "cap": "5.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 428571,
+    "cap": -0.27713702411627494,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$9,428,571",
+   "cap": "5.72%",
+   "payroll": "5.72%",
+   "delta": {
+    "salary": 428571,
+    "cap": -0.10406909974597678,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jalen Smith’s Career Earnings Since 2020",
+  "intro": "<p>Smith has signed three contracts, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2024 Free Agent",
+    "range": "$8,571,429 – $9,428,571",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$27,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$8,571,429",
+       "n": 8571429,
+       "ch": {
+        "text": "+$3,527,656",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "6.10%",
+       "n": 6.0968425470168,
+       "ch": {
+        "text": "+2.39 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$9,000,000",
+       "n": 9000000,
+       "ch": {
+        "text": "+$428,571",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.82%",
+       "n": 5.8197055229005,
+       "ch": {
+        "text": "−0.28 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$9,428,571",
+       "n": 9428571,
+       "ch": {
+        "text": "+$428,571",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.72%",
+       "n": 5.7156364231546,
+       "ch": {
+        "text": "−0.10 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.72%",
+       "n": 5.724880855856,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2022 Free Agent",
+    "range": "$4,670,160 – $5,043,773",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$15,131,319"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$4,670,160",
+       "n": 4670160,
+       "ch": {
+        "text": "+$212,160",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "3.78%",
+       "n": 3.7767660021835,
+       "ch": {
+        "text": "−0.19 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$5,043,773",
+       "n": 5043773,
+       "ch": {
+        "text": "+$373,613",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.71%",
+       "n": 3.7080840458459,
+       "ch": {
+        "text": "−0.07 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2020 Rookie",
+    "range": "$4,245,720 – $4,458,000",
+    "facts": [
+     [
+      "Signed",
+      "24 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$19,328,334"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$4,245,720",
+       "n": 4245720,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.89%",
+       "n": 3.8901594282573,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$4,458,000",
+       "n": 4458000,
+       "ch": {
+        "text": "+$212,280",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "3.97%",
+       "n": 3.9656982226413,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jalen Smith’s 2026-27 Salary?",
+  "html": "<p>Smith earns <strong>$9.43m</strong> in 2026-27, up from <strong>$9m</strong> last season and the final year of his contract. He’s eighth on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll.</p><p>He’s been paid about <strong>$45.42m</strong> across seven seasons. This year’s salary is <strong>5.72%</strong> of Chicago’s <strong>$164.69m</strong> payroll, and it comes off the books next summer.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jalen Smith Beyond 2026?",
+  "html": "<p>Smith's contract expires after this season and he becomes an unrestricted free agent in the summer of 2027 at 27. That's the age big men usually sign their largest deal, so a strong year matters more to him than to most players on this roster.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jalen Smith Earn Over Time?",
+  "intro": "<p>A <strong>$9.43m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$785,714"
+   },
+   {
+    "label": "Per Week",
+    "value": "$181,319"
+   },
+   {
+    "label": "Per Day",
+    "value": "$25,832"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,076"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$18"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Jalen Smith’s Contract Worth?",
+  "html": "<p>Smith signed with Chicago on July 8, 2024, three years and <strong>$27m</strong>, fully guaranteed. This is the last season of it.</p><p>The club used the non-taxpayer mid-level exception, which is the tool available to teams over the cap but below the first apron. That set the ceiling on the offer before anyone started negotiating.</p>"
+ },
+ "proportions": {
+  "heading": "Jalen Smith’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.7156364231546,
+    "value": "5.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.724880855856,
+    "value": "5.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Smith's <strong>$9.43m</strong> takes up <strong>5.72%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.72%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$27,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$27,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jalen Smith",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Maryland"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 10"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jalen Smith’s Net Worth?",
+  "html": "<p>Smith’s net worth is estimated at around <strong>$18.2m</strong>, worked back from his <strong>$45.42m</strong> in career earnings. No outlet publishes a figure for him.</p><p>His rookie contract paid between <strong>$4.25m</strong> and <strong>$5.04m</strong> a season, which is what the tenth pick earns, and his pay has roughly doubled since. Seven seasons of steady earnings from the age of 20 adds up faster than one large contract late.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$18M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Bulls Pay Jalen Smith $9.43m?",
+  "html": "<p>Smith is paid <strong>$9.43m</strong> because he rebounds and stretches the floor, and because the mid-level exception fixed the number.</p><ul><li>He’s a 6’8″ big man who shoots from three, which lets Chicago play him next to a traditional center without crowding the paint.</li><li>He rebounds at a high rate for his minutes, and that is the most reliable part of what he offers.</li><li>He was the tenth pick in 2020 and had his third-year option declined, which is rare that high in the draft and reset what clubs were willing to pay him.</li><li>He’s never held a starting place for a full season, so the market treats him as a rotation big man rather than a starter.</li><li>Chicago signed him with the non-taxpayer mid-level, so the ceiling was set by the rules rather than by a bidding war.</li></ul><p>He reaches free agency at 27 with the option year behind him and a full contract completed.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

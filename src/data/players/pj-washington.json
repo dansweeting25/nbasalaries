@@ -1,0 +1,890 @@
+{
+ "slug": "pj-washington",
+ "meta": {
+  "title": "P.J. Washington Salary 2026: Mavericks Contract Guide",
+  "description": "P.J. Washington's salary is $19,813,044 at the Dallas Mavericks for 2026-27, on a Veteran Extension contract running to free agency in 2030.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/pj-washington/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "P.J. Washington Salary 2026: Mavericks Contract Guide",
+   "og:description": "P.J. Washington's salary is $19,813,044 at the Dallas Mavericks for 2026-27, on a Veteran Extension contract running to free agency in 2030.",
+   "og:url": "https://nbasalaries.com/players/pj-washington/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:56:57+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629023.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629023.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/pj-washington/",
+     "url": "https://nbasalaries.com/players/pj-washington/",
+     "name": "P.J. Washington Salary 2026: Mavericks Contract Guide",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:13:45+00:00",
+     "dateModified": "2026-09-21T22:56:57+00:00",
+     "description": "P.J. Washington's salary is $19,813,044 at the Dallas Mavericks for 2026-27, on a Veteran Extension contract running to free agency in 2030.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/pj-washington/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/pj-washington/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/pj-washington/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/pj-washington/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "P.J. Washington"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/pj-washington/#player",
+     "name": "P.J. Washington",
+     "url": "https://nbasalaries.com/players/pj-washington/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629023.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629023/"
+     ],
+     "birthDate": "1998-08-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 19813044
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "P.J. Washington",
+ "wpId": 1225,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629023.png",
+ "nbaId": "1629023",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Forward",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.62826750380518,
+  "base": 84192039,
+  "annual": 19813044,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, P.J. Washington Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$84,192,039",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $84,192,039 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/pj-washington",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "P.J. Washington’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$19.81M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#94 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "12.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "11.18%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$84.19M",
+    "change": {
+     "text": "+$19,813,044",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing P.J. Washington’s Salary Trajectory",
+ "graphIntro": "<p>See how Washington's pay has moved from <strong>$3.83m</strong> as a rookie in 2019-20 to <strong>$19.81m</strong> this season. The step at 2023-24 is the Charlotte contract starting, and that deal then paid less each year.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$3,831,840",
+   "cap": "3.51%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 12 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$4,023,600",
+   "cap": "3.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 191760,
+    "cap": 0.17570093457943914,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$4,215,120",
+   "cap": "3.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 191520,
+    "cap": 0.06299871304465876,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$5,808,435",
+   "cap": "4.70%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1593315,
+    "cap": 0.9476511249515975,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$16,847,826",
+   "cap": "12.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11039391,
+    "cap": 7.6889039292063375,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$15,500,000",
+   "cap": "11.03%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1347826,
+    "cap": -1.3610717241481431,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$14,152,174",
+   "cap": "9.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1347826,
+    "cap": -1.8738469225048728,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$19,813,044",
+   "cap": "12.01%",
+   "payroll": "11.18%",
+   "delta": {
+    "salary": 5660870,
+    "cap": 2.8594682256629067,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "kyrie-irving",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser",
+   "sergio-de-larrea"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "P.J. Washington’s Career Earnings Since 2019",
+  "intro": "<p>Washington has signed three contracts in eight seasons, two at Charlotte and one at Dallas.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2025 Veteran Extension",
+    "range": "$19,813,044 – $19,813,044",
+    "facts": [
+     [
+      "Signed",
+      "10 Sep 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$88,762,439"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$19,813,044",
+       "n": 19813044,
+       "ch": {
+        "text": "+$5,660,870",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "12.01%",
+       "n": 12.010744357757,
+       "ch": {
+        "text": "+2.86 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "11.18%",
+       "n": 11.181519216148,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2023 Free Agent",
+    "range": "$14,152,174 – $16,847,826",
+    "facts": [
+     [
+      "Signed",
+      "29 Aug 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$46,500,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$16,847,826",
+       "n": 16847826,
+       "ch": {
+        "text": "+$11,039,391",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "12.39%",
+       "n": 12.386194778747,
+       "ch": {
+        "text": "+7.69 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$15,500,000",
+       "n": 15500000,
+       "ch": {
+        "text": "−$1,347,826",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "11.03%",
+       "n": 11.025123054599,
+       "ch": {
+        "text": "−1.36 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$14,152,174",
+       "n": 14152174,
+       "ch": {
+        "text": "−$1,347,826",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "9.15%",
+       "n": 9.1512761320944,
+       "ch": {
+        "text": "−1.87 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2019 Rookie",
+    "range": "$3,831,840 – $5,808,435",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$12,070,560"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$3,831,840",
+       "n": 3831840,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.51%",
+       "n": 3.5109400769654,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$4,023,600",
+       "n": 4023600,
+       "ch": {
+        "text": "+$191,760",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "3.69%",
+       "n": 3.6866410115448,
+       "ch": {
+        "text": "+0.18 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$4,215,120",
+       "n": 4215120,
+       "ch": {
+        "text": "+$191,520",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "3.75%",
+       "n": 3.7496397245895,
+       "ch": {
+        "text": "+0.06 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$5,808,435",
+       "n": 5808435,
+       "ch": {
+        "text": "+$1,593,315",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "4.70%",
+       "n": 4.6972908495411,
+       "ch": {
+        "text": "+0.95 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is P.J. Washington’s 2026-27 Salary?",
+  "html": "<p>Washington earns <strong>$19.81m</strong> in 2026-27, second at <a href=\"/teams/dallas-mavericks/\">Dallas</a> and the first year of a new extension. He was paid <strong>$14.15m</strong> last season.</p><p>His career earnings reach <strong>$84.19m</strong> across eight seasons. The salary is <strong>11.18%</strong> of the club’s <strong>$177.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for P.J. Washington Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$68.95m</strong> between them and all of it guaranteed. He reaches unrestricted free agency in 2030 at 31.</p>"
+ },
+ "time": {
+  "heading": "How Much Does P.J. Washington Earn Over Time?",
+  "intro": "<p>A <strong>$19.81m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,651,087"
+   },
+   {
+    "label": "Per Week",
+    "value": "$381,020"
+   },
+   {
+    "label": "Per Day",
+    "value": "$54,282"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,262"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$38"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does P.J. Washington’s Contract With the Mavericks Include?",
+  "html": "<p>Washington signed a four-year extension worth <strong>$88.76m</strong> with Dallas in 2025 under Bird rights, fully guaranteed, and it starts this season.</p><p>There are no options in it. He becomes an unrestricted free agent in 2030 at 31.</p>"
+ },
+ "proportions": {
+  "heading": "P.J. Washington’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 12.010744357757,
+    "value": "12.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 11.181519216148,
+    "value": "11.18%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Washington's <strong>$19.81m</strong> takes up <strong>12.01%</strong> of the <strong>$164.96m</strong> salary cap and <strong>11.18%</strong> of the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Veteran Extension",
+   "value": "$88,762,439",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Sep 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$88,762,439"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "P.J. Washington",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 12"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is P.J. Washington’s Net Worth?",
+  "html": "<p>Washington’s net worth is estimated at around <strong>$33.68m</strong>, taken from his <strong>$84.19m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played two seasons at Kentucky and <a href=\"/teams/charlotte-hornets/\">Charlotte</a> took him 12th in 2019, two months before he turned 21. Dallas traded for him in February 2024.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$34M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is P.J. Washington Paid $19.81m on His Extension?",
+  "html": "<p>Washington is paid <strong>$19.81m</strong> because a forward who defends across positions and shoots from distance is the piece every contending club wants, and Dallas extended him before he could be asked about it elsewhere.</p><ul><li>His previous contract paid him less every season, falling from <strong>$16.85m</strong> to <strong>$14.15m</strong>.</li><li>This one reverses that and starts <strong>$5.66m</strong> above where the last one finished.</li><li>He met the starter criteria on his rookie deal, which raised his qualifying offer from <strong>$7.99m</strong> to <strong>$8.49m</strong>.</li><li>He went 12th in 2019, so the rookie scale paid him only <strong>$12.07m</strong> across four years.</li><li>He is 6’7″ and 230 pounds, which lets a club play him at either forward position.</li></ul><p>Charlotte paid him <strong>$17.88m</strong> across four seasons and Dallas will pay him <strong>$135.26m</strong> across seven.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,794 @@
+{
+ "slug": "quentin-grimes",
+ "meta": {
+  "title": "Quentin Grimes Salary 2026 | Lakers Contract and Pay",
+  "description": "Quentin Grimes takes a $13,953,489 salary from the Los Angeles Lakers this season. His current deal is worth $60,000,000 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/quentin-grimes/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Quentin Grimes Salary 2026 | Lakers Contract and Pay",
+   "og:description": "Quentin Grimes takes a $13,953,489 salary from the Los Angeles Lakers this season. His current deal is worth $60,000,000 over its full term.",
+   "og:url": "https://nbasalaries.com/players/quentin-grimes/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:21:42+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629656.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629656.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/quentin-grimes/",
+     "url": "https://nbasalaries.com/players/quentin-grimes/",
+     "name": "Quentin Grimes Salary 2026 | Lakers Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:46:54+00:00",
+     "dateModified": "2026-10-22T01:21:42+00:00",
+     "description": "Quentin Grimes takes a $13,953,489 salary from the Los Angeles Lakers this season. His current deal is worth $60,000,000 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/quentin-grimes/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/quentin-grimes/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/quentin-grimes/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/quentin-grimes/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Quentin Grimes"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-lakers/#team",
+     "name": "Los Angeles Lakers",
+     "url": "https://nbasalaries.com/teams/los-angeles-lakers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/quentin-grimes/#player",
+     "name": "Quentin Grimes",
+     "url": "https://nbasalaries.com/players/quentin-grimes/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629656.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629656/"
+     ],
+     "birthDate": "2000-05-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 13953489
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-lakers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Quentin Grimes",
+ "wpId": 1173,
+ "accent": "#552583",
+ "accentText": "#552583",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629656.png",
+ "nbaId": "1629656",
+ "team": {
+  "slug": "los-angeles-lakers",
+  "name": "Los Angeles Lakers"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.44246223363775,
+  "base": 33822860,
+  "annual": 13953489,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Quentin Grimes Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$33,822,860",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $33,822,860 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/quentin-grimes",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Quentin Grimes’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$13.95M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#137 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Los Angeles Lakers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$33.82M",
+    "change": {
+     "text": "+$13,953,489",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Quentin Grimes’s Salary Trajectory",
+ "graphIntro": "<p>See how Grimes's pay has moved from <strong>$2.17m</strong> as a rookie in 2021-22 to <strong>$13.95m</strong> this season. The last two years are the steepest part, and both came from decisions he made himself.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$2,168,760",
+   "cap": "1.93%",
+   "payroll": "Not verified",
+   "draft": "2021 round 1, 25 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$2,277,000",
+   "cap": "1.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 108240,
+    "cap": -0.08784786943842149,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$2,385,720",
+   "cap": "1.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 108720,
+    "cap": -0.08747855630237433,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$4,296,682",
+   "cap": "3.06%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1910962,
+    "cap": 1.3022873830463126,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$8,741,209",
+   "cap": "5.65%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4444527,
+    "cap": 2.5961400399329606,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$13,953,489",
+   "cap": "8.46%",
+   "payroll": "7.09%",
+   "delta": {
+    "salary": 5212280,
+    "cap": 2.8062968423501893,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Los Angeles Lakers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-lakers/",
+   "text": "Los Angeles Lakers"
+  },
+  "players": [
+   "luka-doncic",
+   "austin-reaves",
+   "walker-kessler",
+   "sandro-mamukelashvili",
+   "jarred-vanderbilt",
+   "collin-sexton",
+   "jake-laravia",
+   "jaden-hardy",
+   "kevon-looney",
+   "cameron-carr",
+   "matisse-thybulle",
+   "ziaire-williams"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Quentin Grimes’s Career Earnings Since 2021",
+  "intro": "<p>Grimes has signed three contracts in six seasons, at New York, Philadelphia and the Lakers.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2026 Free Agent",
+    "range": "$13,953,489 – $13,953,489",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$60,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$13,953,489",
+       "n": 13953489,
+       "ch": {
+        "text": "+$5,212,280",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "8.46%",
+       "n": 8.4586593194755,
+       "ch": {
+        "text": "+2.81 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.09%",
+       "n": 7.0939276003046,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2025 Free Agent",
+    "range": "$8,741,209 – $8,741,209",
+    "facts": [
+     [
+      "Signed",
+      "1 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "qualifying-offer"
+     ],
+     [
+      "Contract Base Value",
+      "$8,741,209"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$8,741,209",
+       "n": 8741209,
+       "ch": {
+        "text": "+$4,444,527",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.65%",
+       "n": 5.6523624771253,
+       "ch": {
+        "text": "+2.60 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2021 Rookie",
+    "range": "$2,168,760 – $4,296,682",
+    "facts": [
+     [
+      "Signed",
+      "6 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$11,128,042"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$2,168,760",
+       "n": 2168760,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.93%",
+       "n": 1.9292614798868,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$2,277,000",
+       "n": 2277000,
+       "ch": {
+        "text": "+$108,240",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.84%",
+       "n": 1.8414136104484,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$2,385,720",
+       "n": 2385720,
+       "ch": {
+        "text": "+$108,720",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.75%",
+       "n": 1.7539350541461,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$4,296,682",
+       "n": 4296682,
+       "ch": {
+        "text": "+$1,910,962",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "3.06%",
+       "n": 3.0562224371924,
+       "ch": {
+        "text": "+1.30 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Quentin Grimes Paid in 2026-27?",
+  "html": "<p>Grimes earns <strong>$13.95m</strong> in 2026-27, fourth on the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> payroll and the first year of a new contract. It rises from <strong>$8.74m</strong> at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> last season.</p><p>His career earnings come to <strong>$33.82m</strong> across six seasons. The salary is <strong>7.09%</strong> of the club’s <strong>$196.70m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Quentin Grimes Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$46.05m</strong> in total, the last a player option with a deadline of June 29, 2029. He turns 29 the month after it.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Quentin Grimes Earn Over Time?",
+  "intro": "<p>A <strong>$13.95m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,162,791"
+   },
+   {
+    "label": "Per Week",
+    "value": "$268,336"
+   },
+   {
+    "label": "Per Day",
+    "value": "$38,229"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,593"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$27"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Quentin Grimes’s Contract With the Lakers?",
+  "html": "<p>Grimes signed a four-year contract worth <strong>$60m</strong> with the Lakers on July 7, 2026 using cap space, fully guaranteed, with a player option on 2029-30.</p><p>He had spent the previous season on a qualifying offer worth <strong>$8.74m</strong>, a one-year contract a restricted free agent can take to reach the open market a year later. It worked.</p>"
+ },
+ "proportions": {
+  "heading": "Quentin Grimes’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.4586593194755,
+    "value": "8.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.0939276003046,
+    "value": "7.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Grimes's <strong>$13.95m</strong> takes up <strong>8.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.09%</strong> of the Lakers' <strong>$196.70m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$60,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "cap-space"
+    ],
+    [
+     "Guaranteed",
+     "$60,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Quentin Grimes",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Houston"
+    ],
+    [
+     "Draft",
+     "2021 · Round 1 · No. 25"
+    ],
+    [
+     "Team",
+     "Los Angeles Lakers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Quentin Grimes’s Net Worth Today?",
+  "html": "<p>Grimes’s net worth is estimated at around <strong>$13.5m</strong>, taken from his <strong>$33.82m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Kansas and two at Houston, and was taken 25th in 2021. He has been traded twice and has now played for four clubs in six seasons.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$14M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Quentin Grimes on $13.95m in 2026-27?",
+  "html": "<p>Grimes is paid <strong>$13.95m</strong> because he shoots and defends on the wing, and because taking a qualifying offer let him choose his own club a year later.</p><ul><li>He accepted a one-year qualifying offer in October 2025 instead of signing a longer deal, which is a rare thing for a player to do.</li><li>The new contract pays him about <strong>$15m</strong> a season, well above what the offers before it were.</li><li>He went 25th in 2021, so his rookie contract paid only <strong>$11.13m</strong> across four years.</li><li>He is a 6’5″ guard who defends the opposition’s best perimeter player most nights.</li><li>The last season is a player option, so he keeps the choice again in 2029.</li></ul><p>Playing one season on a qualifying offer raised his pay by about <strong>$5.2m</strong> a year.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

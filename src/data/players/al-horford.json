@@ -1,0 +1,1562 @@
+{
+ "slug": "al-horford",
+ "meta": {
+  "title": "Al Horford 2026 Salary and Warriors Contract Details",
+  "description": "Al Horford's 2026-27 salary at the Warriors is $6,822,000, with a player option for 2027-28. See the full contract, worth $13,985,100, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/al-horford/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Al Horford 2026 Salary and Warriors Contract Details",
+   "og:description": "Al Horford's 2026-27 salary at the Warriors is $6,822,000, with a player option for 2027-28. See the full contract, worth $13,985,100, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/al-horford/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:03+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201143.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201143.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/al-horford/",
+     "url": "https://nbasalaries.com/players/al-horford/",
+     "name": "Al Horford 2026 Salary and Warriors Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:42:51+00:00",
+     "dateModified": "2026-09-21T20:35:03+00:00",
+     "description": "Al Horford's 2026-27 salary at the Warriors is $6,822,000, with a player option for 2027-28. See the full contract, worth $13,985,100, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/al-horford/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/al-horford/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/al-horford/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/al-horford/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Al Horford"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/al-horford/#player",
+     "name": "Al Horford",
+     "url": "https://nbasalaries.com/players/al-horford/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201143.png",
+     "sameAs": [
+      "https://www.nba.com/player/201143/"
+     ],
+     "birthDate": "1986-06-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 6822000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Al Horford",
+ "wpId": 916,
+ "accent": "#1D428A",
+ "accentText": "#1D428A",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/201143.png",
+ "nbaId": "201143",
+ "team": {
+  "slug": "golden-state-warriors",
+  "name": "Golden State Warriors"
+ },
+ "identity": [
+  "Center",
+  "#20"
+ ],
+ "ticker": {
+  "rate": 0.21632420091324,
+  "base": 301735232,
+  "annual": 6822000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Al Horford Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$301,735,232",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $301,735,232 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/al-horford",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Al Horford’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$6.82M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#219 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Golden State Warriors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$301.74M",
+    "change": {
+     "text": "+$6,822,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Al Horford’s Salary Trajectory",
+ "graphIntro": "<p>See how Horford's pay rose from <strong>$3.75m</strong> as a rookie in 2007-08 to a peak of <strong>$28.93m</strong> in 2018-19, then fell to <strong>$6.82m</strong> this season. The drop in 2023-24, from <strong>$26.50m</strong> to <strong>$10m</strong>, is where his extension replaced a maximum contract.</p>",
+ "graph": [
+  {
+   "season": "2007-08",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$3,745,800",
+   "cap": "6.73%",
+   "payroll": "Not verified",
+   "draft": "2007 round 1, 3 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2008-09",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$4,026,720",
+   "cap": "6.86%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 280920,
+    "cap": 0.12875046823759195,
+    "payroll": null,
+    "previous": "2007-08"
+   }
+  },
+  {
+   "season": "2009-10",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$4,307,640",
+   "cap": "7.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 280920,
+    "cap": 0.6034129000932129,
+    "payroll": null,
+    "previous": "2008-09"
+   }
+  },
+  {
+   "season": "2010-11",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$5,444,857",
+   "cap": "9.38%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1137217,
+    "cap": 1.9149876003944648,
+    "payroll": null,
+    "previous": "2009-10"
+   }
+  },
+  {
+   "season": "2011-12",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$12,000,000",
+   "cap": "20.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6555143,
+    "cap": 11.293403280270141,
+    "payroll": null,
+    "previous": "2010-11"
+   }
+  },
+  {
+   "season": "2012-13",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$12,000,000",
+   "cap": "20.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": 0,
+    "payroll": null,
+    "previous": "2011-12"
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$12,000,000",
+   "cap": "20.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.2237252148707185,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$12,000,000",
+   "cap": "19.03%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -1.4222592575064361,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$12,000,000",
+   "cap": "17.14%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -1.8851298546850757,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$26,540,100",
+   "cap": "28.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 14540100,
+    "cap": 11.048405085879992,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$27,734,405",
+   "cap": "27.99%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1194305,
+    "cap": -0.20300372410007483,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$28,928,710",
+   "cap": "28.40%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1194305,
+    "cap": 0.4096937673985934,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$28,000,000",
+   "cap": "25.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -928710,
+    "cap": -2.742830410206807,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$27,500,000",
+   "cap": "25.20%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -500000,
+    "cap": -0.45812717610409237,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$27,000,000",
+   "cap": "24.02%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -500000,
+    "cap": -1.178633983321138,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$26,500,000",
+   "cap": "21.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -500000,
+    "cap": -2.5877675197583514,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$10,000,000",
+   "cap": "7.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -16500000,
+    "cap": -14.078787211508455,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$9,500,000",
+   "cap": "6.76%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -500000,
+    "cap": -0.594472486059848,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$5,685,000",
+   "cap": "3.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -3815000,
+    "cap": -3.0812194964447865,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$6,822,000",
+   "cap": "4.14%",
+   "payroll": "3.09%",
+   "delta": {
+    "salary": 1137000,
+    "cap": 0.4594089531540648,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Golden State Warriors Salaries",
+  "cta": {
+   "href": "/teams/golden-state-warriors/",
+   "text": "Golden State Warriors"
+  },
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "yaxel-lendeborg",
+   "deanthony-melton",
+   "brandin-podziemski",
+   "gui-santos",
+   "gary-payton-ii",
+   "georges-niang",
+   "charles-bassey"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Al Horford’s Career Earnings Since 2007",
+  "intro": "<p>Horford has signed seven contracts with four franchises in 20 seasons, and this section covers each one.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2026 Free Agent",
+    "range": "$6,822,000 – $6,822,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$13,985,100"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "40",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$6,822,000",
+       "n": 6822000,
+       "ch": {
+        "text": "+$1,137,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "4.14%",
+       "n": 4.1355229417862,
+       "ch": {
+        "text": "+0.46 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "3.09%",
+       "n": 3.0891362242601,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2025 Free Agent",
+    "range": "$5,685,000 – $5,685,000",
+    "facts": [
+     [
+      "Signed",
+      "1 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$11,654,250"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "39",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$5,685,000",
+       "n": 5685000,
+       "ch": {
+        "text": "−$3,815,000",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.68%",
+       "n": 3.6761139886322,
+       "ch": {
+        "text": "−3.08 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2022 Veteran Extension",
+    "range": "$9,500,000 – $10,000,000",
+    "facts": [
+     [
+      "Signed",
+      "1 Dec 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$19,500,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "37",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$10,000,000",
+       "n": 10000000,
+       "ch": {
+        "text": "−$16,500,000",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.35%",
+       "n": 7.3518059711368,
+       "ch": {
+        "text": "−14.08 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "38",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$9,500,000",
+       "n": 9500000,
+       "ch": {
+        "text": "−$500,000",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "6.76%",
+       "n": 6.757333485077,
+       "ch": {
+        "text": "−0.59 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2019 Free Agent",
+    "range": "$26,500,000 – $28,000,000",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$109,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "33",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$28,000,000",
+       "n": 28000000,
+       "ch": {
+        "text": "−$928,710",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "25.66%",
+       "n": 25.655121861829,
+       "ch": {
+        "text": "−2.74 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "34",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$27,500,000",
+       "n": 27500000,
+       "ch": {
+        "text": "−$500,000",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "25.20%",
+       "n": 25.196994685725,
+       "ch": {
+        "text": "−0.46 pp",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "35",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$27,000,000",
+       "n": 27000000,
+       "ch": {
+        "text": "−$500,000",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "24.02%",
+       "n": 24.018360702404,
+       "ch": {
+        "text": "−1.18 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "36",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$26,500,000",
+       "n": 26500000,
+       "ch": {
+        "text": "−$500,000",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "21.43%",
+       "n": 21.430593182645,
+       "ch": {
+        "text": "−2.59 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2019-20",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2016 Maximum",
+    "range": "$26,540,100 – $28,928,710",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$113,326,228"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "30",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$26,540,100",
+       "n": 26540100,
+       "ch": {
+        "text": "+$14,540,100",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "28.19%",
+       "n": 28.191262228737,
+       "ch": {
+        "text": "+11.05 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "31",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$27,734,405",
+       "n": 27734405,
+       "ch": {
+        "text": "+$1,194,305",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "27.99%",
+       "n": 27.988258504637,
+       "ch": {
+        "text": "−0.20 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "32",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$28,928,710",
+       "n": 28928710,
+       "ch": {
+        "text": "+$1,194,305",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "28.40%",
+       "n": 28.397952272036,
+       "ch": {
+        "text": "+0.41 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2011-12 to 2015-16",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2010 Rookie Extension",
+    "range": "$12,000,000 – $12,000,000",
+    "facts": [
+     [
+      "Signed",
+      "2 Nov 2010"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$60,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2011-12",
+      "age": "25",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$12,000,000",
+       "n": 12000000,
+       "ch": {
+        "text": "+$6,555,143",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "cap": {
+       "v": "20.67%",
+       "n": 20.673971469919,
+       "ch": {
+        "text": "+11.29 pp",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2012-13",
+      "age": "26",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$12,000,000",
+       "n": 12000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2011-12"
+       }
+      },
+      "cap": {
+       "v": "20.67%",
+       "n": 20.673971469919,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2011-12"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "27",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$12,000,000",
+       "n": 12000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "20.45%",
+       "n": 20.450246255049,
+       "ch": {
+        "text": "−0.22 pp",
+        "dir": "down",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "28",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$12,000,000",
+       "n": 12000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "19.03%",
+       "n": 19.027986997542,
+       "ch": {
+        "text": "−1.42 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "29",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$12,000,000",
+       "n": 12000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "17.14%",
+       "n": 17.142857142857,
+       "ch": {
+        "text": "−1.89 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2007-08 to 2010-11",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2007 Rookie",
+    "range": "$3,745,800 – $5,444,857",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2007"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$17,525,017"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2007-08",
+      "age": "21",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$3,745,800",
+       "n": 3745800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "6.73%",
+       "n": 6.733417220924,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2008-09",
+      "age": "22",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$4,026,720",
+       "n": 4026720,
+       "ch": {
+        "text": "+$280,920",
+        "dir": "up",
+        "title": "vs 2007-08"
+       }
+      },
+      "cap": {
+       "v": "6.86%",
+       "n": 6.8621676891616,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2007-08"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2009-10",
+      "age": "23",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$4,307,640",
+       "n": 4307640,
+       "ch": {
+        "text": "+$280,920",
+        "dir": "up",
+        "title": "vs 2008-09"
+       }
+      },
+      "cap": {
+       "v": "7.47%",
+       "n": 7.4655805892548,
+       "ch": {
+        "text": "+0.60 pp",
+        "dir": "up",
+        "title": "vs 2008-09"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2010-11",
+      "age": "24",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$5,444,857",
+       "n": 5444857,
+       "ch": {
+        "text": "+$1,137,217",
+        "dir": "up",
+        "title": "vs 2009-10"
+       }
+      },
+      "cap": {
+       "v": "9.38%",
+       "n": 9.3805681896492,
+       "ch": {
+        "text": "+1.91 pp",
+        "dir": "up",
+        "title": "vs 2009-10"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Al Horford’s Salary at Golden State?",
+  "html": "<p>Horford earns <strong>$6.82m</strong> in 2026-27, up from <strong>$5.69m</strong> last season. He’s sixth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll in his twentieth year, and the four players above him are all at least fourteen years younger.</p><p>He’s been paid about <strong>$301.74m</strong> across those twenty seasons, which puts him third on this roster for career earnings behind <a href=\"/players/stephen-curry/\">Stephen Curry</a> and <a href=\"/players/jimmy-butler/\">Jimmy Butler</a>. His salary this year takes up <strong>3.09%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Al Horford Beyond 2026?",
+  "html": "<p>Horford holds a player option on 2027-28 with a deadline of June 29, 2027. He'll be 41 by then, which is past the age almost every big man has stopped, so the decision is likely to be about whether he wants another season at all. Declining it would take him to free agency in the summer of 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Al Horford Earn Over Time?",
+  "intro": "<p>A <strong>$6.82m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$568,500"
+   },
+   {
+    "label": "Per Week",
+    "value": "$131,192"
+   },
+   {
+    "label": "Per Day",
+    "value": "$18,690"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$779"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$13"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Al Horford’s Contract With the Warriors Include?",
+  "html": "<p>Horford signed with Golden State on July 6, 2026, two years and <strong>$13.99m</strong>, fully guaranteed, with a player option on the second season.</p><p>The club used Non-Bird rights, which caps what it could offer to a modest raise on his previous salary. He’d been on the taxpayer mid-level exception the year before and declined the option on it in June, so this is the second contract he’s signed in Golden State inside twelve months.</p>"
+ },
+ "proportions": {
+  "heading": "Al Horford’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.1355229417862,
+    "value": "4.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.0891362242601,
+    "value": "3.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Horford's <strong>$6.82m</strong> takes up <strong>4.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.09%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$13,985,100",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$13,985,100"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Al Horford",
+   "value": "#20",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Florida"
+    ],
+    [
+     "Draft",
+     "2007 · Round 1 · No. 3"
+    ],
+    [
+     "Team",
+     "Golden State Warriors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Al Horford’s Net Worth Today?",
+  "html": "<p>Celebrity Net Worth puts Horford’s net worth at around <strong>$130m</strong>, updated in June 2026. He’s earned above <strong>$26m</strong> in seven separate seasons, and his peak stretch ran from 2016-17 to 2022-23 without a single year below <strong>$26.50m</strong>.</p><p>The gap between that and his <strong>$301.74m</strong> in career earnings comes mostly from tax, with agent fees and league escrow after it. He’s been paid in Georgia, Massachusetts, Pennsylvania, Oklahoma and now California, and the rates vary enough that two identical contracts in different states leave very different amounts behind.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$130M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Al Horford on $6.82m in 2026-27?",
+  "html": "<p>Horford is on a fraction of his old salary because he’s 40 and plays a reduced number of minutes, and Golden State is paying for what those minutes contain.</p><ul><li>He shoots from three at a rate that pulls opposing centers away from the basket, which is the specific thing that makes him playable alongside Curry.</li><li>He defends bigger players without fouling and has done it in postseason series against the best centers in the league, so there’s nothing left to project about the role.</li><li>He’s played 20 seasons and clubs price age directly, whatever the production says, because availability gets harder to guarantee every year past 35.</li><li>Golden State signed him with Non-Bird rights, and that mechanism sets a ceiling on the offer before either side starts talking.</li><li>He has a player option on 2027-28, so he decides whether there’s a twenty-second season rather than waiting to find out.</li></ul><p>He earned <strong>$28.93m</strong> in 2018-19 and earns less than a quarter of that now.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

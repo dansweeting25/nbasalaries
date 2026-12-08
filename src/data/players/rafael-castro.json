@@ -1,0 +1,506 @@
+{
+ "slug": "rafael-castro",
+ "meta": {
+  "title": "Rafael Castro Salary 2026-27: Hawks Two-Way Contract",
+  "description": "Rafael Castro earns a prorated $573,538 salary on a two-way contract with the Atlanta Hawks in 2026-27, signed in November after camp stints in Houston and Los Angeles.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/rafael-castro/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Rafael Castro Salary 2026-27: Hawks Two-Way Contract",
+   "og:description": "Rafael Castro earns a prorated $573,538 salary on a two-way contract with the Atlanta Hawks in 2026-27, signed in November after camp stints in Houston and Los Angeles.",
+   "og:url": "https://nbasalaries.com/players/rafael-castro/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:29:48+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/rafael-castro/",
+     "url": "https://nbasalaries.com/players/rafael-castro/",
+     "name": "Rafael Castro Salary 2026-27: Hawks Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:39:07+00:00",
+     "dateModified": "2026-12-02T23:29:48+00:00",
+     "description": "Rafael Castro earns a prorated $573,538 salary on a two-way contract with the Atlanta Hawks in 2026-27, signed in November after camp stints in Houston and Los Angeles.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/rafael-castro/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/rafael-castro/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/rafael-castro/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/rafael-castro/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Rafael Castro"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/atlanta-hawks/#team",
+     "name": "Atlanta Hawks",
+     "url": "https://nbasalaries.com/teams/atlanta-hawks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/rafael-castro/#player",
+     "name": "Rafael Castro",
+     "url": "https://nbasalaries.com/players/rafael-castro/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643572/"
+     ],
+     "birthDate": "2003-03-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 573538
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/atlanta-hawks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Rafael Castro",
+ "wpId": 1106,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643572.png",
+ "nbaId": "1643572",
+ "team": {
+  "slug": "atlanta-hawks",
+  "name": "Atlanta Hawks"
+ },
+ "identity": [
+  "Center",
+  "#"
+ ],
+ "ticker": {
+  "rate": 0.018186770674784,
+  "base": 573538,
+  "annual": 573538,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Rafael Castro Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$573,538",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $573,538 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/rafael-castro",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Rafael Castro’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.57M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#524 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#18 within Atlanta Hawks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.57M",
+    "change": {
+     "text": "+$573,538",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Rafael Castro’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$573,538",
+   "cap": "0.35%",
+   "payroll": "0.30%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Atlanta Hawks Salaries",
+  "cta": {
+   "href": "/teams/atlanta-hawks/",
+   "text": "Atlanta Hawks"
+  },
+  "players": [
+   "jalen-johnson",
+   "dyson-daniels",
+   "cj-mccollum",
+   "luguentz-dort",
+   "onyeka-okongwu",
+   "nickeil-alexander-walker",
+   "jock-landale",
+   "corey-kispert",
+   "dorian-finney-smith",
+   "aaron-wiggins",
+   "kingston-flemings",
+   "zuby-ejiofor"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Rafael Castro’s Career Earnings",
+  "intro": "<p>Castro has signed three contracts since going undrafted in 2026: a two-way at Houston in August, an Exhibit 10 at the Lakers in October and a two-way at Atlanta in November.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2026 Hawks Two-way",
+    "range": "$573,538 – $573,538",
+    "facts": [
+     [
+      "Signed",
+      "16 Nov 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$573,538"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$573,538",
+       "n": 573538,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.35%",
+       "n": 0.34768096701645,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.30%",
+       "n": 0.29641519217244,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Rafael Castro’s 2026-27 Salary?",
+  "html": "<p>Castro earns <strong>$574k</strong> in 2026-27 on a two-way contract with the <a href=\"/teams/atlanta-hawks/\">Hawks</a>, the two-way rate prorated from his November 16 signing. Atlanta waived Keshon Gilbert to make room.</p><p>It is his first NBA salary: <a href=\"/teams/houston-rockets/\">Houston</a> waived him from a two-way before opening night and the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> let him go from an Exhibit 10 camp deal. Two-way contracts sit outside the salary cap, so his salary is not counted in the Hawks’ <strong>$193.49m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Rafael Castro Beyond 2026?",
+  "html": "<p>Atlanta can convert the two-way to a standard deal at any point. Its length was not disclosed, so his next free agency could come in 2027 or 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Rafael Castro Earn Over Time?",
+  "intro": "<p>A <strong>$574k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$47,795"
+   },
+   {
+    "label": "Per Week",
+    "value": "$11,030"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,571"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$65"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Rafael Castro’s Contract With the Hawks?",
+  "html": "<p>Castro signed a two-way contract with Atlanta on November 16, 2026 worth <strong>$574k</strong> for this season, the two-way rate prorated from the signing date. The length and protected amount were not disclosed.</p><p>Houston had signed him to a two-season two-way contract on August 26, 2026 and waived him on October 1, before its <strong>$91k</strong> protection applied. The Lakers signed him to an Exhibit 10 deal on October 9 and waived him before the season, so neither club owes him anything.</p>"
+ },
+ "proportions": {
+  "heading": "Rafael Castro’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.34768096701645,
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.29641519217244,
+    "value": "0.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Castro's <strong>$574k</strong> takes up <strong>0.35%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Hawks' <strong>$193.49m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Hawks Two-way",
+   "value": "$573,538",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "16 Nov 2026"
+    ],
+    [
+     "Starts",
+     "16 Nov 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Rafael Castro",
+   "value": "#",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "George Washington"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Atlanta Hawks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Rafael Castro’s Net Worth in 2026?",
+  "html": "<p>Castro’s net worth is estimated at around <strong>$230k</strong>, taken from the <strong>$574k</strong> on his two-way contract. No outlet publishes a figure for him.</p><p>He is 23, stands 6’11” and went undrafted out of George Washington. Atlanta is his third NBA club since the summer.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$230k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Rafael Castro on a Two-Way Contract?",
+  "html": "<p>Castro is paid <strong>$574k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He went undrafted out of George Washington in 2026.</li><li>He is 6’11”, and clubs keep looking at tall young players.</li><li>Houston signed him to a two-season two-way in August and waived him on October 1, before any of it was protected.</li><li>The Lakers kept him through camp on an Exhibit 10 deal, then let him go.</li><li>Atlanta waived two-way guard Keshon Gilbert to sign him in November.</li></ul><p>This is his first NBA season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

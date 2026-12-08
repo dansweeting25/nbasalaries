@@ -1,0 +1,650 @@
+{
+ "slug": "anthony-black",
+ "meta": {
+  "title": "Anthony Black Salary 2026 | Orlando Magic Contract and Pay",
+  "description": "Anthony Black is paid a salary of $10,106,316 by the Magic in 2026-27, due for free agency in 2027, as part of a contract worth $32,929,836.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/anthony-black/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Anthony Black Salary 2026 | Orlando Magic Contract and Pay",
+   "og:description": "Anthony Black is paid a salary of $10,106,316 by the Magic in 2026-27, due for free agency in 2027, as part of a contract worth $32,929,836.",
+   "og:url": "https://nbasalaries.com/players/anthony-black/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:23:41+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641710.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641710.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/anthony-black/",
+     "url": "https://nbasalaries.com/players/anthony-black/",
+     "name": "Anthony Black Salary 2026 | Orlando Magic Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:04:06+00:00",
+     "dateModified": "2026-12-02T00:23:41+00:00",
+     "description": "Anthony Black is paid a salary of $10,106,316 by the Magic in 2026-27, due for free agency in 2027, as part of a contract worth $32,929,836.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/anthony-black/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/anthony-black/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/anthony-black/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/anthony-black/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Anthony Black"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/orlando-magic/#team",
+     "name": "Orlando Magic",
+     "url": "https://nbasalaries.com/teams/orlando-magic/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/anthony-black/#player",
+     "name": "Anthony Black",
+     "url": "https://nbasalaries.com/players/anthony-black/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641710.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641710/"
+     ],
+     "birthDate": "2004-01-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 10106316
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/orlando-magic/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Anthony Black",
+ "wpId": 1391,
+ "accent": "#0077C0",
+ "accentText": "#0072B8",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641710.png",
+ "nbaId": "1641710",
+ "team": {
+  "slug": "orlando-magic",
+  "name": "Orlando Magic"
+ },
+ "identity": [
+  "Guard",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 0.32046917808219,
+  "base": 32929836,
+  "annual": 10106316,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Anthony Black Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$32,929,836",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $32,929,836 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/anthony-black",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Anthony Black’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$10.11M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#170 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "6.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "4.76%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Orlando Magic"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$32.93M",
+    "change": {
+     "text": "+$10,106,316",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Anthony Black’s Salary Trajectory",
+ "graphIntro": "<p>See how Black's pay has moved from <strong>$7.25m</strong> as a rookie in 2023-24 to <strong>$10.11m</strong> this season. Every rise is written into the rookie scale.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$7,245,480",
+   "cap": "5.33%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 6 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$7,607,760",
+   "cap": "5.41%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 362280,
+    "cap": 0.08465014979625174,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$7,970,280",
+   "cap": "5.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 362520,
+    "cap": -0.25753284756440475,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$10,106,316",
+   "cap": "6.13%",
+   "payroll": "4.76%",
+   "delta": {
+    "salary": 2136036,
+    "cap": 0.9726344639934101,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Orlando Magic Salaries",
+  "cta": {
+   "href": "/teams/orlando-magic/",
+   "text": "Orlando Magic"
+  },
+  "players": [
+   "franz-wagner",
+   "paolo-banchero",
+   "desmond-bane",
+   "jalen-suggs",
+   "wendell-carter-jr",
+   "goga-bitadze",
+   "tristan-da-silva",
+   "nikola-vucevic",
+   "jonathan-isaac",
+   "jevon-carter",
+   "jase-richardson",
+   "jamal-cain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Anthony Black’s Career Earnings Since 2023",
+  "intro": "<p>Black has signed one contract in four seasons, with Orlando.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2023 Rookie",
+    "range": "$7,245,480 – $10,106,316",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$32,929,836"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$7,245,480",
+       "n": 7245480,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.33%",
+       "n": 5.3267363127752,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "20",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$7,607,760",
+       "n": 7607760,
+       "ch": {
+        "text": "+$362,280",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "5.41%",
+       "n": 5.4113864625715,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$7,970,280",
+       "n": 7970280,
+       "ch": {
+        "text": "+$362,520",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.15%",
+       "n": 5.1538536150071,
+       "ch": {
+        "text": "−0.26 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$10,106,316",
+       "n": 10106316,
+       "ch": {
+        "text": "+$2,136,036",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "6.13%",
+       "n": 6.1264880790005,
+       "ch": {
+        "text": "+0.97 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "4.76%",
+       "n": 4.7604590340829,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Magic Paying Anthony Black in 2026-27?",
+  "html": "<p>Black earns <strong>$10.11m</strong> in 2026-27, sixth at <a href=\"/teams/orlando-magic/\">Orlando</a> and the last year of his rookie contract. It rises from <strong>$7.97m</strong> last season.</p><p>His career earnings come to <strong>$32.93m</strong> across four seasons, all at Orlando. The salary is <strong>4.76%</strong> of the club’s <strong>$212.30m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Anthony Black Beyond 2026?",
+  "html": "<p>The contract ends after this season and he becomes a restricted free agent in 2027 at 23. Restricted means Orlando can match any offer another club makes.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Anthony Black Earn Over Time?",
+  "intro": "<p>A <strong>$10.11m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$842,193"
+   },
+   {
+    "label": "Per Week",
+    "value": "$194,352"
+   },
+   {
+    "label": "Per Day",
+    "value": "$27,689"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,154"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$19"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Anthony Black’s Contract Worth at Orlando?",
+  "html": "<p>Black signed the rookie scale with Orlando in 2023, four years and <strong>$32.93m</strong> fully guaranteed. This is the final season of it.</p><p>The club exercised both of its options, in October 2024 and October 2025. He reaches restricted free agency in 2027 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "Anthony Black’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 6.1264880790005,
+    "value": "6.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 4.7604590340829,
+    "value": "4.76%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Black's <strong>$10.11m</strong> takes up <strong>6.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.76%</strong> of the Magic's <strong>$212.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie",
+   "value": "$32,929,836",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$32,929,836"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Anthony Black",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Arkansas"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 6"
+    ],
+    [
+     "Team",
+     "Orlando Magic"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Anthony Black’s Estimated Net Worth?",
+  "html": "<p>Black’s net worth is estimated at around <strong>$13.17m</strong>, taken from his <strong>$32.93m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Arkansas and Orlando took him sixth in 2023, seven months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$13M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Magic Pay Anthony Black Rookie Money?",
+  "html": "<p>Black is paid <strong>$10.11m</strong> because the rookie scale fixes the number by draft position, and the sixth pick is paid what the sixth pick is paid.</p><ul><li>He went sixth in 2023 and all four years are worth <strong>$32.93m</strong>.</li><li>Every dollar of it is guaranteed.</li><li>Orlando exercised both options ahead of their deadlines.</li><li>The final year is the largest, at <strong>$10.11m</strong>.</li><li>He becomes a restricted free agent next summer at 23.</li></ul><p>He has never been paid by another club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

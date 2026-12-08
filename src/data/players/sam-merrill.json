@@ -1,0 +1,794 @@
+{
+ "slug": "sam-merrill",
+ "meta": {
+  "title": "Sam Merrill Salary and Contract 2026 | Cleveland Pay",
+  "description": "Sam Merrill earns a $9,160,715 salary at the Cleveland Cavaliers in 2026-27, with 2027-28 also under contract. The full deal is worth $38,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/sam-merrill/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Sam Merrill Salary and Contract 2026 | Cleveland Pay",
+   "og:description": "Sam Merrill earns a $9,160,715 salary at the Cleveland Cavaliers in 2026-27, with 2027-28 also under contract. The full deal is worth $38,000,000.",
+   "og:url": "https://nbasalaries.com/players/sam-merrill/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630241.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630241.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/sam-merrill/",
+     "url": "https://nbasalaries.com/players/sam-merrill/",
+     "name": "Sam Merrill Salary and Contract 2026 | Cleveland Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:08:44+00:00",
+     "dateModified": "2026-09-21T20:33:40+00:00",
+     "description": "Sam Merrill earns a $9,160,715 salary at the Cleveland Cavaliers in 2026-27, with 2027-28 also under contract. The full deal is worth $38,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/sam-merrill/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/sam-merrill/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/sam-merrill/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/sam-merrill/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sam Merrill"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team",
+     "name": "Cleveland Cavaliers",
+     "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/sam-merrill/#player",
+     "name": "Sam Merrill",
+     "url": "https://nbasalaries.com/players/sam-merrill/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630241.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630241/"
+     ],
+     "birthDate": "1996-05-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 9160715
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Sam Merrill",
+ "wpId": 1212,
+ "accent": "#860038",
+ "accentText": "#860038",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630241.png",
+ "nbaId": "1630241",
+ "team": {
+  "slug": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.29048436707255,
+  "base": 24221381,
+  "annual": 9160715,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Sam Merrill Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$24,221,381",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $24,221,381 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/sam-merrill",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Sam Merrill’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$9.16M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#184 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "4.43%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Cleveland Cavaliers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$24.22M",
+    "change": {
+     "text": "+$9,160,715",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Sam Merrill’s Salary Trajectory",
+ "graphIntro": "<p>See how Merrill's pay has moved from <strong>$898k</strong> as a rookie in 2020-21 to <strong>$9.16m</strong> this season. The 2022-23 season is missing because no salary figure was published for it, and the step at 2025-26 is the four-year contract starting.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$898,310",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2020 round 2, 60 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$1,517,981",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 619671,
+    "cap": 0.5272682638825186,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$1,997,238",
+   "cap": "1.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$2,164,993",
+   "cap": "1.54%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 167755,
+    "cap": 0.07162513182999541,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$8,482,144",
+   "cap": "5.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6317151,
+    "cap": 3.9448864964005033,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$9,160,715",
+   "cap": "5.55%",
+   "payroll": "4.43%",
+   "delta": {
+    "salary": 678571,
+    "cap": 0.06841882018093948,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Cleveland Cavaliers Salaries",
+  "cta": {
+   "href": "/teams/cleveland-cavaliers/",
+   "text": "Cleveland Cavaliers"
+  },
+  "players": [
+   "evan-mobley",
+   "donovan-mitchell",
+   "james-harden",
+   "jarrett-allen",
+   "peyton-watson",
+   "jaylon-tyson",
+   "thomas-bryant",
+   "mario-hezonja",
+   "naeqwan-tomlin",
+   "craig-porter-jr",
+   "tyrese-proctor",
+   "meleek-thomas"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Sam Merrill’s Career Earnings Since 2020",
+  "intro": "<p>Merrill has signed five contracts in seven seasons, at Milwaukee, Sacramento and Cleveland.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2025 Free Agent",
+    "range": "$8,482,144 – $9,160,715",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$38,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "29",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$8,482,144",
+       "n": 8482144,
+       "ch": {
+        "text": "+$6,317,151",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.48%",
+       "n": 5.4848422536486,
+       "ch": {
+        "text": "+3.94 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$9,160,715",
+       "n": 9160715,
+       "ch": {
+        "text": "+$678,571",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.55%",
+       "n": 5.5532610738296,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "4.43%",
+       "n": 4.4313351123013,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2023 Rest-of-season",
+    "range": "$1,997,238 – $2,164,993",
+    "facts": [
+     [
+      "Signed",
+      "14 Mar 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$5,012,231"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$1,997,238",
+       "n": 1997238,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.47%",
+       "n": 1.4683306254181,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$2,164,993",
+       "n": 2164993,
+       "ch": {
+        "text": "+$167,755",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.54%",
+       "n": 1.5399557572481,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2021-22",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2020 Contract",
+    "range": "$898,310 – $1,517,981",
+    "facts": [
+     [
+      "Signed",
+      "30 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,416,291"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$898,310",
+       "n": 898310,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308044713212,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$619,671",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3503487110146,
+       "ch": {
+        "text": "+0.53 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Sam Merrill’s 2026-27 Salary?",
+  "html": "<p>Merrill earns <strong>$9.16m</strong> in 2026-27, sixth at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> and the second year of his contract. It rises from <strong>$8.48m</strong> last season.</p><p>His career earnings reach <strong>$24.22m</strong> across seven seasons. The salary is <strong>4.43%</strong> of the club’s <strong>$206.73m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Sam Merrill Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$20.36m</strong> between them and all of it guaranteed. He reaches unrestricted free agency in 2029 at 33.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Sam Merrill Earn Over Time?",
+  "intro": "<p>A <strong>$9.16m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$763,393"
+   },
+   {
+    "label": "Per Week",
+    "value": "$176,168"
+   },
+   {
+    "label": "Per Day",
+    "value": "$25,098"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,046"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$17"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Sam Merrill’s Contract?",
+  "html": "<p>Merrill is in the second year of a four-year contract worth <strong>$38m</strong> that he signed with Cleveland in 2025 under Bird rights, fully guaranteed.</p><p>It is the first contract of his career with every season protected. He becomes an unrestricted free agent in 2029 at 33.</p>"
+ },
+ "proportions": {
+  "heading": "Sam Merrill’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.5532610738296,
+    "value": "5.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 4.4313351123013,
+    "value": "4.43%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Merrill's <strong>$9.16m</strong> takes up <strong>5.55%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.43%</strong> of the Cavaliers' <strong>$206.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$38,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$38,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Sam Merrill",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Utah State"
+    ],
+    [
+     "Draft",
+     "2020 · Round 2 · No. 60"
+    ],
+    [
+     "Team",
+     "Cleveland Cavaliers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Sam Merrill’s Net Worth?",
+  "html": "<p>Merrill’s net worth is estimated at around <strong>$9.69m</strong>, taken from his <strong>$24.22m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played four seasons at Utah State and went 60th in 2020, the last pick of that draft. He was 24 by the time he signed his first NBA contract.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$10M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Cavaliers Pay Sam Merrill $9.16m?",
+  "html": "<p>Merrill is paid <strong>$9.16m</strong> because he shoots threes at a rate that keeps a rotation player employed, and Cleveland had watched him do it for two years on almost no money.</p><ul><li>He went 60th in 2020, the last pick of that draft, and no club owed him anything.</li><li>His first four NBA seasons paid him <strong>$6.58m</strong> in total.</li><li>A ten-day contract at Cleveland worth <strong>$106k</strong> in 2023 is what started the rest of it.</li><li>He is 6’4″ and has never been asked to do much beyond shooting.</li><li>The 2025 contract was the first of his career that guaranteed every season.</li></ul><p>He is paid nine times this season what his first full NBA season paid him.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

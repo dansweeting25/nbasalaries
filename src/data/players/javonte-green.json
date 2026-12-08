@@ -1,0 +1,818 @@
+{
+ "slug": "javonte-green",
+ "meta": {
+  "title": "How Much Is Javonte Green Paid? Detroit Pistons Salary 2026",
+  "description": "Javonte Green earns a $3,943,679 salary at the Detroit Pistons in 2026-27, fully guaranteed. See the full contract terms and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/javonte-green/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Javonte Green Paid? Detroit Pistons Salary 2026",
+   "og:description": "Javonte Green earns a $3,943,679 salary at the Detroit Pistons in 2026-27, fully guaranteed. See the full contract terms and career earnings.",
+   "og:url": "https://nbasalaries.com/players/javonte-green/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:11:58+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629750.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629750.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/javonte-green/",
+     "url": "https://nbasalaries.com/players/javonte-green/",
+     "name": "How Much Is Javonte Green Paid? Detroit Pistons Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:28:11+00:00",
+     "dateModified": "2026-10-12T02:11:58+00:00",
+     "description": "Javonte Green earns a $3,943,679 salary at the Detroit Pistons in 2026-27, fully guaranteed. See the full contract terms and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/javonte-green/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/javonte-green/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/javonte-green/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/javonte-green/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Javonte Green"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/javonte-green/#player",
+     "name": "Javonte Green",
+     "url": "https://nbasalaries.com/players/javonte-green/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629750.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629750/"
+     ],
+     "birthDate": "1993-07-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3943679
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Javonte Green",
+ "wpId": 1252,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629750.png",
+ "nbaId": "1629750",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Guard",
+  "#31"
+ ],
+ "ticker": {
+  "rate": 0.12505324074074,
+  "base": 12141099,
+  "annual": 3943679,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Javonte Green Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$12,141,099",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $12,141,099 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/javonte-green",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Javonte Green’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.94M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#287 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.07%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$12.14M",
+    "change": {
+     "text": "+$3,943,679",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Javonte Green’s Salary Trajectory",
+ "graphIntro": "<p>See how Green's pay has moved from <strong>$898k</strong> as a rookie in 2019-20 to <strong>$3.94m</strong> this season. The 2023-24 and 2024-25 seasons are missing because he played on short contracts at more than one club and no single figure was published.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$898,310",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$1,517,981",
+   "cap": "1.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 619671,
+    "cap": 0.5677762506871908,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$1,669,178",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 151197,
+    "cap": 0.09399216442204317,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$1,815,677",
+   "cap": "1.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 146499,
+    "cap": -0.01650791363434645,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$2,296,274",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$3,943,679",
+   "cap": "2.39%",
+   "payroll": "2.07%",
+   "delta": {
+    "salary": 1647405,
+    "cap": 0.905824833154762,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "taurean-prince"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Javonte Green’s Career Earnings",
+  "intro": "<p>Green has signed nine contracts in eight seasons, at Boston, Chicago, Golden State, New Orleans, Cleveland and Detroit.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2026 Free Agent",
+    "range": "$3,943,679 – $3,943,679",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$3,943,679"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "33",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$3,943,679",
+       "n": 3943679,
+       "ch": {
+        "text": "+$1,647,405",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.39%",
+       "n": 2.3906735531429,
+       "ch": {
+        "text": "+0.91 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.07%",
+       "n": 2.0681933500944,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2025 Free Agent",
+    "range": "$2,296,274 – $2,296,274",
+    "facts": [
+     [
+      "Signed",
+      "14 Aug 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,874,436"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "32",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$2,296,274",
+       "n": 2296274,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848487199881,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2022-23",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2021 Free Agent",
+    "range": "$1,669,178 – $1,815,677",
+    "facts": [
+     [
+      "Signed",
+      "11 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,484,855"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "28",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$1,669,178",
+       "n": 1669178,
+       "ch": {
+        "text": "+$151,197",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848488622414,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "29",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$1,815,677",
+       "n": 1815677,
+       "ch": {
+        "text": "+$146,499",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.47%",
+       "n": 1.468340948607,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2020-21",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2019 Contract",
+    "range": "$898,310 – $1,517,981",
+    "facts": [
+     [
+      "Signed",
+      "18 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,416,291"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "26",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$898,310",
+       "n": 898310,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308044713212,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "27",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$619,671",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "1.39%",
+       "n": 1.3908566978193,
+       "ch": {
+        "text": "+0.57 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Javonte Green’s 2026-27 Salary?",
+  "html": "<p>Green earns <strong>$3.94m</strong> in 2026-27, twelfth at <a href=\"/teams/detroit-pistons/\">Detroit</a> and the largest salary of his career. He was paid <strong>$2.3m</strong> at the same club last season.</p><p>His career earnings reach <strong>$12.14m</strong> across eight seasons. The salary is <strong>2.07%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Javonte Green Beyond 2026?",
+  "html": "<p>The contract covers this season only. He becomes a free agent again in the summer of 2027 at 34, having signed a one-year deal in most summers of his career.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Javonte Green Earn Over Time?",
+  "intro": "<p>A <strong>$3.94m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$328,640"
+   },
+   {
+    "label": "Per Week",
+    "value": "$75,840"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,805"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$450"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$8"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Javonte Green’s Contract?",
+  "html": "<p>Green signed a one-year contract worth <strong>$3.94m</strong> with Detroit in July 2026 under Non-Bird rights, fully guaranteed.</p><p>It is the ninth NBA contract of his career and the first worth more than <strong>$3.5m</strong> in a season. He becomes a free agent again in 2027 at 34.</p>"
+ },
+ "proportions": {
+  "heading": "Javonte Green’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.3906735531429,
+    "value": "2.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.0681933500944,
+    "value": "2.07%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Green's <strong>$3.94m</strong> takes up <strong>2.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.07%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,943,679",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$3,943,679"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Javonte Green",
+   "value": "#31",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Radford"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Javonte Green’s Net Worth?",
+  "html": "<p>Green’s net worth is estimated at around <strong>$4.86m</strong>, taken from his <strong>$12.14m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played four seasons at Radford and went undrafted in 2015, spending four years in Europe before <a href=\"/teams/boston-celtics/\">Boston</a> signed him at 26.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$5M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Javonte Green Paid $3.94m?",
+  "html": "<p>Green is paid <strong>$3.94m</strong> because eight seasons of doing a narrow job well is worth something, and the minimum rises with years of service whatever else happens.</p><ul><li>He went undrafted in 2015 and did not play an NBA game until 2019.</li><li>He has signed nine NBA contracts, two of them ten-day or rest-of-season deals worth under <strong>$140k</strong>.</li><li>He has signed for six clubs.</li><li>Two of his eight seasons published no salary figure at all.</li><li>He defends, cuts and finishes, and has never taken many shots.</li></ul><p>He is 33 and this is the first season he has been paid more than <strong>$3.5m</strong>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

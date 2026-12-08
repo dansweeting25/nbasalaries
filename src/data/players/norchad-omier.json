@@ -1,0 +1,578 @@
+{
+ "slug": "norchad-omier",
+ "meta": {
+  "title": "Norchad Omier Salary 2026-27: Cavaliers Two-Way Contract",
+  "description": "Norchad Omier earns a prorated $612,554 salary in 2026-27 on a two-year two-way contract with the Cleveland Cavaliers, signed in November with $91,000 protected.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/norchad-omier/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Norchad Omier Salary 2026-27: Cavaliers Two-Way Contract",
+   "og:description": "Norchad Omier earns a prorated $612,554 salary in 2026-27 on a two-year two-way contract with the Cleveland Cavaliers, signed in November with $91,000 protected.",
+   "og:url": "https://nbasalaries.com/players/norchad-omier/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:28:38+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/norchad-omier/",
+     "url": "https://nbasalaries.com/players/norchad-omier/",
+     "name": "Norchad Omier Salary 2026-27: Cavaliers Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-01T23:32:03+00:00",
+     "dateModified": "2026-12-02T23:28:38+00:00",
+     "description": "Norchad Omier earns a prorated $612,554 salary in 2026-27 on a two-year two-way contract with the Cleveland Cavaliers, signed in November with $91,000 protected.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/norchad-omier/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/norchad-omier/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/norchad-omier/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/norchad-omier/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Norchad Omier"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team",
+     "name": "Cleveland Cavaliers",
+     "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/norchad-omier/#player",
+     "name": "Norchad Omier",
+     "url": "https://nbasalaries.com/players/norchad-omier/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641807/"
+     ],
+     "birthDate": "2001-08-28",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 612554
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Norchad Omier",
+ "wpId": 2298,
+ "accent": "#860038",
+ "accentText": "#860038",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641807.png",
+ "nbaId": "1641807",
+ "team": {
+  "slug": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers"
+ },
+ "identity": [
+  "Forward",
+  "#77"
+ ],
+ "ticker": {
+  "rate": 0.019423959918823,
+  "base": 802753,
+  "annual": 612554,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Norchad Omier Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$802,753",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $802,753 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/norchad-omier",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Norchad Omier’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.61M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#520 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.37%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Cleveland Cavaliers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.80M",
+    "change": {
+     "text": "+$612,554",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Norchad Omier’s Salary Trajectory",
+ "graphIntro": "<p>See how Omier's pay has moved from <strong>$190k</strong> on a Clippers two-way in 2025-26 to <strong>$613k</strong> this season, prorated from the day he signed.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$190,199",
+   "cap": "0.12%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$612,554",
+   "cap": "0.37%",
+   "payroll": "0.30%",
+   "delta": {
+    "salary": 422355,
+    "cap": 0.24834348792939132,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Cleveland Cavaliers Salaries",
+  "cta": {
+   "href": "/teams/cleveland-cavaliers/",
+   "text": "Cleveland Cavaliers"
+  },
+  "players": [
+   "evan-mobley",
+   "donovan-mitchell",
+   "james-harden",
+   "jarrett-allen",
+   "peyton-watson",
+   "sam-merrill",
+   "jaylon-tyson",
+   "thomas-bryant",
+   "mario-hezonja",
+   "naeqwan-tomlin",
+   "craig-porter-jr",
+   "tyrese-proctor"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Norchad Omier’s Career Earnings",
+  "intro": "<p>Omier has signed four NBA contracts since going undrafted in 2025: camp deals with Cleveland and Minnesota, a two-way at the Clippers and a two-year two-way at Cleveland.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2026 Cavaliers Two-way",
+    "range": "$612,554 – $612,554",
+    "facts": [
+     [
+      "Signed",
+      "6 Nov 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$1,328,635"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$612,554",
+       "n": 612554,
+       "ch": {
+        "text": "+$422,355",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.37%",
+       "n": 0.37133261801274,
+       "ch": {
+        "text": "+0.25 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.30%",
+       "n": 0.29631224728426,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Clippers Two-way",
+    "range": "$190,199 – $190,199",
+    "facts": [
+     [
+      "Signed",
+      "20 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$190,199"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$190,199",
+       "n": 190199,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.12%",
+       "n": 0.12298913008335,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Norchad Omier’s Salary in 2026-27?",
+  "html": "<p>Omier earns <strong>$613k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a>, the two-way rate prorated from his November 6 signing.</p><p>His career earnings come to <strong>$803k</strong>. Two-way contracts sit outside the salary cap, so his salary is not counted in the Cavaliers’ <strong>$206.73m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Norchad Omier Beyond 2026?",
+  "html": "<p>The two-way contract runs through 2027-28. Cleveland can convert it to a standard deal at any point, and if it does not he becomes a free agent in the summer of 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Norchad Omier Earn Over Time?",
+  "intro": "<p>A <strong>$613k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$51,046"
+   },
+   {
+    "label": "Per Week",
+    "value": "$11,780"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,678"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$70"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Norchad Omier’s Contract With the Cavaliers?",
+  "html": "<p>Omier signed a two-year two-way contract with Cleveland on November 6, 2026. It pays <strong>$613k</strong> this season, prorated from the signing date, with <strong>$91k</strong> protected, and <strong>$716k</strong> in 2027-28.</p><p>He had agreed to a two-way with Minnesota after the Timberwolves waived him from camp, then chose Cleveland, where he played for the G League Charge in 2025-26.</p>"
+ },
+ "proportions": {
+  "heading": "Norchad Omier’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.37133261801274,
+    "value": "0.37%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.29631224728426,
+    "value": "0.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Omier's <strong>$613k</strong> takes up <strong>0.37%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Cavaliers' <strong>$206.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Cavaliers Two-way",
+   "value": "$1,328,635",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Nov 2026"
+    ],
+    [
+     "Starts",
+     "6 Nov 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Norchad Omier",
+   "value": "#77",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Baylor"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Cleveland Cavaliers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Norchad Omier’s Net Worth in 2026?",
+  "html": "<p>Omier’s net worth is estimated at around <strong>$320k</strong>, taken from his <strong>$803k</strong> in career earnings. No outlet publishes a figure for him.</p><p>He was born in Bluefields, Nicaragua and played college basketball at Arkansas State, Miami and Baylor. Cleveland is his second NBA club after the Clippers.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$320k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Norchad Omier on a Two-Way Contract?",
+  "html": "<p>Omier is paid <strong>$613k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He went undrafted in 2025 after college stops at Arkansas State, Miami and Baylor.</li><li>Cleveland had him in camp in 2025 and he spent the season with the Cleveland Charge.</li><li>The Clippers signed him to a two-way in February 2026, and he played six NBA games.</li><li>Minnesota waived him from camp in October 2026, and he backed out of a two-way agreement there to return to Cleveland.</li><li>The Cavaliers waived Riley Minix to sign him.</li></ul>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

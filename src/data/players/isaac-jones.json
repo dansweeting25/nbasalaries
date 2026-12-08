@@ -1,0 +1,578 @@
+{
+ "slug": "isaac-jones",
+ "meta": {
+  "title": "Isaac Jones Salary 2026 | Detroit Pistons Contract Details",
+  "description": "Isaac Jones's salary is $678,882 with the Detroit Pistons in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/isaac-jones/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Isaac Jones Salary 2026 | Detroit Pistons Contract Details",
+   "og:description": "Isaac Jones's salary is $678,882 with the Detroit Pistons in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/isaac-jones/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:41:26+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642403.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642403.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/isaac-jones/",
+     "url": "https://nbasalaries.com/players/isaac-jones/",
+     "name": "Isaac Jones Salary 2026 | Detroit Pistons Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:30:48+00:00",
+     "dateModified": "2026-10-21T23:41:26+00:00",
+     "description": "Isaac Jones's salary is $678,882 with the Detroit Pistons in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/isaac-jones/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/isaac-jones/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/isaac-jones/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/isaac-jones/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Isaac Jones"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/isaac-jones/#player",
+     "name": "Isaac Jones",
+     "url": "https://nbasalaries.com/players/isaac-jones/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642403.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642403/"
+     ],
+     "birthDate": "2000-07-11",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Isaac Jones",
+ "wpId": 1259,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642403.png",
+ "nbaId": "1642403",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Center",
+  "#13"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 831839,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Isaac Jones Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$831,839",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $831,839 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/isaac-jones",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Isaac Jones’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.36%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.83M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Isaac Jones’s Salary Trajectory",
+ "graphIntro": "<p>See how Jones's pay has moved from <strong>$153k</strong> in 2024-25 to <strong>$679k</strong> this season. The 2025-26 season published no figure, which is why the chart skips it.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$152,957",
+   "cap": "0.11%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.36%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Isaac Jones’s Career Earnings",
+  "intro": "<p>Jones has signed three contracts in three seasons, two at Sacramento and one at Detroit.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "9 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.36%",
+       "n": 0.35602776947587,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2025-26",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2025 Rest-of-season",
+    "range": "$152,957 – $152,957",
+    "facts": [
+     [
+      "Signed",
+      "22 Mar 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,108,334"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$152,957",
+       "n": 152957,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.11%",
+       "n": 0.10879804819757,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Pistons Paying Isaac Jones in 2026-27?",
+  "html": "<p>Jones earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with Onyenso and Harkless at the bottom of the <a href=\"/teams/detroit-pistons/\">Detroit</a> salary list. He was paid <strong>$153k</strong> at <a href=\"/teams/sacramento-kings/\">Sacramento</a> in 2024-25.</p><p>His published career earnings come to <strong>$832k</strong> across three seasons. Two-way contracts sit outside the salary cap, so it is not counted in the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Isaac Jones Beyond 2026?",
+  "html": "<p>The contract ends after this season and only <strong>$230k</strong> of it is protected. Detroit can convert it to a standard deal at any point, and can end it at almost no cost.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Isaac Jones Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Isaac Jones’s Contract Expire?",
+  "html": "<p>Jones is in the second season of a two-way contract he signed with Detroit in 2026, of which <strong>$230k</strong> is protected.</p><p>Detroit had claimed him off waivers the season before, which turned the guaranteed salary on his Sacramento contract into a non-guaranteed one. He is a free agent again next summer.</p>"
+ },
+ "proportions": {
+  "heading": "Isaac Jones’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.35602776947587,
+    "value": "0.36%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jones's <strong>$679k</strong> is equal to <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so his salary is not counted in the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$0",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$230,433"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Isaac Jones",
+   "value": "#13",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Washington State"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Isaac Jones Worth?",
+  "html": "<p>Jones’s net worth is estimated at around <strong>$333k</strong>, taken from the <strong>$832k</strong> he has been paid or is contracted to earn. Most of that is this season.</p><p>He played at a junior college in Wenatchee and at Idaho before finishing at Washington State. He went undrafted in 2024 at 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$333k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Isaac Jones on a Two-Way Contract?",
+  "html": "<p>Jones is paid <strong>$679k</strong> because the two-way rate is the same for everyone on one, and a waiver claim wiped out the only guaranteed contract he had.</p><ul><li>He went undrafted in 2024 and started on a two-way contract at Sacramento.</li><li>Sacramento gave him a standard contract worth <strong>$2.11m</strong> and exercised the option on the second season.</li><li>Detroit claimed him off waivers, which made that season’s salary non-guaranteed.</li><li>Only <strong>$230k</strong> of this contract is protected.</li><li>He is 6’8″ and 245 pounds and plays close to the basket.</li></ul><p>He has been on three NBA contracts and only one of them ever guaranteed him a full season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

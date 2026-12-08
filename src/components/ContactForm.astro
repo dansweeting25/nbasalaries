@@ -1,0 +1,27 @@
+---
+// Contact form. Same field names as the WordPress (Breakdance) form, so the Worker and the D1 table are unchanged.
+// Without JS it posts and the Worker redirects back with ?sent=1; with JS it posts in the background.
+import { SITE } from '../lib/site';
+interface Props { id: string }
+const { id } = Astro.props;
+const topics = ['Data correction', 'Research or source suggestion', 'Website problem', 'General enquiry'];
+---
+<form class="form card" method="post" action="/api/forms" data-form data-turnstile={SITE.turnstileKey || undefined}>
+  <input type="hidden" name="action" value="breakdance_form_custom" />
+  <input type="hidden" name="form_id" value={id} />
+  <div class="two">
+    <div class="field"><label for="f-name">Name <em>*</em></label><input id="f-name" name="fields[name]" autocomplete="name" required /></div>
+    <div class="field"><label for="f-email">Your email <em>*</em></label><input id="f-email" name="fields[email]" type="email" autocomplete="email" required /></div>
+  </div>
+  <div class="field"><label for="f-topic">What is this about? <em>*</em></label>
+    <select id="f-topic" name="fields[topic]" required><option value="">Select…</option>{topics.map((t) => <option>{t}</option>)}</select>
+  </div>
+  <div class="field"><label for="f-url">Relevant page or supporting link</label><input id="f-url" name="fields[page_url]" type="url" inputmode="url" placeholder="https://" /></div>
+  <div class="field"><label for="f-msg">Your message <em>*</em></label><textarea id="f-msg" name="fields[message]" required></textarea></div>
+  <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="fields[hpname]" tabindex="-1" autocomplete="off" /></div>
+  <div class="ts"></div>
+  <div><button class="btn" type="submit">Send message <span class="arr" aria-hidden="true">→</span></button></div>
+  <p class="form-msg ok" data-ok hidden role="status">Thank you. Your message has been received.</p>
+  <p class="form-msg err" data-err hidden role="alert"></p>
+</form>
+<script src="../scripts/form.ts"></script>

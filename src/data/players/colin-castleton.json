@@ -1,0 +1,578 @@
+{
+ "slug": "colin-castleton",
+ "meta": {
+  "title": "Colin Castleton Salary 2026 and Orlando Contract Explained",
+  "description": "Colin Castleton earns a $678,882 salary at the Orlando Magic in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/colin-castleton/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Colin Castleton Salary 2026 and Orlando Contract Explained",
+   "og:description": "Colin Castleton earns a $678,882 salary at the Orlando Magic in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+   "og:url": "https://nbasalaries.com/players/colin-castleton/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:27:06+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630658.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630658.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/colin-castleton/",
+     "url": "https://nbasalaries.com/players/colin-castleton/",
+     "name": "Colin Castleton Salary 2026 and Orlando Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:10:51+00:00",
+     "dateModified": "2026-12-02T00:27:06+00:00",
+     "description": "Colin Castleton earns a $678,882 salary at the Orlando Magic in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/colin-castleton/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/colin-castleton/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/colin-castleton/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/colin-castleton/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Colin Castleton"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/orlando-magic/#team",
+     "name": "Orlando Magic",
+     "url": "https://nbasalaries.com/teams/orlando-magic/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/colin-castleton/#player",
+     "name": "Colin Castleton",
+     "url": "https://nbasalaries.com/players/colin-castleton/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630658.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630658/"
+     ],
+     "birthDate": "2000-05-25",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/orlando-magic/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Colin Castleton",
+ "wpId": 1403,
+ "accent": "#0077C0",
+ "accentText": "#0072B8",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630658.png",
+ "nbaId": "1630658",
+ "team": {
+  "slug": "orlando-magic",
+  "name": "Orlando Magic"
+ },
+ "identity": [
+  "Forward",
+  "#14"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 928882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Colin Castleton Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$928,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $928,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/colin-castleton",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Colin Castleton’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Orlando Magic"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.93M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Colin Castleton’s Salary Trajectory",
+ "graphIntro": "<p>Castleton's chart is mostly gaps. The 2024-25 season was split between four clubs and 2025-26 was spent on contracts with no published figure. The <strong>$679k</strong> this season is his second recorded number.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$250,000",
+   "cap": "0.18%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.32%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Orlando Magic Salaries",
+  "cta": {
+   "href": "/teams/orlando-magic/",
+   "text": "Orlando Magic"
+  },
+  "players": [
+   "franz-wagner",
+   "paolo-banchero",
+   "desmond-bane",
+   "jalen-suggs",
+   "wendell-carter-jr",
+   "anthony-black",
+   "goga-bitadze",
+   "tristan-da-silva",
+   "nikola-vucevic",
+   "jonathan-isaac",
+   "jevon-carter",
+   "jase-richardson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Colin Castleton’s Career Earnings",
+  "intro": "<p>Castleton has signed ten contracts in four seasons, at the Lakers, Memphis, Toronto, Philadelphia and Orlando.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.32%",
+       "n": 0.31977923013453,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2023 Two-way",
+    "range": "$250,000 – $250,000",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$250,000",
+       "n": 250000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.18%",
+       "n": 0.18379514927842,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Magic Paying Colin Castleton in 2026-27?",
+  "html": "<p>Castleton earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with <a href=\"/players/izaiyah-nelson/\">Izaiyah Nelson</a> and <a href=\"/players/alex-morales/\">Alex Morales</a> at the bottom of the <a href=\"/teams/orlando-magic/\">Orlando</a> salary list.</p><p>His published career earnings come to <strong>$929k</strong> across four seasons, because most of them were two-way years with no published figure. The salary is not counted in the club’s <strong>$212.30m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Colin Castleton Beyond 2026?",
+  "html": "<p>The contract covers this season only and just <strong>$91k</strong> of it is guaranteed. A two-way player can be converted to a standard contract at any point.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Colin Castleton Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Colin Castleton’s Contract?",
+  "html": "<p>Castleton signed a two-way contract with Orlando in 2026 worth <strong>$679k</strong>, of which <strong>$91k</strong> is guaranteed.</p><p>A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27, and lets a player move between the NBA and its development league. Only <strong>$91k</strong> of it is guaranteed. It is his tenth NBA contract in four seasons.</p>"
+ },
+ "proportions": {
+  "heading": "Colin Castleton’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.31977923013453,
+    "value": "0.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Castleton's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Magic's <strong>$212.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Colin Castleton",
+   "value": "#14",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Michigan; Florida"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Orlando Magic"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Colin Castleton’s Estimated Net Worth?",
+  "html": "<p>Castleton’s net worth is estimated at around <strong>$370k</strong>, taken from the <strong>$929k</strong> published against his name. Three of his four seasons carry little or no published salary, so the real figure is higher.</p><p>He played at Michigan and then Florida, and went undrafted in 2023. The <a href=\"/teams/los-angeles-lakers/\">Lakers</a> signed him that summer, at 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$370k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Colin Castleton Paid a Two-Way Salary?",
+  "html": "<p>Castleton is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and a player who has moved between five clubs on short deals has no case for more.</p><ul><li>He went undrafted in 2023 out of Florida.</li><li>He has signed ten contracts in four seasons.</li><li>Three of them were ten-day deals worth <strong>$107k</strong> each.</li><li>Five of them were two-way contracts.</li><li>Only <strong>$91k</strong> of this one is guaranteed.</li></ul><p>He has been paid by five clubs and has yet to complete a full season on one contract.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

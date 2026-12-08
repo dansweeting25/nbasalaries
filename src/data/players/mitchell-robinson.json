@@ -1,0 +1,938 @@
+{
+ "slug": "mitchell-robinson",
+ "meta": {
+  "title": "Mitchell Robinson Salary 2026: What Boston Pay Him",
+  "description": "Mitchell Robinson's salary is $15,044,000 with the Celtics in 2026-27, running to free agency in 2029, on a contract worth $47,388,600 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/mitchell-robinson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Mitchell Robinson Salary 2026: What Boston Pay Him",
+   "og:description": "Mitchell Robinson's salary is $15,044,000 with the Celtics in 2026-27, running to free agency in 2029, on a contract worth $47,388,600 in total.",
+   "og:url": "https://nbasalaries.com/players/mitchell-robinson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:06+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629011.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629011.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/mitchell-robinson/",
+     "url": "https://nbasalaries.com/players/mitchell-robinson/",
+     "name": "Mitchell Robinson Salary 2026: What Boston Pay Him",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:18:20+00:00",
+     "dateModified": "2026-09-21T20:35:06+00:00",
+     "description": "Mitchell Robinson's salary is $15,044,000 with the Celtics in 2026-27, running to free agency in 2029, on a contract worth $47,388,600 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/mitchell-robinson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/mitchell-robinson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/mitchell-robinson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/mitchell-robinson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Mitchell Robinson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/mitchell-robinson/#player",
+     "name": "Mitchell Robinson",
+     "url": "https://nbasalaries.com/players/mitchell-robinson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629011.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629011/"
+     ],
+     "birthDate": "1998-04-01",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 15044000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Mitchell Robinson",
+ "wpId": 889,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629011.png",
+ "nbaId": "1629011",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Center",
+  "#4"
+ ],
+ "ticker": {
+  "rate": 0.47704211060375,
+  "base": 81555070,
+  "annual": 15044000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Mitchell Robinson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$81,555,070",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $81,555,070 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/mitchell-robinson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Mitchell Robinson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$15.04M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#119 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "9.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$81.56M",
+    "change": {
+     "text": "+$15,044,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Mitchell Robinson’s Salary Trajectory",
+ "graphIntro": "<p>See how Robinson's pay has moved from <strong>$1.49m</strong> as a rookie in 2018-19 to <strong>$15.04m</strong> this season. It jumped to <strong>$17.05m</strong> in 2022-23 and then stepped down each year afterwards, which is how his last contract was structured.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$1,485,440",
+   "cap": "1.46%",
+   "payroll": "Not verified",
+   "draft": "2018 round 2, 36 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$1,559,712",
+   "cap": "1.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 74272,
+    "cap": -0.0290935862279893,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$1,663,861",
+   "cap": "1.52%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 104149,
+    "cap": 0.09542697452812887,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$1,802,057",
+   "cap": "1.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 138196,
+    "cap": 0.07853400736542215,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$17,045,454",
+   "cap": "13.78%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 15243397,
+    "cap": 12.181632535858284,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$15,681,818",
+   "cap": "11.53%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1363636,
+    "cap": -2.255718104875079,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$14,318,182",
+   "cap": "10.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1363636,
+    "cap": -1.3444703553811,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$12,954,546",
+   "cap": "8.38%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1363636,
+    "cap": -1.8076487542570696,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$15,044,000",
+   "cap": "9.12%",
+   "payroll": "7.57%",
+   "delta": {
+    "salary": 2089454,
+    "cap": 0.7428821190057775,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman",
+   "neemias-queta"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Mitchell Robinson’s Career Earnings Since 2018",
+  "intro": "<p>Robinson has signed three contracts, two in New York and one in Boston.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2026 Free Agent",
+    "range": "$15,044,000 – $15,044,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$47,388,600"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$15,044,000",
+       "n": 15044000,
+       "ch": {
+        "text": "+$2,089,454",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "9.12%",
+       "n": 9.1197313304357,
+       "ch": {
+        "text": "+0.74 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.57%",
+       "n": 7.5703592276354,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2022 Free Agent",
+    "range": "$12,954,546 – $17,045,454",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$60,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$17,045,454",
+       "n": 17045454,
+       "ch": {
+        "text": "+$15,243,397",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "13.78%",
+       "n": 13.784686425943,
+       "ch": {
+        "text": "+12.18 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$15,681,818",
+       "n": 15681818,
+       "ch": {
+        "text": "−$1,363,636",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "11.53%",
+       "n": 11.528968321068,
+       "ch": {
+        "text": "−2.26 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$14,318,182",
+       "n": 14318182,
+       "ch": {
+        "text": "−$1,363,636",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "10.18%",
+       "n": 10.184497965687,
+       "ch": {
+        "text": "−1.34 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$12,954,546",
+       "n": 12954546,
+       "ch": {
+        "text": "−$1,363,636",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "8.38%",
+       "n": 8.3768492114299,
+       "ch": {
+        "text": "−1.81 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2018 Rookie",
+    "range": "$1,485,440 – $1,802,057",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round pick"
+     ],
+     [
+      "Contract Base Value",
+      "$4,709,013"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$1,485,440",
+       "n": 1485440,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.46%",
+       "n": 1.4581864944193,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$1,559,712",
+       "n": 1559712,
+       "ch": {
+        "text": "+$74,272",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "1.43%",
+       "n": 1.4290929081913,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$1,663,861",
+       "n": 1663861,
+       "ch": {
+        "text": "+$104,149",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "1.52%",
+       "n": 1.5245198827194,
+       "ch": {
+        "text": "+0.10 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$1,802,057",
+       "n": 1802057,
+       "ch": {
+        "text": "+$138,196",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.60%",
+       "n": 1.6030538900849,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Mitchell Robinson’s Salary at Boston?",
+  "html": "<p>Robinson earns <strong>$15.04m</strong> in 2026-27, up from <strong>$12.95m</strong> last season. That makes him the fourth highest paid player on the <a href=\"/teams/boston-celtics/\">Boston</a> roster and the highest paid of the club’s big men.</p><p>He’s been paid roughly <strong>$81.56m</strong> across nine seasons. This year’s salary accounts for <strong>7.57%</strong> of Boston’s <strong>$198.72m</strong> payroll, so the club has its starting center for well under a tenth of what it spends.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Mitchell Robinson Beyond 2026?",
+  "html": "<p>Robinson's deal runs to 2028-29, with a player option on that last season. He'll be 30 when the decision arrives, which is young enough that declining it and signing one more multi-year contract makes sense if he's healthy. Boston will hold his Bird rights by then and can go over the cap to keep him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Mitchell Robinson Earn Over Time?",
+  "intro": "<p>A <strong>$15.04m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,253,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$289,308"
+   },
+   {
+    "label": "Per Day",
+    "value": "$41,216"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,717"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$29"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Mitchell Robinson’s Contract With the Celtics?",
+  "html": "<p>Robinson signed with Boston as a free agent on July 6, 2026, three years and <strong>$47.39m</strong>, fully guaranteed. The final season carries a player option.</p><p>The club used the non-taxpayer mid-level exception, which is the tool available to teams already over the cap but below the tax apron. That sets a ceiling on what Boston could offer, so the price was capped by the mechanism as much as by the market.</p>"
+ },
+ "proportions": {
+  "heading": "Mitchell Robinson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 9.1197313304357,
+    "value": "9.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.5703592276354,
+    "value": "7.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Robinson's <strong>$15.04m</strong> takes up <strong>9.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.57%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$47,388,600",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$47,388,600"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Mitchell Robinson",
+   "value": "#4",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Western Kentucky"
+    ],
+    [
+     "Draft",
+     "2018 · Round 2 · No. 36"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Mitchell Robinson’s Net Worth Today?",
+  "html": "<p>Robinson’s net worth is estimated at around <strong>$33m</strong>. No outlet publishes a figure for him, so that’s worked back from his <strong>$81.56m</strong> in career earnings.</p><p>Taxes account for most of the gap, and his career has been spent in New York and now Massachusetts, both high-rate states. He also came into the league at 20 on a below-market rookie deal, so four of his nine seasons paid under $2m.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$33M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Celtics Pay Mitchell Robinson $15.04m?",
+  "html": "<p>Robinson is paid at this level because rim protection and offensive rebounding are valuable, and because the contract was capped by the exception Boston used to sign it.</p><ul><li>He’s among the most productive offensive rebounders in the league, which creates extra possessions without needing plays run for him.</li><li>He blocks shots at a high rate and rarely needs the ball, so he fits next to any combination of scorers.</li><li>He doesn’t shoot from outside, and modern centers who can’t stretch the floor get paid less regardless of what else they do.</li><li>Availability has been the issue throughout his career, and clubs price that in whether or not they say so.</li><li>Boston signed him with the mid-level exception, so the ceiling on the offer was set by the rules before any negotiation started.</li></ul><p>The club got a starting center at a number the exception fixed, and took the injury risk knowingly.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

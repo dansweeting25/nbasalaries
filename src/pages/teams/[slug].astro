@@ -1,0 +1,302 @@
+---
+// Team payroll page. Content and order follow the WordPress page; history bars, the threshold gauge, the
+// contract grid and the rankings are interactive versions of the same figures.
+import Base from '../../layouts/Base.astro';
+import Stat from '../../components/Stat.astro';
+import Faqs from '../../components/Faqs.astro';
+import '../../styles/profile.css';
+import '../../styles/directory.css';
+import { teams, teamBySlug, leagueBySlug, playerRows } from '../../lib/data';
+import { playerRow, chip, PLAYER_HEAD } from '../../render/rows';
+import { short } from '../../lib/format';
+import { LEAGUE } from '../../lib/site';
+import { faqLd } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return Object.keys(teams).map((slug) => ({ params: { slug } }));
+}
+const t = teams[Astro.params.slug!];
+const lt = teamBySlug[t.slug];
+const logo = `/img/t/${t.nbaTeamId}.svg`;
+const nick = t.name.split(' ').slice(-1)[0] === 'Blazers' ? 'Trail Blazers' : t.name.split(' ').slice(-1)[0];
+const rank = Number((t.stats[0]?.note || '').match(/#(\d+)/)?.[1] || 0);
+
+// Payroll history bars: heights for both tabs, plus a tax-line tick per season.
+const seasons = t.history.seasons;
+const changes = Object.fromEntries(t.history.changes.map(([s, c]: [string, any]) => [s, c]));
+const maxUsd = Math.max(...seasons.map((s: any) => Math.max(s.payroll, s.tax))) * 1.1;
+const maxPct = Math.max(...seasons.map((s: any) => Math.max(s.payroll / s.cap, s.tax / s.cap))) * 110;
+const bars = seasons.map((s: any, i: number) => {
+  const pct = (s.payroll / s.cap) * 100;
+  const ch = changes[s.season];
+  const tip = `<b>${s.season} · ${short(s.payroll)} cap payroll</b><span>${pct.toFixed(2)}% of the ${short(s.cap)} salary cap · tax line ${short(s.tax)}${s.cash ? ` · cash payroll ${short(s.cash)}` : ''}</span>`
+    + `<span>${typeof ch === 'object' && ch ? chip(ch) + ` ${ch.title || ''}` : ch || ''}</span>${s.basis ? `<span class="faint">${s.basis}</span>` : ''}${s.source ? `<a href="${s.source}" rel="nofollow noopener" target="_blank">Source</a>` : ''}`;
+  return { ...s, pct, hd: (s.payroll / maxUsd) * 100, hp: (pct / maxPct) * 100, td: (s.tax / maxUsd) * 100, tp: ((s.tax / s.cap) * 100 / maxPct) * 100, tip, cur: i === seasons.length - 1, ch };
+});
+const current = bars[bars.length - 1];
+
+// Threshold gauge.
+const payroll = current.payroll;
+const gMax = Math.max(LEAGUE.apron2, payroll) * 1.08;
+const marks = [['Cap', LEAGUE.cap], ['Tax', LEAGUE.tax], ['1st apron', LEAGUE.apron1], ['2nd apron', LEAGUE.apron2]] as const;
+const fillW = (payroll / gMax) * 100;
+
+// Roster rows use the directory renderer (same expandable rows as the home page).
+const rosterRows = t.roster.players.map((s: string) => playerRows.find((r) => r.slug === s)).filter(Boolean);
+// The WordPress grid printed its own UI hint and repeated the legend note after the table; keep only new text.
+const contractsAfter = (t.contracts.after || '').replace(/<p>\s*Swipe Left or Right to Explore[^<]*<\/p>/i, '')
+  .split(/(?=<p>)/).filter((para: string) => !(t.contracts.lead || '').includes(para.trim())).join('');
+const nav = [['history', 'History'], ['roster', 'Roster'], ['division', 'Division'], ['cap', 'Cap & tax'], ['eras', 'Eras'], ['contracts', 'Contracts'], ['future', 'Future'], ['rankings', 'Rankings'], ['faq', 'FAQ']];
+const faqItems = t.faq?.items || [];
+---
+<Base meta={t.meta} ogImage={`/og/teams/${t.slug}.jpg`} ogAlt={`${t.name} payroll card`} team={t.accent} ld={faqItems.length ? [faqLd(t.meta.canonical || Astro.url.pathname, faqItems)] : []}>
+  <section class="phero thero">
+    <div class="wrap phero-grid">
+      <div class="phero-copy">
+        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/teams/">Teams</a></li><li aria-current="page">{t.name}</li></ol>
+        <p class="eyebrow team">{t.group}</p>
+        <h1 class="h1">{t.h1}</h1>
+        <p class="lede">{t.tagline}</p>
+        <div class="stats hero-stats">{t.stats.map((s: any) => <Stat label={s.label} value={s.value} change={s.change} note={s.note} />)}</div>
+        <p class="xs faint">{t.snapshotNote}</p>
+      </div>
+      <div class="phero-shot tlogo">
+        {rank > 0 && <span class="phero-num" aria-hidden="true">#{rank}</span>}
+        <img src={logo} width="420" height="420" alt={`${t.name} logo`} fetchpriority="high" />
+      </div>
+    </div>
+  </section>
+  <nav class="subnav" aria-label="On this page"><div class="wrap subnav-in">{nav.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</div></nav>
+
+  <section class="sec" id="history">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.history.heading}</h2><div class="prose" set:html={t.history.intro} /></div>
+      <div class="chart-box rv" data-tabs>
+        <div class="chart-top">
+          <div class="tabs" role="tablist" aria-label="Show payroll as">
+            {t.history.tabs.map((l: string, i: number) => <button type="button" role="tab" aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>{l}</button>)}
+          </div>
+          <ul class="legend"><li><i></i>Cap payroll</li><li><i class="dot" style="background:repeating-linear-gradient(90deg,var(--ink-3) 0 4px,transparent 4px 7px)"></i>Tax line</li></ul>
+        </div>
+        <div class="hist" data-hist>
+          <div class="hist-bars">
+            {bars.map((b: any) => (
+              <button type="button" class:list={['hbar', b.cur && 'cur']} aria-pressed={String(b.cur)} style={`--h:${b.hd.toFixed(2)}%;--t:${b.td.toFixed(2)}%`} data-hd={b.hd.toFixed(2)} data-hp={b.hp.toFixed(2)} data-usd={short(b.payroll)} data-pct={b.pct.toFixed(1) + '%'} data-tip={b.tip} aria-label={`${b.season}: ${short(b.payroll)}, ${b.pct.toFixed(2)}% of cap`}>
+                <span class="hbar-col"><i></i><em class="tick" style={`--t:${b.td.toFixed(2)}%`} data-tp={b.tp.toFixed(2)} data-td={b.td.toFixed(2)}></em><span>{short(b.payroll)}</span></span>
+                <strong>{b.season}</strong>
+                <small>{typeof b.ch === 'object' && b.ch ? b.ch.text : ''}</small>
+              </button>
+            ))}
+          </div>
+          <div class="hist-tip" aria-live="polite" set:html={current.tip} />
+        </div>
+      </div>
+      {t.history.note && <p class="chart-note">{t.history.note}</p>}
+    </div>
+  </section>
+
+  <section class="sec" id="roster">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.roster.heading}</h2><div class="prose" set:html={t.roster.intro} /></div>
+      <div class="tbl"><div class="tbl-x">
+        <table class="dt">
+          <caption class="sr">{t.name} player salaries, 2026–27</caption>
+          <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}</th>)}</tr></thead>
+          <Fragment set:html={rosterRows.map((r: any) => playerRow(r)).join('')} />
+        </table>
+      </div></div>
+      {t.roster.extra?.players?.length > 0 && (
+        <details class="acc" style="margin-top:14px">
+          <summary>Two-way and other roster contracts <span class="chg none">{t.roster.extra.summaryParts?.[0] || `${t.roster.extra.players.length} Players`}</span></summary>
+          <div class="acc-b">
+            {t.roster.extra.note && <p class="small muted">{t.roster.extra.note}</p>}
+            <div class="twoway">
+              {t.roster.extra.players.map((x: any) => (
+                <a href={`/players/${x.slug}/`}><span class="av"><img src={x.nba ? `/img/p/${x.nba}-t.avif` : '/img/player.svg'} alt="" width="36" height="36" loading="lazy" /></span><span><b style="font-variant-numeric:normal">{x.name}</b> <small>{x.pos}</small></span><small>{x.type}</small><b>{x.salary}</b></a>
+              ))}
+            </div>
+          </div>
+        </details>
+      )}
+      {t.roster.after && <div class="prose small" style="margin-top:18px" set:html={t.roster.after} />}
+    </div>
+  </section>
+
+  <section class="sec" id="division">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.division.heading}</h2><div class="prose" set:html={t.division.intro} /></div>
+      <div class="grid g4">
+        {t.division.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
+          <div class:list={['tcard rv', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
+            <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
+            <b>{dt.name}</b>
+            <span class="stat-v">{d.value}</span>
+            <small>{d.label}</small>
+            <span><Fragment set:html={chip(d.change)} /></span>
+            <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
+          </div>
+        ); })}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="cap">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.cap.heading}</h2><div class="prose" set:html={t.cap.prose} /></div>
+      <div class="card rv">
+        <div class="prose small" set:html={t.cap.intro} />
+        <div class="gauge" role="img" aria-label={`${t.name} payroll ${short(payroll)} against the cap ${short(LEAGUE.cap)}, tax line ${short(LEAGUE.tax)}, first apron ${short(LEAGUE.apron1)} and second apron ${short(LEAGUE.apron2)}.`}>
+          <span class="gauge-you" style={`--w:${fillW.toFixed(2)}%`}>{short(payroll)}</span>
+          <div class="gauge-track"><div class="gauge-fill" style={`--w:${fillW.toFixed(2)}%;--bgw:${(10000 / fillW).toFixed(1)}%`}></div></div>
+          {marks.map(([l, v]) => <span class="gauge-mark" style={`--x:${((v / gMax) * 100).toFixed(2)}%`}><span>{l}<br />{short(v)}</span></span>)}
+        </div>
+        <div class="thr">
+          {t.cap.thresholds.map((h: any) => (
+            <div class="card">
+              <h3 class="stat-l">{h.label}</h3>
+              <span class="stat-v">{h.value}</span>
+              <span class={/above/i.test(h.status) ? 'is-above' : 'is-below'}>{h.status}</span>
+              <div class="meter"><i style={`--w:${Math.min(100, h.fill)}%;background:${/above/i.test(h.status) ? 'var(--down)' : 'var(--up)'}`}></i></div>
+              <small class="faint">{h.basis}</small>
+            </div>
+          ))}
+        </div>
+      </div>
+      {t.cap.tax && (
+        <div class="tax">
+          <div class="card rv">
+            <h3 class="stat-l">{t.cap.tax.heading}</h3>
+            <span class="stat-v">{t.cap.tax.bill}</span>
+            <span class="small muted">{t.cap.tax.rate}</span>
+          </div>
+          <div class="rv">
+            <div class="prose" set:html={t.cap.tax.text} />
+            {t.cap.tax.history?.length > 0 && <div class="tax-hist">{t.cap.tax.history.map(([s, st]: [string, string]) => <span class:list={[/taxpayer/i.test(st) && 'is-tax']}><b>{s}</b>{st}</span>)}</div>}
+            {t.cap.tax.note && <div class="prose small" style="margin-top:12px" set:html={t.cap.tax.note} />}
+            {t.cap.tax.bands?.length > 0 && (
+              <details class="acc" style="margin-top:14px">
+                <summary>{t.cap.tax.bandsTitle}</summary>
+                <div class="acc-b"><div class="bands">{t.cap.tax.bands.map((r: string[]) => <div><span>{r[0]}</span><span class="muted">{r[1]}</span><b>{r[2]}</b></div>)}</div></div>
+              </details>
+            )}
+          </div>
+        </div>
+      )}
+      {t.cap.after && <div class="prose rv" style="margin-top:32px" set:html={t.cap.after} />}
+    </div>
+  </section>
+
+  {t.eras?.items?.length > 0 && (
+    <section class="sec" id="eras">
+      <div class="wrap split" style="align-items:start">
+        <div>
+          <h2 class="h2 rv">{t.eras.heading}</h2>
+          {t.eras.after && <div class="prose rv" style="margin-top:20px" set:html={t.eras.after} />}
+        </div>
+        <div class="era">
+          {t.eras.items.map((e: any, i: number) => <details class="acc rv" open={i === t.eras.items.length - 1 ? true : undefined}><summary>{e.title}</summary><div class="acc-b prose" set:html={e.html} /></details>)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="sec" id="contracts">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.contracts.heading}</h2><div class="prose" set:html={t.contracts.prose} /></div>
+      {t.contracts.lead && <div class="prose small" set:html={t.contracts.lead} />}
+      <ul class="legend" style="margin:16px 0">{t.contracts.legend.map(([k, l]: [string, string]) => <li><i class={k}></i>{l}</li>)}</ul>
+      <div class="tbl"><div class="tbl-x">
+        <table class="cgrid">
+          <caption class="sr">{t.name} contracts by season. Select a cell for details.</caption>
+          <thead><tr><th scope="col">Player</th>{t.contracts.seasons.map((s: string) => <th scope="col">{s}</th>)}</tr></thead>
+          <tbody>
+            {t.contracts.rows.map((r: any) => { const lp = leagueBySlug[r.slug]; return (
+              <tr style={lp?.accent ? `--team:${lp.accent}` : undefined}>
+                <th scope="row"><a class="who" href={`/players/${r.slug}/`}><span class="av"><img src={lp?.nba ? `/img/p/${lp.nba}-t.avif` : '/img/player.svg'} alt="" width="34" height="34" loading="lazy" /></span><span>{r.name}<small>{r.pos}</small></span></a></th>
+                {r.cells.map((c: any) => c ? (
+                  <td class:list={['cell', c.kind]}>
+                    <button type="button" aria-expanded="false">{c.value}{c.badge && <span class:list={['badge', c.badge === 'TO' && 'to']}>{c.badge}</span>}</button>
+                    <div class="pop" hidden>{c.detail.map((d: string) => <span>{d}</span>)}</div>
+                  </td>
+                ) : <td></td>)}
+              </tr>
+            ); })}
+          </tbody>
+        </table>
+      </div></div>
+      <p class="chart-note">Scroll sideways for later seasons. Select a salary for its contract details.</p>
+      {contractsAfter && <div class="prose small" style="margin-top:14px" set:html={contractsAfter} />}
+    </div>
+  </section>
+
+  <section class="sec" id="future">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.future.heading}</h2><div class="prose" set:html={t.future.intro} /></div>
+      <div class="fut-grid">
+        {t.future.seasons.map((s: any) => (
+          <details class="acc fut rv">
+            <summary><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary</span></summary>
+            <div class="acc-b">
+              <ol>{s.list.map(([slug, v]: [string, string]) => { const ft = teamBySlug[slug]; return ft && (
+                <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}</b></li>
+              ); })}</ol>
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rankings">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{t.peers.heading}</h2><div class="prose" set:html={t.peers.intro} /></div>
+      <div class="rank">
+        {t.peers.rows.map((r: any, i: number) => { const pt = teamBySlug[r.slug]; return pt && (
+          <a href={`/teams/${r.slug}/`} class:list={[r.slug === t.slug && 'me']} style={`--team:${pt.accent}`}>
+            <span class="rk">{i + 1}</span>
+            <img src={`/img/t/${pt.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />
+            <span class="nm">{pt.name}</span>
+            <span class="bar meter-rv"><i style={`--w:${r.bar}%`}></i></span>
+            <span class="v">{r.value}<Fragment set:html={chip(r.change)} /></span>
+          </a>
+        ); })}
+      </div>
+    </div>
+  </section>
+
+  {t.topTeams?.teams?.length > 0 && (
+    <section class="sec" id="top-teams">
+      <div class="wrap">
+        <div class="sec-hd rv"><h2 class="h2">{t.topTeams.heading}</h2></div>
+        <div class="car-track">
+          {t.topTeams.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
+            <div class:list={['tcard', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
+              <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
+              <b>{dt.name}</b><span class="stat-v">{d.value}</span><small>{d.label}</small><span><Fragment set:html={chip(d.change)} /></span>
+              <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
+            </div>
+          ); })}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {faqItems.length > 0 && (
+    <section class="sec" id="faq">
+      <div class="wrap-narrow">
+        <div class="sec-hd rv"><h2 class="h2">{t.faq.heading}</h2></div>
+        <Faqs items={faqItems} />
+      </div>
+    </section>
+  )}
+
+  <section class="sec sec-tight">
+    <div class="wrap-narrow">
+      {t.footnote && <div class="prose small" set:html={t.footnote} />}
+      {t.references?.length > 0 && (
+        <details class="note-box" style="margin-top:14px"><summary>References</summary><ol class="refs">{t.references.map((r: any) => <li><a href={r.href} rel="nofollow noopener" target="_blank">{r.text}</a></li>)}</ol></details>
+      )}
+    </div>
+  </section>
+</Base>
+<script src="../../scripts/profile.ts"></script>

@@ -1,0 +1,506 @@
+{
+ "slug": "keaton-wagler",
+ "meta": {
+  "title": "Keaton Wagler 2026 Salary and LA Clippers Contract Details",
+  "description": "See Keaton Wagler's $9,674,760 salary at the LA Clippers for 2026-27, running to free agency in 2030, plus the $43,958,324 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/keaton-wagler/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Keaton Wagler 2026 Salary and LA Clippers Contract Details",
+   "og:description": "See Keaton Wagler's $9,674,760 salary at the LA Clippers for 2026-27, running to free agency in 2030, plus the $43,958,324 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/keaton-wagler/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:08:53+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/keaton-wagler/",
+     "url": "https://nbasalaries.com/players/keaton-wagler/",
+     "name": "Keaton Wagler 2026 Salary and LA Clippers Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:42:05+00:00",
+     "dateModified": "2026-10-22T01:08:53+00:00",
+     "description": "See Keaton Wagler's $9,674,760 salary at the LA Clippers for 2026-27, running to free agency in 2030, plus the $43,958,324 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/keaton-wagler/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/keaton-wagler/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/keaton-wagler/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/keaton-wagler/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Keaton Wagler"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/keaton-wagler/#player",
+     "name": "Keaton Wagler",
+     "url": "https://nbasalaries.com/players/keaton-wagler/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643413/"
+     ],
+     "birthDate": "2007-02-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 9674760
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Keaton Wagler",
+ "wpId": 1163,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643413.png",
+ "nbaId": "1643413",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Guard",
+  "#1"
+ ],
+ "ticker": {
+  "rate": 0.30678462709285,
+  "base": 9674760,
+  "annual": 9674760,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Keaton Wagler Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$9,674,760",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $9,674,760 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/keaton-wagler",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Keaton Wagler’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$9.67M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#174 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$9.67M",
+    "change": {
+     "text": "+$9,674,760",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Keaton Wagler’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$9,674,760",
+   "cap": "5.86%",
+   "payroll": "5.35%",
+   "draft": "2026 round 1, 5 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller",
+   "yanic-konan-niederhauser"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Keaton Wagler’s Career Earnings Since 2026",
+  "intro": "<p>Wagler has signed one contract, the rookie deal the Clippers gave him after the 2026 draft.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Rookie",
+    "range": "$9,674,760 – $9,674,760",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$43,958,324"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "19",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$9,674,760",
+       "n": 9674760,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.86%",
+       "n": 5.8648771527816,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "5.35%",
+       "n": 5.3476638138674,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Keaton Wagler Paid in 2026-27?",
+  "html": "<p>Wagler earns <strong>$9.67m</strong> in 2026-27, sixth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the first season of his career.</p><p>It is the whole of his earnings so far. The salary is <strong>5.35%</strong> of the club’s <strong>$180.92m</strong> payroll and <strong>5.86%</strong> of the league salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Keaton Wagler Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$34.28m</strong> in total. The second is guaranteed and the last two are team options, with deadlines in October 2027 and October 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Keaton Wagler Earn Over Time?",
+  "intro": "<p>A <strong>$9.67m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$806,230"
+   },
+   {
+    "label": "Per Week",
+    "value": "$186,053"
+   },
+   {
+    "label": "Per Day",
+    "value": "$26,506"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,104"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$18"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Keaton Wagler’s Contract With the Clippers Include?",
+  "html": "<p>Wagler signed a four-year contract worth <strong>$43.96m</strong> with the Clippers on July 3, 2026 on the rookie scale, of which <strong>$19.83m</strong> is guaranteed.</p><p>The third and fourth seasons are team options with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 23 if both are exercised.</p>"
+ },
+ "proportions": {
+  "heading": "Keaton Wagler’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.8648771527816,
+    "value": "5.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.3476638138674,
+    "value": "5.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wagler's <strong>$9.67m</strong> takes up <strong>5.86%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.35%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$43,958,324",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$19,833,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Keaton Wagler",
+   "value": "#1",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Illinois"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 5"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Keaton Wagler’s Net Worth Today?",
+  "html": "<p>Wagler’s net worth is estimated at around <strong>$3.87m</strong>, taken from the <strong>$9.67m</strong> he is contracted to earn this season. He has not been paid an NBA salary before this year.</p><p>He played at Illinois and the Clippers took him fifth in the 2026 draft. He was 19 on draft night, which is young even for a top five pick.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Keaton Wagler on a Rookie Contract?",
+  "html": "<p>Wagler is paid <strong>$9.67m</strong> because the rookie scale attaches that figure to the fifth pick in the draft, and a player at that stage has no negotiating position on the number.</p><ul><li>The fifth pick carries a set figure that rises each season, so this is fixed before he plays a game.</li><li>Only the first two seasons are guaranteed, worth <strong>$19.83m</strong> of the <strong>$43.96m</strong>.</li><li>He is 6’6″ and 175 pounds, which is light for a guard at this level.</li><li>He was 19 on draft night, so the contract covers the years in which a player changes most.</li><li>Both later seasons are team options, which is standard on every rookie scale contract.</li></ul><p>His first NBA salary is larger than what Jones earned in his first four seasons combined.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

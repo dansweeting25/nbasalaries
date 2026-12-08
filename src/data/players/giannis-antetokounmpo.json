@@ -1,0 +1,1202 @@
+{
+ "slug": "giannis-antetokounmpo",
+ "meta": {
+  "title": "Giannis Antetokounmpo Salary 2026: $58.46M With Miami Heat",
+  "description": "How much is Giannis Antetokounmpo's salary? $58,456,566 at the Miami Heat for 2026-27, with a player option for 2027-28, on a deal worth $175,369,698.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Giannis Antetokounmpo Salary 2026: $58.46M With Miami Heat",
+   "og:description": "How much is Giannis Antetokounmpo's salary? $58,456,566 at the Miami Heat for 2026-27, with a player option for 2027-28, on a deal worth $175,369,698.",
+   "og:url": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:14+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203507.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203507.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+     "url": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+     "name": "Giannis Antetokounmpo Salary 2026: $58.46M With Miami Heat",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:40:38+00:00",
+     "dateModified": "2026-09-21T20:33:14+00:00",
+     "description": "How much is Giannis Antetokounmpo's salary? $58,456,566 at the Miami Heat for 2026-27, with a player option for 2027-28, on a deal worth $175,369,698.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/giannis-antetokounmpo/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/giannis-antetokounmpo/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/giannis-antetokounmpo/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/giannis-antetokounmpo/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Giannis Antetokounmpo"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/miami-heat/#team",
+     "name": "Miami Heat",
+     "url": "https://nbasalaries.com/teams/miami-heat/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/giannis-antetokounmpo/#player",
+     "name": "Giannis Antetokounmpo",
+     "url": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203507.png",
+     "sameAs": [
+      "https://www.nba.com/player/203507/"
+     ],
+     "birthDate": "1994-12-06",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 58456566
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/miami-heat/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Giannis Antetokounmpo",
+ "wpId": 1281,
+ "accent": "#98002E",
+ "accentText": "#98002E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203507.png",
+ "nbaId": "203507",
+ "team": {
+  "slug": "miami-heat",
+  "name": "Miami Heat"
+ },
+ "identity": [
+  "Forward",
+  "#7"
+ ],
+ "ticker": {
+  "rate": 1.8536455479452,
+  "base": 397463378,
+  "annual": 58456566,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Giannis Antetokounmpo Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$397,463,378",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $397,463,378 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/giannis-antetokounmpo",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Giannis Antetokounmpo’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$58.46M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "35.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "28.29%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Miami Heat"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$397.46M",
+    "change": {
+     "text": "+$58,456,566",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Giannis Antetokounmpo’s Salary Trajectory",
+ "graphIntro": "<p>See how Antetokounmpo's pay has moved from <strong>$1.79m</strong> as a rookie in 2013-14 to <strong>$58.46m</strong> this season. The step at 2017-18 is the first extension and the one at 2021-22 is the designated veteran contract.</p>",
+ "graph": [
+  {
+   "season": "2013-14",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$1,792,560",
+   "cap": "3.05%",
+   "payroll": "Not verified",
+   "draft": "2013 round 1, 15 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$1,873,200",
+   "cap": "2.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 80640,
+    "cap": -0.0845890152628277,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$1,953,960",
+   "cap": "2.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 80760,
+    "cap": -0.178897341744912,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$2,995,421",
+   "cap": "3.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1041461,
+    "cap": 0.39040629255494297,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$22,471,910",
+   "cap": "22.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19476489,
+    "cap": 19.49581807272385,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$24,157,304",
+   "cap": "23.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1685394,
+    "cap": 1.0364919070205012,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$25,842,697",
+   "cap": "23.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1685393,
+    "cap": -0.03560410182362972,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$27,528,088",
+   "cap": "25.22%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1685391,
+    "cap": 1.5442468389224864,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$39,344,970",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11816882,
+    "cap": 9.777331831854461,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$42,492,492",
+   "cap": "34.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147522,
+    "cap": -0.6363147464727845,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$45,640,084",
+   "cap": "33.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147592,
+    "cap": -0.8100433159127007,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$48,787,676",
+   "cap": "34.70%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147592,
+    "cap": 1.1488849182336196,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$54,126,450",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5338774,
+    "cap": 0.29741087432782365,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$58,456,566",
+   "cap": "35.44%",
+   "payroll": "28.29%",
+   "delta": {
+    "salary": 4330116,
+    "cap": 0.4365977412843023,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Miami Heat Salaries",
+  "cta": {
+   "href": "/teams/miami-heat/",
+   "text": "Miami Heat"
+  },
+  "players": [
+   "bam-adebayo",
+   "andrew-wiggins",
+   "nikola-jovic",
+   "bobby-portis-jr",
+   "davion-mitchell",
+   "tim-hardaway-jr",
+   "klay-thompson",
+   "nick-richards",
+   "simone-fontecchio",
+   "dru-smith",
+   "myron-gardner",
+   "pelle-larsson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard",
+   "evan-mobley"
+  ]
+ },
+ "history": {
+  "heading": "Giannis Antetokounmpo’s Career Earnings Since 2013",
+  "intro": "<p>Antetokounmpo has signed four contracts in fourteen seasons, every one of them at Milwaukee.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2023 Maximum Veteran Extension",
+    "range": "$54,126,450 – $58,456,566",
+    "facts": [
+     [
+      "Signed",
+      "23 Oct 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$175,369,698"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "30",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$54,126,450",
+       "n": 54126450,
+       "ch": {
+        "text": "+$5,338,774",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+0.30 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "31",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$58,456,566",
+       "n": 58456566,
+       "ch": {
+        "text": "+$4,330,116",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "35.44%",
+       "n": 35.436597741284,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "28.29%",
+       "n": 28.29142956764,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2025-26",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2020 Designated Veteran Extension",
+    "range": "$39,344,970 – $48,787,676",
+    "facts": [
+     [
+      "Signed",
+      "15 Dec 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$228,200,420"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "26",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$39,344,970",
+       "n": 39344970,
+       "ch": {
+        "text": "+$11,816,882",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35.000062269824,
+       "ch": {
+        "text": "+9.78 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "27",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$42,492,492",
+       "n": 42492492,
+       "ch": {
+        "text": "+$3,147,522",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "34.36%",
+       "n": 34.363747523351,
+       "ch": {
+        "text": "−0.64 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "28",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$45,640,084",
+       "n": 45640084,
+       "ch": {
+        "text": "+$3,147,592",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "33.55%",
+       "n": 33.553704207439,
+       "ch": {
+        "text": "−0.81 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "29",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$48,787,676",
+       "n": 48787676,
+       "ch": {
+        "text": "+$3,147,592",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "34.70%",
+       "n": 34.702589125672,
+       "ch": {
+        "text": "+1.15 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2020-21",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2016 Rookie Extension",
+    "range": "$22,471,910 – $27,528,088",
+    "facts": [
+     [
+      "Signed",
+      "19 Sep 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$100,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "22",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$22,471,910",
+       "n": 22471910,
+       "ch": {
+        "text": "+$19,476,489",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "22.68%",
+       "n": 22.67759579385,
+       "ch": {
+        "text": "+19.50 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "23",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$24,157,304",
+       "n": 24157304,
+       "ch": {
+        "text": "+$1,685,394",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "23.71%",
+       "n": 23.714087700871,
+       "ch": {
+        "text": "+1.04 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "24",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$25,842,697",
+       "n": 25842697,
+       "ch": {
+        "text": "+$1,685,393",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "23.68%",
+       "n": 23.678483599047,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "25",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$27,528,088",
+       "n": 27528088,
+       "ch": {
+        "text": "+$1,685,391",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "25.22%",
+       "n": 25.22273043797,
+       "ch": {
+        "text": "+1.54 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2013-14 to 2016-17",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2013 Rookie",
+    "range": "$1,792,560 – $2,995,421",
+    "facts": [
+     [
+      "Signed",
+      "30 Jul 2013"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$8,615,141"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2013-14",
+      "age": "18",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$1,792,560",
+       "n": 1792560,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.05%",
+       "n": 3.0548577855792,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "19",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$1,873,200",
+       "n": 1873200,
+       "ch": {
+        "text": "+$80,640",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "2.97%",
+       "n": 2.9702687703163,
+       "ch": {
+        "text": "−0.08 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "20",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$1,953,960",
+       "n": 1953960,
+       "ch": {
+        "text": "+$80,760",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "2.79%",
+       "n": 2.7913714285714,
+       "ch": {
+        "text": "−0.18 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "21",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$2,995,421",
+       "n": 2995421,
+       "ch": {
+        "text": "+$1,041,461",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "3.18%",
+       "n": 3.1817777211264,
+       "ch": {
+        "text": "+0.39 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Giannis Antetokounmpo’s 2026-27 Salary?",
+  "html": "<p>Antetokounmpo earns <strong>$58.46m</strong> in 2026-27, the largest salary at <a href=\"/teams/miami-heat/\">Miami</a>. It rises from <strong>$54.13m</strong> at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> last season.</p><p>His career earnings reach <strong>$397.46m</strong> across fourteen seasons. The salary is <strong>28.29%</strong> of the club’s <strong>$206.62m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Giannis Antetokounmpo Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth about <strong>$62.78m</strong> with a deadline of June 29, 2027. He turns 33 that December.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Giannis Antetokounmpo Earn Over Time?",
+  "intro": "<p>A <strong>$58.46m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,871,381"
+   },
+   {
+    "label": "Per Week",
+    "value": "$1,124,165"
+   },
+   {
+    "label": "Per Day",
+    "value": "$160,155"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$6,673"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$111"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Giannis Antetokounmpo’s Contract?",
+  "html": "<p>Antetokounmpo is in the second year of a three-year extension worth <strong>$175.37m</strong> that he signed with Milwaukee in 2023 under Bird rights, fully guaranteed at the maximum.</p><p>Miami took the contract on this summer. The last season is a player option with a deadline of June 29, 2027, and he would reach free agency in 2028 at 33.</p>"
+ },
+ "proportions": {
+  "heading": "Giannis Antetokounmpo’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 35.436597741284,
+    "value": "35.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 28.29142956764,
+    "value": "28.29%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Antetokounmpo's <strong>$58.46m</strong> takes up <strong>35.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>28.29%</strong> of the Heat's <strong>$206.62m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Maximum Veteran Extension",
+   "value": "$175,369,698",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "23 Oct 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$175,369,698"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Giannis Antetokounmpo",
+   "value": "#7",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2013 · Round 1 · No. 15"
+    ],
+    [
+     "Team",
+     "Miami Heat"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Giannis Antetokounmpo’s Net Worth in 2026?",
+  "html": "<p>Antetokounmpo’s net worth is published at around <strong>$170m</strong> by Celebrity Net Worth. He has earned <strong>$397.46m</strong> in salary alone, and endorsement income is a large part of what he is paid overall.</p><p>He is Greek and never played college basketball, coming into the 2013 draft from the second division in Greece at 18. Milwaukee took him 15th.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$170M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Giannis Antetokounmpo on a Maximum Deal?",
+  "html": "<p>Antetokounmpo is paid <strong>$58.46m</strong> because he has twice been named the most valuable player in the league, and the maximum for a player with his service is what that costs.</p><ul><li>He won back-to-back Most Valuable Player awards in 2019 and 2020.</li><li>He was named Defensive Player of the Year in 2020, which almost nobody does in the same season as an MVP.</li><li>He won the championship and Finals MVP with Milwaukee in 2021.</li><li>Milwaukee gave him <strong>$228.2m</strong> over five years in 2020 and another <strong>$175.37m</strong> three years later.</li><li>His first four seasons paid him <strong>$8.62m</strong> in total.</li></ul><p>Every season of his career until this one was played for the club that drafted him 15th.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

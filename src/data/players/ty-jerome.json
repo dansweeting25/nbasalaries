@@ -1,0 +1,914 @@
+{
+ "slug": "ty-jerome",
+ "meta": {
+  "title": "Ty Jerome Salary 2026 and Grizzlies Contract Explained",
+  "description": "Ty Jerome's salary is $9,220,050 with the Memphis Grizzlies in 2026-27, running to free agency in 2028, on a contract worth $27,660,150 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/ty-jerome/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Ty Jerome Salary 2026 and Grizzlies Contract Explained",
+   "og:description": "Ty Jerome's salary is $9,220,050 with the Memphis Grizzlies in 2026-27, running to free agency in 2028, on a contract worth $27,660,150 in total.",
+   "og:url": "https://nbasalaries.com/players/ty-jerome/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:35:53+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629660.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629660.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/ty-jerome/",
+     "url": "https://nbasalaries.com/players/ty-jerome/",
+     "name": "Ty Jerome Salary 2026 and Grizzlies Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:33:05+00:00",
+     "dateModified": "2026-10-22T01:35:53+00:00",
+     "description": "Ty Jerome's salary is $9,220,050 with the Memphis Grizzlies in 2026-27, running to free agency in 2028, on a contract worth $27,660,150 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/ty-jerome/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/ty-jerome/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/ty-jerome/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/ty-jerome/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ty Jerome"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/memphis-grizzlies/#team",
+     "name": "Memphis Grizzlies",
+     "url": "https://nbasalaries.com/teams/memphis-grizzlies/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/ty-jerome/#player",
+     "name": "Ty Jerome",
+     "url": "https://nbasalaries.com/players/ty-jerome/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629660.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629660/"
+     ],
+     "birthDate": "1997-07-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 9220050
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/memphis-grizzlies/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Ty Jerome",
+ "wpId": 1263,
+ "accent": "#5D76A9",
+ "accentText": "#556C9B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629660.png",
+ "nbaId": "1629660",
+ "team": {
+  "slug": "memphis-grizzlies",
+  "name": "Memphis Grizzlies"
+ },
+ "identity": [
+  "Guard",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.29236586757991,
+  "base": 34130467,
+  "annual": 9220050,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Ty Jerome Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$34,130,467",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $34,130,467 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/ty-jerome",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Ty Jerome’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$9.22M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#182 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.59%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.65%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Memphis Grizzlies"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$34.13M",
+    "change": {
+     "text": "+$9,220,050",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Ty Jerome’s Salary Trajectory",
+ "graphIntro": "<p>See how Jerome's pay has moved from <strong>$2.19m</strong> as a rookie in 2019-20 to <strong>$9.22m</strong> this season. The step at 2025-26 is the Memphis contract starting, and the flat years before it are the rookie scale and two cheap seasons at Cleveland.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$2,193,480",
+   "cap": "2.01%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 24 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$2,303,040",
+   "cap": "2.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 109560,
+    "cap": 0.10038482682792749,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$2,412,840",
+   "cap": "2.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 109800,
+    "cap": 0.036217037327064716,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$4,220,057",
+   "cap": "3.41%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1807217,
+    "cap": 1.2663795119888746,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$2,439,025",
+   "cap": "1.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1781032,
+    "cap": -1.6196431167502543,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$2,560,975",
+   "cap": "1.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 121950,
+    "cap": 0.02849320959269619,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$8,781,000",
+   "cap": "5.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6220025,
+    "cap": 3.8564756230420696,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$9,220,050",
+   "cap": "5.59%",
+   "payroll": "7.65%",
+   "delta": {
+    "salary": 439050,
+    "cap": -0.08886250683065544,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Memphis Grizzlies Salaries",
+  "cta": {
+   "href": "/teams/memphis-grizzlies/",
+   "text": "Memphis Grizzlies"
+  },
+  "players": [
+   "jerami-grant",
+   "isaiah-stewart",
+   "cameron-boozer",
+   "quinten-post",
+   "taylor-hendricks",
+   "zach-edey",
+   "cedric-coward",
+   "kris-murray",
+   "karim-lopez",
+   "olivier-maxence-prosper",
+   "scotty-pippen-jr",
+   "cam-spencer"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Ty Jerome’s Career Earnings Since 2019",
+  "intro": "<p>Jerome has signed five contracts in eight seasons, at Phoenix, Golden State, Cleveland and Memphis.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2025 Free Agent",
+    "range": "$8,781,000 – $9,220,050",
+    "facts": [
+     [
+      "Signed",
+      "14 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "room-mid-level-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$27,660,150"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "28",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$8,781,000",
+       "n": 8781000,
+       "ch": {
+        "text": "+$6,220,025",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.68%",
+       "n": 5.67809268851,
+       "ch": {
+        "text": "+3.86 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "29",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$9,220,050",
+       "n": 9220050,
+       "ch": {
+        "text": "+$439,050",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.59%",
+       "n": 5.5892301816793,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.65%",
+       "n": 7.6482534553079,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2023 Free Agent",
+    "range": "$2,439,025 – $2,560,975",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bi-Annual"
+     ],
+     [
+      "Contract Base Value",
+      "$5,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "26",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$2,439,025",
+       "n": 2439025,
+       "ch": {
+        "text": "−$1,781,032",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.79%",
+       "n": 1.7931238558752,
+       "ch": {
+        "text": "−1.62 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "27",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$2,560,975",
+       "n": 2560975,
+       "ch": {
+        "text": "+$121,950",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.82%",
+       "n": 1.8216170654679,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2022 Two-way",
+    "range": "$4,220,057 – $4,220,057",
+    "facts": [
+     [
+      "Signed",
+      "15 Oct 2022"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "25",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$4,220,057",
+       "n": 4220057,
+       "ch": {
+        "text": "+$1,807,217",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "3.41%",
+       "n": 3.4127669726254,
+       "ch": {
+        "text": "+1.27 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2019 Rookie",
+    "range": "$2,193,480 – $2,412,840",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$11,129,417"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "22",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$2,193,480",
+       "n": 2193480,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.01%",
+       "n": 2.0097855964816,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "23",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$2,303,040",
+       "n": 2303040,
+       "ch": {
+        "text": "+$109,560",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "2.11%",
+       "n": 2.1101704233095,
+       "ch": {
+        "text": "+0.10 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "24",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$2,412,840",
+       "n": 2412840,
+       "ch": {
+        "text": "+$109,800",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "2.15%",
+       "n": 2.1463874606366,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Ty Jerome Paid in 2026-27?",
+  "html": "<p>Jerome earns <strong>$9.22m</strong> in 2026-27, fourth at <a href=\"/teams/memphis-grizzlies/\">Memphis</a> and the second year of his contract. It rises from <strong>$8.78m</strong> last season.</p><p>His career earnings reach <strong>$34.13m</strong> across eight seasons. The salary is <strong>7.65%</strong> of the club’s <strong>$120.55m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Ty Jerome Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth about <strong>$9.66m</strong> with a deadline of June 29, 2027. He would reach free agency in 2028 at 30.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Ty Jerome Earn Over Time?",
+  "intro": "<p>A <strong>$9.22m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$768,338"
+   },
+   {
+    "label": "Per Week",
+    "value": "$177,309"
+   },
+   {
+    "label": "Per Day",
+    "value": "$25,260"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,053"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$18"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Ty Jerome’s Contract?",
+  "html": "<p>Jerome is in the second year of a three-year contract worth <strong>$27.66m</strong> that he signed with Memphis in 2025 out of the room mid-level exception, fully guaranteed, with a 15% trade bonus.</p><p>The last season is a player option with a deadline of June 29, 2027. He would reach free agency in 2028 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Ty Jerome’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.5892301816793,
+    "value": "5.59%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.6482534553079,
+    "value": "7.65%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jerome's <strong>$9.22m</strong> takes up <strong>5.59%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.65%</strong> of the Grizzlies' <strong>$120.55m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$27,660,150",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "14 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "room-mid-level-exception"
+    ],
+    [
+     "Guaranteed",
+     "$27,660,150"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Ty Jerome",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Virginia"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 24"
+    ],
+    [
+     "Team",
+     "Memphis Grizzlies"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Ty Jerome Worth?",
+  "html": "<p>Jerome’s net worth is estimated at around <strong>$13.65m</strong>, taken from his <strong>$34.13m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Virginia and won a national title there. He went 24th in 2019, 18 days before he turned 22, and began his career at <a href=\"/teams/phoenix-suns/\">Phoenix</a>.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$14M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Ty Jerome on $9.22m in 2026-27?",
+  "html": "<p>Jerome is paid <strong>$9.22m</strong> because he shoots and passes at a level a club will pay for off the bench, and three cheap seasons at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> is what rebuilt the price.</p><ul><li>He was on a two-way contract at <a href=\"/teams/golden-state-warriors/\">Golden State</a> in 2022-23, three years after being a first-round pick.</li><li>Cleveland paid him <strong>$5m</strong> across two seasons out of the bi-annual exception.</li><li>Memphis then gave him <strong>$27.66m</strong> over three years, which more than trebled his pay.</li><li>He is 6’5″ and has never been asked to defend the other team’s best guard.</li><li>The contract carries a 15% trade bonus and a player option on the last season.</li></ul><p>He has played for six clubs in eight seasons and signed five contracts.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,70 @@
+---
+// The salary directory (players on "/", payrolls on "/teams/"). Static HTML holds the first 30 rows by salary;
+// with JS the browser filters, sorts and loads more from /data/<mode>.json; without JS the form and pager use the
+// WordPress query parameters, which the Worker renders (src/worker.ts).
+import Icon from './Icon.astro';
+import { playerRow, teamRow, PLAYER_HEAD, TEAM_HEAD, PER_PAGE } from '../render/rows';
+import { GROUPS, POSITIONS, SORTS, countText } from '../render/filters';
+import { playerRows, teamRows, teamList } from '../lib/data';
+
+interface Props { mode: 'players' | 'teams' }
+const { mode } = Astro.props;
+const teamMode = mode === 'teams';
+const rows = teamMode ? teamRows : playerRows;
+const head = teamMode ? TEAM_HEAD : PLAYER_HEAD;
+const html = rows.slice(0, PER_PAGE).map((r: any, i) => (teamMode ? teamRow(r, { lazy: i > 3 }) : playerRow(r, { lazy: i > 3 }))).join('');
+const pages = Math.ceil(rows.length / PER_PAGE);
+const base = teamMode ? '/teams/' : '/';
+const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
+---
+<section class="dir" id="salary-directory" data-mode={mode} aria-labelledby="dir-h">
+  <h2 id="dir-h" class="sr">{teamMode ? 'NBA team payroll directory' : 'NBA player salary directory'}</h2>
+  <form class="dir-bar" action={`${base}#salary-directory`} method="get" role="search" aria-label={teamMode ? 'Filter teams' : 'Filter players'}>
+    <div class="dir-q">
+      <Icon name="search" />
+      <input type="search" name="q" placeholder={teamMode ? 'Find a team…' : 'Find a player or team…'} aria-label={teamMode ? 'Find a team' : 'Find a player'} autocomplete="off" />
+    </div>
+    <div class="dir-f">
+      {!teamMode && (
+        <div class="sel"><label for="f-team">Team</label><select id="f-team" name="salary_team"><option value="">All</option>{teamsAZ.map((t) => <option value={String(t.id)}>{t.name}</option>)}</select></div>
+      )}
+      {!teamMode && (
+        <div class="sel"><label for="f-pos">Position</label><select id="f-pos" name="salary_position">{POSITIONS.map(([v, l]) => <option value={v}>{l}</option>)}</select></div>
+      )}
+      <div class="sel"><label for="f-group">Conference / Division</label><select id="f-group" name="salary_group">{GROUPS.map(([v, l]) => <option value={v}>{l}</option>)}</select></div>
+      <div class="sel"><label for="f-sort">Sort by</label><select id="f-sort" name="salary_sort">{SORTS[mode].map(([v, l]) => <option value={v}>{l}</option>)}</select></div>
+      <button class="btn dir-apply" type="submit">Apply</button>
+    </div>
+  </form>
+  <div class="dir-meta">
+    <span id="dir-count" aria-live="polite">{countText(1, Math.min(PER_PAGE, rows.length), rows.length, teamMode)}</span>
+    <a class="dir-reset" id="dir-reset" href={`${base}#salary-directory`} hidden>Clear filters</a>
+  </div>
+  <div class="tbl">
+    <div class="tbl-x">
+      <table class="dt" id="dir-table">
+        <caption class="sr">{teamMode ? 'NBA team payrolls, 2026–27' : 'NBA player salaries, 2026–27'}</caption>
+        <thead><tr>
+          {head.map((h) => (
+            <th scope="col" class={h.cls} aria-sort={h.key === (teamMode ? 'payroll' : 'salary') ? 'descending' : undefined}>
+              {h.sort ? <button type="button" data-sort={h.sort}>{h.label}</button> : h.sr ? <span class="sr">{h.sr}</span> : h.label}
+              {h.sr && h.label && <span aria-hidden="true">{h.label}</span>}
+            </th>
+          ))}
+        </tr></thead>
+        <Fragment set:html={html} />
+      </table>
+    </div>
+    <div class="dir-more" id="dir-more">
+      {rows.length > PER_PAGE && <button class="btn btn-ghost" type="button" id="dir-load" hidden>Load next {PER_PAGE} {teamMode ? 'teams' : 'players'}</button>}
+      {pages > 1 && (
+        <nav class="pager" id="dir-pager" aria-label="Directory pages">
+          {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (
+            n === 1 || n === pages || Math.abs(n - 1) <= 2 ? <a href={`${base}?directory_page=${n}#salary-directory`} aria-current={n === 1 ? 'page' : undefined} aria-label={`Page ${n}`}>{n}</a> : n === 4 ? <span>…</span> : null
+          ))}
+        </nav>
+      )}
+    </div>
+  </div>
+</section>
+<script src="../scripts/directory.ts"></script>

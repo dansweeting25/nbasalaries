@@ -1,0 +1,93 @@
+---
+// Home ("/", players) and "/teams/" share one shape: hero with a live counter, the directory, then the editorial
+// sections from WordPress (each starts at an anchor) with charts beside the copy.
+import Base from '../layouts/Base.astro';
+import Court from './Court.astro';
+import Tape from './Tape.astro';
+import Directory from './Directory.astro';
+import Skyline from './Skyline.astro';
+import Bars from './Bars.astro';
+import TeamGroups from './TeamGroups.astro';
+import Faqs from './Faqs.astro';
+import Icon from './Icon.astro';
+import '../styles/directory.css';
+import { faqLd } from '../lib/schema';
+import { totals } from '../lib/data';
+
+interface Props { page: any; mode: 'players' | 'teams'; og: string }
+const { page, mode, og } = Astro.props;
+const teamMode = mode === 'teams';
+const di = page.blocks.findIndex((b: any) => b.type === 'directory');
+const heroBlocks = page.blocks.slice(0, di);
+const h1 = heroBlocks.find((b: any) => b.type === 'h1')?.text;
+const lede = heroBlocks.find((b: any) => b.type === 'html')?.html;
+const stats: [string, string][] = heroBlocks.find((b: any) => b.type === 'stats')?.items || [];
+const updated = heroBlocks.find((b: any) => b.type === 'updated');
+const buttons = (heroBlocks.find((b: any) => b.type === 'buttons')?.items || []).filter((b: any) => b.href !== '#cap-guide');
+
+type Sec = { id: string; blocks: any[] };
+const sections: Sec[] = [];
+for (const b of page.blocks.slice(di + 1)) {
+  if (b.type === 'anchor') sections.push({ id: b.id, blocks: [] });
+  else (sections.at(-1) || sections[sections.push({ id: '', blocks: [] }) - 1]).blocks.push(b);
+}
+const faqs = page.blocks.find((b: any) => b.type === 'faqs')?.items || [];
+const total = teamMode ? totals.payroll : totals.salary;
+const perSec = total / (365 * 86400);
+const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString().slice(0, 10) : undefined;
+---
+<Base meta={page.meta} ogImage={og} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
+  <section class="hero">
+    <Court />
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">2026–27 season · {teamMode ? 'All 30 teams' : `All ${totals.players} players`}</p>
+        <h1 class="h1" style="margin-top:16px">{h1}</h1>
+        {lede && <div class="lede" set:html={lede} />}
+        {updated && <p class="updated">{updated.label} <time datetime={updatedIso}>{updated.date}</time></p>}
+        <div class="pills" style="margin-top:24px">
+          {buttons.map((b: any) => <a class="pill" href={b.href}>{b.text}</a>)}
+          <a class="pill" href="/search/" data-palette><Icon name="search" />Search</a>
+        </div>
+      </div>
+      <div class="live" data-live data-rate={perSec} data-cents="false">
+        <p class="live-l"><i></i>{teamMode ? 'League payroll spent since you arrived' : 'Paid to NBA players since you arrived'}</p>
+        <output class="live-v" data-arrival>$0</output>
+        <small>{teamMode ? 'All 30 cap payrolls' : `All ${totals.players} salaries`} spread over 365 days: about ${Math.round(perSec).toLocaleString('en-US')} every second.</small>
+        <div class="stats">
+          {stats.map(([l, v]) => <div class="stat"><span class="stat-l">{l}</span><span class="stat-v">{v}</span></div>)}
+        </div>
+      </div>
+    </div>
+  </section>
+  {!teamMode && <Tape />}
+  <div class="sec sec-tight"><div class="wrap"><Directory mode={mode} /></div></div>
+
+  {sections.map((s, si) => {
+    const h2 = s.blocks.find((b) => b.type === 'h2');
+    const html = s.blocks.filter((b) => b.type === 'html');
+    const bars = s.blocks.find((b) => b.type === 'bars');
+    const groups = s.blocks.find((b) => b.type === 'teamgroups');
+    const fq = s.blocks.find((b) => b.type === 'faqs');
+    const head = (
+      <div class="sec-hd rv">
+        {h2 && <h2 class="h2" id={h2.id !== s.id ? h2.id : undefined}>{h2.text}</h2>}
+        {html.map((h) => <div class="prose lede-prose" set:html={h.html} />)}
+      </div>
+    );
+    return (
+      <section class="sec" id={s.id || undefined}>
+        <div class="wrap">
+          {bars ? (
+            <div class="split">{head}<Bars title={bars.title} items={bars.items} note={bars.note} /></div>
+          ) : si === 0 ? (
+            <>{head}<Skyline mode={mode} /></>
+          ) : (
+            <>{head}{groups && <TeamGroups groups={groups.groups} />}{fq && <Faqs items={fq.items} />}</>
+          )}
+        </div>
+      </section>
+    );
+  })}
+</Base>
+<script src="../scripts/live.ts"></script>

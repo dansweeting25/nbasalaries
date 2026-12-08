@@ -1,0 +1,578 @@
+{
+ "slug": "grant-nelson",
+ "meta": {
+  "title": "Grant Nelson Salary 2026 | Brooklyn Contract Details",
+  "description": "Grant Nelson's salary is $678,882 with the Nets in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/grant-nelson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Grant Nelson Salary 2026 | Brooklyn Contract Details",
+   "og:description": "Grant Nelson's salary is $678,882 with the Nets in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/grant-nelson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T04:13:55+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/grant-nelson/",
+     "url": "https://nbasalaries.com/players/grant-nelson/",
+     "name": "Grant Nelson Salary 2026 | Brooklyn Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:05:06+00:00",
+     "dateModified": "2026-10-22T04:13:55+00:00",
+     "description": "Grant Nelson's salary is $678,882 with the Nets in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/grant-nelson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/grant-nelson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/grant-nelson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/grant-nelson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Grant Nelson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/grant-nelson/#player",
+     "name": "Grant Nelson",
+     "url": "https://nbasalaries.com/players/grant-nelson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641761/"
+     ],
+     "birthDate": "2002-03-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Grant Nelson",
+ "wpId": 965,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
+ "nbaId": "1641761",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Forward",
+  "#16"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 752035,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Grant Nelson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$752,035",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $752,035 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/grant-nelson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Grant Nelson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#17 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.75M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Grant Nelson’s Salary Trajectory",
+ "graphIntro": "<p>See how Nelson's pay has moved from <strong>$73.15k</strong> in 2025-26, earned on a single ten-day contract, to <strong>$678.88k</strong> this season.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$73,153",
+   "cap": "0.05%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.42%",
+   "delta": {
+    "salary": 605729,
+    "cap": 0.36423769654547566,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "michael-porter-jr",
+   "julius-randle",
+   "terance-mann",
+   "dayron-sharpe",
+   "moritz-wagner",
+   "keon-ellis",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "drake-powell"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Grant Nelson’s Career Earnings",
+  "intro": "<p>Nelson has signed three contracts in two seasons, and this section covers them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "4 Sep 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "+$605,729",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "+0.36 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.42%",
+       "n": 0.42415184781351,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2026 Ten-day",
+    "range": "$73,153 – $73,153",
+    "facts": [
+     [
+      "Signed",
+      "27 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$73,153"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$73,153",
+       "n": 73153,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.05%",
+       "n": 0.047303213124083,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Grant Nelson’s Salary With the Nets?",
+  "html": "<p>Nelson earns <strong>$678.88k</strong> in 2026-27 on a two-way contract, with <strong>$91k</strong> guaranteed. He’s on identical terms to <a href=\"/players/tyler-bilodeau/\">Tyler Bilodeau</a> and almost identical terms to <a href=\"/players/chaney-johnson/\">Chaney Johnson</a>.</p><p>He earned <strong>$73.15k</strong> last season from a single ten-day contract, which is the smallest published figure anywhere on this roster. Two-way pay sits outside <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>‘s <strong>$160.06m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Grant Nelson Beyond 2026?",
+  "html": "<p>Nelson's two-way covers this season only and almost none of it is guaranteed. Converting to a standard contract would be the breakthrough, and another two-way the ordinary next step. He'll be 25 next summer.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Grant Nelson Earn Over Time?",
+  "intro": "<p>A <strong>$678.88k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Grant Nelson’s Contract?",
+  "html": "<p>Nelson signed a one-year two-way contract with Brooklyn on September 4, 2026 worth <strong>$678.88k</strong> with <strong>$91k</strong> guaranteed.</p><p>It’s the third contract of his career. The two before it were a camp deal that didn’t convert and a ten-day in February, so this is the first arrangement that covers a whole season.</p>"
+ },
+ "proportions": {
+  "heading": "Grant Nelson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.42415184781351,
+    "value": "0.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Nelson's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "4 Sep 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Grant Nelson",
+   "value": "#16",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Alabama"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Grant Nelson’s Net Worth?",
+  "html": "<p>Nelson’s net worth is estimated at around <strong>$300k</strong>, based on about <strong>$752k</strong> in published career earnings. No outlet publishes a figure for a player at this stage.</p><p>Almost all of that is this season’s contract. He went undrafted out of Alabama in 2025 after four college seasons, having started at North Dakota State before transferring, so there was no rookie contract to begin with.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$300k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Nets Have Grant Nelson on a Two-Way Deal?",
+  "html": "<p>Nelson is on a two-way contract because he went undrafted, and a seven-footer without a draft position starts at the bottom like everyone else.</p><ul><li>He’s 7’0″ and runs the floor, which is the physical profile that keeps clubs looking even when the production isn’t there.</li><li>He’s listed at 215 lbs, which is light for the height, and adding strength is the obvious requirement.</li><li>He went undrafted in 2025, so no club had any obligation to him at all.</li><li>His only published earnings before this year came from a ten-day contract in February worth <strong>$73.15k</strong>.</li><li>Two-way contracts don’t count against the cap, which is why a club can carry him at no cost to its books.</li></ul><p>A full season on a two-way is a considerable step up from ten days in February.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

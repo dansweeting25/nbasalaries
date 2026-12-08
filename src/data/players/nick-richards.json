@@ -1,0 +1,842 @@
+{
+ "slug": "nick-richards",
+ "meta": {
+  "title": "Nick Richards Salary 2026 and Miami Heat Contract Explained",
+  "description": "Nick Richards's salary for 2026-27 is $3,066,143 at the Miami Heat, due for free agency in 2027. The contract is worth $3,066,143 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/nick-richards/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Nick Richards Salary 2026 and Miami Heat Contract Explained",
+   "og:description": "Nick Richards's salary for 2026-27 is $3,066,143 at the Miami Heat, due for free agency in 2027. The contract is worth $3,066,143 across its full term.",
+   "og:url": "https://nbasalaries.com/players/nick-richards/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T22:32:42+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630208.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630208.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/nick-richards/",
+     "url": "https://nbasalaries.com/players/nick-richards/",
+     "name": "Nick Richards Salary 2026 and Miami Heat Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:45:33+00:00",
+     "dateModified": "2026-10-21T22:32:42+00:00",
+     "description": "Nick Richards's salary for 2026-27 is $3,066,143 at the Miami Heat, due for free agency in 2027. The contract is worth $3,066,143 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/nick-richards/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/nick-richards/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/nick-richards/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/nick-richards/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Nick Richards"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/miami-heat/#team",
+     "name": "Miami Heat",
+     "url": "https://nbasalaries.com/teams/miami-heat/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/nick-richards/#player",
+     "name": "Nick Richards",
+     "url": "https://nbasalaries.com/players/nick-richards/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630208.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630208/"
+     ],
+     "birthDate": "1997-11-29",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3066143
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/miami-heat/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Nick Richards",
+ "wpId": 1289,
+ "accent": "#98002E",
+ "accentText": "#98002E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630208.png",
+ "nbaId": "1630208",
+ "team": {
+  "slug": "miami-heat",
+  "name": "Miami Heat"
+ },
+ "identity": [
+  "Center",
+  "#8"
+ ],
+ "ticker": {
+  "rate": 0.097226756722476,
+  "base": 22366745,
+  "annual": 3066143,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Nick Richards Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$22,366,745",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $22,366,745 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/nick-richards",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Nick Richards’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.07M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#338 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.48%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Miami Heat"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$22.37M",
+    "change": {
+     "text": "+$3,066,143",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Nick Richards’s Salary Trajectory",
+ "graphIntro": "<p>See how Richards's pay has moved from <strong>$1m</strong> as a rookie in 2020-21 to a flat <strong>$5m</strong> across three seasons and <strong>$3.07m</strong> this season. The flat run is the Charlotte extension, which paid the same figure every year.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$1,000,000",
+   "cap": "0.92%",
+   "payroll": "Not verified",
+   "draft": "2020 round 2, 42 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$1,517,981",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 517981,
+    "cap": 0.4340943588064693,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$1,782,621",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264640,
+    "cap": 0.09125979652650029,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$5,000,000",
+   "cap": "3.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3217379,
+    "cap": 2.2342944780272624,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$5,000,000",
+   "cap": "3.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.11941167763316196,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$5,000,000",
+   "cap": "3.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.32332157299049813,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$3,066,143",
+   "cap": "1.86%",
+   "payroll": "1.48%",
+   "delta": {
+    "salary": -1933857,
+    "cap": -1.374461919157983,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Miami Heat Salaries",
+  "cta": {
+   "href": "/teams/miami-heat/",
+   "text": "Miami Heat"
+  },
+  "players": [
+   "giannis-antetokounmpo",
+   "bam-adebayo",
+   "andrew-wiggins",
+   "nikola-jovic",
+   "bobby-portis-jr",
+   "davion-mitchell",
+   "tim-hardaway-jr",
+   "klay-thompson",
+   "simone-fontecchio",
+   "dru-smith",
+   "myron-gardner",
+   "pelle-larsson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Nick Richards’s Career Earnings Since 2020",
+  "intro": "<p>Richards has signed three contracts in seven seasons, two at Charlotte and one at Miami.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2026 Free Agent",
+    "range": "$3,066,143 – $3,066,143",
+    "facts": [
+     [
+      "Signed",
+      "27 Aug 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,066,143"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$3,066,143",
+       "n": 3066143,
+       "ch": {
+        "text": "−$1,933,857",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.86%",
+       "n": 1.8587078157868,
+       "ch": {
+        "text": "−1.37 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.48%",
+       "n": 1.4839319971141,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2023 Veteran Extension",
+    "range": "$5,000,000 – $5,000,000",
+    "facts": [
+     [
+      "Signed",
+      "22 Mar 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$15,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$5,000,000",
+       "n": 5000000,
+       "ch": {
+        "text": "+$3,217,379",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.68%",
+       "n": 3.6759029855684,
+       "ch": {
+        "text": "+2.23 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$5,000,000",
+       "n": 5000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "3.56%",
+       "n": 3.5564913079352,
+       "ch": {
+        "text": "−0.12 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$5,000,000",
+       "n": 5000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.23%",
+       "n": 3.2331697349447,
+       "ch": {
+        "text": "−0.32 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2022-23",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2020 Rookie",
+    "range": "$1,000,000 – $1,782,621",
+    "facts": [
+     [
+      "Signed",
+      "30 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$4,300,602"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$1,000,000",
+       "n": 1000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.92%",
+       "n": 0.91625435220817,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$517,981",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3503487110146,
+       "ch": {
+        "text": "+0.43 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$1,782,621",
+       "n": 1782621,
+       "ch": {
+        "text": "+$264,640",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4416085075411,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Nick Richards’s Salary at Miami in 2026-27?",
+  "html": "<p>Richards earns <strong>$3.07m</strong> in 2026-27, ninth at <a href=\"/teams/miami-heat/\">Miami</a>. He was paid <strong>$5m</strong> at <a href=\"/teams/chicago-bulls/\">Chicago</a> last season.</p><p>His career earnings reach <strong>$22.37m</strong> across seven seasons. The salary is <strong>1.48%</strong> of the club’s <strong>$206.62m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Nick Richards Beyond 2026?",
+  "html": "<p>The contract covers this season only and is now fully guaranteed. He becomes an unrestricted free agent in the summer of 2027 at 29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Nick Richards Earn Over Time?",
+  "intro": "<p>A <strong>$3.07m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$255,512"
+   },
+   {
+    "label": "Per Week",
+    "value": "$58,964"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,400"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$350"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Nick Richards’s Contract Expire?",
+  "html": "<p>Richards signed a one-year contract worth <strong>$3.07m</strong> with Miami in 2026 at the veteran minimum. It became fully guaranteed when Miami kept him on the roster past the October 20, 2026 deadline.</p><p>It is the third contract of his career. He becomes an unrestricted free agent again in 2027 at 29.</p>"
+ },
+ "proportions": {
+  "heading": "Nick Richards’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.8587078157868,
+    "value": "1.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.4839319971141,
+    "value": "1.48%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Richards's <strong>$3.07m</strong> takes up <strong>1.86%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.48%</strong> of the Heat's <strong>$206.62m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,066,143",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "27 Aug 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$3,066,143"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Nick Richards",
+   "value": "#8",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2020 · Round 2 · No. 42"
+    ],
+    [
+     "Team",
+     "Miami Heat"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Nick Richards’s Net Worth?",
+  "html": "<p>Richards’s net worth is estimated at around <strong>$8.95m</strong>, taken from his <strong>$22.37m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Jamaican and played three seasons at Kentucky. <a href=\"/teams/charlotte-hornets/\">Charlotte</a> took him 42nd in 2020, 11 days before he turned 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$9M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Nick Richards Paid $3.07m?",
+  "html": "<p>Richards is paid <strong>$3.07m</strong> because a center who catches and finishes is easy to replace, and the minimum is what a fourth club in three years will offer.</p><ul><li>He went 42nd in 2020, and his first three seasons paid him <strong>$4.3m</strong> in total.</li><li>Charlotte extended him at <strong>$15m</strong> over three years, which was his best contract.</li><li>He was paid a flat <strong>$5m</strong> in each of the last three seasons.</li><li>The contract became fully guaranteed when Miami kept him past the October 20, 2026 deadline.</li><li>He has played for four clubs in three seasons.</li></ul><p>His pay has gone down for the first time in his career this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

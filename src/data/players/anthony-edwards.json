@@ -1,0 +1,818 @@
+{
+ "slug": "anthony-edwards",
+ "meta": {
+  "title": "Anthony Edwards Salary 2026 | $48.92M at Timberwolves",
+  "description": "Anthony Edwards's salary is $48,924,624 with the Minnesota Timberwolves in 2026-27, fully guaranteed, on a contract worth $244,623,120 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/anthony-edwards/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Anthony Edwards Salary 2026 | $48.92M at Timberwolves",
+   "og:description": "Anthony Edwards's salary is $48,924,624 with the Minnesota Timberwolves in 2026-27, fully guaranteed, on a contract worth $244,623,120 in total.",
+   "og:url": "https://nbasalaries.com/players/anthony-edwards/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630162.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630162.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/anthony-edwards/",
+     "url": "https://nbasalaries.com/players/anthony-edwards/",
+     "name": "Anthony Edwards Salary 2026 | $48.92M at Timberwolves",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:25:43+00:00",
+     "dateModified": "2026-09-21T20:33:00+00:00",
+     "description": "Anthony Edwards's salary is $48,924,624 with the Minnesota Timberwolves in 2026-27, fully guaranteed, on a contract worth $244,623,120 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/anthony-edwards/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/anthony-edwards/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/anthony-edwards/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/anthony-edwards/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Anthony Edwards"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/anthony-edwards/#player",
+     "name": "Anthony Edwards",
+     "url": "https://nbasalaries.com/players/anthony-edwards/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630162.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630162/"
+     ],
+     "birthDate": "2001-08-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 48924624
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Anthony Edwards",
+ "wpId": 1319,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630162.png",
+ "nbaId": "1630162",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 1.5513896499239,
+  "base": 180922673,
+  "annual": 48924624,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Anthony Edwards Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$180,922,673",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $180,922,673 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/anthony-edwards",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Anthony Edwards’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$48.92M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#23 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "29.66%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "22.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$180.92M",
+    "change": {
+     "text": "+$48,924,624",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Anthony Edwards’s Salary Trajectory",
+ "graphIntro": "<p>See how Edwards's pay has moved from <strong>$9.76m</strong> as a rookie in 2020-21 to <strong>$48.92m</strong> this season. The step at 2024-25 is the extension starting, which trebled him in one summer.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$9,757,440",
+   "cap": "8.94%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$10,245,480",
+   "cap": "9.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 488040,
+    "cap": 0.17376365985885478,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$10,733,400",
+   "cap": "8.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 487920,
+    "cap": -0.4339424558310583,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$13,534,817",
+   "cap": "9.95%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2801417,
+    "cap": 1.2704167734464882,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$42,176,400",
+   "cap": "30.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 28641583,
+    "cap": 20.049465156115602,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$45,550,512",
+   "cap": "29.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3374112,
+    "cap": -0.5454926380725169,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$48,924,624",
+   "cap": "29.66%",
+   "payroll": "22.94%",
+   "delta": {
+    "salary": 3374112,
+    "cap": 0.20379005382533322,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "lamelo-ball",
+   "rudy-gobert",
+   "jaden-mcdaniels",
+   "ayo-dosunmu",
+   "donte-divincenzo",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "trey-lyles",
+   "jaylen-clark",
+   "bones-hyland",
+   "terrence-shannon-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Anthony Edwards’s Career Earnings Since 2020",
+  "intro": "<p>Edwards has signed two contracts in seven seasons, both of them at Minnesota.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2028-29",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2023 Designated Rookie Extension",
+    "range": "$42,176,400 – $48,924,624",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$244,623,120"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$42,176,400",
+       "n": 42176400,
+       "ch": {
+        "text": "+$28,641,583",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "+20.05 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$45,550,512",
+       "n": 45550512,
+       "ch": {
+        "text": "+$3,374,112",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "29.45%",
+       "n": 29.454507361927,
+       "ch": {
+        "text": "−0.55 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$48,924,624",
+       "n": 48924624,
+       "ch": {
+        "text": "+$3,374,112",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "29.66%",
+       "n": 29.658297415753,
+       "ch": {
+        "text": "+0.20 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "22.94%",
+       "n": 22.939968007865,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2020 Rookie",
+    "range": "$9,757,440 – $13,534,817",
+    "facts": [
+     [
+      "Signed",
+      "29 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$44,271,137"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$9,757,440",
+       "n": 9757440,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.94%",
+       "n": 8.9402968664101,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$10,245,480",
+       "n": 10245480,
+       "ch": {
+        "text": "+$488,040",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "9.11%",
+       "n": 9.114060526269,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$10,733,400",
+       "n": 10733400,
+       "ch": {
+        "text": "+$487,920",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "8.68%",
+       "n": 8.6801180704379,
+       "ch": {
+        "text": "−0.43 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$13,534,817",
+       "n": 13534817,
+       "ch": {
+        "text": "+$2,801,417",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "9.95%",
+       "n": 9.9505348438844,
+       "ch": {
+        "text": "+1.27 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Anthony Edwards’s Salary With the Timberwolves?",
+  "html": "<p>Edwards earns <strong>$48.92m</strong> in 2026-27, the largest salary at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a>. It rises from <strong>$45.55m</strong> last season.</p><p>His career earnings reach <strong>$180.92m</strong> across seven seasons, all of them at Minnesota. The salary is <strong>22.94%</strong> of the club’s <strong>$213.27m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Anthony Edwards Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$107.97m</strong> between them and all of it guaranteed. He reaches unrestricted free agency in 2029 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Anthony Edwards Earn Over Time?",
+  "intro": "<p>A <strong>$48.92m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,077,052"
+   },
+   {
+    "label": "Per Week",
+    "value": "$940,858"
+   },
+   {
+    "label": "Per Day",
+    "value": "$134,040"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$5,585"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$93"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Anthony Edwards’s Contract Expire?",
+  "html": "<p>Edwards is in the third year of a five-year extension worth <strong>$244.62m</strong> that he signed with Minnesota in 2023 under Bird rights, fully guaranteed, with a 15% trade bonus.</p><p>The designated rookie terms pay at 30% of the salary cap, a level he triggered by making All-NBA in 2023-24. He becomes an unrestricted free agent in 2029 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Anthony Edwards’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 29.658297415753,
+    "value": "29.66%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 22.939968007865,
+    "value": "22.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Edwards's <strong>$48.92m</strong> takes up <strong>29.66%</strong> of the <strong>$164.96m</strong> salary cap and <strong>22.94%</strong> of the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Designated Rookie Extension",
+   "value": "$244,623,120",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$244,623,120"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Anthony Edwards",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Georgia"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Anthony Edwards’s Net Worth?",
+  "html": "<p>Edwards’s net worth is published at around <strong>$40m</strong> by Celebrity Net Worth, against <strong>$180.92m</strong> in career salary. Endorsement income is a large part of what a player of his profile earns beyond the contract.</p><p>He played one season at Georgia and Minnesota took him first in 2020, three months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$40M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Anthony Edwards Paid $48.92m on His Rookie Extension?",
+  "html": "<p>Edwards is paid <strong>$48.92m</strong> because he made All-NBA in 2023-24, and that selection is written into his contract as a rise from 25% of the cap to 30%.</p><ul><li>His pay went from <strong>$13.53m</strong> to <strong>$42.18m</strong> when the extension started.</li><li>He was the first pick in 2020, so the rookie scale had already paid him <strong>$44.27m</strong>.</li><li>He has led the league in three-pointers made in a season.</li><li>The extension is fully guaranteed with no option anywhere in it.</li><li>The contract carries a 15% trade bonus, the most the rules allow.</li></ul><p>He has never played a professional game for any club but Minnesota.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

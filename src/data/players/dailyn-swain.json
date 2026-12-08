@@ -1,0 +1,506 @@
+{
+ "slug": "dailyn-swain",
+ "meta": {
+  "title": "Dailyn Swain 2026 Salary and Chicago Contract Details",
+  "description": "Dailyn Swain's salary is $4,965,480 at the Chicago Bulls in 2026-27, running to free agency in 2030. The $24,014,284 deal carries $10,179,240 guaranteed.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/dailyn-swain/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Dailyn Swain 2026 Salary and Chicago Contract Details",
+   "og:description": "Dailyn Swain's salary is $4,965,480 at the Chicago Bulls in 2026-27, running to free agency in 2030. The $24,014,284 deal carries $10,179,240 guaranteed.",
+   "og:url": "https://nbasalaries.com/players/dailyn-swain/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:32:18+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/dailyn-swain/",
+     "url": "https://nbasalaries.com/players/dailyn-swain/",
+     "name": "Dailyn Swain 2026 Salary and Chicago Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:35:21+00:00",
+     "dateModified": "2026-12-02T00:32:18+00:00",
+     "description": "Dailyn Swain's salary is $4,965,480 at the Chicago Bulls in 2026-27, running to free agency in 2030. The $24,014,284 deal carries $10,179,240 guaranteed.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/dailyn-swain/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/dailyn-swain/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/dailyn-swain/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/dailyn-swain/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Dailyn Swain"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/dailyn-swain/#player",
+     "name": "Dailyn Swain",
+     "url": "https://nbasalaries.com/players/dailyn-swain/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643517/"
+     ],
+     "birthDate": "2005-07-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4965480
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Dailyn Swain",
+ "wpId": 943,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643517.png",
+ "nbaId": "1643517",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Forward",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.15745433789954,
+  "base": 4965480,
+  "annual": 4965480,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Dailyn Swain Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$4,965,480",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $4,965,480 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/dailyn-swain",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Dailyn Swain’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.97M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#266 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$4.97M",
+    "change": {
+     "text": "+$4,965,480",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Dailyn Swain’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$4,965,480",
+   "cap": "3.01%",
+   "payroll": "3.01%",
+   "draft": "2026 round 1, 15 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Dailyn Swain’s Career Earnings Since 2026",
+  "intro": "<p>Swain has signed one contract, the rookie deal Chicago gave him in July 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2026 Rookie",
+    "range": "$4,965,480 – $4,965,480",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$24,014,284"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$4,965,480",
+       "n": 4965480,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.01%",
+       "n": 3.0100932947788,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "3.01%",
+       "n": 3.014961799846,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Dailyn Swain’s Salary With the Bulls?",
+  "html": "<p>Swain earns <strong>$4.97m</strong> in 2026-27, his first season in the league. He’s thirteenth on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll and one of two rookies the club drafted in the first round this year.</p><p>The figure comes from the fifteenth pick on the rookie scale rather than from anything he’s done yet. It accounts for <strong>3.01%</strong> of Chicago’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Dailyn Swain Beyond 2026?",
+  "html": "<p>Swain is under contract to 2029-30 if Chicago exercises both team options, the first of which falls due in October 2027. He'll be 24 when it ends. Wings drafted in the middle of the first round usually have two seasons to establish a role before the club decides.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Dailyn Swain Earn Over Time?",
+  "intro": "<p>A <strong>$4.97m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$413,790"
+   },
+   {
+    "label": "Per Week",
+    "value": "$95,490"
+   },
+   {
+    "label": "Per Day",
+    "value": "$13,604"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$567"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$9"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Dailyn Swain’s Contract at Chicago?",
+  "html": "<p>Swain signed his rookie contract on July 3, 2026, four years and <strong>$24.01m</strong> with <strong>$10.18m</strong> guaranteed. The third and fourth seasons are team options.</p><p>He and <a href=\"/players/caleb-wilson/\">Caleb Wilson</a> signed on the same day, eleven slots apart in the draft, and the difference in slot is worth about <strong>$24.51m</strong> across the two contracts. That is the rookie scale working exactly as designed.</p>"
+ },
+ "proportions": {
+  "heading": "Dailyn Swain’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.0100932947788,
+    "value": "3.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.014961799846,
+    "value": "3.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Swain's <strong>$4.97m</strong> takes up <strong>3.01%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.01%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$24,014,284",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$10,179,240"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Dailyn Swain",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Texas"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 15"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Dailyn Swain’s Net Worth Today?",
+  "html": "<p>Swain’s net worth is estimated at around <strong>$2m</strong>, based on the <strong>$4.97m</strong> he’s contracted to earn this season. Nobody publishes a figure for a player this early in his NBA career.</p><p>He spent two college seasons before the draft, at Syracuse and then Texas. Transferring is now routine, and players who move can earn from name and likeness deals on the way, though none of it shows up in the NBA record.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Bulls Pay Dailyn Swain Rookie Money?",
+  "html": "<p>Swain is paid <strong>$4.97m</strong> because he went fifteenth in the 2026 draft, and every first-round salary is fixed by slot.</p><ul><li>The fifteenth pick earns roughly half what the fourth does, which is why he sits seven places below Caleb Wilson on this payroll despite signing the same day.</li><li>He’s a 6’7″ wing who defends and cuts, and that profile is what clubs take in the middle of the first round.</li><li>His outside shooting is the question, as it is for almost every wing drafted in that range.</li><li>Two team options mean Chicago’s committed money is <strong>$10.18m</strong> over two seasons.</li><li>He was 20 on draft night after two college seasons, so he arrives with more games behind him than the teenagers around him.</li></ul><p>Chicago now has four first-round forwards aged 22 or under on the same roster.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

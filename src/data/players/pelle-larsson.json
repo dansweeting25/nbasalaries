@@ -1,0 +1,629 @@
+{
+ "slug": "pelle-larsson",
+ "meta": {
+  "title": "Pelle Larsson Salary 2026 and Miami Heat Contract Explained",
+  "description": "Pelle Larsson takes a $2,296,271 salary from the Miami Heat this season, before a four-year extension worth up to $60,000,000 starts in 2027-28.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/pelle-larsson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Pelle Larsson Salary 2026 and Miami Heat Contract Explained",
+   "og:description": "Pelle Larsson takes a $2,296,271 salary from the Miami Heat this season, before a four-year extension worth up to $60,000,000 starts in 2027-28.",
+   "og:url": "https://nbasalaries.com/players/pelle-larsson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T00:11:38+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641796.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641796.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/pelle-larsson/",
+     "url": "https://nbasalaries.com/players/pelle-larsson/",
+     "name": "Pelle Larsson Salary 2026 and Miami Heat Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:48:00+00:00",
+     "dateModified": "2026-10-12T00:11:38+00:00",
+     "description": "Pelle Larsson takes a $2,296,271 salary from the Miami Heat this season, before a four-year extension worth up to $60,000,000 starts in 2027-28.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/pelle-larsson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/pelle-larsson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/pelle-larsson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/pelle-larsson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Pelle Larsson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/miami-heat/#team",
+     "name": "Miami Heat",
+     "url": "https://nbasalaries.com/teams/miami-heat/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/pelle-larsson/#player",
+     "name": "Pelle Larsson",
+     "url": "https://nbasalaries.com/players/pelle-larsson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641796.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641796/"
+     ],
+     "birthDate": "2001-02-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2296271
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/miami-heat/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Pelle Larsson",
+ "wpId": 1293,
+ "accent": "#98002E",
+ "accentText": "#98002E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641796.png",
+ "nbaId": "1641796",
+ "team": {
+  "slug": "miami-heat",
+  "name": "Miami Heat"
+ },
+ "identity": [
+  "Guard",
+  "#9"
+ ],
+ "ticker": {
+  "rate": 0.072814275748351,
+  "base": 5408801,
+  "annual": 2296271,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Pelle Larsson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,408,801",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,408,801 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/pelle-larsson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Pelle Larsson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.30M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#404 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.11%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Miami Heat"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.41M",
+    "change": {
+     "text": "+$2,296,271",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Pelle Larsson’s Salary Trajectory",
+ "graphIntro": "<p>See how Larsson's pay has moved from <strong>$1.16m</strong> as a rookie in 2024-25 to <strong>$2.3m</strong> this season. Second-round contracts start low and rise in small steps.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$1,157,153",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2024 round 2, 44 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$1,955,377",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 798224,
+    "cap": 0.44133223007117195,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$2,296,271",
+   "cap": "1.39%",
+   "payroll": "1.11%",
+   "delta": {
+    "salary": 340894,
+    "cap": 0.12759526674859156,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Miami Heat Salaries",
+  "cta": {
+   "href": "/teams/miami-heat/",
+   "text": "Miami Heat"
+  },
+  "players": [
+   "giannis-antetokounmpo",
+   "bam-adebayo",
+   "andrew-wiggins",
+   "nikola-jovic",
+   "bobby-portis-jr",
+   "davion-mitchell",
+   "tim-hardaway-jr",
+   "klay-thompson",
+   "nick-richards",
+   "simone-fontecchio",
+   "dru-smith",
+   "myron-gardner"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Pelle Larsson’s Career Earnings Since 2024",
+  "intro": "<p>Larsson has signed two contracts in three seasons, both with Miami.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2024 Rookie",
+    "range": "$1,157,153 – $2,296,271",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$5,408,801"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$1,157,153",
+       "n": 1157153,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308091729024,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$1,955,377",
+       "n": 1955377,
+       "ch": {
+        "text": "+$798,224",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644131473614,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$2,296,271",
+       "n": 2296271,
+       "ch": {
+        "text": "+$340,894",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.39%",
+       "n": 1.39200841411,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.11%",
+       "n": 1.1113343412049,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Pelle Larsson’s 2026-27 Salary?",
+  "html": "<p>Larsson earns <strong>$2.3m</strong> in 2026-27, thirteenth at <a href=\"/teams/miami-heat/\">Miami</a> and the last year of his rookie contract. It rises from <strong>$1.96m</strong> last season.</p><p>His career earnings come to <strong>$5.41m</strong> across three seasons, all of them at Miami. The salary is <strong>1.11%</strong> of the club’s <strong>$206.62m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Pelle Larsson Beyond 2026?",
+  "html": "<p>The rookie contract ends after this season, and his four-year extension takes over in 2027-28 at about <strong>$13.5m</strong>, worth up to <strong>$60m</strong> in all. The final season, 2030-31, is a mutual option.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Pelle Larsson Earn Over Time?",
+  "intro": "<p>A <strong>$2.3m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$191,356"
+   },
+   {
+    "label": "Per Week",
+    "value": "$44,159"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,291"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$262"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Pelle Larsson’s Contract Worth at Miami?",
+  "html": "<p>Larsson signed a three-year contract worth <strong>$5.41m</strong> with Miami in 2024 under the second-round exception. Miami exercised the club option on this season on June 24, 2026, and the season became fully guaranteed on opening night, so the whole contract is now guaranteed.</p><p>He agreed a four-year extension on September 18, 2026, which the Heat announced on September 22. It is worth up to <strong>$60m</strong> from 2027-28 to 2030-31, starting at about <strong>$13.5m</strong>, and the final season is a mutual option. Instead of reaching restricted free agency next summer, he could next be a free agent in 2030 at 29 or in 2031 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Pelle Larsson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.39200841411,
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.1113343412049,
+    "value": "1.11%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Larsson's <strong>$2.3m</strong> takes up <strong>1.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.11%</strong> of the Heat's <strong>$206.62m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Rookie2026 Extension",
+   "value": "$5,408,801$60,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$5,408,801"
+    ],
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "22 Sep 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2031"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2030-31"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran extension"
+    ],
+    [
+     "Guaranteed",
+     "$43,392,857"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Pelle Larsson",
+   "value": "#9",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "2024 · Round 2 · No. 44"
+    ],
+    [
+     "Team",
+     "Miami Heat"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Pelle Larsson’s Net Worth?",
+  "html": "<p>Larsson’s net worth is estimated at around <strong>$2.16m</strong>, taken from his <strong>$5.41m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Swedish and played at Utah before three seasons at Arizona. Miami took him 44th in 2024, four months after he turned 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Pelle Larsson on a Rookie Contract?",
+  "html": "<p>Larsson is paid <strong>$2.3m</strong> because the second-round exception costs a club almost nothing, and three years of it comes to less than <strong>$5.5m</strong>.</p><ul><li>He went 44th in 2024, fourteen picks into the second round.</li><li>The whole three years are worth <strong>$5.41m</strong>, all of it guaranteed since opening night.</li><li>He played four college seasons, so he arrived in the league at 23.</li><li>He is 6’5″ and 215 pounds and defends, which is what keeps a second-round wing on a roster.</li><li>His four-year extension, worth up to <strong>$60m</strong>, starts next season at nearly six times this salary.</li></ul><p>His whole rookie contract is worth less than a tenth of what Antetokounmpo earns this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

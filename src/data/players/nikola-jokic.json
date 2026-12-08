@@ -1,0 +1,1082 @@
+{
+ "slug": "nikola-jokic",
+ "meta": {
+  "title": "Nikola Jokić Salary 2026: $59.03M Denver Nuggets Contract",
+  "description": "Nikola Jokić's salary is $59,033,114 with the Denver Nuggets in 2026-27, with a player option for 2027-28, on a contract worth $276,122,630 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/nikola-jokic/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Nikola Jokić Salary 2026: $59.03M Denver Nuggets Contract",
+   "og:description": "Nikola Jokić's salary is $59,033,114 with the Denver Nuggets in 2026-27, with a player option for 2027-28, on a contract worth $276,122,630 in total.",
+   "og:url": "https://nbasalaries.com/players/nikola-jokic/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:34+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203999.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203999.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/nikola-jokic/",
+     "url": "https://nbasalaries.com/players/nikola-jokic/",
+     "name": "Nikola Jokić Salary 2026: $59.03M Denver Nuggets Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:41:17+00:00",
+     "dateModified": "2026-09-21T20:34:34+00:00",
+     "description": "Nikola Jokić's salary is $59,033,114 with the Denver Nuggets in 2026-27, with a player option for 2027-28, on a contract worth $276,122,630 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/nikola-jokic/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/nikola-jokic/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/nikola-jokic/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/nikola-jokic/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Nikola Jokić"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/nikola-jokic/#player",
+     "name": "Nikola Jokić",
+     "url": "https://nbasalaries.com/players/nikola-jokic/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203999.png",
+     "sameAs": [
+      "https://www.nba.com/player/203999/"
+     ],
+     "birthDate": "1995-02-19",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 59033114
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Nikola Jokić",
+ "wpId": 990,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203999.png",
+ "nbaId": "203999",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Center",
+  "#15"
+ ],
+ "ticker": {
+  "rate": 1.8719277650939,
+  "base": 361689822,
+  "annual": 59033114,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Nikola Jokić Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$361,689,822",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $361,689,822 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/nikola-jokic",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Nikola Jokić’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$59.03M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "35.79%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "27.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$361.69M",
+    "change": {
+     "text": "+$59,033,114",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Nikola Jokić’s Salary Trajectory",
+ "graphIntro": "<p>See how Jokić's pay has moved from <strong>$1.3m</strong> as a rookie in 2015-16 to <strong>$59.03m</strong> this season. The first step came in 2018-19 with his maximum contract and the second in 2023-24 with the extension.</p>",
+ "graph": [
+  {
+   "season": "2015-16",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$1,300,000",
+   "cap": "1.86%",
+   "payroll": "Not verified",
+   "draft": "2014 round 2, 41 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$1,358,500",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 58500,
+    "cap": -0.41412531999192725,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$1,471,382",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 112882,
+    "cap": 0.041832048591756266,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$24,605,181",
+   "cap": "24.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 23133799,
+    "cap": 22.668897874230414,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$26,573,595",
+   "cap": "24.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1968414,
+    "cap": 0.19442461259424348,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$29,542,010",
+   "cap": "27.07%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2968415,
+    "cap": 2.7198231629100285,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$30,510,423",
+   "cap": "27.14%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 968413,
+    "cap": 0.07312864588971735,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$33,047,803",
+   "cap": "26.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2537380,
+    "cap": -0.4153117427556303,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$47,607,350",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 14559547,
+    "cap": 8.27418786138854,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$51,415,938",
+   "cap": "36.57%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3808588,
+    "cap": 1.572067317267475,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$55,224,526",
+   "cap": "35.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3808588,
+    "cap": -0.8620140992936385,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$59,033,114",
+   "cap": "35.79%",
+   "payroll": "27.15%",
+   "delta": {
+    "salary": 3808588,
+    "cap": 0.0760501640376745,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard",
+   "evan-mobley"
+  ]
+ },
+ "history": {
+  "heading": "Nikola Jokić’s Career Earnings Since 2014",
+  "intro": "<p>Jokić has signed three contracts in twelve seasons, all of them with Denver.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2027-28",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2022 Designated Veteran Extension",
+    "range": "$47,607,350 – $59,033,114",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$276,122,630"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "28",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$47,607,350",
+       "n": 47607350,
+       "ch": {
+        "text": "+$14,559,547",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+8.27 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "29",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$51,415,938",
+       "n": 51415938,
+       "ch": {
+        "text": "+$3,808,588",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "36.57%",
+       "n": 36.572067317267,
+       "ch": {
+        "text": "+1.57 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "30",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$55,224,526",
+       "n": 55224526,
+       "ch": {
+        "text": "+$3,808,588",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "35.71%",
+       "n": 35.710053217974,
+       "ch": {
+        "text": "−0.86 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "31",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$59,033,114",
+       "n": 59033114,
+       "ch": {
+        "text": "+$3,808,588",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "35.79%",
+       "n": 35.786103382012,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "27.15%",
+       "n": 27.146590181853,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2018-19 to 2022-23",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2018 Maximum",
+    "range": "$24,605,181 – $33,047,803",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$147,710,050"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$24,605,181",
+       "n": 24605181,
+       "ch": {
+        "text": "+$23,133,799",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "24.15%",
+       "n": 24.153747459973,
+       "ch": {
+        "text": "+22.67 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "24",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$26,573,595",
+       "n": 26573595,
+       "ch": {
+        "text": "+$1,968,414",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "24.35%",
+       "n": 24.348172072567,
+       "ch": {
+        "text": "+0.19 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "25",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$29,542,010",
+       "n": 29542010,
+       "ch": {
+        "text": "+$2,968,415",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "27.07%",
+       "n": 27.067995235477,
+       "ch": {
+        "text": "+2.72 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "26",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$30,510,423",
+       "n": 30510423,
+       "ch": {
+        "text": "+$968,413",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "27.14%",
+       "n": 27.141123881367,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "27",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$33,047,803",
+       "n": 33047803,
+       "ch": {
+        "text": "+$2,537,380",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "26.73%",
+       "n": 26.725812138611,
+       "ch": {
+        "text": "−0.42 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2017-18",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2015 Contract",
+    "range": "$1,300,000 – $1,471,382",
+    "facts": [
+     [
+      "Signed",
+      "28 Jul 2015"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$4,075,500"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "20",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$1,300,000",
+       "n": 1300000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.86%",
+       "n": 1.8571428571429,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "21",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$1,358,500",
+       "n": 1358500,
+       "ch": {
+        "text": "+$58,500",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4430175371509,
+       "ch": {
+        "text": "−0.41 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$1,471,382",
+       "n": 1471382,
+       "ch": {
+        "text": "+$112,882",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848495857427,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Nikola Jokić’s Salary With the Nuggets?",
+  "html": "<p>Jokić earns <strong>$59.03m</strong> in 2026-27, the largest salary on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the fourth year of his extension. It rises from <strong>$55.22m</strong> last season.</p><p>His career earnings reach <strong>$361.69m</strong> across twelve seasons, all of them at Denver. This year’s salary is <strong>27.15%</strong> of the club’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Nikola Jokić Beyond 2026?",
+  "html": "<p>One season remains after this one, and it is a player option worth about <strong>$62.84m</strong> with a deadline of June 29, 2027. He turns 32 in February, which is the age at which a player of his standing usually signs one more long contract.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Nikola Jokić Earn Over Time?",
+  "intro": "<p>A <strong>$59.03m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,919,426"
+   },
+   {
+    "label": "Per Week",
+    "value": "$1,135,252"
+   },
+   {
+    "label": "Per Day",
+    "value": "$161,735"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$6,739"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$112"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Nikola Jokić’s Contract With the Nuggets Include?",
+  "html": "<p>Jokić signed a designated veteran extension on July 8, 2022, five years and <strong>$276.12m</strong> with every dollar guaranteed. It was the largest contract in league history at the time it was agreed.</p><p>The last season is a player option with a deadline of June 29, 2027, worth about <strong>$62.84m</strong>. Denver’s whole payroll is built around it, and the club sits <strong>$197.65k</strong> below the second apron as a result.</p>"
+ },
+ "proportions": {
+  "heading": "Nikola Jokić’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 35.786103382012,
+    "value": "35.79%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 27.146590181853,
+    "value": "27.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jokić's <strong>$59.03m</strong> takes up <strong>35.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>27.15%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Designated Veteran Extension",
+   "value": "$276,122,630",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$276,122,630"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Nikola Jokić",
+   "value": "#15",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2014 · Round 2 · No. 41"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Nikola Jokić’s Net Worth?",
+  "html": "<p>Published estimates put Jokić’s net worth at around <strong>$120m</strong>, against <strong>$361.69m</strong> in career earnings. Roughly a third of gross NBA pay reaching net worth is what tax, agent fees and a decade of living costs leave behind.</p><p>He was taken 41st in the 2014 draft out of Serbia, later than anyone else on this payroll. His first NBA contract paid <strong>$1.3m</strong> a season.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$120M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Nuggets Pay Nikola Jokić the Maximum?",
+  "html": "<p>Jokić is paid <strong>$59.03m</strong> because he is the best player in the league by most measures, and the collective agreement caps what even that is worth.</p><ul><li>He has won the Most Valuable Player award three times and led Denver to the championship in 2023.</li><li>A designated veteran extension allows a club to pay one of its own players up to 35% of the cap, which is the highest figure available to anybody.</li><li>He passes like a guard at 6’11”, which is why Denver runs its whole offense through the center position.</li><li>He went 41st in 2014, so Denver had him on cheap contracts for the first three seasons of his career.</li><li>The final season is a player option, which gives him the choice of the open market at 32.</li></ul><p>He has earned more than the rest of the Denver roster put together across his career.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

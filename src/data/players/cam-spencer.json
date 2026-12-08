@@ -1,0 +1,554 @@
+{
+ "slug": "cam-spencer",
+ "meta": {
+  "title": "Cam Spencer Salary 2026 | Memphis Grizzlies Contract Details",
+  "description": "Cam Spencer is paid a salary of $2,411,090 by the Grizzlies in 2026-27, running to free agency in 2029, as part of a contract worth $10,396,518.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/cam-spencer/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cam Spencer Salary 2026 | Memphis Grizzlies Contract Details",
+   "og:description": "Cam Spencer is paid a salary of $2,411,090 by the Grizzlies in 2026-27, running to free agency in 2029, as part of a contract worth $10,396,518.",
+   "og:url": "https://nbasalaries.com/players/cam-spencer/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:39:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642285.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642285.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/cam-spencer/",
+     "url": "https://nbasalaries.com/players/cam-spencer/",
+     "name": "Cam Spencer Salary 2026 | Memphis Grizzlies Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:38:29+00:00",
+     "dateModified": "2026-10-22T01:39:40+00:00",
+     "description": "Cam Spencer is paid a salary of $2,411,090 by the Grizzlies in 2026-27, running to free agency in 2029, as part of a contract worth $10,396,518.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/cam-spencer/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/cam-spencer/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/cam-spencer/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/cam-spencer/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cam Spencer"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/memphis-grizzlies/#team",
+     "name": "Memphis Grizzlies",
+     "url": "https://nbasalaries.com/teams/memphis-grizzlies/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/cam-spencer/#player",
+     "name": "Cam Spencer",
+     "url": "https://nbasalaries.com/players/cam-spencer/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642285.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642285/"
+     ],
+     "birthDate": "2000-04-06",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2411090
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/memphis-grizzlies/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Cam Spencer",
+ "wpId": 1275,
+ "accent": "#5D76A9",
+ "accentText": "#556C9B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642285.png",
+ "nbaId": "1642285",
+ "team": {
+  "slug": "memphis-grizzlies",
+  "name": "Memphis Grizzlies"
+ },
+ "identity": [
+  "Guard",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.076455162354135,
+  "base": 4949079,
+  "annual": 2411090,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Cam Spencer Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$4,949,079",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $4,949,079 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/cam-spencer",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Cam Spencer’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.41M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#392 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Memphis Grizzlies"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$4.95M",
+    "change": {
+     "text": "+$2,411,090",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Cam Spencer’s Salary Trajectory",
+ "graphIntro": "<p>See how Spencer's pay has moved from <strong>$2.54m</strong> in 2025-26 to <strong>$2.41m</strong> this season. His rookie year was a two-way contract and published no figure, which is why the chart starts where it does.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$2,537,989",
+   "cap": "1.64%",
+   "payroll": "Not verified",
+   "draft": "2024 round 2, 53 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$2,411,090",
+   "cap": "1.46%",
+   "payroll": "2.00%",
+   "delta": {
+    "salary": -126899,
+    "cap": -0.17953770585783002,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Memphis Grizzlies Salaries",
+  "cta": {
+   "href": "/teams/memphis-grizzlies/",
+   "text": "Memphis Grizzlies"
+  },
+  "players": [
+   "jerami-grant",
+   "isaiah-stewart",
+   "cameron-boozer",
+   "ty-jerome",
+   "quinten-post",
+   "taylor-hendricks",
+   "zach-edey",
+   "cedric-coward",
+   "kris-murray",
+   "karim-lopez",
+   "olivier-maxence-prosper",
+   "scotty-pippen-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Cam Spencer’s Career Earnings Since 2024",
+  "intro": "<p>Spencer has signed two contracts in three seasons, both of them at Memphis.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2025 Free Agent",
+    "range": "$2,411,090 – $2,537,989",
+    "facts": [
+     [
+      "Signed",
+      "14 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$10,396,518"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$2,537,989",
+       "n": 2537989,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.64%",
+       "n": 1.6411498444845,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$2,411,090",
+       "n": 2411090,
+       "ch": {
+        "text": "−$126,899",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.46%",
+       "n": 1.4616121386267,
+       "ch": {
+        "text": "−0.18 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.00%",
+       "n": 2.0000572039803,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Cam Spencer’s Salary in 2026-27?",
+  "html": "<p>Spencer earns <strong>$2.41m</strong> in 2026-27, thirteenth at <a href=\"/teams/memphis-grizzlies/\">Memphis</a> and the second year of his contract. It falls from <strong>$2.54m</strong> last season.</p><p>His published career earnings come to <strong>$4.95m</strong> across three seasons. The salary is <strong>2.00%</strong> of the club’s <strong>$120.55m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Cam Spencer Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$5.45m</strong> between them, and the last is a club option. He reaches free agency in 2029 at 29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Cam Spencer Earn Over Time?",
+  "intro": "<p>A <strong>$2.41m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$200,924"
+   },
+   {
+    "label": "Per Week",
+    "value": "$46,367"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,606"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$275"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Cam Spencer’s Contract Expire?",
+  "html": "<p>Spencer is in the second year of a four-year contract worth <strong>$10.4m</strong> that he signed with Memphis in 2025 using cap space, of which <strong>$7.57m</strong> is guaranteed.</p><p>The last season is a club option with a deadline of June 29, 2028. He reaches free agency in 2029 at 29.</p>"
+ },
+ "proportions": {
+  "heading": "Cam Spencer’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.4616121386267,
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.0000572039803,
+    "value": "2.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Spencer's <strong>$2.41m</strong> takes up <strong>1.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.00%</strong> of the Grizzlies' <strong>$120.55m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$10,396,518",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "14 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "cap-space"
+    ],
+    [
+     "Guaranteed",
+     "$7,565,833"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Cam Spencer",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "UConn"
+    ],
+    [
+     "Draft",
+     "2024 · Round 2 · No. 53"
+    ],
+    [
+     "Team",
+     "Memphis Grizzlies"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Cam Spencer Worth?",
+  "html": "<p>Spencer’s net worth is estimated at around <strong>$1.98m</strong>, taken from his <strong>$4.95m</strong> in published career earnings. His first NBA season published no figure.</p><p>He played at Loyola in Maryland and Rutgers before a final season at UConn, where he won a national title. Memphis took him 53rd in 2024, two months after he turned 24.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Cam Spencer on $2.41m in 2026-27?",
+  "html": "<p>Spencer is paid <strong>$2.41m</strong> because a 53rd pick has no scale behind him, and a club with cap space can write whatever number it thinks a shooter is worth.</p><ul><li>He went 53rd in 2024 and started on a two-way contract that published no salary.</li><li>The whole four years are worth <strong>$10.4m</strong>, with <strong>$7.57m</strong> guaranteed.</li><li>The contract pays less this season than last, which is unusual this early in one.</li><li>He played five college seasons at three schools and arrived in the league at 24.</li><li>He shoots from distance and that is most of what a club is paying for.</li></ul><p>He won a national title in his last college season and was drafted 53rd two months later.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

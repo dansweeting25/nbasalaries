@@ -1,0 +1,962 @@
+{
+ "slug": "marvin-bagley-iii",
+ "meta": {
+  "title": "Marvin Bagley III Salary 2026: Nuggets Deal Explained",
+  "description": "Marvin Bagley III's salary for 2026-27 is $3,506,659 at the Denver Nuggets, fully guaranteed. The contract is worth $3,506,659 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/marvin-bagley-iii/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Marvin Bagley III Salary 2026: Nuggets Deal Explained",
+   "og:description": "Marvin Bagley III's salary for 2026-27 is $3,506,659 at the Denver Nuggets, fully guaranteed. The contract is worth $3,506,659 across its full term.",
+   "og:url": "https://nbasalaries.com/players/marvin-bagley-iii/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628963.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628963.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/marvin-bagley-iii/",
+     "url": "https://nbasalaries.com/players/marvin-bagley-iii/",
+     "name": "Marvin Bagley III Salary 2026: Nuggets Deal Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:52:19+00:00",
+     "dateModified": "2026-09-21T20:34:31+00:00",
+     "description": "Marvin Bagley III's salary for 2026-27 is $3,506,659 at the Denver Nuggets, fully guaranteed. The contract is worth $3,506,659 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/marvin-bagley-iii/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/marvin-bagley-iii/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/marvin-bagley-iii/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/marvin-bagley-iii/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Marvin Bagley III"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/marvin-bagley-iii/#player",
+     "name": "Marvin Bagley III",
+     "url": "https://nbasalaries.com/players/marvin-bagley-iii/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628963.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628963/"
+     ],
+     "birthDate": "1999-03-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3506659
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Marvin Bagley III",
+ "wpId": 1000,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628963.png",
+ "nbaId": "1628963",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.111195427448,
+  "base": 79440407,
+  "annual": 3506659,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Marvin Bagley III Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$79,440,407",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $79,440,407 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/marvin-bagley-iii",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Marvin Bagley III’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.51M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#318 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.61%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$79.44M",
+    "change": {
+     "text": "+$3,506,659",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Marvin Bagley III’s Salary Trajectory",
+ "graphIntro": "<p>See how Bagley's pay has moved from <strong>$7.31m</strong> as a rookie in 2018-19 to a peak of <strong>$12.5m</strong> and <strong>$3.51m</strong> this season. The fall at 2025-26 came when his Detroit contract ended and the minimum was what followed.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$7,305,600",
+   "cap": "7.17%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 2 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$8,556,120",
+   "cap": "7.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1250520,
+    "cap": 0.6680187094301502,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$8,963,640",
+   "cap": "8.21%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 407520,
+    "cap": 0.3733919736118745,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$11,312,114",
+   "cap": "10.06%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2348474,
+    "cap": 1.8499308146212439,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$12,500,000",
+   "cap": "10.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1187886,
+    "cap": 0.04586539292378333,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$12,500,000",
+   "cap": "9.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.9190129052512823,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$12,500,000",
+   "cap": "8.89%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.2985291940829029,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$2,296,274",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -10203726,
+    "cap": -7.406379549850007,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,506,659",
+   "cap": "2.13%",
+   "payroll": "1.61%",
+   "delta": {
+    "salary": 1210385,
+    "cap": 0.6409016088775088,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Marvin Bagley III’s Career Earnings Since 2018",
+  "intro": "<p>Bagley has signed four contracts in nine seasons, at Sacramento, Detroit, Washington and now Denver.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2026 Free Agent",
+    "range": "$3,506,659 – $3,506,659",
+    "facts": [
+     [
+      "Signed",
+      "15 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,506,659"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,506,659",
+       "n": 3506659,
+       "ch": {
+        "text": "+$1,210,385",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.13%",
+       "n": 2.1257503288656,
+       "ch": {
+        "text": "+0.64 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.61%",
+       "n": 1.6125497763934,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2025 Free Agent",
+    "range": "$2,296,274 – $2,296,274",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,080,921"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$2,296,274",
+       "n": 2296274,
+       "ch": {
+        "text": "−$10,203,726",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848487199881,
+       "ch": {
+        "text": "−7.41 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2022 Free Agent",
+    "range": "$12,500,000 – $12,500,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$37,500,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$12,500,000",
+       "n": 12500000,
+       "ch": {
+        "text": "+$1,187,886",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "10.11%",
+       "n": 10.108770369172,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$12,500,000",
+       "n": 12500000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "9.19%",
+       "n": 9.189757463921,
+       "ch": {
+        "text": "−0.92 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$12,500,000",
+       "n": 12500000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.89%",
+       "n": 8.8912282698381,
+       "ch": {
+        "text": "−0.30 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2018 Rookie",
+    "range": "$7,305,600 – $11,312,114",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$36,137,474"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "19",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$7,305,600",
+       "n": 7305600,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "7.17%",
+       "n": 7.1715634785852,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "20",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$8,556,120",
+       "n": 8556120,
+       "ch": {
+        "text": "+$1,250,520",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "7.84%",
+       "n": 7.8395821880154,
+       "ch": {
+        "text": "+0.67 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "21",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$8,963,640",
+       "n": 8963640,
+       "ch": {
+        "text": "+$407,520",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "8.21%",
+       "n": 8.2129741616273,
+       "ch": {
+        "text": "+0.37 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$11,312,114",
+       "n": 11312114,
+       "ch": {
+        "text": "+$2,348,474",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "10.06%",
+       "n": 10.062904976249,
+       "ch": {
+        "text": "+1.85 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Nuggets Paying Marvin Bagley III in 2026-27?",
+  "html": "<p>Bagley earns <strong>$3.51m</strong> in 2026-27 at the veteran minimum, eleventh on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. He was paid <strong>$12.5m</strong> a season for three straight years before that.</p><p>His career earnings come to <strong>$79.44m</strong> across nine seasons. The salary is <strong>1.61%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Marvin Bagley III Beyond 2026?",
+  "html": "<p>The contract expires at the end of this season and he becomes an unrestricted free agent in 2027 at 28. A big man who rebounds and stays healthy for a full season at 27 can still find a multi-year deal, which is what this contract is for.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Marvin Bagley III Earn Over Time?",
+  "intro": "<p>A <strong>$3.51m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$292,222"
+   },
+   {
+    "label": "Per Week",
+    "value": "$67,436"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,607"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$400"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Marvin Bagley III’s Contract at Denver?",
+  "html": "<p>Bagley signed a one-year contract with Denver on July 15, 2026 at the veteran minimum, worth <strong>$3.51m</strong> with everything guaranteed.</p><p>It is his second minimum contract in two summers, after a season at <a href=\"/teams/washington-wizards/\">Washington</a>. He becomes an unrestricted free agent again in 2027 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Marvin Bagley III’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.1257503288656,
+    "value": "2.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.6125497763934,
+    "value": "1.61%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Bagley's <strong>$3.51m</strong> takes up <strong>2.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.61%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,506,659",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "15 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$3,506,659"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Marvin Bagley III",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 2"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Marvin Bagley III’s Net Worth Today?",
+  "html": "<p>Bagley’s net worth is estimated at around <strong>$32m</strong>, derived from his <strong>$79.44m</strong> in career earnings. No outlet publishes a figure for him.</p><p><a href=\"/teams/sacramento-kings/\">Sacramento</a> drafted him second in 2018 out of Duke, ahead of Luka Dončić and Trae Young. His rookie contract alone paid <strong>$36.14m</strong>, which is close to half of everything he has earned since.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$32M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Marvin Bagley III Paid $3.51m?",
+  "html": "<p>Bagley is paid <strong>$3.51m</strong> because the second pick in a draft is paid on what a club expects, and nine seasons have set a different price.</p><ul><li>He rebounds and scores inside at a good rate per minute, which is why he keeps being signed.</li><li>He has missed long stretches with injury in most seasons of his career.</li><li>He does not shoot from outside, which limits the minutes a modern club will give a big man.</li><li>He has played for five clubs in nine seasons, and none has offered him a long contract since <a href=\"/teams/detroit-pistons/\">Detroit</a> in 2022.</li><li>He is 27, which is young enough that a good season here changes the number next summer.</li></ul><p>He was drafted second and is now the eleventh highest paid player on this roster.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

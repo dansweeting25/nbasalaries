@@ -1,0 +1,818 @@
+{
+ "slug": "lamelo-ball",
+ "meta": {
+  "title": "LaMelo Ball Salary 2026: $40.77M With Minnesota Timberwolves",
+  "description": "How much is LaMelo Ball's salary? $40,770,520 at the Timberwolves for 2026-27, running to free agency in 2029, on a deal worth $203,852,600.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/lamelo-ball/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "LaMelo Ball Salary 2026: $40.77M With Minnesota Timberwolves",
+   "og:description": "How much is LaMelo Ball's salary? $40,770,520 at the Timberwolves for 2026-27, running to free agency in 2029, on a deal worth $203,852,600.",
+   "og:url": "https://nbasalaries.com/players/lamelo-ball/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:28:37+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630163.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630163.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/lamelo-ball/",
+     "url": "https://nbasalaries.com/players/lamelo-ball/",
+     "name": "LaMelo Ball Salary 2026: $40.77M With Minnesota Timberwolves",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:25:44+00:00",
+     "dateModified": "2026-09-21T22:28:37+00:00",
+     "description": "How much is LaMelo Ball's salary? $40,770,520 at the Timberwolves for 2026-27, running to free agency in 2029, on a deal worth $203,852,600.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/lamelo-ball/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/lamelo-ball/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/lamelo-ball/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/lamelo-ball/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "LaMelo Ball"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/lamelo-ball/#player",
+     "name": "LaMelo Ball",
+     "url": "https://nbasalaries.com/players/lamelo-ball/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630163.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630163/"
+     ],
+     "birthDate": "2001-08-22",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 40770520
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "LaMelo Ball",
+ "wpId": 1320,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630163.png",
+ "nbaId": "1630163",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Guard",
+  "#1"
+ ],
+ "ticker": {
+  "rate": 1.2928247082699,
+  "base": 149472555,
+  "annual": 40770520,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, LaMelo Ball Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$149,472,555",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $149,472,555 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/lamelo-ball",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "LaMelo Ball’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$40.77M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#41 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "24.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "19.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$149.47M",
+    "change": {
+     "text": "+$40,770,520",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing LaMelo Ball’s Salary Trajectory",
+ "graphIntro": "<p>See how Ball's pay has moved from <strong>$7.84m</strong> as a rookie in 2020-21 to <strong>$40.77m</strong> this season. The step at 2024-25 is the extension starting, which more than trebled him in one summer.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$7,839,960",
+   "cap": "7.18%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 3 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$8,231,760",
+   "cap": "7.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 391800,
+    "cap": 0.13932033981082625,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$8,623,920",
+   "cap": "6.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 392160,
+    "cap": -0.3485396539798282,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$10,900,635",
+   "cap": "8.01%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2276715,
+    "cap": 1.0397571912493033,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$35,147,000",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 24246365,
+    "cap": 16.98606465178171,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$37,958,760",
+   "cap": "24.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2811760,
+    "cap": -0.45457719839376054,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$40,770,520",
+   "cap": "24.72%",
+   "payroll": "19.12%",
+   "delta": {
+    "salary": 2811760,
+    "cap": 0.16982504485443783,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "anthony-edwards",
+   "rudy-gobert",
+   "jaden-mcdaniels",
+   "ayo-dosunmu",
+   "donte-divincenzo",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "trey-lyles",
+   "jaylen-clark",
+   "bones-hyland",
+   "terrence-shannon-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "LaMelo Ball’s Career Earnings Since 2020",
+  "intro": "<p>Ball has signed two contracts in seven seasons, both of them at Charlotte.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2028-29",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2023 Designated Rookie Extension",
+    "range": "$35,147,000 – $40,770,520",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$203,852,600"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$35,147,000",
+       "n": 35147000,
+       "ch": {
+        "text": "+$24,246,365",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+16.99 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$37,958,760",
+       "n": 37958760,
+       "ch": {
+        "text": "+$2,811,760",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "24.55%",
+       "n": 24.545422801606,
+       "ch": {
+        "text": "−0.45 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$40,770,520",
+       "n": 40770520,
+       "ch": {
+        "text": "+$2,811,760",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "24.72%",
+       "n": 24.715247846461,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "19.12%",
+       "n": 19.116640006554,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2020 Rookie",
+    "range": "$7,839,960 – $10,900,635",
+    "facts": [
+     [
+      "Signed",
+      "30 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$35,596,275"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$7,839,960",
+       "n": 7839960,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "7.18%",
+       "n": 7.183397471138,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$8,231,760",
+       "n": 8231760,
+       "ch": {
+        "text": "+$391,800",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "7.32%",
+       "n": 7.3227178109488,
+       "ch": {
+        "text": "+0.14 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$8,623,920",
+       "n": 8623920,
+       "ch": {
+        "text": "+$392,160",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "6.97%",
+       "n": 6.974178156969,
+       "ch": {
+        "text": "−0.35 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$10,900,635",
+       "n": 10900635,
+       "ch": {
+        "text": "+$2,276,715",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "8.01%",
+       "n": 8.0139353482183,
+       "ch": {
+        "text": "+1.04 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is LaMelo Ball’s Salary With the Timberwolves?",
+  "html": "<p>Ball earns <strong>$40.77m</strong> in 2026-27, second at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> and the third year of his extension. It rises from <strong>$37.96m</strong> at <a href=\"/teams/charlotte-hornets/\">Charlotte</a> last season.</p><p>His career earnings reach <strong>$149.47m</strong> across seven seasons. The salary is <strong>19.12%</strong> of the club’s <strong>$213.27m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for LaMelo Ball Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$89.97m</strong> between them and all of it guaranteed. He reaches unrestricted free agency in 2029 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does LaMelo Ball Earn Over Time?",
+  "intro": "<p>A <strong>$40.77m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,397,543"
+   },
+   {
+    "label": "Per Week",
+    "value": "$784,048"
+   },
+   {
+    "label": "Per Day",
+    "value": "$111,700"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,654"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$78"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does LaMelo Ball’s Contract Expire?",
+  "html": "<p>Ball is in the third year of a five-year extension worth <strong>$203.85m</strong> that he signed with Charlotte in 2023 under Bird rights, fully guaranteed, with a 15% trade bonus.</p><p>Minnesota took the contract on this summer. He becomes an unrestricted free agent in 2029 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "LaMelo Ball’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 24.715247846461,
+    "value": "24.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 19.116640006554,
+    "value": "19.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Ball's <strong>$40.77m</strong> takes up <strong>24.72%</strong> of the <strong>$164.96m</strong> salary cap and <strong>19.12%</strong> of the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Designated Rookie Extension",
+   "value": "$203,852,600",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$203,852,600"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "LaMelo Ball",
+   "value": "#1",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 3"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is LaMelo Ball’s Net Worth Today?",
+  "html": "<p>Ball’s net worth is published at around <strong>$40m</strong> by Celebrity Net Worth, against <strong>$149.47m</strong> in career salary. He has had a signature shoe since early in his career, which sits outside the salary figure.</p><p>He never played college basketball, turning professional in Lithuania and Australia as a teenager. Charlotte took him third in 2020, three months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$40M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is LaMelo Ball on a Rookie Extension?",
+  "html": "<p>Ball is paid <strong>$40.77m</strong> because a guard who passes at his level is a club’s whole offense, and Charlotte extended him at the designated rookie maximum before anyone could bid.</p><ul><li>He was named Rookie of the Year in 2021 and an All-Star in 2022.</li><li>His pay went from <strong>$10.9m</strong> to <strong>$35.15m</strong> when the extension started.</li><li>He went third in 2020, so the rookie scale had already paid him <strong>$35.6m</strong>.</li><li>He has missed large parts of several seasons, which is the main risk in the contract.</li><li>It carries a 15% trade bonus, the most the rules allow.</li></ul><p>His oldest brother Lonzo was the second pick in the 2017 draft.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

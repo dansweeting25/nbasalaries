@@ -1,0 +1,554 @@
+{
+ "slug": "noah-penda",
+ "meta": {
+  "title": "Noah Penda Salary 2026 | Orlando Magic Pay and Contract",
+  "description": "Noah Penda's 2026-27 salary at the Orlando Magic is $2,150,917, due for free agency in 2029. See the full contract, worth $8,685,387, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/noah-penda/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Noah Penda Salary 2026 | Orlando Magic Pay and Contract",
+   "og:description": "Noah Penda's 2026-27 salary at the Orlando Magic is $2,150,917, due for free agency in 2029. See the full contract, worth $8,685,387, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/noah-penda/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:26:27+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642869.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642869.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/noah-penda/",
+     "url": "https://nbasalaries.com/players/noah-penda/",
+     "name": "Noah Penda Salary 2026 | Orlando Magic Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:08:32+00:00",
+     "dateModified": "2026-12-02T00:26:27+00:00",
+     "description": "Noah Penda's 2026-27 salary at the Orlando Magic is $2,150,917, due for free agency in 2029. See the full contract, worth $8,685,387, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/noah-penda/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/noah-penda/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/noah-penda/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/noah-penda/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Noah Penda"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/orlando-magic/#team",
+     "name": "Orlando Magic",
+     "url": "https://nbasalaries.com/teams/orlando-magic/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/noah-penda/#player",
+     "name": "Noah Penda",
+     "url": "https://nbasalaries.com/players/noah-penda/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642869.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642869/"
+     ],
+     "birthDate": "2005-01-07",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2150917
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/orlando-magic/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Noah Penda",
+ "wpId": 1401,
+ "accent": "#0077C0",
+ "accentText": "#0072B8",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642869.png",
+ "nbaId": "1642869",
+ "team": {
+  "slug": "orlando-magic",
+  "name": "Orlando Magic"
+ },
+ "identity": [
+  "Forward",
+  "#93"
+ ],
+ "ticker": {
+  "rate": 0.068205130644343,
+  "base": 3423787,
+  "annual": 2150917,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Noah Penda Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,423,787",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,423,787 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/noah-penda",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Noah Penda’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.15M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#418 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Orlando Magic"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.42M",
+    "change": {
+     "text": "+$2,150,917",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Noah Penda’s Salary Trajectory",
+ "graphIntro": "<p>See how Penda's pay has moved from <strong>$1.27m</strong> as a rookie in 2025-26 to <strong>$2.15m</strong> this season. The rise is written into the contract.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$1,272,870",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2025 round 2, 32 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$2,150,917",
+   "cap": "1.30%",
+   "payroll": "1.01%",
+   "delta": {
+    "salary": 878047,
+    "cap": 0.4808133016894971,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Orlando Magic Salaries",
+  "cta": {
+   "href": "/teams/orlando-magic/",
+   "text": "Orlando Magic"
+  },
+  "players": [
+   "franz-wagner",
+   "paolo-banchero",
+   "desmond-bane",
+   "jalen-suggs",
+   "wendell-carter-jr",
+   "anthony-black",
+   "goga-bitadze",
+   "tristan-da-silva",
+   "nikola-vucevic",
+   "jonathan-isaac",
+   "jevon-carter",
+   "jase-richardson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Noah Penda’s Career Earnings Since 2025",
+  "intro": "<p>Penda has signed one contract in two seasons, with Orlando.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2025 Rookie",
+    "range": "$1,272,870 – $2,150,917",
+    "facts": [
+     [
+      "Signed",
+      "4 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$8,685,387"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "20",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$1,272,870",
+       "n": 1272870,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308095210382,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$2,150,917",
+       "n": 2150917,
+       "ch": {
+        "text": "+$878,047",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.30%",
+       "n": 1.3038942537933,
+       "ch": {
+        "text": "+0.48 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.01%",
+       "n": 1.0131636754889,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Noah Penda’s Salary at Orlando?",
+  "html": "<p>Penda earns <strong>$2.15m</strong> in 2026-27, fifteenth at <a href=\"/teams/orlando-magic/\">Orlando</a> and the second year of his rookie contract. It rises from <strong>$1.27m</strong> last season.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, both at Orlando. The salary is <strong>1.01%</strong> of the club’s <strong>$212.30m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Noah Penda Beyond 2026?",
+  "html": "<p>The contract runs to 2028-29, though only <strong>$3.42m</strong> of the <strong>$8.69m</strong> is guaranteed. The unguaranteed years let Orlando step away without paying the rest.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Noah Penda Earn Over Time?",
+  "intro": "<p>A <strong>$2.15m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$179,243"
+   },
+   {
+    "label": "Per Week",
+    "value": "$41,364"
+   },
+   {
+    "label": "Per Day",
+    "value": "$5,893"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$246"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Noah Penda’s Contract at Orlando?",
+  "html": "<p>Penda signed a four-year contract worth <strong>$8.69m</strong> with Orlando in 2025 under the second-round exception, of which <strong>$3.42m</strong> is guaranteed.</p><p>The exception lets a club sign a second-round pick for up to four years without using cap space. He would reach restricted free agency in 2029 at 24.</p>"
+ },
+ "proportions": {
+  "heading": "Noah Penda’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.3038942537933,
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.0131636754889,
+    "value": "1.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Penda's <strong>$2.15m</strong> takes up <strong>1.3%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.01%</strong> of the Magic's <strong>$212.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$8,685,387",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "4 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$3,423,788"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Noah Penda",
+   "value": "#93",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 32"
+    ],
+    [
+     "Team",
+     "Orlando Magic"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Noah Penda’s Net Worth?",
+  "html": "<p>Penda’s net worth is estimated at around <strong>$1.37m</strong>, taken from his <strong>$3.42m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is French and never played college basketball. Orlando took him 32nd in 2025, six months after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Magic Pay Noah Penda Rookie Money?",
+  "html": "<p>Penda is paid <strong>$2.15m</strong> because the second-round exception has no fixed scale, so the club sets the number and guarantees only part of it.</p><ul><li>He went 32nd in 2025, the second pick of the second round.</li><li>The four years are worth <strong>$8.69m</strong> in total.</li><li>Only <strong>$3.42m</strong> of that is guaranteed.</li><li>He arrived at 20 from the French league with no college season.</li><li>His salary rose by <strong>$880k</strong> between his first season and this one.</li></ul><p>At 21 he is the second youngest player on the Orlando payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

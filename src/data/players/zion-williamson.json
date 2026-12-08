@@ -1,0 +1,866 @@
+{
+ "slug": "zion-williamson",
+ "meta": {
+  "title": "Zion Williamson Salary 2026: $42.17M, Pelicans Pay",
+  "description": "See Zion Williamson's $42,166,510 salary at the New Orleans Pelicans for 2026-27, fully guaranteed, plus the $197,230,450 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/zion-williamson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Zion Williamson Salary 2026: $42.17M, Pelicans Pay",
+   "og:description": "See Zion Williamson's $42,166,510 salary at the New Orleans Pelicans for 2026-27, fully guaranteed, plus the $197,230,450 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/zion-williamson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:08:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629627.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629627.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/zion-williamson/",
+     "url": "https://nbasalaries.com/players/zion-williamson/",
+     "name": "Zion Williamson Salary 2026: $42.17M, Pelicans Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:35:36+00:00",
+     "dateModified": "2026-09-21T23:08:28+00:00",
+     "description": "See Zion Williamson's $42,166,510 salary at the New Orleans Pelicans for 2026-27, fully guaranteed, plus the $197,230,450 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/zion-williamson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/zion-williamson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/zion-williamson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/zion-williamson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Zion Williamson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
+     "name": "New Orleans Pelicans",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/zion-williamson/#player",
+     "name": "Zion Williamson",
+     "url": "https://nbasalaries.com/players/zion-williamson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629627.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629627/"
+     ],
+     "birthDate": "2000-07-06",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 42166510
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Zion Williamson",
+ "wpId": 1336,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629627.png",
+ "nbaId": "1629627",
+ "team": {
+  "slug": "new-orleans-pelicans",
+  "name": "New Orleans Pelicans"
+ },
+ "identity": [
+  "Forward",
+  "#1"
+ ],
+ "ticker": {
+  "rate": 1.3370912607813,
+  "base": 196614657,
+  "annual": 42166510,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Zion Williamson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$196,614,657",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $196,614,657 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/zion-williamson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Zion Williamson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$42.17M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#30 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "25.56%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "21.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within New Orleans Pelicans"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$196.61M",
+    "change": {
+     "text": "+$42,166,510",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Zion Williamson’s Salary Trajectory",
+ "graphIntro": "<p>See how Williamson's pay has moved from <strong>$9.76m</strong> as a rookie in 2019-20 to <strong>$42.17m</strong> this season. The step at 2023-24 is the extension starting, which more than doubled him in one summer.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$9,757,440",
+   "cap": "8.94%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$10,245,480",
+   "cap": "9.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 488040,
+    "cap": 0.44716877405167743,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$10,733,400",
+   "cap": "9.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 487920,
+    "cap": 0.16063335076705876,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$13,534,817",
+   "cap": "10.95%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2801417,
+    "cap": 1.3975295721127043,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$34,005,250",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 20470433,
+    "cap": 14.054371436658444,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$36,725,670",
+   "cap": "26.12%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2720420,
+    "cap": 1.1229052266196256,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$39,446,090",
+   "cap": "25.51%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2720420,
+    "cap": -0.6157243566383137,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$42,166,510",
+   "cap": "25.56%",
+   "payroll": "21.46%",
+   "delta": {
+    "salary": 2720420,
+    "cap": 0.05432154574119252,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More New Orleans Pelicans Salaries",
+  "cta": {
+   "href": "/teams/new-orleans-pelicans/",
+   "text": "New Orleans Pelicans"
+  },
+  "players": [
+   "jordan-poole",
+   "dejounte-murray",
+   "trey-murphy-iii",
+   "herbert-jones",
+   "jeremiah-fears",
+   "bennedict-mathurin",
+   "saddiq-bey",
+   "derik-queen",
+   "deandre-jordan",
+   "yves-missi",
+   "aj-johnson",
+   "trendon-watford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Zion Williamson’s Career Earnings Since 2019",
+  "intro": "<p>Williamson has signed two contracts in eight seasons, both of them at New Orleans.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2027-28",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2022 Designated Rookie Extension",
+    "range": "$34,005,250 – $42,166,510",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$197,230,450"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$34,005,250",
+       "n": 34005250,
+       "ch": {
+        "text": "+$20,470,433",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+14.05 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$36,725,670",
+       "n": 36725670,
+       "ch": {
+        "text": "+$2,720,420",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "26.12%",
+       "n": 26.12290522662,
+       "ch": {
+        "text": "+1.12 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$39,446,090",
+       "n": 39446090,
+       "ch": {
+        "text": "+$2,720,420",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "25.51%",
+       "n": 25.507180869981,
+       "ch": {
+        "text": "−0.62 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$42,166,510",
+       "n": 42166510,
+       "ch": {
+        "text": "+$2,720,420",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "25.56%",
+       "n": 25.561502415723,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "21.46%",
+       "n": 21.455952730349,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2019 Rookie",
+    "range": "$9,757,440 – $13,534,817",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$44,271,137"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "19",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$9,757,440",
+       "n": 9757440,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.94%",
+       "n": 8.9402968664101,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$10,245,480",
+       "n": 10245480,
+       "ch": {
+        "text": "+$488,040",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "9.39%",
+       "n": 9.3874656404618,
+       "ch": {
+        "text": "+0.45 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$10,733,400",
+       "n": 10733400,
+       "ch": {
+        "text": "+$487,920",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "9.55%",
+       "n": 9.5480989912289,
+       "ch": {
+        "text": "+0.16 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$13,534,817",
+       "n": 13534817,
+       "ch": {
+        "text": "+$2,801,417",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "10.95%",
+       "n": 10.945628563342,
+       "ch": {
+        "text": "+1.40 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Zion Williamson Paid in 2026-27?",
+  "html": "<p>Williamson earns <strong>$42.17m</strong> in 2026-27, the largest salary at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a>. It rises from <strong>$39.45m</strong> last season.</p><p>His career earnings reach <strong>$196.61m</strong> across eight seasons, all of them at New Orleans. The salary is <strong>21.46%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Zion Williamson Beyond 2026?",
+  "html": "<p>One season remains after this one, worth about <strong>$44.89m</strong>. He becomes an unrestricted free agent in the summer of 2028 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Zion Williamson Earn Over Time?",
+  "intro": "<p>A <strong>$42.17m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,513,876"
+   },
+   {
+    "label": "Per Week",
+    "value": "$810,894"
+   },
+   {
+    "label": "Per Day",
+    "value": "$115,525"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,814"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$80"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Zion Williamson’s Contract Worth?",
+  "html": "<p>Williamson is in the fourth year of a five-year extension worth <strong>$197.23m</strong> that he signed with New Orleans in 2022 under Bird rights.</p><p>Several seasons of it started out partly unprotected, with guarantee dates running through the season. He becomes an unrestricted free agent in 2028 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Zion Williamson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 25.561502415723,
+    "value": "25.56%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 21.455952730349,
+    "value": "21.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Williamson's <strong>$42.17m</strong> takes up <strong>25.56%</strong> of the <strong>$164.96m</strong> salary cap and <strong>21.46%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Designated Rookie Extension",
+   "value": "$197,230,450",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$197,230,450"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Zion Williamson",
+   "value": "#1",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "New Orleans Pelicans"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Zion Williamson’s Net Worth Today?",
+  "html": "<p>Williamson’s net worth is published at around <strong>$70m</strong> by Celebrity Net Worth, against <strong>$196.61m</strong> in career salary. He signed one of the largest shoe deals ever given to a rookie, which sits outside the salary figure.</p><p>He played one season at Duke and New Orleans took him first in 2019, two weeks before he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$70M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Pelicans Extend Zion Williamson?",
+  "html": "<p>Williamson is paid <strong>$42.17m</strong> because he was the first pick and scores at the rim more efficiently than almost anyone, and the contract was written to protect the club against how often he plays.</p><ul><li>The extension would have paid <strong>$231m</strong> instead of <strong>$193m</strong> had he made an All-NBA team.</li><li>Two of its seasons began only partly guaranteed, with dates running into January.</li><li>His pay went from <strong>$13.53m</strong> to <strong>$34.01m</strong> when it started.</li><li>He missed entire seasons early in his career.</li><li>He is 6’6″ and 284 pounds, the heaviest player at New Orleans by some way.</li></ul><p>He has never played a professional game for any club but New Orleans.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,650 @@
+{
+ "slug": "spencer-jones",
+ "meta": {
+  "title": "Spencer Jones Salary 2026 and Denver Contract Explained",
+  "description": "Spencer Jones's salary is $6,000,000 with the Nuggets in 2026-27, with 2027-28 also under contract, on a contract worth $11,750,000 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/spencer-jones/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Spencer Jones Salary 2026 and Denver Contract Explained",
+   "og:description": "Spencer Jones's salary is $6,000,000 with the Nuggets in 2026-27, with 2027-28 also under contract, on a contract worth $11,750,000 in total.",
+   "og:url": "https://nbasalaries.com/players/spencer-jones/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642461.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642461.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/spencer-jones/",
+     "url": "https://nbasalaries.com/players/spencer-jones/",
+     "name": "Spencer Jones Salary 2026 and Denver Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:48:18+00:00",
+     "dateModified": "2026-09-21T20:34:31+00:00",
+     "description": "Spencer Jones's salary is $6,000,000 with the Nuggets in 2026-27, with 2027-28 also under contract, on a contract worth $11,750,000 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/spencer-jones/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/spencer-jones/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/spencer-jones/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/spencer-jones/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Spencer Jones"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/spencer-jones/#player",
+     "name": "Spencer Jones",
+     "url": "https://nbasalaries.com/players/spencer-jones/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642461.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642461/"
+     ],
+     "birthDate": "2001-06-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 6000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Spencer Jones",
+ "wpId": 996,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642461.png",
+ "nbaId": "1642461",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#21"
+ ],
+ "ticker": {
+  "rate": 0.19025875190259,
+  "base": 6000000,
+  "annual": 6000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Spencer Jones Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$6,000,000",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $6,000,000 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/spencer-jones",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Spencer Jones’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$6.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#236 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.64%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.76%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$6.00M",
+    "change": {
+     "text": "+$6,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Spencer Jones’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$0",
+   "cap": "0.00%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$0",
+   "cap": "0.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": 0,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$6,000,000",
+   "cap": "3.64%",
+   "payroll": "2.76%",
+   "delta": {
+    "salary": 6000000,
+    "cap": 3.63722334369942,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Spencer Jones’s Career Earnings",
+  "intro": "<p>Jones has signed four contracts in three seasons, all of them held by Denver, and this section covers them in order. The last began as an Oklahoma City offer sheet that Denver matched.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2026 Free Agent",
+    "range": "$6,000,000 – $6,000,000",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$11,750,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$6,000,000",
+       "n": 6000000,
+       "ch": {
+        "text": "+$6,000,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.64%",
+       "n": 3.6372233436994,
+       "ch": {
+        "text": "+3.64 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.76%",
+       "n": 2.7591216192851,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2025 Two-way",
+    "range": "$0 – $0",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$636,435"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$0",
+       "n": 0,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "0.00%",
+       "n": 0,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2024 Two-way",
+    "range": "$0 – $0",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$0",
+       "n": 0,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.00%",
+       "n": 0,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Spencer Jones Paid in 2026-27?",
+  "html": "<p>Jones earns <strong>$6m</strong> in 2026-27, seventh on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the first fully published season of his career. His first two years were spent on two-way and minimum contracts.</p><p>The salary is <strong>2.76%</strong> of Denver’s <strong>$217.46m</strong> payroll. His career earnings on the published record come to <strong>$6m</strong>.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Spencer Jones Beyond 2026?",
+  "html": "<p>One season remains after this one, worth <strong>$5.75m</strong> and fully guaranteed. He reaches unrestricted free agency in the summer of 2028 at 27, with two full NBA seasons behind him by then.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Spencer Jones Earn Over Time?",
+  "intro": "<p>A <strong>$6m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$500,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$115,385"
+   },
+   {
+    "label": "Per Day",
+    "value": "$16,438"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$685"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$11"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Spencer Jones’s Contract Worth?",
+  "html": "<p>Jones signed a two-year offer sheet worth <strong>$11.75m</strong> with <a href=\"/teams/oklahoma-city-thunder/\">Oklahoma City</a>, everything guaranteed, and Denver matched it on July 27, 2026 using his Early Bird rights.</p><p>Early Bird rights let a club that has held a player for two seasons pay him above the minimum without using cap space. He reaches free agency in 2028 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Spencer Jones’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.6372233436994,
+    "value": "3.64%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.7591216192851,
+    "value": "2.76%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jones's <strong>$6m</strong> takes up <strong>3.64%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.76%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$11,750,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Early Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$11,750,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Spencer Jones",
+   "value": "#21",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Stanford"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Spencer Jones’s Net Worth Today?",
+  "html": "<p>Jones’s net worth is estimated at around <strong>$2.4m</strong>, based on the published record of his career. Two-way pay is not disclosed, so the real total is higher than what appears here.</p><p>He went undrafted out of Stanford in 2024 after four college seasons, and his first two professional years were spent moving between a two-way contract and the NBA roster.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Spencer Jones Paid $6m?",
+  "html": "<p>Jones is paid <strong>$6m</strong> because he converted two seasons of two-way work into a guaranteed contract, which is the step most undrafted players never reach.</p><ul><li>He went undrafted in 2024, so nothing was guaranteed to him at any point in his first two seasons.</li><li>He is a 6’7″ wing who defends and shoots from the corner, which is the cheapest useful profile in the league.</li><li>Early Bird rights let a club pay above the minimum for a player it has already held, which is what set this figure.</li><li>Four college seasons at Stanford meant he arrived at 23 with no draft position to help him.</li><li>Both seasons are fully guaranteed, which is a considerable change from where he started.</li></ul><p>He earns about a tenth of what <a href=\"/players/nikola-jokic/\">Nikola Jokić</a> does on the same roster.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

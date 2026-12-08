@@ -1,0 +1,1082 @@
+{
+ "slug": "trey-lyles",
+ "meta": {
+  "title": "Trey Lyles Salary 2026 | Timberwolves Pay Explained",
+  "description": "Trey Lyles is paid a salary of $3,876,529 by the Minnesota Timberwolves in 2026-27, due for free agency in 2027, as part of a contract worth $3,876,529.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/trey-lyles/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Trey Lyles Salary 2026 | Timberwolves Pay Explained",
+   "og:description": "Trey Lyles is paid a salary of $3,876,529 by the Minnesota Timberwolves in 2026-27, due for free agency in 2027, as part of a contract worth $3,876,529.",
+   "og:url": "https://nbasalaries.com/players/trey-lyles/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:31:42+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/trey-lyles/",
+     "url": "https://nbasalaries.com/players/trey-lyles/",
+     "name": "Trey Lyles Salary 2026 | Timberwolves Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:30:26+00:00",
+     "dateModified": "2026-09-21T22:31:42+00:00",
+     "description": "Trey Lyles is paid a salary of $3,876,529 by the Minnesota Timberwolves in 2026-27, due for free agency in 2027, as part of a contract worth $3,876,529.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/trey-lyles/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/trey-lyles/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/trey-lyles/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/trey-lyles/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Trey Lyles"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/trey-lyles/#player",
+     "name": "Trey Lyles",
+     "url": "https://nbasalaries.com/players/trey-lyles/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png",
+     "sameAs": [
+      "https://www.nba.com/player/1626168/"
+     ],
+     "birthDate": "1995-11-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3876529
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Trey Lyles",
+ "wpId": 1328,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626168.png",
+ "nbaId": "1626168",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Forward",
+  "#41"
+ ],
+ "ticker": {
+  "rate": 0.12292392820903,
+  "base": 46387578,
+  "annual": 3876529,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Trey Lyles Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$46,387,578",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $46,387,578 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/trey-lyles",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Trey Lyles’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.88M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#289 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$46.39M",
+    "change": {
+     "text": "+$3,876,529",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Trey Lyles’s Salary Trajectory",
+ "graphIntro": "<p>See how Lyles's pay has moved from <strong>$2.24m</strong> as a rookie in 2015-16 to a peak of <strong>$8m</strong> in 2023-24 and <strong>$3.88m</strong> this season. The 2025-26 season is missing because he was not on an NBA payroll at all.</p>",
+ "graph": [
+  {
+   "season": "2015-16",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$2,239,800",
+   "cap": "3.20%",
+   "payroll": "Not verified",
+   "draft": "2015 round 1, 12 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$2,340,600",
+   "cap": "2.49%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 100800,
+    "cap": -0.7134965106274498,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,441,400",
+   "cap": "2.46%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 100800,
+    "cap": -0.02247159725389114,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,364,249",
+   "cap": "3.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 922849,
+    "cap": 0.8387786334442837,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$5,500,000",
+   "cap": "5.04%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2135751,
+    "cap": 1.7368741258677236,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$5,500,000",
+   "cap": "5.04%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": 0,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$2,500,000",
+   "cap": "2.22%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -3000000,
+    "cap": -2.8154766498853583,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$2,625,000",
+   "cap": "2.12%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 125000,
+    "cap": -0.10108050973341243,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$8,000,000",
+   "cap": "5.88%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5375000,
+    "cap": 3.7586029993832666,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$8,000,000",
+   "cap": "5.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.1910586842130586,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$3,876,529",
+   "cap": "2.35%",
+   "payroll": "1.82%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "anthony-edwards",
+   "lamelo-ball",
+   "rudy-gobert",
+   "jaden-mcdaniels",
+   "ayo-dosunmu",
+   "donte-divincenzo",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "jaylen-clark",
+   "bones-hyland",
+   "terrence-shannon-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Trey Lyles’s Career Earnings Since 2015",
+  "intro": "<p>Lyles has signed five contracts in eleven seasons, at Utah, San Antonio, Detroit, Sacramento and Minnesota.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2026 Free Agent",
+    "range": "$3,876,529 – $3,876,529",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,876,529"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$3,876,529",
+       "n": 3876529,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.35%",
+       "n": 2.349966961888,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.82%",
+       "n": 1.8176419964221,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2023 Free Agent",
+    "range": "$8,000,000 – $8,000,000",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$16,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "+$5,375,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "5.88%",
+       "n": 5.8814447769094,
+       "ch": {
+        "text": "+3.76 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "5.69%",
+       "n": 5.6903860926964,
+       "ch": {
+        "text": "−0.19 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2022-23",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2021 Free Agent",
+    "range": "$2,500,000 – $2,625,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$5,125,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$2,500,000",
+       "n": 2500000,
+       "ch": {
+        "text": "−$3,000,000",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "2.22%",
+       "n": 2.2239222872596,
+       "ch": {
+        "text": "−2.82 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$2,625,000",
+       "n": 2625000,
+       "ch": {
+        "text": "+$125,000",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "2.12%",
+       "n": 2.1228417775262,
+       "ch": {
+        "text": "−0.10 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2020-21",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2019 Free Agent",
+    "range": "$5,500,000 – $5,500,000",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$11,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "23",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$5,500,000",
+       "n": 5500000,
+       "ch": {
+        "text": "+$2,135,751",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "5.04%",
+       "n": 5.039398937145,
+       "ch": {
+        "text": "+1.74 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$5,500,000",
+       "n": 5500000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "5.04%",
+       "n": 5.039398937145,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2018-19",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2015 Rookie",
+    "range": "$2,239,800 – $3,364,249",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2015"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$10,386,049"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "19",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$2,239,800",
+       "n": 2239800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.20%",
+       "n": 3.1997142857143,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "20",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$2,340,600",
+       "n": 2340600,
+       "ch": {
+        "text": "+$100,800",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "2.49%",
+       "n": 2.4862177750868,
+       "ch": {
+        "text": "−0.71 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "21",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,441,400",
+       "n": 2441400,
+       "ch": {
+        "text": "+$100,800",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "2.46%",
+       "n": 2.4637461778329,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,364,249",
+       "n": 3364249,
+       "ch": {
+        "text": "+$922,849",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "3.30%",
+       "n": 3.3025248112772,
+       "ch": {
+        "text": "+0.84 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Trey Lyles’s Salary in 2026-27?",
+  "html": "<p>Lyles earns <strong>$3.88m</strong> in 2026-27, tenth at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> and his first NBA salary in two years.</p><p>His career earnings reach <strong>$46.39m</strong> across eleven seasons. The salary is <strong>1.82%</strong> of the club’s <strong>$213.27m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Trey Lyles Beyond 2026?",
+  "html": "<p>The contract covers this season only and becomes fully guaranteed on January 10, 2027. He becomes a free agent again in the summer of 2027 at 31.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Trey Lyles Earn Over Time?",
+  "intro": "<p>A <strong>$3.88m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$323,044"
+   },
+   {
+    "label": "Per Week",
+    "value": "$74,549"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,621"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$443"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Trey Lyles’s Contract Worth at Minnesota?",
+  "html": "<p>Lyles signed a one-year contract worth <strong>$3.88m</strong> with Minnesota in 2026 at the veteran minimum, of which <strong>$1.5m</strong> was guaranteed.</p><p>The rest becomes guaranteed on January 10, 2027. He becomes a free agent again in 2027 at 31.</p>"
+ },
+ "proportions": {
+  "heading": "Trey Lyles’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.349966961888,
+    "value": "2.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.8176419964221,
+    "value": "1.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Lyles's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.82%</strong> of the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,876,529",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$1,500,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Trey Lyles",
+   "value": "#41",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2015 · Round 1 · No. 12"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Trey Lyles’s Net Worth?",
+  "html": "<p>Lyles’s net worth is estimated at around <strong>$18.56m</strong>, taken from his <strong>$46.39m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Canadian and played one season at Kentucky. <a href=\"/teams/utah-jazz/\">Utah</a> took him 12th in 2015, five months before he turned 20, and Minnesota is his fifth club.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$19M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Timberwolves Pay Trey Lyles $3.88m?",
+  "html": "<p>Lyles is paid <strong>$3.88m</strong> because the veteran minimum rises with years of service, and a season out of the league does not reset it.</p><ul><li><a href=\"/teams/sacramento-kings/\">Sacramento</a> paid him <strong>$8m</strong> in each of 2023-24 and 2024-25, his best seasons.</li><li>He did not appear on an NBA payroll in 2025-26 at all.</li><li>Only <strong>$1.5m</strong> of this contract was guaranteed when he signed it.</li><li>He went 12th in 2015, so the rookie scale paid him <strong>$10.39m</strong> across four years.</li><li>He has signed five contracts and none of them ran longer than four years.</li></ul><p>He has been paid by five clubs and his chart has a whole season missing from it.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

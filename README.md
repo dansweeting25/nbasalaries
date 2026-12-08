@@ -1,67 +1,93 @@
 # nbasalaries.com
 
-Static [Astro](https://astro.build) site on Cloudflare Workers, ported 1:1 from the WordPress/Breakdance site
-that ran on Cloudways (same URLs, markup, CSS and images). Pushing to `main` deploys it
-(`.github/workflows/deploy.yml`).
+Astro site on Cloudflare Workers. Every page is built ahead of time from JSON in `src/data`. A small Worker handles
+the parts that depend on the request: directory filters, search and the contact form. URLs, titles, meta
+descriptions, canonicals, Open Graph tags and Yoast JSON-LD are the same as on the old WordPress site.
 
-561 pages (519 players in the directory, 30 teams, articles, info pages) + 404. Contact form.
+About 580 pages: 530 players, 30 teams, articles, information pages, search and 404.
+
+## Deploys
+
+GitHub Actions (`.github/workflows/deploy.yml`) builds and deploys every push:
+
+| Branch       | Worker                | URL                                                              |
+| ------------ | --------------------- | ---------------------------------------------------------------- |
+| `main`       | `nbasalaries`         | production (nbasalaries.com once the domain is switched over)    |
+| anything else | `nbasalaries-staging` | https://staging.nbasalaries.com: noindex, robots.txt disallows all |
+
+From a terminal: `npm run deploy:staging` or `npm run deploy` (these need `CLOUDFLARE_API_TOKEN`).
 
 ## Where things are
 
-- `src/pages/**/index.astro`: one file per URL. Page text lives here.
-- `src/layouts/Base.astro`: everything every page shares (head tags, scripts, header, footer). Pages fill its
-  named slots (`head-N`, `body-N`) with what differs per page (title, meta description, page CSS, ...).
-- `src/components/Header.astro`, `Footer.astro`: shared header/footer. The current-page link highlight is
-  computed from the page path.
-- `public/wp-content/`: images, CSS and scripts, at the same URLs as on WordPress.
-- `src/worker.ts`: the Worker. It only runs for the paths in `run_worker_first` (`wrangler.jsonc`); everything else
-  is served as static files.
-- `migrations/`: D1 table for form submissions.
-- `scripts/port/`: the tools used for the port (`fetchpages.mjs` crawl, `wp2astro.mjs` convert, `verify.mjs`
-  built HTML vs WordPress HTML, `shoot.mjs` screenshots). `scripts/port-snapshot/` is the cleaned WordPress HTML
-  the port was checked against.
+- `src/data/`: the content.
+  - `players/<slug>.json`, `teams/<slug>.json`, `pages/<name>.json`, `articles/<slug>.json`: one file per page,
+    including its `meta` (title, description, robots, canonical, OG, Twitter, JSON-LD).
+  - `league.json`: the directory rows for players and teams.
+  - `search.json`: the search index used by the Worker.
+- `src/pages/`: routes.
+  - `players/[slug].astro`, `teams/[slug].astro`, `[slug].astro` (information pages and articles), `index.astro`,
+    `teams/index.astro`, `articles/index.astro`, `search/`, `404.astro`.
+  - `[sitemap].xml.ts`: `/sitemap_index.xml`, `/sitemap.xml`, `page-`, `post-`, `player-` and `teams-sitemap.xml`.
+  - `og/[...path].ts`: 1200×630 share cards, drawn at build time by `src/lib/og.ts` and cached in `.cache/og`.
+  - `data/*.json.ts`: JSON the browser loads on demand (directory rows, command-palette search index).
+- `src/layouts/Base.astro`: the `<head>` (meta, schema, icons, speculation rules), header, footer, ⌘K palette and
+  the deferred analytics.
+- `src/components/`: page sections.
+- `src/render/`: HTML for directory rows plus filter and sort logic. The Astro build, the browser and the Worker
+  all use it, so a row looks the same wherever it is rendered.
+- `src/scripts/`: browser code (theme, palette, directory, live counters, charts, form). It is bundled and loaded
+  with `defer`.
+- `src/styles/`: `base.css` (tokens and shared components), `directory.css` and `profile.css`. CSS is inlined into
+  each page.
+- `src/worker.ts`: the Worker.
+- `public/`: fonts, images (`img/p` headshots, `img/t` logos, `img/a` article covers), icons, `robots.txt`,
+  `_headers` (security and cache headers) and `_redirects`.
 
-## Dynamic parts (src/worker.ts)
+## The Worker
 
-WordPress built some things per request; the Worker does them now:
+It runs first for `/`, `/teams/`, `/page/*`, `/search/*`, `/wp-json/*`, `/wp-admin/*` and `/api/*`. Every other
+request goes straight to the static files. On staging it runs for everything, so that every response is noindex.
 
-- `/` and `/teams/` with `?salary_team=`, `salary_group`, `salary_position`, `salary_sort` or `directory_page`:
-  the filtered/sorted/paged salary directory (`src/directory.ts`, ported from snippet 21 `nlt_directory_render`).
-  The static page is the unfiltered first page; the Worker swaps in the right rows from `src/data/directory.json`.
-  Same robots/canonical/title rules as WordPress (filtered views are `noindex, follow`).
-- `/wp-json/wp/v2/search`: the header live search, same JSON as the WordPress REST API.
-- `/api/forms` (and `/wp-admin/admin-ajax.php`): the contact form.
+- **Directory URLs.** `?salary_team=`, `salary_group`, `salary_position`, `salary_sort`, `directory_page` on `/`
+  and `/teams/`: rows are filtered, sorted and paged into the built page. Filtered views are `noindex, follow`, as
+  on WordPress.
+- **Search.** `/?s=term`, `/page/N/?s=term` and `/search/term/` render results. `/wp-json/wp/v2/search` returns the
+  same JSON as the WordPress REST API.
+- **Contact form.** `/api/forms` (and `/wp-admin/admin-ajax.php`) stores each submission in D1 (table
+  `submissions`). It emails the submission when email is set up: Cloudflare Email Sending, a `send_email` binding
+  named `EMAIL`, and the `FORM_TO` variable set in the dashboard. Turnstile is optional: set
+  `PUBLIC_TURNSTILE_SITE_KEY` at build time and `TURNSTILE_SECRET` on the Worker.
 
-`src/data/directory.json` holds every directory row exactly as WordPress rendered it, plus the fields used to
-filter and sort. `scripts/harvest-directory.mjs` rebuilds it from saved WordPress directory pages
-(`scripts/fetch-directory-pages.sh`, only while the old site exists). `scripts/test-directory.mjs` compares the
-Worker against saved WordPress output.
-
-Updating a salary means editing: the player page, the player's row in `directory.json` (its HTML and `value`),
-and any team page / homepage section that shows it. Large data changes are easier to script; ask Claude.
-
-## Run locally
-
-```bash
-npm install
-npm run dev        # Astro dev server
-npm run preview    # build + wrangler dev (Worker, forms, local D1)
-```
-
-## Forms
-
-Forms post to `/api/forms`, which stores the submission in D1 (table `submissions`) and emails it to `FORM_TO`
-when email is set up (Cloudflare Email Sending for the domain + a `send_email` binding named `EMAIL`;
-`FORM_TO` is a variable set in the Cloudflare dashboard, not in git). To read submissions:
+To read submissions:
 
 ```bash
 npx wrangler d1 execute nbasalaries --remote --command "select * from submissions order by id desc limit 20"
 ```
 
-## Going live
+## Analytics
 
-1. Check the `nbasalaries.<subdomain>.workers.dev` preview.
-2. Cloudflare dashboard → Workers & Pages → `nbasalaries` → Settings → Domains & Routes → add `nbasalaries.com` and
-   `www.nbasalaries.com`. This replaces the DNS records that pointed at Cloudways.
-3. Purge the zone's cache; check a few pages, the form, `/sitemap_index.xml`, `/robots.txt`.
-4. Rollback: remove the custom domains and restore the A record `207.148.27.53` (proxied).
+Google Analytics 4 (`G-QPK9L46XZ6`) loads on every page. Microsoft Clarity loads too once `PUBLIC_CLARITY_ID` is
+set, as a GitHub Actions variable or in `.env`. Both wait for the first scroll, tap or keypress, or 6 seconds, so
+they never slow down the first paint.
+
+## Updating content
+
+While WordPress is still live, `npm run sync` refreshes all content from it:
+
+- crawls the sitemaps into `scripts/port-snapshot/`
+- reruns `scripts/extract/*`, the search index and `scripts/images.mjs`
+
+Check `git diff --stat src/data` afterwards.
+
+After go-live, edit the JSON in `src/data` directly. For a salary change, that means the player file, the
+player's row in `league.json`, and the team file. New players also need `npm run images` for their headshots.
+
+## Run locally
+
+```bash
+npm install
+npm run dev        # Astro dev server (no Worker)
+npm run preview    # build + wrangler dev: Worker, forms and a local D1
+```
+
+The first build draws every share card, which takes a couple of minutes. Later builds reuse `.cache/og`.

@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+interface Props { id: string; heading: string; cta?: { href: string; text: string } | null; level?: 'h2' | 'h3' }
+const { id, heading, cta, level = 'h2' } = Astro.props;
+const H = level;
+---
+<section class="carousel sec" id={id} aria-labelledby={`${id}-h`}>
+  <div class="wrap">
+    <div class="car-hd">
+      <H class="h2" id={`${id}-h`}>{heading}</H>
+      <div class="car-ctl">
+        {cta && <a class="btn btn-ghost" href={cta.href}>{cta.text} <span class="arr" aria-hidden="true">→</span></a>}
+        <button class="icon-btn" type="button" data-car="-1" aria-label="Scroll back"><Icon name="arrow" class="mirror" /></button>
+        <button class="icon-btn" type="button" data-car="1" aria-label="Scroll forward"><Icon name="arrow" /></button>
+      </div>
+    </div>
+    <div class="car-track" tabindex="0" role="region" aria-label={heading}><slot /></div>
+  </div>
+</section>

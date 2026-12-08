@@ -1,0 +1,506 @@
+{
+ "slug": "alex-karaban",
+ "meta": {
+  "title": "Alex Karaban Salary 2026 | Sacramento Kings Pay and Contract",
+  "description": "Alex Karaban's salary at the Kings is $2,948,280 for 2026-27, due for free agency in 2030. The deal is worth $15,140,872 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/alex-karaban/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Alex Karaban Salary 2026 | Sacramento Kings Pay and Contract",
+   "og:description": "Alex Karaban's salary at the Kings is $2,948,280 for 2026-27, due for free agency in 2030. The deal is worth $15,140,872 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/alex-karaban/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:31:29+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/alex-karaban/",
+     "url": "https://nbasalaries.com/players/alex-karaban/",
+     "name": "Alex Karaban Salary 2026 | Sacramento Kings Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:47:51+00:00",
+     "dateModified": "2026-12-02T00:31:29+00:00",
+     "description": "Alex Karaban's salary at the Kings is $2,948,280 for 2026-27, due for free agency in 2030. The deal is worth $15,140,872 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/alex-karaban/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/alex-karaban/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/alex-karaban/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/alex-karaban/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Alex Karaban"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/alex-karaban/#player",
+     "name": "Alex Karaban",
+     "url": "https://nbasalaries.com/players/alex-karaban/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642284/"
+     ],
+     "birthDate": "2002-11-11",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2948280
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Alex Karaban",
+ "wpId": 1473,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
+ "nbaId": "1642284",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Forward",
+  "#33"
+ ],
+ "ticker": {
+  "rate": 0.093489345509893,
+  "base": 2948280,
+  "annual": 2948280,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Alex Karaban Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,948,280",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,948,280 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/alex-karaban",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Alex Karaban’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.95M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#349 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.79%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.51%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.95M",
+    "change": {
+     "text": "+$2,948,280",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Alex Karaban’s Salary Trajectory",
+ "graphIntro": "<p>This is Karaban's first NBA season, so there is one figure on the chart: the <strong>$2.95m</strong> his rookie contract pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$2,948,280",
+   "cap": "1.79%",
+   "payroll": "1.51%",
+   "draft": "2026 round 1, 29 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "gabe-vincent",
+   "daeqwon-plowden",
+   "maxime-raynaud"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Alex Karaban’s Career Earnings Since 2026",
+  "intro": "<p>Karaban has signed one contract, with Sacramento in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Rookie",
+    "range": "$2,948,280 – $2,948,280",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$15,140,872"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$2,948,280",
+       "n": 2948280,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.79%",
+       "n": 1.787258806627,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.51%",
+       "n": 1.5135377819849,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Alex Karaban Paid in 2026-27?",
+  "html": "<p>Karaban earns <strong>$2.95m</strong> in 2026-27, tenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>1.51%</strong> of the club’s <strong>$194.79m</strong> payroll and <strong>1.79%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Alex Karaban Beyond 2026?",
+  "html": "<p>Next season is guaranteed. The two after that are club options, with deadlines of October 31, 2027 and October 31, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Alex Karaban Earn Over Time?",
+  "intro": "<p>A <strong>$2.95m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$245,690"
+   },
+   {
+    "label": "Per Week",
+    "value": "$56,698"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,077"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$337"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Alex Karaban’s Contract?",
+  "html": "<p>Karaban signed the rookie scale with Sacramento in 2026, four years and <strong>$15.14m</strong> of which <strong>$6.04m</strong> is guaranteed.</p><p>The last two seasons are club options, with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Alex Karaban’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.787258806627,
+    "value": "1.79%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.5135377819849,
+    "value": "1.51%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Karaban's <strong>$2.95m</strong> takes up <strong>1.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.51%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$15,140,872",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$6,043,920"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Alex Karaban",
+   "value": "#33",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Connecticut"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 29"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Alex Karaban’s Net Worth Today?",
+  "html": "<p>Karaban’s net worth is estimated at around <strong>$1.18m</strong>, taken from the <strong>$2.95m</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He played at Connecticut and Sacramento took him 29th in 2026, five months before he turned 24.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Alex Karaban Paid on the Rookie Scale?",
+  "html": "<p>Karaban is paid <strong>$2.95m</strong> because the rookie scale pays by pick number, and the 29th pick is near the bottom of the first round.</p><ul><li>He went 29th in 2026, second from last in the first round.</li><li>The four years are worth <strong>$15.14m</strong> in total.</li><li>Only <strong>$6.04m</strong> of that is guaranteed, the first two seasons.</li><li>The last two years are club options Sacramento decides on.</li><li>He stayed four seasons at Connecticut before turning professional.</li></ul><p>He is paid a third of what the seventh pick earns at the same club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

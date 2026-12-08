@@ -1,0 +1,45 @@
+// Social share cards: /og/home.jpg, /og/teams.jpg, /og/players/<slug>.jpg, /og/teams/<slug>.jpg, /og/pages/<slug>.jpg.
+import type { APIRoute } from 'astro';
+import { pages, playerList, teamList, teamBySlug, strip } from '../../lib/data';
+import { INFO_PAGES, SITE } from '../../lib/site';
+import { usd } from '../../lib/format';
+import { renderCard, type Card } from '../../lib/og';
+
+const season = SITE.season;
+const clip = (s: string, n = 150) => (s.length > n ? s.slice(0, s.lastIndexOf(' ', n)).replace(/[,;:]$/, '') + '…' : s);
+function pageCard(slug: string, extra: Partial<Card> = {}): Card {
+  const blocks: any[] = pages[slug].blocks;
+  const i = blocks.findIndex((b) => b.type === 'h1');
+  const kicker = strip(blocks.slice(0, i).find((b) => b.type === 'html')?.html || '') || 'NBA Salaries';
+  const lede = blocks[i + 1]?.type === 'html' ? strip(blocks[i + 1].html) : pages[slug].meta.description || '';
+  return { kind: 'page', kicker: clip(kicker, 40), title: blocks[i]?.text || pages[slug].meta.title, text: clip(lede), season, ...extra } as Card;
+}
+
+export function getStaticPaths() {
+  const out: { params: { path: string }; props: { card: Card } }[] = [];
+  const top = playerList.slice(0, 3);
+  out.push({ params: { path: 'home.jpg' }, props: { card: pageCard('index', { kicker: `${season} season`, images: top.map((p) => `/img/p/${p.nba}-640.avif`) }) } });
+  out.push({ params: { path: 'teams.jpg' }, props: { card: pageCard('teams', { kicker: `${season} season`, logos: teamList.map((t) => `/img/t/${t.nbaTeamId}.svg`) }) } });
+  for (const slug of [...INFO_PAGES, 'articles']) if (pages[slug]) out.push({ params: { path: `pages/${slug}.jpg` }, props: { card: pageCard(slug) } });
+  for (const p of playerList) {
+    const t = teamBySlug[p.team];
+    const pos = p.details?.find((d: any) => d.k === 'Position')?.v || p.pos;
+    out.push({ params: { path: `players/${p.slug}.jpg` }, props: { card: {
+      kind: 'player', name: p.name, team: t?.name || 'Free agent', pos, accent: p.accent || t?.accent || '#ff6a1f',
+      salary: p.salary ? usd(p.salary) : 'Not set', season,
+      stats: [['Through', p.through || '—'], ['Cap share', p.cap || '—'], ['Career', p.career || '—']],
+      headshot: p.nba ? `/img/p/${p.nba}-640.avif` : null, logo: t ? `/img/t/${t.nbaTeamId}.svg` : null,
+    } } });
+  }
+  teamList.forEach((t, i) => {
+    out.push({ params: { path: `teams/${t.slug}.jpg` }, props: { card: {
+      kind: 'team', name: t.name, group: `${t.conference} · ${t.division}`, accent: t.accent, payroll: usd(t.payroll), season,
+      stats: [['Payroll rank', `#${i + 1} of 30`], ['Cap share', t.cap], ['Tax bill', t.tax === 'None' ? 'None' : t.tax]],
+      logo: `/img/t/${t.nbaTeamId}.svg`,
+    } } });
+  });
+  return out;
+}
+
+export const GET: APIRoute = async ({ props }) =>
+  new Response(new Uint8Array(await renderCard((props as { card: Card }).card)), { headers: { 'Content-Type': 'image/jpeg' } });

@@ -1,0 +1,578 @@
+{
+ "slug": "duop-reath",
+ "meta": {
+  "title": "Duop Reath Salary 2026 | Phoenix Suns Two-Way Contract",
+  "description": "Duop Reath's salary is $678,882 on a two-way contract with the Phoenix Suns in 2026-27, after Phoenix converted his Exhibit 10 deal on October 19.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/duop-reath/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Duop Reath Salary 2026 | Phoenix Suns Two-Way Contract",
+   "og:description": "Duop Reath's salary is $678,882 on a two-way contract with the Phoenix Suns in 2026-27, after Phoenix converted his Exhibit 10 deal on October 19.",
+   "og:url": "https://nbasalaries.com/players/duop-reath/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:37:55+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/duop-reath/",
+     "url": "https://nbasalaries.com/players/duop-reath/",
+     "name": "Duop Reath Salary 2026 | Phoenix Suns Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-22T00:37:47+00:00",
+     "dateModified": "2026-10-22T00:37:55+00:00",
+     "description": "Duop Reath's salary is $678,882 on a two-way contract with the Phoenix Suns in 2026-27, after Phoenix converted his Exhibit 10 deal on October 19.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/duop-reath/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/duop-reath/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/duop-reath/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/duop-reath/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Duop Reath"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/duop-reath/#player",
+     "name": "Duop Reath",
+     "url": "https://nbasalaries.com/players/duop-reath/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641871/"
+     ],
+     "birthDate": "1996-06-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Duop Reath",
+ "wpId": 2269,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
+ "nbaId": "1641871",
+ "team": {
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
+ },
+ "identity": [
+  "Center",
+  "#26"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 6900559,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Duop Reath Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$6,900,559",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $6,900,559 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/duop-reath",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Duop Reath’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.36%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Phoenix Suns"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$6.90M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Duop Reath’s Salary Trajectory",
+ "graphIntro": "<p>Reath's chart shows <strong>$2.05m</strong> for 2024-25 at Portland and <strong>$679k</strong> this season. His other Portland seasons are counted in his career total but are not broken out here.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$2,048,780",
+   "cap": "1.46%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.36%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Phoenix Suns Salaries",
+  "cta": {
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
+  },
+  "players": [
+   "devin-booker",
+   "jalen-green",
+   "miles-bridges",
+   "dillon-brooks",
+   "mark-williams",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "jordan-goodwin",
+   "koa-peat",
+   "ryan-dunn",
+   "jamaree-bouyea"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Duop Reath’s Career Earnings",
+  "intro": "<p>Reath has signed NBA contracts with Portland and Phoenix, and Atlanta held his contract briefly after a trade in February 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "19 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.36%",
+       "n": 0.35622071628299,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2024 Two-Way Conversion",
+    "range": "$2,048,780 – $2,048,780",
+    "facts": [
+     [
+      "Signed",
+      "16 Feb 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way conversion"
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$2,048,780",
+       "n": 2048780,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.46%",
+       "n": 1.4572936523743,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Duop Reath’s Salary at Phoenix in 2026-27?",
+  "html": "<p>Reath earns <strong>$679k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/phoenix-suns/\">Phoenix</a>, the fixed league-wide rate. The club converted his Exhibit 10 deal on October 19, 2026.</p><p>Two-way contracts sit outside the salary cap, so it is not counted in the Suns’ <strong>$190.58m</strong> payroll. The salary is <strong>0.41%</strong> of the cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Duop Reath Beyond 2026?",
+  "html": "<p>The two-way deal covers this season, and its length beyond that was not reported. Phoenix can convert it to a standard contract at any point.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Duop Reath Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Duop Reath’s Contract?",
+  "html": "<p>Reath signed an Exhibit 10 contract with Phoenix in late September 2026, just before training camp, and the club converted it to a two-way deal on October 19. The length was not reported.</p><p>A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27. He has three years of NBA service, all of them at <a href=\"/teams/portland-trail-blazers/\">Portland</a>.</p>"
+ },
+ "proportions": {
+  "heading": "Duop Reath’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.35622071628299,
+    "value": "0.36%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Reath's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "19 Oct 2026"
+    ],
+    [
+     "Starts",
+     "19 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Duop Reath",
+   "value": "#26",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Lee College; LSU"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Phoenix Suns"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Duop Reath’s Net Worth in 2026?",
+  "html": "<p>Reath’s net worth is estimated at around <strong>$2.76m</strong>, taken from about <strong>$6.90m</strong> in NBA earnings. His years in Serbia, Australia, China and Lebanon are not included, and no outlet publishes a verified figure.</p><p>He played at Lee College and LSU and went undrafted in 2018. He reached the NBA with Portland in 2023, at 27.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Duop Reath Paid a Two-Way Salary?",
+  "html": "<p>Reath is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and Phoenix kept him on a two-way deal rather than a standard roster spot.</p><ul><li>He went undrafted in 2018 and played five seasons overseas before Portland signed him.</li><li>Portland converted his two-way deal to a standard contract in February 2024.</li><li>He played 146 games over three seasons at Portland.</li><li>He had season-ending foot surgery in January 2026, and Portland traded him to Atlanta, which waived him in February.</li><li>He is 30, older than most two-way players.</li></ul><p>The two-way deal lets Phoenix keep a veteran center without using a standard roster spot.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

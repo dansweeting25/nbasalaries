@@ -1,0 +1,41 @@
+---
+// "Salary skyline": every salary (or team payroll) in the league as one bar, tallest first, coloured by team.
+// Players: one SVG path per team keeps the DOM small. The hover card reads the directory's /data/<mode>.json.
+import { playerRows, teamRows, teamBySlug } from '../lib/data';
+import { LEAGUE } from '../lib/site';
+import { short } from '../lib/format';
+
+interface Props { mode: 'players' | 'teams' }
+const { mode } = Astro.props;
+const teamMode = mode === 'teams';
+const vals = teamMode ? teamRows.map((t) => ({ team: t.slug, v: t.payroll })) : playerRows.filter((p) => p.salary).map((p) => ({ team: p.team, v: p.salary! }));
+const W = 1000, H = 300;
+const top = teamMode ? Math.max(vals[0].v, LEAGUE.apron2) * 1.03 : vals[0].v;
+const bw = W / vals.length;
+const gap = teamMode ? bw * .18 : Math.min(.6, bw * .25);
+const y = (v: number) => H - (v / top) * H;
+const byTeam: Record<string, string[]> = {};
+vals.forEach((p, i) => {
+  (byTeam[p.team] ||= []).push(`M${(i * bw + (teamMode ? gap / 2 : 0)).toFixed(2)} ${H}V${y(p.v).toFixed(1)}H${((i + 1) * bw - (teamMode ? gap / 2 : gap)).toFixed(2)}V${H}Z`);
+});
+const refs = teamMode
+  ? [{ v: LEAGUE.apron2, label: 'Second apron' }, { v: LEAGUE.apron1, label: 'First apron' }, { v: LEAGUE.tax, label: 'Tax line' }, { v: LEAGUE.cap, label: 'Salary cap' }]
+  : [{ v: LEAGUE.cap * .35, label: '35% max · 10+ yrs' }, { v: LEAGUE.cap * .25, label: '25% max · 0–6 yrs' }, { v: vals.reduce((s, p) => s + p.v, 0) / vals.length, label: 'Average' }];
+const last = vals[vals.length - 1].v;
+const label = teamMode
+  ? `Bar chart of all 30 NBA team payrolls for 2026–27, from ${short(vals[0].v)} down to ${short(last)}, against the salary cap, tax line and aprons.`
+  : `Bar chart of all ${vals.length} NBA salaries for 2026–27, from ${short(vals[0].v)} down to ${short(last)}.`;
+---
+<div class="sky" id="skyline" data-n={vals.length} data-mode={mode} data-top={top}>
+  <svg class="sky-svg" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={label}>
+    {Object.keys(byTeam).map((t, i) => <path d={byTeam[t].join('')} fill={`color-mix(in oklch, ${teamBySlug[t]?.accent || '#888'} 70%, var(--ink))`} style={`--d:${teamMode ? vals.findIndex((v) => v.team === t) * 30 : i * 22}`} />)}
+    <g class="ref">{refs.map((r) => <line x1="0" x2={W} y1={y(r.v)} y2={y(r.v)} vector-effect="non-scaling-stroke" />)}</g>
+    <rect class="sky-hl" x="0" y="0" width={bw} height="0" hidden />
+  </svg>
+  <div class="sky-refs" aria-hidden="true">
+    {refs.map((r) => <span style={`bottom:${(r.v / top) * 100}%`}>{r.label} <b>{short(r.v)}</b></span>)}
+  </div>
+  <div class="sky-axis" aria-hidden="true"><span>#1 · {short(vals[0].v)}</span><span>{teamMode ? 'Every team, highest to lowest' : 'Every player, highest to lowest'}</span><span>#{vals.length} · {short(last)}</span></div>
+  <div class="sky-tip" role="status"></div>
+</div>
+<script src="../scripts/skyline.ts"></script>

@@ -1,0 +1,866 @@
+{
+ "slug": "james-wiseman",
+ "meta": {
+  "title": "James Wiseman Salary 2026 | Knicks Minimum Contract Details",
+  "description": "James Wiseman's salary is $3,066,143 on a one-year minimum contract with the New York Knicks in 2026-27, not guaranteed until January 10, 2027.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/james-wiseman/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "James Wiseman Salary 2026 | Knicks Minimum Contract Details",
+   "og:description": "James Wiseman's salary is $3,066,143 on a one-year minimum contract with the New York Knicks in 2026-27, not guaranteed until January 10, 2027.",
+   "og:url": "https://nbasalaries.com/players/james-wiseman/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:27:32+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/james-wiseman/",
+     "url": "https://nbasalaries.com/players/james-wiseman/",
+     "name": "James Wiseman Salary 2026 | Knicks Minimum Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-22T00:25:10+00:00",
+     "dateModified": "2026-10-22T00:27:32+00:00",
+     "description": "James Wiseman's salary is $3,066,143 on a one-year minimum contract with the New York Knicks in 2026-27, not guaranteed until January 10, 2027.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/james-wiseman/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/james-wiseman/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/james-wiseman/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/james-wiseman/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "James Wiseman"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-york-knicks/#team",
+     "name": "New York Knicks",
+     "url": "https://nbasalaries.com/teams/new-york-knicks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/james-wiseman/#player",
+     "name": "James Wiseman",
+     "url": "https://nbasalaries.com/players/james-wiseman/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630164/"
+     ],
+     "birthDate": "2001-03-31",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3066143
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/new-york-knicks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "James Wiseman",
+ "wpId": 2259,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630164.png",
+ "nbaId": "1630164",
+ "team": {
+  "slug": "new-york-knicks",
+  "name": "New York Knicks"
+ },
+ "identity": [
+  "Center",
+  "#35"
+ ],
+ "ticker": {
+  "rate": 0.097226756722476,
+  "base": 46055644,
+  "annual": 3066143,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, James Wiseman Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$46,055,644",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $46,055,644 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/james-wiseman",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "James Wiseman’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.07M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#338 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within New York Knicks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$46.06M",
+    "change": {
+     "text": "+$3,066,143",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing James Wiseman’s Salary Trajectory",
+ "graphIntro": "<p>See how Wiseman's pay has moved from <strong>$8.73m</strong> as a rookie in 2020-21 to <strong>$3.07m</strong> this season. The drop came when his rookie contract ended in 2024 and he moved to minimum deals.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$8,730,240",
+   "cap": "8.00%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 2 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$9,166,800",
+   "cap": "8.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 436560,
+    "cap": 0.15537993331861788,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$9,603,360",
+   "cap": "7.77%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 436560,
+    "cap": -0.3882474481409437,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$12,119,440",
+   "cap": "8.91%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2516080,
+    "cap": 1.1437242548838755,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,237,691",
+   "cap": "1.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -9881749,
+    "cap": -7.318311417614446,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$1,131,970",
+   "cap": "0.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1105721,
+    "cap": -0.859695489295904,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$3,066,143",
+   "cap": "1.86%",
+   "payroll": "1.39%",
+   "delta": {
+    "salary": 1934173,
+    "cap": 1.126737586813681,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More New York Knicks Salaries",
+  "cta": {
+   "href": "/teams/new-york-knicks/",
+   "text": "New York Knicks"
+  },
+  "players": [
+   "karl-anthony-towns",
+   "og-anunoby",
+   "jalen-brunson",
+   "mikal-bridges",
+   "josh-hart",
+   "landry-shamet",
+   "jose-alvarado",
+   "miles-mcbride",
+   "andre-drummond",
+   "jordan-clarkson",
+   "pacome-dadiet",
+   "mohamed-diawara"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "James Wiseman’s Career Earnings Since 2020",
+  "intro": "<p>Wiseman has played for Golden State, Detroit and Indiana, and joined New York on a camp contract in September 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2026 Exhibit 9",
+    "range": "$3,066,143 – $3,066,143",
+    "facts": [
+     [
+      "Signed",
+      "16 Sep 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "minimum salary exception"
+     ],
+     [
+      "Contract Base Value",
+      "$3,066,143"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$3,066,143",
+       "n": 3066143,
+       "ch": {
+        "text": "+$1,934,173",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.86%",
+       "n": 1.8587078157868,
+       "ch": {
+        "text": "+1.13 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.39%",
+       "n": 1.3882640822216,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2025 Free Agent",
+    "range": "$1,131,970 – $1,131,970",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$1,131,970",
+       "n": 1131970,
+       "ch": {
+        "text": "−$1,105,721",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "0.73%",
+       "n": 0.73197022897308,
+       "ch": {
+        "text": "−0.86 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25 to 2025-26",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2024 Free Agent",
+    "range": "$2,237,691 – $2,237,691",
+    "facts": [
+     [
+      "Signed",
+      "4 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "minimum salary exception"
+     ],
+     [
+      "Contract Base Value",
+      "$4,784,366"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,237,691",
+       "n": 2237691,
+       "ch": {
+        "text": "−$9,881,749",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.59%",
+       "n": 1.591665718269,
+       "ch": {
+        "text": "−7.32 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2020 Rookie",
+    "range": "$8,730,240 – $12,119,440",
+    "facts": [
+     [
+      "Signed",
+      "26 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$39,619,840"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$8,730,240",
+       "n": 8730240,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.00%",
+       "n": 7.9991203958219,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$9,166,800",
+       "n": 9166800,
+       "ch": {
+        "text": "+$436,560",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "8.15%",
+       "n": 8.1545003291405,
+       "ch": {
+        "text": "+0.16 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$9,603,360",
+       "n": 9603360,
+       "ch": {
+        "text": "+$436,560",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "7.77%",
+       "n": 7.7662528809996,
+       "ch": {
+        "text": "−0.39 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$12,119,440",
+       "n": 12119440,
+       "ch": {
+        "text": "+$2,516,080",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "8.91%",
+       "n": 8.9099771358834,
+       "ch": {
+        "text": "+1.14 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is James Wiseman’s Salary at New York in 2026-27?",
+  "html": "<p>Wiseman earns <strong>$3.07m</strong> in 2026-27 on a one-year minimum contract at <a href=\"/teams/new-york-knicks/\">New York</a>, where he made the opening-night roster as the 14th man. None of it is guaranteed until January 10, 2027.</p><p>His cap hit is <strong>$2.45m</strong>, which is <strong>1.11%</strong> of the club’s <strong>$220.86m</strong> payroll. His career earnings reach <strong>$46.06m</strong> across seven seasons.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for James Wiseman Beyond 2026?",
+  "html": "<p>The contract runs for this season only. If New York keeps him past January 10, 2027, the full <strong>$3.07m</strong> is guaranteed, and he becomes an unrestricted free agent in 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does James Wiseman Earn Over Time?",
+  "intro": "<p>A <strong>$3.07m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$255,512"
+   },
+   {
+    "label": "Per Week",
+    "value": "$58,964"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,400"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$350"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of James Wiseman’s Contract?",
+  "html": "<p>Wiseman signed an Exhibit 9 training camp contract with New York in September 2026, a one-year deal at the minimum for a player with six years of service. It became a standard contract when he made the regular-season roster.</p><p>If New York keeps him past January 10, 2027, the full <strong>$3.07m</strong> is guaranteed. He becomes an unrestricted free agent in 2027.</p>"
+ },
+ "proportions": {
+  "heading": "James Wiseman’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.8587078157868,
+    "value": "1.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.3882640822216,
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wiseman's <strong>$3.07m</strong> takes up <strong>1.86%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$2.45m</strong> cap hit is <strong>1.11%</strong> of the Knicks' <strong>$220.86m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Exhibit 9",
+   "value": "$3,066,143",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "16 Sep 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "minimum salary exception"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "James Wiseman",
+   "value": "#35",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Memphis"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 2"
+    ],
+    [
+     "Team",
+     "New York Knicks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is James Wiseman’s Net Worth in 2026?",
+  "html": "<p>Wiseman’s net worth is estimated at around <strong>$18.42m</strong>, taken from his <strong>$46.06m</strong> in career earnings. No outlet publishes a verified figure for him.</p><p>He played three games at Memphis, and <a href=\"/teams/golden-state-warriors/\">Golden State</a> took him second overall in the 2020 draft at 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$18M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is James Wiseman Paid the Veteran Minimum?",
+  "html": "<p>Wiseman is paid <strong>$3.07m</strong> because that is the league minimum for a player with six years of service, and New York signed him on a camp deal rather than for a set role.</p><ul><li>He went second overall in 2020, and his rookie contract paid <strong>$39.62m</strong> over four seasons.</li><li>Injuries cost him most of two seasons: a torn meniscus in 2021 and a torn Achilles tendon in October 2024.</li><li>He played for Golden State, Detroit and Indiana before New York.</li><li>His cap hit is <strong>$2.45m</strong>, because a one-year minimum deal for a veteran counts at the two-year rate and the league covers the rest.</li><li>He is the 14th man on the roster.</li></ul><p>He earns less this season than in any year of his rookie deal.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

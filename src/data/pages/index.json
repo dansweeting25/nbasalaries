@@ -1,0 +1,600 @@
+{
+ "name": "index",
+ "meta": {
+  "title": "NBA Player Salaries and Contracts 2026 | $566k to $62.6M",
+  "description": "All 526 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "website",
+   "og:title": "NBA Player Salaries and Contracts 2026 | $566k to $62.6M",
+   "og:description": "All 526 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+   "og:url": "https://nbasalaries.com/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T11:47:32+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Player Salaries and Contracts 2026 | $566k to $62.6M",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-01-09T20:16:04+00:00",
+     "dateModified": "2026-09-21T11:47:32+00:00",
+     "description": "All 526 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/#list"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "ItemList",
+     "@id": "https://nbasalaries.com/#list",
+     "name": "NBA player salaries 2026-27",
+     "itemListOrder": "https://schema.org/ItemListOrderDescending",
+     "numberOfItems": 25,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "url": "https://nbasalaries.com/players/stephen-curry/",
+       "name": "Stephen Curry"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "url": "https://nbasalaries.com/players/nikola-jokic/",
+       "name": "Nikola Jokić"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "url": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+       "name": "Giannis Antetokounmpo"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "url": "https://nbasalaries.com/players/anthony-davis/",
+       "name": "Anthony Davis"
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "url": "https://nbasalaries.com/players/jayson-tatum/",
+       "name": "Jayson Tatum"
+      },
+      {
+       "@type": "ListItem",
+       "position": 6,
+       "url": "https://nbasalaries.com/players/joel-embiid/",
+       "name": "Joel Embiid"
+      },
+      {
+       "@type": "ListItem",
+       "position": 7,
+       "url": "https://nbasalaries.com/players/karl-anthony-towns/",
+       "name": "Karl-Anthony Towns"
+      },
+      {
+       "@type": "ListItem",
+       "position": 8,
+       "url": "https://nbasalaries.com/players/jaylen-brown/",
+       "name": "Jaylen Brown"
+      },
+      {
+       "@type": "ListItem",
+       "position": 9,
+       "url": "https://nbasalaries.com/players/devin-booker/",
+       "name": "Devin Booker"
+      },
+      {
+       "@type": "ListItem",
+       "position": 10,
+       "url": "https://nbasalaries.com/players/jimmy-butler/",
+       "name": "Jimmy Butler III"
+      },
+      {
+       "@type": "ListItem",
+       "position": 11,
+       "url": "https://nbasalaries.com/players/paul-george/",
+       "name": "Paul George"
+      },
+      {
+       "@type": "ListItem",
+       "position": 12,
+       "url": "https://nbasalaries.com/players/kawhi-leonard/",
+       "name": "Kawhi Leonard"
+      },
+      {
+       "@type": "ListItem",
+       "position": 13,
+       "url": "https://nbasalaries.com/players/evan-mobley/",
+       "name": "Evan Mobley"
+      },
+      {
+       "@type": "ListItem",
+       "position": 14,
+       "url": "https://nbasalaries.com/players/cade-cunningham/",
+       "name": "Cade Cunningham"
+      },
+      {
+       "@type": "ListItem",
+       "position": 15,
+       "url": "https://nbasalaries.com/players/donovan-mitchell/",
+       "name": "Donovan Mitchell"
+      },
+      {
+       "@type": "ListItem",
+       "position": 16,
+       "url": "https://nbasalaries.com/players/jamal-murray/",
+       "name": "Jamal Murray"
+      },
+      {
+       "@type": "ListItem",
+       "position": 17,
+       "url": "https://nbasalaries.com/players/deaaron-fox/",
+       "name": "De&#8217;Aaron Fox"
+      },
+      {
+       "@type": "ListItem",
+       "position": 18,
+       "url": "https://nbasalaries.com/players/bam-adebayo/",
+       "name": "Bam Adebayo"
+      },
+      {
+       "@type": "ListItem",
+       "position": 19,
+       "url": "https://nbasalaries.com/players/luka-doncic/",
+       "name": "Luka Dončić"
+      },
+      {
+       "@type": "ListItem",
+       "position": 20,
+       "url": "https://nbasalaries.com/players/trae-young/",
+       "name": "Trae Young"
+      },
+      {
+       "@type": "ListItem",
+       "position": 21,
+       "url": "https://nbasalaries.com/players/jaren-jackson-jr/",
+       "name": "Jaren Jackson Jr."
+      },
+      {
+       "@type": "ListItem",
+       "position": 22,
+       "url": "https://nbasalaries.com/players/zach-lavine/",
+       "name": "Zach LaVine"
+      },
+      {
+       "@type": "ListItem",
+       "position": 23,
+       "url": "https://nbasalaries.com/players/pascal-siakam/",
+       "name": "Pascal Siakam"
+      },
+      {
+       "@type": "ListItem",
+       "position": 24,
+       "url": "https://nbasalaries.com/players/tyrese-haliburton/",
+       "name": "Tyrese Haliburton"
+      },
+      {
+       "@type": "ListItem",
+       "position": 25,
+       "url": "https://nbasalaries.com/players/anthony-edwards/",
+       "name": "Anthony Edwards"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "h1",
+   "text": "NBA Player Salaries & Contracts, 2026–27"
+  },
+  {
+   "type": "html",
+   "html": "<p>Every NBA player salary for the 2026–27 season, plus contract details, salary history, net worth, and team-by-team breakdowns.</p>"
+  },
+  {
+   "type": "stats",
+   "items": [
+    [
+     "Players",
+     "526"
+    ],
+    [
+     "Combined Salary",
+     "$5.86B"
+    ],
+    [
+     "Average Salary",
+     "$11.15M"
+    ],
+    [
+     "Median Salary",
+     "$5.09M"
+    ]
+   ]
+  },
+  {
+   "type": "updated",
+   "label": "Last Updated:",
+   "date": "December 2, 2026",
+   "datetime": null
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "#salary-directory",
+     "text": "2026–27 salaries"
+    },
+    {
+     "type": "button",
+     "href": "#browse-teams",
+     "text": "Browse teams"
+    },
+    {
+     "type": "button",
+     "href": "#cap-guide",
+     "text": "Cap & tax guide"
+    },
+    {
+     "type": "button",
+     "href": "#salary-faq",
+     "text": "FAQs"
+    }
+   ]
+  },
+  {
+   "type": "directory"
+  },
+  {
+   "type": "anchor",
+   "id": "how-much-nba-players-paid"
+  },
+  {
+   "type": "h2",
+   "text": "How Much Are NBA Players Paid?",
+   "id": "how-much-nba-players-paid"
+  },
+  {
+   "type": "html",
+   "html": "<p>NBA players earn an average of <strong>$11.15M</strong> in 2026–27, but the typical player makes far less: the median salary is <strong>$5.09M</strong>. Pay ranges from $565,735 on a two-way contract to $62.59M for Stephen Curry, and the league’s 526 players earn $5.86B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "highest-paid-nba-players"
+  },
+  {
+   "type": "bars",
+   "title": "Top 5 Salaries, 2026–27",
+   "items": [
+    {
+     "href": "/players/stephen-curry/",
+     "name": "Stephen Curry",
+     "value": "$62.59M",
+     "bar": 100,
+     "sub": "Golden State Warriors",
+     "color": "#1D428A"
+    },
+    {
+     "href": "/players/nikola-jokic/",
+     "name": "Nikola Jokić",
+     "value": "$59.03M",
+     "bar": 94.32,
+     "sub": "Denver Nuggets",
+     "color": "#0E2240"
+    },
+    {
+     "href": "/players/anthony-davis/",
+     "name": "Anthony Davis",
+     "value": "$58.46M",
+     "bar": 93.4,
+     "sub": "Washington Wizards",
+     "color": "#002B5C"
+    },
+    {
+     "href": "/players/giannis-antetokounmpo/",
+     "name": "Giannis Antetokounmpo",
+     "value": "$58.46M",
+     "bar": 93.4,
+     "sub": "Miami Heat",
+     "color": "#98002E"
+    },
+    {
+     "href": "/players/jayson-tatum/",
+     "name": "Jayson Tatum",
+     "value": "$58.46M",
+     "bar": 93.4,
+     "sub": "Boston Celtics",
+     "color": "#007A33"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "type": "h2",
+   "text": "Who Are the Highest-Paid NBA Players?",
+   "id": "highest-paid-nba-players"
+  },
+  {
+   "type": "html",
+   "html": "<p>Stephen Curry is the highest-paid NBA player in 2026–27 at <strong>$62,587,158</strong>, followed by Nikola Jokić, Anthony Davis, Giannis Antetokounmpo, and Jayson Tatum.</p><p>Together, the top five earn $296.99M, or 5.1% of all player salaries this season. Each is on a maximum-level contract tied to the salary cap.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "lowest-paid-nba-players"
+  },
+  {
+   "type": "h2",
+   "text": "Who Are the Lowest-Paid NBA Players?",
+   "id": "lowest-paid-nba-players"
+  },
+  {
+   "type": "html",
+   "html": "<p>The lowest standard NBA salary in 2026–27 is <strong>$1,357,763</strong>, the minimum for a player with no NBA experience. 11 players are on exactly that figure, including Alpha Diallo, Bogoljub Marković, and Bruce Thornton.</p><p>Two-way contracts pay even less: a flat $565,735, half the rookie minimum, for players who split time between the NBA and the G League. 90 players are on two-way deals this season.</p>"
+  },
+  {
+   "type": "bars",
+   "title": "Lowest Standard Salaries, 2026–27",
+   "items": [
+    {
+     "href": "/players/alpha-diallo/",
+     "name": "Alpha Diallo",
+     "value": "$1.36M",
+     "bar": 12.18,
+     "sub": "Denver Nuggets",
+     "color": "#0E2240"
+    },
+    {
+     "href": "/players/bogoljub-markovic/",
+     "name": "Bogoljub Marković",
+     "value": "$1.36M",
+     "bar": 12.18,
+     "sub": "Milwaukee Bucks",
+     "color": "#00471B"
+    },
+    {
+     "href": "/players/bruce-thornton/",
+     "name": "Bruce Thornton",
+     "value": "$1.36M",
+     "bar": 12.18,
+     "sub": "Houston Rockets",
+     "color": "#CE1141"
+    },
+    {
+     "href": "/players/emanuel-sharp/",
+     "name": "Emanuel Sharp",
+     "value": "$1.36M",
+     "bar": 12.18,
+     "sub": "Sacramento Kings",
+     "color": "#5A2D81"
+    },
+    {
+     "href": "/players/henri-veesaar/",
+     "name": "Henri Veesaar",
+     "value": "$1.36M",
+     "bar": 12.18,
+     "sub": "Atlanta Hawks",
+     "color": "#E03A3E"
+    }
+   ],
+   "note": "Bars are drawn against the league average salary of $11.15M."
+  },
+  {
+   "type": "anchor",
+   "id": "browse-teams"
+  },
+  {
+   "type": "h2",
+   "text": "Browse NBA Salaries by Team",
+   "id": "browse-teams"
+  },
+  {
+   "type": "html",
+   "html": "<p>Choose a franchise to explore its roster, payroll and player contracts. The six divisions make it easy to compare familiar rivals.</p>"
+  },
+  {
+   "type": "teamgroups",
+   "groups": [
+    {
+     "title": "Atlantic Division",
+     "teams": [
+      "boston-celtics",
+      "brooklyn-nets",
+      "new-york-knicks",
+      "philadelphia-76ers",
+      "toronto-raptors"
+     ]
+    },
+    {
+     "title": "Central Division",
+     "teams": [
+      "chicago-bulls",
+      "cleveland-cavaliers",
+      "detroit-pistons",
+      "indiana-pacers",
+      "milwaukee-bucks"
+     ]
+    },
+    {
+     "title": "Southeast Division",
+     "teams": [
+      "atlanta-hawks",
+      "charlotte-hornets",
+      "miami-heat",
+      "orlando-magic",
+      "washington-wizards"
+     ]
+    },
+    {
+     "title": "Northwest Division",
+     "teams": [
+      "denver-nuggets",
+      "minnesota-timberwolves",
+      "oklahoma-city-thunder",
+      "portland-trail-blazers",
+      "utah-jazz"
+     ]
+    },
+    {
+     "title": "Pacific Division",
+     "teams": [
+      "golden-state-warriors",
+      "los-angeles-clippers",
+      "los-angeles-lakers",
+      "phoenix-suns",
+      "sacramento-kings"
+     ]
+    },
+    {
+     "title": "Southwest Division",
+     "teams": [
+      "dallas-mavericks",
+      "houston-rockets",
+      "memphis-grizzlies",
+      "new-orleans-pelicans",
+      "san-antonio-spurs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "salary-faq"
+  },
+  {
+   "type": "h2",
+   "text": "NBA Salary Questions",
+   "id": "salary-faq"
+  },
+  {
+   "type": "faqs",
+   "items": [
+    {
+     "type": "faq",
+     "q": "What Is the Average NBA Salary?",
+     "a": "<p>The average NBA salary for 2026–27 is $11.15M across the 526 players in our database, including two-way contracts. The median is much lower at $5.09M, because a small group of maximum contracts pulls the average up.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "What Is the NBA Minimum Salary?",
+     "a": "<p>For 2026–27, the minimum salary for a player with no NBA experience is $1,357,763. The minimum rises with years of service, so veterans on minimum deals earn more. Two-way contracts pay a flat $565,735.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Does the NBA Have a Salary Cap?",
+     "a": "<p>Yes. The 2026–27 salary cap is $164,961,000. It is a soft cap, so teams can exceed it using exceptions such as Bird rights, but spending above $200,428,000 triggers the luxury tax, and the first apron ($209,015,000) and second apron ($221,686,000) add further roster-building limits.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "What Season Do These NBA Salaries Cover?",
+     "a": "<p>The directory covers 2026–27. Player profiles separate annual salaries from whole-contract values and historical earnings.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Why Can an NBA Team Spend Above the Salary Cap?",
+     "a": "<p>The NBA uses a soft cap. Teams can use permitted exceptions, including some mechanisms for retaining their own players, to exceed it. Tax and apron rules impose separate costs and restrictions.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Does the Highest Payroll Mean the Highest Luxury-Tax Bill?",
+     "a": "<p>No. Active roster payroll, tax salary and apron salary can differ. Repeater status and the amount above the tax threshold also affect the bill.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Are Future Salaries Guaranteed?",
+     "a": "<p>Not necessarily. Future schedules can include options and non-guaranteed salary. A scheduled payment and a fully guaranteed obligation are different things.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Can I Browse the Data for Free?",
+     "a": "<p>Yes. Player and team profiles, salary tables and contract information are available without a paid subscription.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "How Do I Report a Correction?",
+     "a": "<p>Use our contact form and include the player or team, the season, the detail to check and a supporting source if you have one.</p>"
+    }
+   ]
+  }
+ ]
+}

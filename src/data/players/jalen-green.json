@@ -1,0 +1,770 @@
+{
+ "slug": "jalen-green",
+ "meta": {
+  "title": "Jalen Green 2026 Salary and Phoenix Suns Contract Details",
+  "description": "Jalen Green is paid a salary of $36,000,000 by the Suns in 2026-27, running to free agency in 2028, as part of a contract worth $105,333,333.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jalen-green/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jalen Green 2026 Salary and Phoenix Suns Contract Details",
+   "og:description": "Jalen Green is paid a salary of $36,000,000 by the Suns in 2026-27, running to free agency in 2028, as part of a contract worth $105,333,333.",
+   "og:url": "https://nbasalaries.com/players/jalen-green/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:58:44+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630224.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630224.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jalen-green/",
+     "url": "https://nbasalaries.com/players/jalen-green/",
+     "name": "Jalen Green 2026 Salary and Phoenix Suns Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:23:50+00:00",
+     "dateModified": "2026-10-22T01:58:44+00:00",
+     "description": "Jalen Green is paid a salary of $36,000,000 by the Suns in 2026-27, running to free agency in 2028, as part of a contract worth $105,333,333.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jalen-green/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jalen-green/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jalen-green/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jalen-green/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jalen Green"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jalen-green/#player",
+     "name": "Jalen Green",
+     "url": "https://nbasalaries.com/players/jalen-green/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630224.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630224/"
+     ],
+     "birthDate": "2002-02-09",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 36000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jalen Green",
+ "wpId": 1425,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630224.png",
+ "nbaId": "1630224",
+ "team": {
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
+ },
+ "identity": [
+  "Guard",
+  "#4"
+ ],
+ "ticker": {
+  "rate": 1.1415525114155,
+  "base": 110393067,
+  "annual": 36000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jalen Green Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$110,393,067",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $110,393,067 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jalen-green",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jalen Green’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$36.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#49 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "21.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "18.89%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Phoenix Suns"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$110.39M",
+    "change": {
+     "text": "+$36,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jalen Green’s Salary Trajectory",
+ "graphIntro": "<p>See how Green's pay has moved from <strong>$8.99m</strong> as a rookie in 2021-22 to <strong>$36m</strong> this season. The jump in 2025-26 is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$8,992,200",
+   "cap": "8.00%",
+   "payroll": "Not verified",
+   "draft": "2021 round 1, 2 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$9,441,840",
+   "cap": "7.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 449640,
+    "cap": -0.36355020280103023,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$9,891,480",
+   "cap": "7.27%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 449640,
+    "cap": -0.36360722105922516,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$12,483,048",
+   "cap": "8.88%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2591568,
+    "cap": 1.6071461689696518,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$33,584,499",
+   "cap": "21.72%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 21101451,
+    "cap": 12.837706804308727,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$36,000,000",
+   "cap": "21.82%",
+   "payroll": "18.89%",
+   "delta": {
+    "salary": 2415501,
+    "cap": 0.1064629161801065,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Phoenix Suns Salaries",
+  "cta": {
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
+  },
+  "players": [
+   "devin-booker",
+   "miles-bridges",
+   "dillon-brooks",
+   "mark-williams",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "jordan-goodwin",
+   "koa-peat",
+   "ryan-dunn",
+   "jamaree-bouyea",
+   "oso-ighodaro"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jalen Green’s Career Earnings Since 2021",
+  "intro": "<p>Green has signed two contracts in six seasons, both with Houston. Phoenix has paid the second since the trade.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2024 Rookie Extension",
+    "range": "$33,584,499 – $36,000,000",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$105,333,333"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$33,584,499",
+       "n": 33584499,
+       "ch": {
+        "text": "+$21,101,451",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "21.72%",
+       "n": 21.716877146016,
+       "ch": {
+        "text": "+12.84 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$36,000,000",
+       "n": 36000000,
+       "ch": {
+        "text": "+$2,415,501",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "21.82%",
+       "n": 21.823340062197,
+       "ch": {
+        "text": "+0.11 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "18.89%",
+       "n": 18.889800858157,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2021 Rookie",
+    "range": "$8,992,200 – $12,483,048",
+    "facts": [
+     [
+      "Signed",
+      "4 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$40,808,448"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "19",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$8,992,200",
+       "n": 8992200,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.00%",
+       "n": 7.9991815965983,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$9,441,840",
+       "n": 9441840,
+       "ch": {
+        "text": "+$449,640",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "7.64%",
+       "n": 7.6356313937973,
+       "ch": {
+        "text": "−0.36 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$9,891,480",
+       "n": 9891480,
+       "ch": {
+        "text": "+$449,640",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.27%",
+       "n": 7.272024172738,
+       "ch": {
+        "text": "−0.36 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$12,483,048",
+       "n": 12483048,
+       "ch": {
+        "text": "+$2,591,568",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.88%",
+       "n": 8.8791703417077,
+       "ch": {
+        "text": "+1.61 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jalen Green’s Salary in 2026-27?",
+  "html": "<p>Green earns <strong>$36m</strong> in 2026-27, second at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the second year of a three-year extension. It rises from <strong>$33.58m</strong> last season.</p><p>His career earnings come to <strong>$110.39m</strong> across six seasons. The salary is <strong>18.89%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jalen Green Beyond 2026?",
+  "html": "<p>One more season follows this one, a player option on 2027-28 he can decline by June 29, 2027. Declining it would put him in free agency at 26.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jalen Green Earn Over Time?",
+  "intro": "<p>A <strong>$36m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,000,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$692,308"
+   },
+   {
+    "label": "Per Day",
+    "value": "$98,630"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,110"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$68"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Jalen Green’s Contract With the Suns?",
+  "html": "<p>Green signed a three-year extension worth <strong>$105.33m</strong> with <a href=\"/teams/houston-rockets/\">Houston</a> in 2024, all of it guaranteed. Phoenix took the contract on when it traded for him.</p><p>It carried a 10% trade bonus, which the move triggered and paid him <strong>$502,332</strong>. The final season is a player option with a June 29, 2027 deadline.</p>"
+ },
+ "proportions": {
+  "heading": "Jalen Green’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 21.823340062197,
+    "value": "21.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 18.889800858157,
+    "value": "18.89%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Green's <strong>$36m</strong> takes up <strong>21.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>18.89%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Rookie Extension",
+   "value": "$105,333,333",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "21 Oct 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$105,333,333"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jalen Green",
+   "value": "#4",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2021 · Round 1 · No. 2"
+    ],
+    [
+     "Team",
+     "Phoenix Suns"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jalen Green’s Estimated Net Worth?",
+  "html": "<p>Green’s net worth is estimated at around <strong>$44.16m</strong>, taken from his <strong>$110.39m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He never played college basketball and Houston took him second overall in 2021, six months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$44M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jalen Green Paid $36m on His Rookie Extension?",
+  "html": "<p>Green is paid <strong>$36m</strong> because a second overall pick who reaches his rookie extension gets paid on draft position as much as anything, and Houston paid it before he left.</p><ul><li>He went second in 2021 and his rookie contract was worth <strong>$40.81m</strong>.</li><li>Houston exercised both options on it, in 2022 and 2023.</li><li>The extension is <strong>$105.33m</strong> over three years, fully guaranteed.</li><li>Its 10% trade bonus paid him <strong>$502,332</strong> when Phoenix acquired him.</li><li>His salary went from <strong>$12.48m</strong> to <strong>$33.58m</strong> in one year.</li></ul><p>He reached the NBA at 19 without playing college basketball.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

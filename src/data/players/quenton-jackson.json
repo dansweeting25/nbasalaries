@@ -1,0 +1,506 @@
+{
+ "slug": "quenton-jackson",
+ "meta": {
+  "title": "Quenton Jackson Salary 2026: Indiana Deal Explained",
+  "description": "Quenton Jackson's salary at the Pacers is $2,584,539 for 2026-27, due for free agency in 2028. The deal is worth $6,120,834 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/quenton-jackson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Quenton Jackson Salary 2026: Indiana Deal Explained",
+   "og:description": "Quenton Jackson's salary at the Pacers is $2,584,539 for 2026-27, due for free agency in 2028. The deal is worth $6,120,834 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/quenton-jackson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:17+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631245.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631245.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/quenton-jackson/",
+     "url": "https://nbasalaries.com/players/quenton-jackson/",
+     "name": "Quenton Jackson Salary 2026: Indiana Deal Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:57:34+00:00",
+     "dateModified": "2026-09-21T20:34:17+00:00",
+     "description": "Quenton Jackson's salary at the Pacers is $2,584,539 for 2026-27, due for free agency in 2028. The deal is worth $6,120,834 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/quenton-jackson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/quenton-jackson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/quenton-jackson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/quenton-jackson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Quenton Jackson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/indiana-pacers/#team",
+     "name": "Indiana Pacers",
+     "url": "https://nbasalaries.com/teams/indiana-pacers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/quenton-jackson/#player",
+     "name": "Quenton Jackson",
+     "url": "https://nbasalaries.com/players/quenton-jackson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631245.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631245/"
+     ],
+     "birthDate": "1998-09-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2584539
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/indiana-pacers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Quenton Jackson",
+ "wpId": 1120,
+ "accent": "#002D62",
+ "accentText": "#002D62",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631245.png",
+ "nbaId": "1631245",
+ "team": {
+  "slug": "indiana-pacers",
+  "name": "Indiana Pacers"
+ },
+ "identity": [
+  "Guard",
+  "#29"
+ ],
+ "ticker": {
+  "rate": 0.081955194063927,
+  "base": 2584539,
+  "annual": 2584539,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Quenton Jackson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,584,539",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,584,539 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/quenton-jackson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Quenton Jackson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.58M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#377 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Indiana Pacers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.58M",
+    "change": {
+     "text": "+$2,584,539",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Quenton Jackson’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,584,539",
+   "cap": "1.57%",
+   "payroll": "1.25%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Indiana Pacers Salaries",
+  "cta": {
+   "href": "/teams/indiana-pacers/",
+   "text": "Indiana Pacers"
+  },
+  "players": [
+   "pascal-siakam",
+   "tyrese-haliburton",
+   "ivica-zubac",
+   "andrew-nembhard",
+   "obi-toppin",
+   "aaron-nesmith",
+   "tj-mcconnell",
+   "jarace-walker",
+   "kelly-oubre-jr",
+   "ben-sheppard",
+   "larry-nance-jr",
+   "jay-huff"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Quenton Jackson’s Career Earnings",
+  "intro": "<p>Jackson has signed seven contracts in five seasons, at Washington, Chicago and Indiana.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2026 Rest-of-season",
+    "range": "$2,584,539 – $2,584,539",
+    "facts": [
+     [
+      "Signed",
+      "28 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$6,120,834"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,584,539",
+       "n": 2584539,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.57%",
+       "n": 1.5667575972503,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.25%",
+       "n": 1.2528065084112,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Pacers Paying Quenton Jackson in 2026-27?",
+  "html": "<p>Jackson earns <strong>$2.58m</strong> in 2026-27, thirteenth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the first full standard salary of his career.</p><p>The four seasons before this one were spent on two-way and training camp contracts with no published figures. The salary is <strong>1.25%</strong> of Indiana’s <strong>$206.30m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Quenton Jackson Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$3.54m</strong> between them. The 2027-28 season becomes guaranteed two days after the 2027 draft, and he reaches free agency in 2028 at 29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Quenton Jackson Earn Over Time?",
+  "intro": "<p>A <strong>$2.58m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$215,378"
+   },
+   {
+    "label": "Per Week",
+    "value": "$49,703"
+   },
+   {
+    "label": "Per Day",
+    "value": "$7,081"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$295"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Quenton Jackson’s Contract Worth at Indiana?",
+  "html": "<p>Jackson signed a three-year contract worth <strong>$6.12m</strong> with Indiana on February 28, 2026 at the veteran minimum, with <strong>$2.58m</strong> guaranteed.</p><p>This season carried only <strong>$275k</strong> of protection until it became fully guaranteed on July 15, 2026. The third season becomes guaranteed two days after the 2027 draft.</p>"
+ },
+ "proportions": {
+  "heading": "Quenton Jackson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.5667575972503,
+    "value": "1.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.2528065084112,
+    "value": "1.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jackson's <strong>$2.58m</strong> takes up <strong>1.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.25%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rest-of-season",
+   "value": "$6,120,834",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "28 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$2,584,539"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Quenton Jackson",
+   "value": "#29",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Texas A&M"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Indiana Pacers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Quenton Jackson’s Net Worth?",
+  "html": "<p>Jackson’s net worth is estimated at around <strong>$1.03m</strong>, taken from the <strong>$2.58m</strong> he is contracted to earn this season. No published figures exist for his earlier seasons.</p><p>He played at Texas A&amp;M, went undrafted in 2022, and spent the next four years moving between two-way contracts, training camp deals and the development league at <a href=\"/teams/washington-wizards/\">Washington</a>, <a href=\"/teams/chicago-bulls/\">Chicago</a> and Indiana.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Quenton Jackson on a Rest-of-Season Contract?",
+  "html": "<p>Jackson is paid <strong>$2.58m</strong> because the veteran minimum is what a guard gets when a club converts him off a two-way contract, and this is the first time anyone has done it for him.</p><ul><li>He went undrafted in 2022 and signed six contracts before this one.</li><li>Four of those were two-way or training camp deals, which cap what a player can be paid.</li><li>He turned 28 in September, older than most players on a first standard contract.</li><li>Only <strong>$2.58m</strong> of the <strong>$6.12m</strong> was guaranteed at signing, so the club keeps the choice on the rest.</li><li>He plays behind Haliburton, Nembhard and McConnell, so the minutes are what they are.</li></ul><p>Indiana has signed him four separate times since March 2024.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

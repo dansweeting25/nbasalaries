@@ -1,0 +1,578 @@
+{
+ "slug": "amari-williams",
+ "meta": {
+  "title": "Amari Williams Salary 2026: Celtics Pay in 2026-27",
+  "description": "Amari Williams's salary is $679,042 with the Boston Celtics in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/amari-williams/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Amari Williams Salary 2026: Celtics Pay in 2026-27",
+   "og:description": "Amari Williams's salary is $679,042 with the Boston Celtics in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/amari-williams/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:03:44+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642873.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642873.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/amari-williams/",
+     "url": "https://nbasalaries.com/players/amari-williams/",
+     "name": "Amari Williams Salary 2026: Celtics Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T20:46:19+00:00",
+     "dateModified": "2026-10-22T00:03:44+00:00",
+     "description": "Amari Williams's salary is $679,042 with the Boston Celtics in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/amari-williams/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/amari-williams/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/amari-williams/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/amari-williams/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Amari Williams"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/amari-williams/#player",
+     "name": "Amari Williams",
+     "url": "https://nbasalaries.com/players/amari-williams/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642873.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642873/"
+     ],
+     "birthDate": "2002-01-28",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 679042
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Amari Williams",
+ "wpId": 885,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642873.png",
+ "nbaId": "1642873",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Center",
+  "#77"
+ ],
+ "ticker": {
+  "rate": 0.021532280568239,
+  "base": 1169170,
+  "annual": 679042,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Amari Williams Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,169,170",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,169,170 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/amari-williams",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Amari Williams’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#437 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.17M",
+    "change": {
+     "text": "+$679,042",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Amari Williams’s Salary Trajectory",
+ "graphIntro": "<p>See how Williams's pay has moved from <strong>$490.13k</strong> in 2025-26 to <strong>$679.04k</strong> this season. Both figures come from two-way contracts, which pay a fixed share of the rookie minimum.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$490,128",
+   "cap": "0.32%",
+   "payroll": "Not verified",
+   "draft": "2025 round 2, 46 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$679,042",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "delta": {
+    "salary": 188914,
+    "cap": 0.09470449912225726,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Amari Williams’s Career Earnings Since 2025",
+  "intro": "<p>Williams has signed three contracts with Boston in two seasons, all of them two-way or minimum deals.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2026 two-way",
+    "range": "$0.68m",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$679,042"
+     ]
+    ],
+    "context": "<p>Boston signed him to a fresh two-way contract on July 1, 2026 worth $679.04k with $91k guaranteed. It's his third contract with the club in under a year, and it keeps him in the organization without using a standard roster place.</p>",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$679,042",
+       "n": 679042,
+       "ch": {
+        "text": "+$188,914",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41163790229206,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.34170379358229,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2025 two-way",
+    "range": "$0.64m",
+    "facts": [
+     [
+      "Signed",
+      "15 Aug 2025"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$636,435"
+     ]
+    ],
+    "context": "<p>Boston took Williams 46th in the 2025 draft and signed him to a two-way contract on August 15 worth $636.44k with nothing guaranteed. He'd come from the United Kingdom, spent four years at Drexel and a fifth at Kentucky, and arrived at 23 with more college basketball behind him than most second-round picks.</p>",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$490,128",
+       "n": 490128,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.32%",
+       "n": 0.3169334031698,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Amari Williams’s Salary in 2026-27?",
+  "html": "<p>Williams earns <strong>$679.04k</strong> in 2026-27 on a two-way contract, up from <strong>$490.13k</strong> last season. He’s fifteenth at <a href=\"/teams/boston-celtics/\">Boston</a>, and only two-way players are paid less.</p><p>Only <strong>$91k</strong> of this year’s figure is guaranteed. His career earnings so far come to <strong>$1.17m</strong> across two seasons. The salary is not counted in Boston’s <strong>$198.72m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Amari Williams Beyond 2026?",
+  "html": "<p>Williams's two-way contract runs to the end of this season. Boston can convert him to a standard deal at any point, and if it doesn't he becomes a free agent in the summer. At 24 with two seasons behind him, the next contract is usually the one that decides whether a career continues at this level.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Amari Williams Earn Over Time?",
+  "intro": "<p>A <strong>$679.04k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,587"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,059"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$78"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Amari Williams’s Contract Worth?",
+  "html": "<p>Williams signed his current two-way contract with Boston on July 1, 2026, worth <strong>$679.04k</strong> with <strong>$91k</strong> guaranteed.</p><p>Two-way players split their time between the NBA roster and the G League, and they don’t occupy one of the 15 standard roster places. A club can promote a two-way player to a standard contract at any point in the season.</p>"
+ },
+ "proportions": {
+  "heading": "Amari Williams’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41163790229206,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.34170379358229,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Williams's <strong>$679.04k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Celtics' <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$679,042",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Amari Williams",
+   "value": "#77",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 46"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Amari Williams’s Net Worth Today?",
+  "html": "<p>Williams’s net worth is estimated at under <strong>$500k</strong>, based on <strong>$1.17m</strong> in career earnings across two seasons. No outlet publishes figures for two-way players.</p><p>Only <strong>$91k</strong> of his current deal is guaranteed, so what he actually banks depends on how much of the season he spends on the roster. He came to the league from the United Kingdom via four years at Drexel and one at Kentucky, which is a longer route in than most.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$470k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Amari Williams Paid a Two-Way Salary?",
+  "html": "<p>Williams is on a two-way contract because he was a second-round pick, and that’s what most of them get.</p><ul><li>He went 46th in 2025, deep into the second round, where no contract is guaranteed and no roster spot is promised.</li><li>Two-way deals let Boston develop him in the G League without spending one of its 15 standard roster places.</li><li>He’s a seven-footer who passes well for his size, which is an unusual combination and the reason a club invested a pick at all.</li><li>Boston already has <a href=\"/players/mitchell-robinson/\">Mitchell Robinson</a>, <a href=\"/players/luka-garza/\">Luka Garza</a> and <a href=\"/players/neemias-queta/\">Neemias Queta</a> at center, so there are no minutes available to him at NBA level right now.</li><li>He arrived from the UK and spent five years in college basketball, so he’s 24 and further along than a typical second-year player.</li></ul><p>A promotion to a standard contract is available to Boston whenever it decides he’s ready.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

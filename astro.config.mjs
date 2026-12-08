@@ -3,11 +3,11 @@ import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   site: 'https://nbasalaries.com',
-  // WordPress URLs end in a slash; pages build as /path/index.html.
+  // Same URLs as WordPress: every page ends in a slash and builds as /path/index.html.
   trailingSlash: 'ignore',
-  build: { format: 'directory' },
-  // Collapses whitespace like HTML does (Astro 7's default 'jsx' whitespace handling eats spaces the Breakdance markup needs).
+  build: { format: 'directory', inlineStylesheets: 'always' },
   compressHTML: true,
   output: 'static',
   devToolbar: { enabled: false },
+  vite: { build: { assetsInlineLimit: 0 } },
 });

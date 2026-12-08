@@ -1,0 +1,677 @@
+{
+ "slug": "jordan-walsh",
+ "meta": {
+  "title": "Jordan Walsh Salary 2026: Boston Celtics Pay in 2026-27",
+  "description": "Jordan Walsh's salary is $2,406,205 with the Boston Celtics in 2026-27, with 2027-28 also under contract, on a contract worth $7,639,303 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jordan-walsh/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jordan Walsh Salary 2026: Boston Celtics Pay in 2026-27",
+   "og:description": "Jordan Walsh's salary is $2,406,205 with the Boston Celtics in 2026-27, with 2027-28 also under contract, on a contract worth $7,639,303 in total.",
+   "og:url": "https://nbasalaries.com/players/jordan-walsh/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:02+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641775.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641775.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jordan-walsh/",
+     "url": "https://nbasalaries.com/players/jordan-walsh/",
+     "name": "Jordan Walsh Salary 2026: Boston Celtics Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:20:17+00:00",
+     "dateModified": "2026-09-21T20:35:02+00:00",
+     "description": "Jordan Walsh's salary is $2,406,205 with the Boston Celtics in 2026-27, with 2027-28 also under contract, on a contract worth $7,639,303 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jordan-walsh/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jordan-walsh/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jordan-walsh/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jordan-walsh/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jordan Walsh"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jordan-walsh/#player",
+     "name": "Jordan Walsh",
+     "url": "https://nbasalaries.com/players/jordan-walsh/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641775.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641775/"
+     ],
+     "birthDate": "2004-03-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2406205
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jordan Walsh",
+ "wpId": 893,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641775.png",
+ "nbaId": "1641775",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Forward",
+  "#27"
+ ],
+ "ticker": {
+  "rate": 0.076300260020294,
+  "base": 7639302,
+  "annual": 2406205,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jordan Walsh Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$7,639,302",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $7,639,302 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jordan-walsh",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jordan Walsh’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.41M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#398 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.21%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#14 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$7.64M",
+    "change": {
+     "text": "+$2,406,205",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jordan Walsh’s Salary Trajectory",
+ "graphIntro": "<p>See how Walsh's pay has climbed from <strong>$1.12m</strong> as a rookie in 2023-24 to <strong>$2.41m</strong> this season. Second-round contracts start lower than first-round ones and rise more slowly, which is why the line is shallow.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$1,119,563",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2023 round 2, 38 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$1,891,857",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 772294,
+    "cap": 0.5225936004249051,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,221,677",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329820,
+    "cap": 0.09093717217327812,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,406,205",
+   "cap": "1.46%",
+   "payroll": "1.21%",
+   "delta": {
+    "salary": 184528,
+    "cap": 0.022039065176476358,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jordan Walsh’s Career Earnings Since 2023",
+  "intro": "<p>Walsh has signed two contracts with Boston, and the second one hasn't started yet.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2023 Rookie",
+    "range": "$1,119,563 – $2,406,205",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$7,639,303"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$1,119,563",
+       "n": 1119563,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308099484638,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "20",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$1,891,857",
+       "n": 1891857,
+       "ch": {
+        "text": "+$772,294",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3456745952713,
+       "ch": {
+        "text": "+0.52 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,221,677",
+       "n": 2221677,
+       "ch": {
+        "text": "+$329,820",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4366117674446,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,406,205",
+       "n": 2406205,
+       "ch": {
+        "text": "+$184,528",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.46%",
+       "n": 1.458650832621,
+       "ch": {
+        "text": "+0.02 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.21%",
+       "n": 1.2108372922981,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jordan Walsh’s Salary at Boston?",
+  "html": "<p>Walsh earns <strong>$2.41m</strong> in 2026-27, up from <strong>$2.22m</strong> last season and the final year of his rookie contract. He’s fourteenth on the <a href=\"/teams/boston-celtics/\">Boston</a> payroll.</p><p>His career earnings come to <strong>$7.64m</strong> across four seasons, all with Boston. This year’s salary is <strong>1.21%</strong> of the club’s <strong>$198.72m</strong> payroll, and a much larger extension is already agreed to follow it.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jordan Walsh Beyond 2026?",
+  "html": "<p>Walsh's rookie contract ends after this season, and a three-year extension worth <strong>$15m</strong> takes over, with <strong>$10.25m</strong> of it guaranteed. He'll be 25 when it starts. Agreeing it now means he never reaches restricted free agency, which is where a strong season would have pushed the number higher.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jordan Walsh Earn Over Time?",
+  "intro": "<p>A <strong>$2.41m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$200,517"
+   },
+   {
+    "label": "Per Week",
+    "value": "$46,273"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,592"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$275"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Jordan Walsh’s Contract With the Celtics?",
+  "html": "<p>Walsh signed his rookie contract on July 6, 2023, four years and <strong>$7.64m</strong> with <strong>$5.23m</strong> guaranteed, through the second-round exception. The final season was a club option that became fully guaranteed in July.</p><p>Boston has also agreed a three-year extension worth <strong>$15m</strong> with <strong>$10.25m</strong> guaranteed, signed on July 23, 2026 through Bird rights, which begins when the current deal expires.</p>"
+ },
+ "proportions": {
+  "heading": "Jordan Walsh’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.458650832621,
+    "value": "1.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.2108372922981,
+    "value": "1.21%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Walsh's <strong>$2.41m</strong> takes up <strong>1.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.21%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie2026 Rookie Extension",
+   "value": "$7,639,303$15,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$5,233,097"
+    ],
+    [
+     "Status",
+     "Agreed"
+    ],
+    [
+     "Signed / Agreed",
+     "23 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$10,250,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jordan Walsh",
+   "value": "#27",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Arkansas"
+    ],
+    [
+     "Draft",
+     "2023 · Round 2 · No. 38"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jordan Walsh’s Estimated Net Worth?",
+  "html": "<p>Walsh’s net worth is estimated at around <strong>$3.1m</strong>, derived from <strong>$7.64m</strong> in career earnings. Nobody publishes a figure for a player in his fourth season.</p><p>The extension changes the picture. Three years at <strong>$15m</strong> roughly doubles what he’s earned in his career so far, and he’ll be 25 when it starts. Second-round picks who reach a second contract at that age are the exception, because most never get one.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jordan Walsh on a Rookie Contract?",
+  "html": "<p>Walsh is paid <strong>$2.41m</strong> because he was a second-round pick, and Boston has now decided he’s worth considerably more than that.</p><ul><li>He went 38th in 2023, and second-round contracts carry no guaranteed floor, so his whole rookie deal was signed through an exception, because the rookie scale only covers the first round.</li><li>He defends multiple positions at 6’6″, which is the trait that keeps young wings employed while their offense develops.</li><li>He came out of Arkansas at 19 after one college season, so Boston has been developing him and has never needed to rely on him.</li><li>The club exercised and then fully guaranteed his final option year, which is the clearest signal it had made up its mind.</li><li>The <strong>$15m</strong> extension was agreed before he reached restricted free agency, where an outside offer would have set a higher price.</li></ul><p>A second-round pick has turned into a five-year commitment from a club that could have let him go twice.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,1202 @@
+{
+ "slug": "damian-lillard",
+ "meta": {
+  "title": "Damian Lillard Salary 2026 | Trail Blazers Deal and Pay",
+  "description": "What is Damian Lillard's salary? He earns $13,398,000 at the Portland Trail Blazers in 2026-27, fully guaranteed, on a $41,606,000 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/damian-lillard/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Damian Lillard Salary 2026 | Trail Blazers Deal and Pay",
+   "og:description": "What is Damian Lillard's salary? He earns $13,398,000 at the Portland Trail Blazers in 2026-27, fully guaranteed, on a $41,606,000 contract.",
+   "og:url": "https://nbasalaries.com/players/damian-lillard/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:41:04+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203081.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203081.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/damian-lillard/",
+     "url": "https://nbasalaries.com/players/damian-lillard/",
+     "name": "Damian Lillard Salary 2026 | Trail Blazers Deal and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:38:29+00:00",
+     "dateModified": "2026-09-21T22:41:04+00:00",
+     "description": "What is Damian Lillard's salary? He earns $13,398,000 at the Portland Trail Blazers in 2026-27, fully guaranteed, on a $41,606,000 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/damian-lillard/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/damian-lillard/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/damian-lillard/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/damian-lillard/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Damian Lillard"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team",
+     "name": "Portland Trail Blazers",
+     "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/damian-lillard/#player",
+     "name": "Damian Lillard",
+     "url": "https://nbasalaries.com/players/damian-lillard/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203081.png",
+     "sameAs": [
+      "https://www.nba.com/player/203081/"
+     ],
+     "birthDate": "1990-07-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 13398000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Damian Lillard",
+ "wpId": 1452,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203081.png",
+ "nbaId": "203081",
+ "team": {
+  "slug": "portland-trail-blazers",
+  "name": "Portland Trail Blazers"
+ },
+ "identity": [
+  "Guard",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 0.42484779299848,
+  "base": 343396764,
+  "annual": 13398000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Damian Lillard Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$343,396,764",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $343,396,764 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/damian-lillard",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Damian Lillard’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$13.40M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#140 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "6.98%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Portland Trail Blazers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$343.40M",
+    "change": {
+     "text": "+$13,398,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Damian Lillard’s Salary Trajectory",
+ "graphIntro": "<p>See how Lillard's pay has moved from <strong>$3.07m</strong> as a rookie in 2012-13 to a peak of <strong>$48.79m</strong> and <strong>$13.4m</strong> this season. The 2025-26 season is missing because he was paid by two clubs and no single figure was published.</p>",
+ "graph": [
+  {
+   "season": "2012-13",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$3,065,040",
+   "cap": "5.28%",
+   "payroll": "Not verified",
+   "draft": "2012 round 1, 6 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$3,202,920",
+   "cap": "5.46%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 137880,
+    "cap": 0.17782943508823035,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$3,340,920",
+   "cap": "5.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 138000,
+    "cap": -0.16079336794930743,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$4,236,287",
+   "cap": "6.05%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 895367,
+    "cap": 0.7542567114428422,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$24,328,425",
+   "cap": "25.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 20092138,
+    "cap": 19.7901518049138,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$26,153,057",
+   "cap": "26.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1824632,
+    "cap": 0.5504460217886731,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$27,977,689",
+   "cap": "27.46%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1824632,
+    "cap": 1.0719433444795605,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$29,802,321",
+   "cap": "27.31%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1824632,
+    "cap": -0.15787342045558006,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$31,626,953",
+   "cap": "28.98%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1824632,
+    "cap": 1.6718270111783085,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$39,344,900",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7717947,
+    "cap": 6.021666666666665,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$42,492,492",
+   "cap": "34.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147592,
+    "cap": -0.6362524766487425,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$45,640,084",
+   "cap": "33.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147592,
+    "cap": -0.8100433159127007,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$48,787,676",
+   "cap": "34.70%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147592,
+    "cap": 1.1488849182336196,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$13,398,000",
+   "cap": "8.12%",
+   "payroll": "6.98%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Portland Trail Blazers Salaries",
+  "cta": {
+   "href": "/teams/portland-trail-blazers/",
+   "text": "Portland Trail Blazers"
+  },
+  "players": [
+   "ja-morant",
+   "jrue-holiday",
+   "shaedon-sharpe",
+   "toumani-camara",
+   "robert-williams-iii",
+   "scoot-henderson",
+   "deni-avdija",
+   "donovan-clingan",
+   "yang-hansen",
+   "micah-potter",
+   "vit-krejci",
+   "sidy-cissoko"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Damian Lillard’s Career Earnings Since 2012",
+  "intro": "<p>Lillard has signed five contracts in fifteen seasons, all of them with Portland. He was paid by Milwaukee in between without signing there.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2025 Free Agent",
+    "range": "$13,398,000 – $13,398,000",
+    "facts": [
+     [
+      "Signed",
+      "19 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$41,606,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "36",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$13,398,000",
+       "n": 13398000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.12%",
+       "n": 8.1219197264808,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "6.98%",
+       "n": 6.984504144074,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2019 Designated Veteran Extension",
+    "range": "$39,344,900 – $48,787,676",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$176,265,152"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "31",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$39,344,900",
+       "n": 39344900,
+       "ch": {
+        "text": "+$7,717,947",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+6.02 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "32",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$42,492,492",
+       "n": 42492492,
+       "ch": {
+        "text": "+$3,147,592",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "34.36%",
+       "n": 34.363747523351,
+       "ch": {
+        "text": "−0.64 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "33",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$45,640,084",
+       "n": 45640084,
+       "ch": {
+        "text": "+$3,147,592",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "33.55%",
+       "n": 33.553704207439,
+       "ch": {
+        "text": "−0.81 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "34",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$48,787,676",
+       "n": 48787676,
+       "ch": {
+        "text": "+$3,147,592",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "34.70%",
+       "n": 34.702589125672,
+       "ch": {
+        "text": "+1.15 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2020-21",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2015 Designated Rookie Extension",
+    "range": "$24,328,425 – $31,626,953",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2015"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$139,888,445"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "26",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$24,328,425",
+       "n": 24328425,
+       "ch": {
+        "text": "+$20,092,138",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "25.84%",
+       "n": 25.841990376342,
+       "ch": {
+        "text": "+19.79 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "27",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$26,153,057",
+       "n": 26153057,
+       "ch": {
+        "text": "+$1,824,632",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "26.39%",
+       "n": 26.392436398131,
+       "ch": {
+        "text": "+0.55 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "28",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$27,977,689",
+       "n": 27977689,
+       "ch": {
+        "text": "+$1,824,632",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "27.46%",
+       "n": 27.464379742611,
+       "ch": {
+        "text": "+1.07 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "29",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$29,802,321",
+       "n": 29802321,
+       "ch": {
+        "text": "+$1,824,632",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "27.31%",
+       "n": 27.306506322155,
+       "ch": {
+        "text": "−0.16 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "30",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$31,626,953",
+       "n": 31626953,
+       "ch": {
+        "text": "+$1,824,632",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "28.98%",
+       "n": 28.978333333333,
+       "ch": {
+        "text": "+1.67 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2012-13 to 2015-16",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2012 Rookie",
+    "range": "$3,065,040 – $4,236,287",
+    "facts": [
+     [
+      "Signed",
+      "11 Jul 2012"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$13,845,166"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2012-13",
+      "age": "22",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$3,065,040",
+       "n": 3065040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.28%",
+       "n": 5.2805457928468,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "23",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$3,202,920",
+       "n": 3202920,
+       "ch": {
+        "text": "+$137,880",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "5.46%",
+       "n": 5.458375227935,
+       "ch": {
+        "text": "+0.18 pp",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "24",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$3,340,920",
+       "n": 3340920,
+       "ch": {
+        "text": "+$138,000",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "5.30%",
+       "n": 5.2975818599857,
+       "ch": {
+        "text": "−0.16 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "25",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$4,236,287",
+       "n": 4236287,
+       "ch": {
+        "text": "+$895,367",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "6.05%",
+       "n": 6.0518385714286,
+       "ch": {
+        "text": "+0.75 pp",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Damian Lillard’s 2026-27 Salary?",
+  "html": "<p>Lillard earns <strong>$13.4m</strong> in 2026-27, seventh at <a href=\"/teams/portland-trail-blazers/\">Portland</a> on a mid-level contract. It is a long way below the <strong>$48.79m</strong> he earned in 2024-25.</p><p>His career earnings come to <strong>$343.4m</strong> across fifteen seasons. The salary is <strong>6.98%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Damian Lillard Beyond 2026?",
+  "html": "<p>One more season follows this one, a player option on 2027-28 he can decline by June 29, 2027. He would be 37 by then.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Damian Lillard Earn Over Time?",
+  "intro": "<p>A <strong>$13.4m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,116,500"
+   },
+   {
+    "label": "Per Week",
+    "value": "$257,654"
+   },
+   {
+    "label": "Per Day",
+    "value": "$36,707"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,529"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$25"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Damian Lillard’s Contract Worth?",
+  "html": "<p>Lillard signed a three-year contract worth <strong>$41.61m</strong> with Portland in 2025 using the mid-level exception, all of it guaranteed, with a full no-trade clause.</p><p>The final season is a player option with a June 29, 2027 deadline. It returned him to the club he spent eleven seasons at.</p>"
+ },
+ "proportions": {
+  "heading": "Damian Lillard’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.1219197264808,
+    "value": "8.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 6.984504144074,
+    "value": "6.98%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Lillard's <strong>$13.4m</strong> takes up <strong>8.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.98%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Maximum Veteran Extension",
+   "value": "$112,583,016",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$112,583,016"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Damian Lillard",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "Weber State"
+    ],
+    [
+     "Draft",
+     "2012 · Round 1 · No. 6"
+    ],
+    [
+     "Team",
+     "Portland Trail Blazers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Damian Lillard’s Estimated Net Worth?",
+  "html": "<p>Lillard has a published net worth of around <strong>$140m</strong>, against <strong>$343.4m</strong> in career salary. He has significant endorsement income on top, which a figure like this is meant to include.</p><p>He played four seasons at Weber State and Portland took him sixth in 2012, a month before he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$140M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Damian Lillard Paid $13.4m?",
+  "html": "<p>Lillard is paid <strong>$13.4m</strong> because he returned on the mid-level exception, which is what a club can offer without cap space, whatever a player once earned there.</p><ul><li>Portland paid him <strong>$139.89m</strong> and then <strong>$176.27m</strong> on two extensions.</li><li>He earned <strong>$42.49m</strong> in his last season before the trade to <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a>.</li><li>A fourth extension worth <strong>$112.58m</strong> was signed in 2022.</li><li>This contract is <strong>$41.61m</strong> across three years.</li><li>It carries a full no-trade clause.</li></ul><p>He has earned <strong>$343.4m</strong> and is back where he started.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,1154 @@
+{
+ "slug": "aaron-gordon",
+ "meta": {
+  "title": "How Much Is Aaron Gordon Paid? Nuggets Salary 2026",
+  "description": "Aaron Gordon's 2026-27 salary at the Nuggets is $31,978,037, due for free agency in 2029. See the full contract, worth $103,608,840, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/aaron-gordon/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Aaron Gordon Paid? Nuggets Salary 2026",
+   "og:description": "Aaron Gordon's 2026-27 salary at the Nuggets is $31,978,037, due for free agency in 2029. See the full contract, worth $103,608,840, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/aaron-gordon/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:34+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203932.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203932.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/aaron-gordon/",
+     "url": "https://nbasalaries.com/players/aaron-gordon/",
+     "name": "How Much Is Aaron Gordon Paid? Nuggets Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:42:57+00:00",
+     "dateModified": "2026-09-21T20:34:34+00:00",
+     "description": "Aaron Gordon's 2026-27 salary at the Nuggets is $31,978,037, due for free agency in 2029. See the full contract, worth $103,608,840, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/aaron-gordon/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/aaron-gordon/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/aaron-gordon/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/aaron-gordon/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Aaron Gordon"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/aaron-gordon/#player",
+     "name": "Aaron Gordon",
+     "url": "https://nbasalaries.com/players/aaron-gordon/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203932.png",
+     "sameAs": [
+      "https://www.nba.com/player/203932/"
+     ],
+     "birthDate": "1995-09-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 31978037
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Aaron Gordon",
+ "wpId": 992,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203932.png",
+ "nbaId": "203932",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#32"
+ ],
+ "ticker": {
+  "rate": 1.0140169013191,
+  "base": 213637498,
+  "annual": 31978037,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Aaron Gordon Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$213,637,498",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $213,637,498 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/aaron-gordon",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Aaron Gordon’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$31.98M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#59 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "19.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "14.71%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$213.64M",
+    "change": {
+     "text": "+$31,978,037",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Aaron Gordon’s Salary Trajectory",
+ "graphIntro": "<p>See how Gordon's pay has moved from <strong>$3.99m</strong> as a rookie in 2014-15 to <strong>$31.98m</strong> this season. The dip through 2021-22 came from a contract that paid less each year, which is an unusual structure.</p>",
+ "graph": [
+  {
+   "season": "2014-15",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$3,992,040",
+   "cap": "6.33%",
+   "payroll": "Not verified",
+   "draft": "2014 round 1, 4 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$4,171,680",
+   "cap": "5.96%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 179640,
+    "cap": -0.3704975773295125,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$4,351,320",
+   "cap": "4.62%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 179640,
+    "cap": -1.3375104171313854,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$5,504,420",
+   "cap": "5.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1153100,
+    "cap": 0.9327696146240729,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$21,590,909",
+   "cap": "21.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 16086489,
+    "cap": 15.639976533551245,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$19,863,636",
+   "cap": "18.20%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1727273,
+    "cap": -2.9946356525078457,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$18,136,364",
+   "cap": "16.62%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1727272,
+    "cap": -1.5826204874473149,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$16,409,091",
+   "cap": "14.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1727273,
+    "cap": -2.0205051728033006,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$19,690,909",
+   "cap": "15.92%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3281818,
+    "cap": 1.3270529198731147,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$22,266,182",
+   "cap": "16.37%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2575273,
+    "cap": 0.4455947829004536,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$22,841,455",
+   "cap": "16.25%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 575273,
+    "cap": -0.12257774458309711,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$22,841,455",
+   "cap": "14.77%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -1.477027031998336,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$31,978,037",
+   "cap": "19.39%",
+   "payroll": "14.71%",
+   "delta": {
+    "salary": 9136582,
+    "cap": 4.615150242060164,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Aaron Gordon’s Career Earnings Since 2014",
+  "intro": "<p>Gordon has signed four contracts in thirteen seasons, two at Orlando and two at Denver.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2024 Maximum Veteran Extension",
+    "range": "$31,978,037 – $31,978,037",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$103,608,840"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "31",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$31,978,037",
+       "n": 31978037,
+       "ch": {
+        "text": "+$9,136,582",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "19.39%",
+       "n": 19.385210443681,
+       "ch": {
+        "text": "+4.62 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "14.71%",
+       "n": 14.705215538166,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2021 Veteran Extension",
+    "range": "$19,690,909 – $22,841,455",
+    "facts": [
+     [
+      "Signed",
+      "27 Sep 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$86,640,001"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "27",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$19,690,909",
+       "n": 19690909,
+       "ch": {
+        "text": "+$3,281,818",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "15.92%",
+       "n": 15.924070195301,
+       "ch": {
+        "text": "+1.33 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "28",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$22,266,182",
+       "n": 22266182,
+       "ch": {
+        "text": "+$2,575,273",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "16.37%",
+       "n": 16.369664978202,
+       "ch": {
+        "text": "+0.45 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "29",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$22,841,455",
+       "n": 22841455,
+       "ch": {
+        "text": "+$575,273",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "16.25%",
+       "n": 16.247087233619,
+       "ch": {
+        "text": "−0.12 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "30",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$22,841,455",
+       "n": 22841455,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "14.77%",
+       "n": 14.77006020162,
+       "ch": {
+        "text": "−1.48 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2018 Contract",
+    "range": "$16,409,091 – $21,590,909",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$80,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "23",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$21,590,909",
+       "n": 21590909,
+       "ch": {
+        "text": "+$16,086,489",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "21.19%",
+       "n": 21.194778588187,
+       "ch": {
+        "text": "+15.64 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "24",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$19,863,636",
+       "n": 19863636,
+       "ch": {
+        "text": "−$1,727,273",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "18.20%",
+       "n": 18.200142935679,
+       "ch": {
+        "text": "−2.99 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "25",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$18,136,364",
+       "n": 18136364,
+       "ch": {
+        "text": "−$1,727,272",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "16.62%",
+       "n": 16.617522448232,
+       "ch": {
+        "text": "−1.58 pp",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "26",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$16,409,091",
+       "n": 16409091,
+       "ch": {
+        "text": "−$1,727,273",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "14.60%",
+       "n": 14.597017275428,
+       "ch": {
+        "text": "−2.02 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2014-15 to 2017-18",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2014 Rookie",
+    "range": "$3,992,040 – $5,504,420",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2014"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$18,019,460"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2014-15",
+      "age": "19",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$3,992,040",
+       "n": 3992040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "6.33%",
+       "n": 6.3300404344724,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "20",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$4,171,680",
+       "n": 4171680,
+       "ch": {
+        "text": "+$179,640",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "5.96%",
+       "n": 5.9595428571429,
+       "ch": {
+        "text": "−0.37 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "21",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$4,351,320",
+       "n": 4351320,
+       "ch": {
+        "text": "+$179,640",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "4.62%",
+       "n": 4.6220324400115,
+       "ch": {
+        "text": "−1.34 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "22",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$5,504,420",
+       "n": 5504420,
+       "ch": {
+        "text": "+$1,153,100",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "5.55%",
+       "n": 5.5548020546355,
+       "ch": {
+        "text": "+0.93 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Aaron Gordon’s Salary at Denver in 2026-27?",
+  "html": "<p>Gordon earns <strong>$31.98m</strong> in 2026-27, third on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. It jumps from <strong>$22.84m</strong> last season, the first year of a new extension taking effect.</p><p>His career earnings reach <strong>$213.64m</strong> across thirteen seasons. The salary is <strong>14.71%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Aaron Gordon Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, the last of them a player option. He turns 32 in September 2027, and a forward whose value rests on defense usually takes a shorter and smaller deal after that point.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Aaron Gordon Earn Over Time?",
+  "intro": "<p>A <strong>$31.98m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,664,836"
+   },
+   {
+    "label": "Per Week",
+    "value": "$614,962"
+   },
+   {
+    "label": "Per Day",
+    "value": "$87,611"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,650"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$61"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Aaron Gordon’s Contract With the Nuggets?",
+  "html": "<p>Gordon signed a maximum veteran extension on October 21, 2024, three years and <strong>$103.61m</strong> with every dollar guaranteed. The last season is a player option.</p><p>It replaced an extension that had paid him a flat <strong>$22.84m</strong> for two seasons, and the rise this year is <strong>$9.14m</strong>. He reaches free agency in 2029 at 33 if he declines the option.</p>"
+ },
+ "proportions": {
+  "heading": "Aaron Gordon’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 19.385210443681,
+    "value": "19.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 14.705215538166,
+    "value": "14.71%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Gordon's <strong>$31.98m</strong> takes up <strong>19.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>14.71%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Maximum Veteran Extension",
+   "value": "$103,608,840",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "21 Oct 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$103,608,840"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Aaron Gordon",
+   "value": "#32",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "2014 · Round 1 · No. 4"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Aaron Gordon’s Net Worth?",
+  "html": "<p>Published estimates put Gordon’s net worth at around <strong>$50m</strong>, against <strong>$213.64m</strong> in career earnings across thirteen seasons.</p><p><a href=\"/teams/orlando-magic/\">Orlando</a> drafted him fourth in 2014 out of Arizona, and he spent seven seasons there before Denver traded for him in 2021. His first championship came two years after the move.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$50M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Aaron Gordon on a Maximum Deal?",
+  "html": "<p>Gordon is paid <strong>$31.98m</strong> because he defends the opposing team’s best forward and finishes what Jokić creates, which is a specific job on a specific team.</p><ul><li>He guarded the league’s best forwards through the 2023 championship run, which is the work that earned the extension.</li><li>He shoots efficiently on low volume, because almost everything he takes is set up by somebody else.</li><li>He was the fourth pick in 2014, so his earnings started high and have never dropped far.</li><li>He turned 31 in September, and the contract is short enough to end before that becomes a problem.</li><li>The last season is a player option, so the final decision belongs to him.</li></ul><p>He has earned more in his career than every Denver player except Jokić and <a href=\"/players/jamal-murray/\">Jamal Murray</a>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

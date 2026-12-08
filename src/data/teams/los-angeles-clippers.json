@@ -1,0 +1,1891 @@
+{
+ "slug": "los-angeles-clippers",
+ "meta": {
+  "title": "LA Clippers Salaries 2026-27, $180.92M Across the Roster",
+  "description": "The Clippers rank twenty-fourth in the NBA for payroll in 2026-27, at $180,915,636. Browse all 18 LA Clippers salaries, led by Darius Garland.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/los-angeles-clippers/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "LA Clippers Salaries 2026-27, $180.92M Across the Roster",
+   "og:description": "The Clippers rank twenty-fourth in the NBA for payroll in 2026-27, at $180,915,636. Browse all 18 LA Clippers salaries, led by Darius Garland.",
+   "og:url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:56:08+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/los-angeles-clippers-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "name": "LA Clippers Salaries 2026-27, $180.92M Across the Roster",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/los-angeles-clippers-logo.png",
+     "datePublished": "2026-09-14T01:00:35+00:00",
+     "dateModified": "2026-12-01T23:56:08+00:00",
+     "description": "The Clippers rank twenty-fourth in the NBA for payroll in 2026-27, at $180,915,636. Browse all 18 LA Clippers salaries, led by Darius Garland.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/los-angeles-clippers/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/los-angeles-clippers-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/los-angeles-clippers-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "LA Clippers"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612746/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612746/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/baba-miller/#player",
+       "name": "Baba Miller",
+       "url": "https://nbasalaries.com/players/baba-miller/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/bradley-beal/#player",
+       "name": "Bradley Beal",
+       "url": "https://nbasalaries.com/players/bradley-beal/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/brook-lopez/#player",
+       "name": "Brook Lopez",
+       "url": "https://nbasalaries.com/players/brook-lopez/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/cam-christie/#player",
+       "name": "Cam Christie",
+       "url": "https://nbasalaries.com/players/cam-christie/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/darius-garland/#player",
+       "name": "Darius Garland",
+       "url": "https://nbasalaries.com/players/darius-garland/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/derrick-jones-jr/#player",
+       "name": "Derrick Jones Jr.",
+       "url": "https://nbasalaries.com/players/derrick-jones-jr/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/isaiah-jackson/#player",
+       "name": "Isaiah Jackson",
+       "url": "https://nbasalaries.com/players/isaiah-jackson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jalen-pickett/#player",
+       "name": "Jalen Pickett",
+       "url": "https://nbasalaries.com/players/jalen-pickett/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jordan-miller/#player",
+       "name": "Jordan Miller",
+       "url": "https://nbasalaries.com/players/jordan-miller/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/keaton-wagler/#player",
+       "name": "Keaton Wagler",
+       "url": "https://nbasalaries.com/players/keaton-wagler/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/kobe-sanders/#player",
+       "name": "Kobe Sanders",
+       "url": "https://nbasalaries.com/players/kobe-sanders/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/kris-dunn/#player",
+       "name": "Kris Dunn",
+       "url": "https://nbasalaries.com/players/kris-dunn/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/max-strus/#player",
+       "name": "Max Strus",
+       "url": "https://nbasalaries.com/players/max-strus/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/nick-martinelli/#player",
+       "name": "Nick Martinelli",
+       "url": "https://nbasalaries.com/players/nick-martinelli/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/rui-hachimura/#player",
+       "name": "Rui Hachimura",
+       "url": "https://nbasalaries.com/players/rui-hachimura/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/#player",
+       "name": "Yanic Konan Niederhäuser",
+       "url": "https://nbasalaries.com/players/yanic-konan-niederhauser/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 1125,
+ "accent": "#C8102E",
+ "name": "LA Clippers",
+ "h1": "LA Clippers Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Western Conference · Pacific Division",
+ "nbaTeamId": "1610612746",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$180.92M",
+   "note": "#24 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$183.07M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−$7.05M",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "110.98%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−11.96 pp",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "40.25%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "Clippers Payroll by Season",
+  "intro": "<p>Track LA Clippers payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 191189228,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 200060815,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 202080521,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 170720454,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 174670238,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 190116914,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 199054230,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 183066553,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/la-clippers/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "+$8.87M",
+     "dir": "up",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "−$29.34M",
+     "dir": "down",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$19.40M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "LA Clippers Salaries by Player in 2026-27",
+  "intro": "<p>LA Clippers have 15 standard contracts in this snapshot, with $180.92M in active cap charges. Darius Garland carries the largest cap hit at $42.17M.</p>",
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller",
+   "yanic-konan-niederhauser",
+   "kobe-sanders",
+   "baba-miller"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "jalen-pickett",
+     "name": "Jalen Pickett",
+     "pos": "PG",
+     "nba": "1629618",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "nick-martinelli",
+     "name": "Nick Martinelli",
+     "pos": "F",
+     "nba": "1643568",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "cam-christie",
+     "name": "Cameron Christie",
+     "pos": "SG",
+     "nba": "1642353",
+     "type": "Two-way",
+     "salary": "$678,882"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "How Do the Clippers Spend Against the Pacific?",
+  "intro": "<p>Explore the other Pacific Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "How Much Is the LA Clippers’ Payroll in 2026-27?",
+  "prose": "<p>LA Clippers salaries put <strong>$183.07 million</strong> on the books for 2026–27, which is <strong>$18.11 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$2.15 million</strong> in dead cap for Johni Broome, waived in September, on top of a standard roster of <strong>$180.92 million</strong>.</p><p>Darius Garland is the largest salary at <strong>$42.17 million</strong>, followed by Brandon Ingram on <strong>$40.00 million</strong> and Max Strus on <strong>$16.66 million</strong>, about <strong>54.6%</strong> of the roster total between them. Their tax salary is <strong>$17.36 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$25.95 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The LA Clippers standard roster accounts for $180.92M. Add $2.15M in dead cap to reach $183.07M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$18.11M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 91.337813578941,
+    "status": "$17.36M below",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 87.585366122049,
+    "status": "$25.95M below",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 82.579212489738,
+    "status": "$38.62M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$0.00M",
+   "rate": "Repeater rates",
+   "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Taxpayer"
+    ],
+    [
+     "2023–24",
+     "Taxpayer"
+    ],
+    [
+     "2024–25",
+     "Below tax"
+    ],
+    [
+     "2025–26",
+     "Taxpayer"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "",
+   "bands": []
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $19.36M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "Which Eras Cost the Clippers the Most?",
+  "items": [
+   {
+    "title": "1970–78 · Buffalo and San Diego",
+    "html": "<p>The franchise began as the Buffalo Braves in 1970 and became the San Diego Clippers in 1978.</p>"
+   },
+   {
+    "title": "1984 · Los Angeles Era",
+    "html": "<p>The Clippers moved to Los Angeles in 1984.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $170.72M to $200.06M. The current roster puts 40.25% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "What Contracts Do the Clippers Have on the Books?",
+  "prose": "<p>The contracts the Clippers have on the books turn over quickly. Five deals end after this season, Max Strus, Derrick Jones Jr., Brook Lopez and Gradey Dick among them, which takes a large share of the payroll off at once.</p><p>Garland’s designated rookie extension, worth <strong>$197.23 million</strong>, runs one year longer, to 2027–28, as does Brandon Ingram’s deal, which has a player option for that season. Ingram and Dick arrived from Toronto in September in the trade that sent Kawhi Leonard to the Raptors. After that the only commitments reaching <strong>2029–30</strong> are the contracts of Keaton Wagler, Kobe Sanders and Baba Miller, all signed this year.</p><p>For each player’s 2026–27 figure, see the full list of LA Clippers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "darius-garland",
+    "name": "Darius Garland",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$42.17M",
+      "badge": "",
+      "detail": [
+       "$42,166,510 scheduled cap charge.",
+       "Protected salary: $42,166,510"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$44.89M",
+      "badge": "",
+      "detail": [
+       "$44,886,930 scheduled cap charge.",
+       "Protected salary: $44,886,930"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "max-strus",
+    "name": "Max Strus",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$16.66M",
+      "badge": "",
+      "detail": [
+       "$16,660,836 scheduled cap charge.",
+       "Protected salary: $16,660,836"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "rui-hachimura",
+    "name": "Rui Hachimura",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$14.00M",
+      "badge": "",
+      "detail": [
+       "$14,000,000 scheduled cap charge.",
+       "Protected salary: $14,000,000"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$14.00M",
+      "badge": "TO",
+      "detail": [
+       "$14,000,000 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "derrick-jones-jr",
+    "name": "Derrick Jones Jr.",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$10.48M",
+      "badge": "",
+      "detail": [
+       "$10,476,190 scheduled cap charge.",
+       "Protected salary: $10,476,190"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "keaton-wagler",
+    "name": "Keaton Wagler",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$9.67M",
+      "badge": "",
+      "detail": [
+       "$9,674,760 scheduled cap charge.",
+       "Protected salary: $9,674,760"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$10.16M",
+      "badge": "",
+      "detail": [
+       "$10,158,240 scheduled cap charge.",
+       "Protected salary: $10,158,240"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$10.64M",
+      "badge": "TO",
+      "detail": [
+       "$10,641,960 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$13.48M",
+      "badge": "TO",
+      "detail": [
+       "$13,483,364 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "brook-lopez",
+    "name": "Brook Lopez",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$9.19M",
+      "badge": "",
+      "detail": [
+       "$9,187,500 scheduled cap charge.",
+       "Protected salary: $9,187,500"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "isaiah-jackson",
+    "name": "Isaiah Jackson",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.00M",
+      "badge": "",
+      "detail": [
+       "$7,000,000 scheduled cap charge.",
+       "Protected salary: $7,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$6.40M",
+      "badge": "",
+      "detail": [
+       "$6,400,000 scheduled cap charge.",
+       "Protected salary: $6,400,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "bradley-beal",
+    "name": "Bradley Beal",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$6.42M",
+      "badge": "",
+      "detail": [
+       "$6,424,800 scheduled cap charge.",
+       "Protected salary: $6,424,800"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$6.75M",
+      "badge": "PO",
+      "detail": [
+       "$6,746,040 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $3,373,020"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "kris-dunn",
+    "name": "Kris Dunn",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.68M",
+      "badge": "",
+      "detail": [
+       "$5,684,800 scheduled cap charge.",
+       "Protected salary: $5,684,800"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jordan-miller",
+    "name": "Jordan Miller",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.30M",
+      "badge": "",
+      "detail": [
+       "$5,300,000 scheduled cap charge.",
+       "Protected salary: $5,300,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.00M",
+      "badge": "",
+      "detail": [
+       "$5,000,000 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$5.00M",
+      "badge": "TO",
+      "detail": [
+       "$5,000,000 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "yanic-konan-niederhauser",
+    "name": "Yanic Konan Niederhauser",
+    "pos": "F",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.88M",
+      "badge": "",
+      "detail": [
+       "$2,880,960 scheduled cap charge.",
+       "Protected salary: $2,880,960"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$3.02M",
+      "badge": "",
+      "detail": [
+       "$3,018,480 scheduled cap charge.",
+       "Protected salary: $3,018,480"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$5.45M",
+      "badge": "TO",
+      "detail": [
+       "$5,448,356 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "kobe-sanders",
+    "name": "Kobe Sanders",
+    "pos": "G",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.62M",
+      "badge": "",
+      "detail": [
+       "$2,622,139 scheduled cap charge.",
+       "Protected salary: $2,622,139"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.75M",
+      "badge": "",
+      "detail": [
+       "$2,753,246 scheduled cap charge.",
+       "Protected salary: $2,753,246"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.88M",
+      "badge": "",
+      "detail": [
+       "$2,884,353 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$3.02M",
+      "badge": "",
+      "detail": [
+       "$3,019,474 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "baba-miller",
+    "name": "Baba Miller",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$1.71M",
+      "badge": "",
+      "detail": [
+       "$1,705,630 scheduled cap charge.",
+       "Protected salary: $1,705,630"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.29M",
+      "badge": "",
+      "detail": [
+       "$2,294,370 scheduled cap charge.",
+       "Protected salary: $2,294,370"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$2.69M",
+      "badge": "",
+      "detail": [
+       "$2,694,363 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$2.92M",
+      "badge": "TO",
+      "detail": [
+       "$2,918,152 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "brandon-ingram",
+    "name": "Brandon Ingram",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$40.00M",
+      "badge": "",
+      "detail": [
+       "$40,000,000 scheduled cap charge.",
+       "Protected salary: $40,000,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$41.90M",
+      "badge": "PO",
+      "detail": [
+       "$41,904,762 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $41,904,762"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "gradey-dick",
+    "name": "Gradey Dick",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.13M",
+      "badge": "",
+      "detail": [
+       "$7,131,511 scheduled cap charge.",
+       "Protected salary: $7,131,511"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$137.16M",
+    "rank": "#24 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$26.67M",
+    "rank": "#30 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$19.42M",
+    "rank": "#27 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "How Much Do the Clippers Spend Compared With Other NBA Teams?",
+  "intro": "<p>LA Clippers rank #26 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "What Do People Ask About Clippers Salaries?",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the LA Clippers?",
+    "a": "<p>Darius Garland has the largest current cap hit at $42,166,510. His listed cash salary is $42,166,510.</p>"
+   },
+   {
+    "q": "What Is the LA Clippers Payroll?",
+    "a": "<p>The active roster cap payroll is $180,915,636 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 109.67% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/la-clippers/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/clippers/behind-design-la-clippers-city-edition-jersey\">www.nba.com</a></li><li><a href=\"https://www.nba.com/clippers/clippers-celebrate-35th-season-la-new-nike-city-edition-jersey\">www.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://www.nba.com/news/raptors-clippers-kawhi-leonard-trade\">www.nba.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/la-clippers/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/clippers/behind-design-la-clippers-city-edition-jersey",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/clippers/clippers-celebrate-35th-season-la-new-nike-city-edition-jersey",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.nba.com/news/raptors-clippers-kawhi-leonard-trade",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

@@ -1,0 +1,1010 @@
+{
+ "slug": "zach-collins",
+ "meta": {
+  "title": "How Much Is Zach Collins Paid? Chicago Salary 2026",
+  "description": "What is Zach Collins's salary? He earns $8,500,000 at the Chicago Bulls in 2026-27, running to free agency in 2028, on a $17,000,000 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/zach-collins/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Zach Collins Paid? Chicago Salary 2026",
+   "og:description": "What is Zach Collins's salary? He earns $8,500,000 at the Chicago Bulls in 2026-27, running to free agency in 2028, on a $17,000,000 contract.",
+   "og:url": "https://nbasalaries.com/players/zach-collins/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:31:11+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628380.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628380.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/zach-collins/",
+     "url": "https://nbasalaries.com/players/zach-collins/",
+     "name": "How Much Is Zach Collins Paid? Chicago Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:30:20+00:00",
+     "dateModified": "2026-12-02T00:31:11+00:00",
+     "description": "What is Zach Collins's salary? He earns $8,500,000 at the Chicago Bulls in 2026-27, running to free agency in 2028, on a $17,000,000 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/zach-collins/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/zach-collins/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/zach-collins/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/zach-collins/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Zach Collins"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/zach-collins/#player",
+     "name": "Zach Collins",
+     "url": "https://nbasalaries.com/players/zach-collins/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628380.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628380/"
+     ],
+     "birthDate": "1997-11-19",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 8500000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Zach Collins",
+ "wpId": 938,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628380.png",
+ "nbaId": "1628380",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Center",
+  "#12"
+ ],
+ "ticker": {
+  "rate": 0.269533231862,
+  "base": 81704311,
+  "annual": 8500000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Zach Collins Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$81,704,311",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $81,704,311 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/zach-collins",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Zach Collins’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$8.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#194 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$81.70M",
+    "change": {
+     "text": "+$8,500,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Zach Collins’s Salary Trajectory",
+ "graphIntro": "<p>See how Collins's pay rose from <strong>$3.06m</strong> as a rookie in 2017-18 to a peak of <strong>$18.08m</strong> in 2025-26, then dropped to <strong>$8.50m</strong> this season. That fall is the sharpest drop on the Chicago roster this year.</p>",
+ "graph": [
+  {
+   "season": "2017-18",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$3,057,240",
+   "cap": "3.09%",
+   "payroll": "Not verified",
+   "draft": "2017 round 1, 10 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$3,628,920",
+   "cap": "3.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 571680,
+    "cap": 0.4771168955102194,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$4,240,200",
+   "cap": "3.89%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 611280,
+    "cap": 0.3227618363635769,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$5,406,255",
+   "cap": "4.95%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1166055,
+    "cap": 1.0684029686641012,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$7,000,000",
+   "cap": "6.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1593745,
+    "cap": 1.2734777314296668,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$7,350,000",
+   "cap": "5.94%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 350000,
+    "cap": -0.2830254272535546,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$7,700,000",
+   "cap": "5.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 350000,
+    "cap": -0.2830663792979653,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$16,741,200",
+   "cap": "11.91%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 9041200,
+    "cap": 6.247095859105756,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$18,080,496",
+   "cap": "11.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1339296,
+    "cap": -0.21652396488319425,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$8,500,000",
+   "cap": "5.15%",
+   "payroll": "5.16%",
+   "delta": {
+    "salary": -9580496,
+    "cap": -6.53872942175706,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Zach Collins’s Career Earnings Since 2017",
+  "intro": "<p>Collins has signed four contracts across three franchises, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2026 Veteran Extension",
+    "range": "$8,500,000 – $8,500,000",
+    "facts": [
+     [
+      "Signed",
+      "30 Jun 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$17,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$8,500,000",
+       "n": 8500000,
+       "ch": {
+        "text": "−$9,580,496",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.15%",
+       "n": 5.1527330702408,
+       "ch": {
+        "text": "−6.54 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.16%",
+       "n": 5.1610670667672,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2025-26",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2023 Veteran Extension",
+    "range": "$16,741,200 – $18,080,496",
+    "facts": [
+     [
+      "Signed",
+      "22 Oct 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$34,821,696"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$16,741,200",
+       "n": 16741200,
+       "ch": {
+        "text": "+$9,041,200",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "11.91%",
+       "n": 11.907986456881,
+       "ch": {
+        "text": "+6.25 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$18,080,496",
+       "n": 18080496,
+       "ch": {
+        "text": "+$1,339,296",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "11.69%",
+       "n": 11.691462491998,
+       "ch": {
+        "text": "−0.22 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2023-24",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2021 Free Agent",
+    "range": "$7,000,000 – $7,700,000",
+    "facts": [
+     [
+      "Signed",
+      "11 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$22,050,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$7,000,000",
+       "n": 7000000,
+       "ch": {
+        "text": "+$1,593,745",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "6.23%",
+       "n": 6.2269824043269,
+       "ch": {
+        "text": "+1.27 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$7,350,000",
+       "n": 7350000,
+       "ch": {
+        "text": "+$350,000",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "5.94%",
+       "n": 5.9439569770733,
+       "ch": {
+        "text": "−0.28 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$7,700,000",
+       "n": 7700000,
+       "ch": {
+        "text": "+$350,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "5.66%",
+       "n": 5.6608905977753,
+       "ch": {
+        "text": "−0.28 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2020-21",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2017 Rookie",
+    "range": "$3,057,240 – $5,406,255",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$16,332,615"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "19",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$3,057,240",
+       "n": 3057240,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.09%",
+       "n": 3.0852229723593,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$3,628,920",
+       "n": 3628920,
+       "ch": {
+        "text": "+$571,680",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "3.56%",
+       "n": 3.5623398678695,
+       "ch": {
+        "text": "+0.48 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$4,240,200",
+       "n": 4240200,
+       "ch": {
+        "text": "+$611,280",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "3.89%",
+       "n": 3.8851017042331,
+       "ch": {
+        "text": "+0.32 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$5,406,255",
+       "n": 5406255,
+       "ch": {
+        "text": "+$1,166,055",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "4.95%",
+       "n": 4.9535046728972,
+       "ch": {
+        "text": "+1.07 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Zach Collins’s Salary at Chicago?",
+  "html": "<p>Collins earns <strong>$8.50m</strong> in 2026-27, down from <strong>$18.08m</strong> last season. That’s a fall of more than half, and it comes from an extension replacing a much larger contract.</p><p>He’s been paid about <strong>$81.70m</strong> across ten seasons. This year’s salary is <strong>5.16%</strong> of <a href=\"/teams/chicago-bulls/\">Chicago</a>‘s <strong>$164.69m</strong> payroll, and only <strong>$8.50m</strong> of the two-year deal is guaranteed.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Zach Collins Beyond 2026?",
+  "html": "<p>Chicago holds a team option on 2027-28 with a deadline of June 29, 2027, so the club decides whether he stays. He'll be 29 then. Big men who can pass and shoot usually keep finding one-year and two-year deals into their early thirties.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Zach Collins Earn Over Time?",
+  "intro": "<p>An <strong>$8.50m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$708,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$163,462"
+   },
+   {
+    "label": "Per Day",
+    "value": "$23,288"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$970"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$16"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Zach Collins’s Contract?",
+  "html": "<p>Collins signed a two-year extension on June 30, 2026 worth <strong>$17m</strong> with <strong>$8.50m</strong> guaranteed. The second season is a team option.</p><p>Chicago used his Bird rights, which it had held since acquiring him partway through his previous contract. Agreeing an extension at half the old salary is what happens when a club wants to keep a player without carrying the cap hit that came with him.</p>"
+ },
+ "proportions": {
+  "heading": "Zach Collins’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.1527330702408,
+    "value": "5.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.1610670667672,
+    "value": "5.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Collins's <strong>$8.50m</strong> takes up <strong>5.15%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.16%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Veteran Extension",
+   "value": "$17,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "30 Jun 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$8,500,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Zach Collins",
+   "value": "#12",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Gonzaga"
+    ],
+    [
+     "Draft",
+     "2017 · Round 1 · No. 10"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Zach Collins’s Net Worth in 2026?",
+  "html": "<p>Collins’s net worth is estimated at around <strong>$32.7m</strong>, worked back from his <strong>$81.70m</strong> in career earnings. No outlet publishes a figure for him.</p><p>His two best paid seasons were the last two, at <strong>$16.74m</strong> and <strong>$18.08m</strong>, and together they account for more than 40% of everything he’s earned. Before that he’d never been paid above <strong>$7.70m</strong> in a year.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$33M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Zach Collins Worth $8.5m to the Bulls?",
+  "html": "<p>Collins is paid <strong>$8.50m</strong> because he’s a capable rotation big man whose injury record shapes every contract he signs.</p><ul><li>He passes well for a center and shoots from three, which is a rare combination and the reason clubs keep finding room for him.</li><li>He missed two full seasons early in his career, and the market has priced that into every deal since.</li><li>He was the tenth pick in 2017, so his early money was set by the rookie scale rather than by what he was worth.</li><li>The previous extension paid above <strong>$16m</strong> a season, and Chicago was not going to carry that figure for a player who isn’t starting.</li><li>Only the first year is guaranteed and the second is a team option, so the club’s commitment is <strong>$8.50m</strong>.</li></ul><p>He turned 29 in November, with a full decade in the league behind him.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

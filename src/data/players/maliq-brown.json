@@ -1,0 +1,506 @@
+{
+ "slug": "maliq-brown",
+ "meta": {
+  "title": "Maliq Brown Salary 2026 | San Antonio Spurs Pay and Contract",
+  "description": "Maliq Brown's salary is $678,882 with the San Antonio Spurs in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/maliq-brown/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Maliq Brown Salary 2026 | San Antonio Spurs Pay and Contract",
+   "og:description": "Maliq Brown's salary is $678,882 with the San Antonio Spurs in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/maliq-brown/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:58:56+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/maliq-brown/",
+     "url": "https://nbasalaries.com/players/maliq-brown/",
+     "name": "Maliq Brown Salary 2026 | San Antonio Spurs Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:59:45+00:00",
+     "dateModified": "2026-10-21T23:58:56+00:00",
+     "description": "Maliq Brown's salary is $678,882 with the San Antonio Spurs in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/maliq-brown/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/maliq-brown/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/maliq-brown/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/maliq-brown/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Maliq Brown"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/maliq-brown/#player",
+     "name": "Maliq Brown",
+     "url": "https://nbasalaries.com/players/maliq-brown/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643576/"
+     ],
+     "birthDate": "2003-11-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Maliq Brown",
+ "wpId": 1497,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643576.png",
+ "nbaId": "1643576",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Forward",
+  "#15"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Maliq Brown Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/maliq-brown",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Maliq Brown’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Maliq Brown’s Salary Trajectory",
+ "graphIntro": "<p>This is Brown's first NBA season, so there is one figure on the chart: the <strong>$679k</strong> the two-way rate pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "draft": "2026 round 2, 44 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "harrison-barnes",
+   "carter-bryant",
+   "jayden-quaintance"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Maliq Brown’s Career Earnings Since 2026",
+  "intro": "<p>Brown has signed one contract, with San Antonio in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.3423855724164,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Maliq Brown’s Salary With the Spurs?",
+  "html": "<p>Brown earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with two teammates at the bottom of the <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> salary list. It is his first NBA season.</p><p>The salary is <strong>0.41%</strong> of the salary cap and is not counted in the club’s <strong>$198.28m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Maliq Brown Beyond 2026?",
+  "html": "<p>The contract covers this season only. The guarantee starts at <strong>$91k</strong> and rises to half the total if he is still on the roster past an early-season date.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Maliq Brown Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Maliq Brown’s Contract With the Spurs?",
+  "html": "<p>Brown signed a two-way contract with San Antonio in 2026 worth <strong>$679k</strong>, of which <strong>$91k</strong> is guaranteed.</p><p>The guarantee rises to half the contract if San Antonio has not waived him by a set date early in the season. A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27, and lets a player move between the NBA and its development league. Only <strong>$91k</strong> of it is guaranteed.</p>"
+ },
+ "proportions": {
+  "heading": "Maliq Brown’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.3423855724164,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Brown's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Maliq Brown",
+   "value": "#15",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 44"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Maliq Brown’s Estimated Net Worth?",
+  "html": "<p>Brown’s net worth is estimated at around <strong>$270k</strong>, taken from the <strong>$679k</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He played at Duke and San Antonio took him 44th in 2026, at 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$270k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Maliq Brown Paid a Two-Way Salary?",
+  "html": "<p>Brown is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and a second-round pick has no guaranteed scale to fall back on.</p><ul><li>He went 44th in 2026, in the middle of the second round.</li><li>The rate is <strong>$678,882</strong> for every two-way player this season.</li><li>Only <strong>$91k</strong> of it is guaranteed.</li><li>That rises to half the deal if he is still on the roster early in the season.</li><li>He is 6 foot 9, tall for a player on a two-way contract.</li></ul><p>He is one of three San Antonio players on the same <strong>$679k</strong>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

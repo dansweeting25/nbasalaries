@@ -1,0 +1,866 @@
+{
+ "slug": "tyler-herro",
+ "meta": {
+  "title": "Tyler Herro Salary 2026: $33.00M Milwaukee Contract",
+  "description": "Tyler Herro's salary at the Bucks is $33,000,000 for 2026-27, the final season of the deal. The deal is worth $120,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/tyler-herro/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Tyler Herro Salary 2026: $33.00M Milwaukee Contract",
+   "og:description": "Tyler Herro's salary at the Bucks is $33,000,000 for 2026-27, the final season of the deal. The deal is worth $120,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/tyler-herro/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:43:46+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629639.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629639.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/tyler-herro/",
+     "url": "https://nbasalaries.com/players/tyler-herro/",
+     "name": "Tyler Herro Salary 2026: $33.00M Milwaukee Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:50:34+00:00",
+     "dateModified": "2026-10-22T01:43:46+00:00",
+     "description": "Tyler Herro's salary at the Bucks is $33,000,000 for 2026-27, the final season of the deal. The deal is worth $120,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/tyler-herro/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/tyler-herro/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/tyler-herro/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/tyler-herro/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Tyler Herro"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team",
+     "name": "Milwaukee Bucks",
+     "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/tyler-herro/#player",
+     "name": "Tyler Herro",
+     "url": "https://nbasalaries.com/players/tyler-herro/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629639.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629639/"
+     ],
+     "birthDate": "2000-01-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 33000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Tyler Herro",
+ "wpId": 1299,
+ "accent": "#00471B",
+ "accentText": "#00471B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629639.png",
+ "nbaId": "1629639",
+ "team": {
+  "slug": "milwaukee-bucks",
+  "name": "Milwaukee Bucks"
+ },
+ "identity": [
+  "Guard",
+  "#11"
+ ],
+ "ticker": {
+  "rate": 1.0464231354642,
+  "base": 137188836,
+  "annual": 33000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Tyler Herro Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$137,188,836",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $137,188,836 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/tyler-herro",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Tyler Herro’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$33.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#56 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "20.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "20.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Milwaukee Bucks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$137.19M",
+    "change": {
+     "text": "+$33,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Tyler Herro’s Salary Trajectory",
+ "graphIntro": "<p>See how Herro's pay has moved from <strong>$3.64m</strong> as a rookie in 2019-20 to <strong>$33m</strong> this season. The step at 2023-24 is the extension starting, which almost quintupled him in one summer.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$3,640,200",
+   "cap": "3.34%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 13 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$3,822,240",
+   "cap": "3.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 182040,
+    "cap": 0.1667949422759749,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$4,004,280",
+   "cap": "3.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 182040,
+    "cap": 0.059938979386972235,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$5,722,116",
+   "cap": "4.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1717836,
+    "cap": 1.0654015190101966,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$27,000,000",
+   "cap": "19.85%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 21277884,
+    "cap": 15.222391588488055,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$29,000,000",
+   "cap": "20.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2000000,
+    "cap": 0.7777734639550253,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$31,000,000",
+   "cap": "20.05%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2000000,
+    "cap": -0.5819972293669942,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$33,000,000",
+   "cap": "20.00%",
+   "payroll": "20.57%",
+   "delta": {
+    "salary": 2000000,
+    "cap": -0.04092396631061135,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Milwaukee Bucks Salaries",
+  "cta": {
+   "href": "/teams/milwaukee-bucks/",
+   "text": "Milwaukee Bucks"
+  },
+  "players": [
+   "myles-turner",
+   "kyle-kuzma",
+   "gary-trent-jr",
+   "caris-levert",
+   "aj-green",
+   "brayden-burries",
+   "jaime-jaquez-jr",
+   "ousmane-dieng",
+   "nate-ament",
+   "kelel-ware",
+   "ryan-rollins",
+   "kasparas-jakucionis"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Tyler Herro’s Career Earnings Since 2019",
+  "intro": "<p>Herro has signed two contracts in eight seasons, both of them at Miami.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2022 Rookie Extension",
+    "range": "$27,000,000 – $33,000,000",
+    "facts": [
+     [
+      "Signed",
+      "2 Oct 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$120,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$27,000,000",
+       "n": 27000000,
+       "ch": {
+        "text": "+$21,277,884",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "19.85%",
+       "n": 19.849876122069,
+       "ch": {
+        "text": "+15.22 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$29,000,000",
+       "n": 29000000,
+       "ch": {
+        "text": "+$2,000,000",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "20.63%",
+       "n": 20.627649586024,
+       "ch": {
+        "text": "+0.78 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$31,000,000",
+       "n": 31000000,
+       "ch": {
+        "text": "+$2,000,000",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "20.05%",
+       "n": 20.045652356657,
+       "ch": {
+        "text": "−0.58 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$33,000,000",
+       "n": 33000000,
+       "ch": {
+        "text": "+$2,000,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "20.00%",
+       "n": 20.004728390347,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "20.57%",
+       "n": 20.574544786638,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2019 Rookie",
+    "range": "$3,640,200 – $5,722,116",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$17,188,836"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "19",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$3,640,200",
+       "n": 3640200,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.34%",
+       "n": 3.3353490929082,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$3,822,240",
+       "n": 3822240,
+       "ch": {
+        "text": "+$182,040",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "3.50%",
+       "n": 3.5021440351842,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$4,004,280",
+       "n": 4004280,
+       "ch": {
+        "text": "+$182,040",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "3.56%",
+       "n": 3.5620830145711,
+       "ch": {
+        "text": "+0.06 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$5,722,116",
+       "n": 5722116,
+       "ch": {
+        "text": "+$1,717,836",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "4.63%",
+       "n": 4.6274845335813,
+       "ch": {
+        "text": "+1.07 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Tyler Herro’s 2026-27 Salary?",
+  "html": "<p>Herro earns <strong>$33m</strong> in 2026-27, the largest salary at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the last year of his extension. It rises from <strong>$31m</strong> at <a href=\"/teams/miami-heat/\">Miami</a> last season.</p><p>His career earnings reach <strong>$137.19m</strong> across eight seasons. The salary is <strong>20.57%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Tyler Herro Beyond 2026?",
+  "html": "<p>The contract ends after this season. He becomes an unrestricted free agent in the summer of 2027 at 27, young enough for the next contract to be the biggest of his career.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Tyler Herro Earn Over Time?",
+  "intro": "<p>A <strong>$33m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,750,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$634,615"
+   },
+   {
+    "label": "Per Day",
+    "value": "$90,411"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,767"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$63"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Tyler Herro’s Contract With the Bucks?",
+  "html": "<p>Herro is in the last year of a four-year extension worth <strong>$120m</strong> that he signed with Miami in 2022 under Bird rights, fully guaranteed, with <strong>$10m</strong> of incentives attached.</p><p>Milwaukee took the contract on this summer. He becomes an unrestricted free agent in 2027 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Tyler Herro’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 20.004728390347,
+    "value": "20.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 20.574544786638,
+    "value": "20.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Herro's <strong>$33m</strong> takes up <strong>20%</strong> of the <strong>$164.96m</strong> salary cap and <strong>20.57%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Rookie Extension",
+   "value": "$120,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Oct 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$120,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Tyler Herro",
+   "value": "#11",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 13"
+    ],
+    [
+     "Team",
+     "Milwaukee Bucks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Tyler Herro’s Net Worth?",
+  "html": "<p>Herro’s net worth is estimated at around <strong>$54.88m</strong>, taken from his <strong>$137.19m</strong> in career earnings. Wealthy Gorilla publishes <strong>$10m</strong> for him, a figure that predates the extension and is now far behind what he has been paid.</p><p>He played one season at Kentucky and Miami took him 13th in 2019, five months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$55M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Bucks Extend Tyler Herro?",
+  "html": "<p>Herro is paid <strong>$33m</strong> because he scores in volume from the guard position, and Miami extended him at that price before he reached the market.</p><ul><li>He was named the league’s best sixth man in 2022, the season before the extension started.</li><li>His pay went from <strong>$5.72m</strong> to <strong>$27m</strong> when it did.</li><li>The contract carries <strong>$10m</strong> of incentives on top of the salary, tied to games played and awards.</li><li>He went 13th in 2019, so the rookie scale paid him only <strong>$17.19m</strong> across four years.</li><li>His defending has never been the reason a club pays him.</li></ul><p>He arrives at Milwaukee in the same summer the club’s franchise player left it.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

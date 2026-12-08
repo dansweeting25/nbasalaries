@@ -1,0 +1,1274 @@
+{
+ "slug": "harrison-barnes",
+ "meta": {
+  "title": "Harrison Barnes Salary 2026 | San Antonio Contract",
+  "description": "Harrison Barnes's 2026-27 salary at the Spurs is $8,000,000, due for free agency in 2027. See the deal, the guarantees and what he has earned so far.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/harrison-barnes/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Harrison Barnes Salary 2026 | San Antonio Contract",
+   "og:description": "Harrison Barnes's 2026-27 salary at the Spurs is $8,000,000, due for free agency in 2027. See the deal, the guarantees and what he has earned so far.",
+   "og:url": "https://nbasalaries.com/players/harrison-barnes/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:17:58+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203084.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203084.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/harrison-barnes/",
+     "url": "https://nbasalaries.com/players/harrison-barnes/",
+     "name": "Harrison Barnes Salary 2026 | San Antonio Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:57:21+00:00",
+     "dateModified": "2026-09-21T23:17:58+00:00",
+     "description": "Harrison Barnes's 2026-27 salary at the Spurs is $8,000,000, due for free agency in 2027. See the deal, the guarantees and what he has earned so far.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/harrison-barnes/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/harrison-barnes/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/harrison-barnes/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/harrison-barnes/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Harrison Barnes"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/harrison-barnes/#player",
+     "name": "Harrison Barnes",
+     "url": "https://nbasalaries.com/players/harrison-barnes/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203084.png",
+     "sameAs": [
+      "https://www.nba.com/player/203084/"
+     ],
+     "birthDate": "1992-05-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 8000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Harrison Barnes",
+ "wpId": 1489,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203084.png",
+ "nbaId": "203084",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Forward",
+  "#40"
+ ],
+ "ticker": {
+  "rate": 0.25367833587012,
+  "base": 228981290,
+  "annual": 8000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Harrison Barnes Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$228,981,290",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $228,981,290 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/harrison-barnes",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Harrison Barnes’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$8.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#201 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.85%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "4.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$228.98M",
+    "change": {
+     "text": "+$8,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Harrison Barnes’s Salary Trajectory",
+ "graphIntro": "<p>See how Barnes's pay has moved from <strong>$2.8m</strong> as a rookie in 2012-13 to a peak of <strong>$24.15m</strong> and <strong>$8m</strong> this season. Fifteen seasons of earnings sit on this chart.</p>",
+ "graph": [
+  {
+   "season": "2012-13",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$2,798,040",
+   "cap": "4.82%",
+   "payroll": "Not verified",
+   "draft": "2012 round 1, 7 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$2,923,920",
+   "cap": "4.98%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 125880,
+    "cap": 0.16235707486405548,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$3,049,920",
+   "cap": "4.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 126000,
+    "cap": -0.14675382720982455,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$3,873,398",
+   "cap": "5.53%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 823478,
+    "cap": 0.6972725389903838,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$22,116,750",
+   "cap": "23.49%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 18243352,
+    "cap": 17.959292809661896,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$23,112,004",
+   "cap": "23.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 995254,
+    "cap": -0.1691699382755658,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$24,107,258",
+   "cap": "23.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 995254,
+    "cap": 0.34141131380669876,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$24,147,727",
+   "cap": "22.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 40469,
+    "cap": -1.5394999397939344,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$22,215,909",
+   "cap": "20.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1931818,
+    "cap": -1.7700366501740916,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$20,284,091",
+   "cap": "18.04%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1931818,
+    "cap": -2.311326488830023,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$18,352,273",
+   "cap": "14.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1931818,
+    "cap": -3.202583739931839,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$17,000,000",
+   "cap": "12.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1352273,
+    "cap": -2.3434429298162804,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$18,000,000",
+   "cap": "12.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1000000,
+    "cap": 0.30529855763429836,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$19,000,000",
+   "cap": "12.29%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1000000,
+    "cap": -0.5173237157768451,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$8,000,000",
+   "cap": "4.85%",
+   "payroll": "4.03%",
+   "delta": {
+    "salary": -11000000,
+    "cap": -7.43641386785747,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "carter-bryant",
+   "jayden-quaintance",
+   "jordan-mclaughlin"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Harrison Barnes’s Career Earnings Since 2012",
+  "intro": "<p>Barnes has signed five contracts in fifteen seasons, one at Golden State, one at Dallas, two at Sacramento and one at San Antonio.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Free Agent",
+    "range": "$8,000,000 – $8,000,000",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$8,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "34",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "−$11,000,000",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "4.85%",
+       "n": 4.8496311249326,
+       "ch": {
+        "text": "−7.44 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "4.03%",
+       "n": 4.0346990777944,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2023 Veteran Extension",
+    "range": "$17,000,000 – $19,000,000",
+    "facts": [
+     [
+      "Signed",
+      "29 Jun 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$54,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "31",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$17,000,000",
+       "n": 17000000,
+       "ch": {
+        "text": "−$1,352,273",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "12.50%",
+       "n": 12.498070150933,
+       "ch": {
+        "text": "−2.34 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "32",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$18,000,000",
+       "n": 18000000,
+       "ch": {
+        "text": "+$1,000,000",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "12.80%",
+       "n": 12.803368708567,
+       "ch": {
+        "text": "+0.31 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "33",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$19,000,000",
+       "n": 19000000,
+       "ch": {
+        "text": "+$1,000,000",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "12.29%",
+       "n": 12.28604499279,
+       "ch": {
+        "text": "−0.52 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2019 Free Agent",
+    "range": "$18,352,273 – $24,147,727",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$85,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "27",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$24,147,727",
+       "n": 24147727,
+       "ch": {
+        "text": "+$40,469",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "22.13%",
+       "n": 22.125459959685,
+       "ch": {
+        "text": "−1.54 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "28",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$22,215,909",
+       "n": 22215909,
+       "ch": {
+        "text": "−$1,931,818",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "20.36%",
+       "n": 20.355423309511,
+       "ch": {
+        "text": "−1.77 pp",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "29",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$20,284,091",
+       "n": 20284091,
+       "ch": {
+        "text": "−$1,931,818",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "18.04%",
+       "n": 18.044096820681,
+       "ch": {
+        "text": "−2.31 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "30",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$18,352,273",
+       "n": 18352273,
+       "ch": {
+        "text": "−$1,931,818",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "14.84%",
+       "n": 14.841513080749,
+       "ch": {
+        "text": "−3.20 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2019-20",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2016 Maximum",
+    "range": "$22,116,750 – $24,107,258",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$94,438,525"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "24",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$22,116,750",
+       "n": 22116750,
+       "ch": {
+        "text": "+$18,243,352",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "23.49%",
+       "n": 23.492718523948,
+       "ch": {
+        "text": "+17.96 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "25",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$23,112,004",
+       "n": 23112004,
+       "ch": {
+        "text": "+$995,254",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "23.32%",
+       "n": 23.323548585672,
+       "ch": {
+        "text": "−0.17 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "26",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$24,107,258",
+       "n": 24107258,
+       "ch": {
+        "text": "+$995,254",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "23.66%",
+       "n": 23.664959899479,
+       "ch": {
+        "text": "+0.34 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2012-13 to 2015-16",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2012 Rookie",
+    "range": "$2,798,040 – $3,873,398",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2012"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$8,771,880"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2012-13",
+      "age": "20",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$2,798,040",
+       "n": 2798040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.82%",
+       "n": 4.8205499276411,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "21",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$2,923,920",
+       "n": 2923920,
+       "ch": {
+        "text": "+$125,880",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "4.98%",
+       "n": 4.9829070025052,
+       "ch": {
+        "text": "+0.16 pp",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "22",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$3,049,920",
+       "n": 3049920,
+       "ch": {
+        "text": "+$126,000",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "4.84%",
+       "n": 4.8361531752953,
+       "ch": {
+        "text": "−0.15 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "23",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$3,873,398",
+       "n": 3873398,
+       "ch": {
+        "text": "+$823,478",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "5.53%",
+       "n": 5.5334257142857,
+       "ch": {
+        "text": "+0.70 pp",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Harrison Barnes’s Salary at San Antonio in 2026-27?",
+  "html": "<p>Barnes earns <strong>$8m</strong> in 2026-27, tenth at <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> on a new one-year contract. It falls from <strong>$19m</strong> last season.</p><p>His career earnings come to <strong>$228.98m</strong> across fifteen seasons. The salary is <strong>4.03%</strong> of the club’s <strong>$198.28m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Harrison Barnes Beyond 2026?",
+  "html": "<p>The contract covers this season only and all of it is guaranteed. He reaches free agency again in 2027 at 35.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Harrison Barnes Earn Over Time?",
+  "intro": "<p>A <strong>$8m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$666,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$153,846"
+   },
+   {
+    "label": "Per Day",
+    "value": "$21,918"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$913"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$15"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Harrison Barnes’s Contract Worth at San Antonio?",
+  "html": "<p>Barnes signed a one-year contract worth <strong>$8m</strong> with San Antonio in 2026 under Bird rights, all of it guaranteed.</p><p>He waived an implicit no-trade clause to sign it. He reaches free agency again in 2027 at 35.</p>"
+ },
+ "proportions": {
+  "heading": "Harrison Barnes’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.8496311249326,
+    "value": "4.85%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 4.0346990777944,
+    "value": "4.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Barnes's <strong>$8m</strong> takes up <strong>4.85%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.03%</strong> of the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$8,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$8,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Harrison Barnes",
+   "value": "#40",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "UNC"
+    ],
+    [
+     "Draft",
+     "2012 · Round 1 · No. 7"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Harrison Barnes’s Net Worth Today?",
+  "html": "<p>Barnes’s net worth is estimated at around <strong>$91.59m</strong>, taken from his <strong>$228.98m</strong> in career earnings. One outlet puts him at <strong>$16m</strong>, which is under a fourteenth of what he has been paid.</p><p>He played two seasons at UNC and <a href=\"/teams/golden-state-warriors/\">Golden State</a> took him seventh in 2012, a month after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$92M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Harrison Barnes Paid $8m?",
+  "html": "<p>Barnes is paid <strong>$8m</strong> because he is 34 and a club with Bird rights can re-sign him at whatever number both sides accept.</p><ul><li>He went seventh in 2012 and his rookie contract was worth <strong>$8.77m</strong>.</li><li><a href=\"/teams/dallas-mavericks/\">Dallas</a> signed him to a maximum contract in 2016 worth <strong>$94.44m</strong>.</li><li>Its 8% trade bonus paid him <strong>$697,340</strong> when he was traded to <a href=\"/teams/sacramento-kings/\">Sacramento</a>.</li><li>Sacramento then paid him <strong>$85m</strong> and later <strong>$54m</strong> more.</li><li>This contract is worth under a tenth of the Dallas one.</li></ul><p>His salary this season is under half of last season’s.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

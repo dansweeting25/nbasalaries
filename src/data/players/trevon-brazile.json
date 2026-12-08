@@ -1,0 +1,506 @@
+{
+ "slug": "trevon-brazile",
+ "meta": {
+  "title": "Trevon Brazile Salary 2026 | Nuggets Pay and Contract",
+  "description": "Trevon Brazile is paid a salary of $1,357,763 by the Denver Nuggets in 2026-27, due for free agency in 2030, as part of a contract worth $9,264,648.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/trevon-brazile/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Trevon Brazile Salary 2026 | Nuggets Pay and Contract",
+   "og:description": "Trevon Brazile is paid a salary of $1,357,763 by the Denver Nuggets in 2026-27, due for free agency in 2030, as part of a contract worth $9,264,648.",
+   "og:url": "https://nbasalaries.com/players/trevon-brazile/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:32:36+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/trevon-brazile/",
+     "url": "https://nbasalaries.com/players/trevon-brazile/",
+     "name": "Trevon Brazile Salary 2026 | Nuggets Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:10:18+00:00",
+     "dateModified": "2026-12-02T00:32:36+00:00",
+     "description": "Trevon Brazile is paid a salary of $1,357,763 by the Denver Nuggets in 2026-27, due for free agency in 2030, as part of a contract worth $9,264,648.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/trevon-brazile/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/trevon-brazile/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/trevon-brazile/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/trevon-brazile/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Trevon Brazile"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/trevon-brazile/#player",
+     "name": "Trevon Brazile",
+     "url": "https://nbasalaries.com/players/trevon-brazile/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642350/"
+     ],
+     "birthDate": "2003-01-07",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 1357763
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Trevon Brazile",
+ "wpId": 1083,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642350.png",
+ "nbaId": "1642350",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#7"
+ ],
+ "ticker": {
+  "rate": 0.043054382293252,
+  "base": 1357763,
+  "annual": 1357763,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Trevon Brazile Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,357,763",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,357,763 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/trevon-brazile",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Trevon Brazile’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$1.36M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#426 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.62%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.36M",
+    "change": {
+     "text": "+$1,357,763",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Trevon Brazile’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$1,357,763",
+   "cap": "0.82%",
+   "payroll": "0.62%",
+   "draft": "2026 round 2, 35 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Trevon Brazile’s Career Earnings Since 2026",
+  "intro": "<p>Brazile has signed one contract, the deal Denver gave him in July 2026 under the second-round pick exception.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2026 Rookie",
+    "range": "$1,357,763 – $1,357,763",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$9,264,648"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$1,357,763",
+       "n": 1357763,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308121313523,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.62%",
+       "n": 0.62437220786089,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Trevon Brazile’s Salary at Denver?",
+  "html": "<p>Brazile earns <strong>$1.36m</strong> in 2026-27, his first season in the league and joint thirteenth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll.</p><p>He went 35th, early in the second round, where there is no rookie scale. The salary is <strong>0.62%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Trevon Brazile Beyond 2026?",
+  "html": "<p>Three seasons follow this one, the last of them a team option with a deadline of June 29, 2029. He reaches free agency in 2030 at 27, which is late for a first contract to end and makes the second one the decisive point of his career.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Trevon Brazile Earn Over Time?",
+  "intro": "<p>A <strong>$1.36m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$113,147"
+   },
+   {
+    "label": "Per Week",
+    "value": "$26,111"
+   },
+   {
+    "label": "Per Day",
+    "value": "$3,720"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$155"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$3"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Trevon Brazile’s Contract With the Nuggets?",
+  "html": "<p>Brazile signed on July 10, 2026 under the second-round pick exception, four years and <strong>$9.26m</strong> with <strong>$3.65m</strong> guaranteed.</p><p>The exception lets a club give a second-round pick a longer deal than the minimum allows. The final season is a team option that becomes fully guaranteed in July 2029 if taken, and he reaches free agency in 2030 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Trevon Brazile’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.82308121313523,
+    "value": "0.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.62437220786089,
+    "value": "0.62%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Brazile's <strong>$1.36m</strong> takes up <strong>0.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.62%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$9,264,648",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$3,652,133"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Trevon Brazile",
+   "value": "#7",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Arkansas"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 35"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Trevon Brazile’s Net Worth in 2026?",
+  "html": "<p>Brazile’s net worth is estimated at around <strong>$540k</strong>, based on the <strong>$1.36m</strong> he is contracted to earn this season. No outlet publishes a figure for a player this early in his NBA career.</p><p>He played four college seasons, one at Missouri and three at Arkansas, and was 23 on draft night. Any earnings from name and likeness deals sit outside the NBA record.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$540k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Nuggets Pay Trevon Brazile Rookie Money?",
+  "html": "<p>Brazile is paid <strong>$1.36m</strong> because he went 35th, and second-round picks have no scale to fall back on.</p><ul><li>The rookie scale covers the first round only, so his terms were negotiated from nothing.</li><li>He is 6’10” with a long reach and blocks shots, which is the physical profile clubs gamble on early in the second round.</li><li>He missed most of a college season with a knee injury, which is part of why he lasted to 35.</li><li>Denver guaranteed <strong>$3.65m</strong>, which is more than most second-round picks receive.</li><li>Four seasons at that price is cheap insurance for a club already paying three players more than <strong>$30m</strong>.</li></ul><p>His whole four-year contract is worth less than <a href=\"/players/nikola-jokic/\">Nikola Jokić</a> earns in two months.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

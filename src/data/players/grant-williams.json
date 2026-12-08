@@ -1,0 +1,866 @@
+{
+ "slug": "grant-williams",
+ "meta": {
+  "title": "Grant Williams Salary 2026 | Charlotte Hornets Deal and Pay",
+  "description": "Grant Williams's 2026-27 salary at the Hornets is $14,265,750, before free agency in 2027. See the full contract, worth $53,341,500, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/grant-williams/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Grant Williams Salary 2026 | Charlotte Hornets Deal and Pay",
+   "og:description": "Grant Williams's 2026-27 salary at the Hornets is $14,265,750, before free agency in 2027. See the full contract, worth $53,341,500, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/grant-williams/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:53:21+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629684.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629684.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/grant-williams/",
+     "url": "https://nbasalaries.com/players/grant-williams/",
+     "name": "Grant Williams Salary 2026 | Charlotte Hornets Deal and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:23:04+00:00",
+     "dateModified": "2026-10-22T00:53:21+00:00",
+     "description": "Grant Williams's 2026-27 salary at the Hornets is $14,265,750, before free agency in 2027. See the full contract, worth $53,341,500, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/grant-williams/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/grant-williams/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/grant-williams/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/grant-williams/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Grant Williams"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team",
+     "name": "Charlotte Hornets",
+     "url": "https://nbasalaries.com/teams/charlotte-hornets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/grant-williams/#player",
+     "name": "Grant Williams",
+     "url": "https://nbasalaries.com/players/grant-williams/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629684.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629684/"
+     ],
+     "birthDate": "1998-11-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 14265750
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Grant Williams",
+ "wpId": 973,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629684.png",
+ "nbaId": "1629684",
+ "team": {
+  "slug": "charlotte-hornets",
+  "name": "Charlotte Hornets"
+ },
+ "identity": [
+  "Forward",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.45236396499239,
+  "base": 65144181,
+  "annual": 14265750,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Grant Williams Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$65,144,181",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $65,144,181 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/grant-williams",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Grant Williams’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$14.27M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#131 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.65%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "8.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Charlotte Hornets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$65.14M",
+    "change": {
+     "text": "+$14,265,750",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Grant Williams’s Salary Trajectory",
+ "graphIntro": "<p>See how Williams's pay has moved from <strong>$2.38m</strong> as a rookie in 2019-20 to <strong>$14.27m</strong> this season. The single large step came in 2023-24 when the rookie contract ended.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,379,840",
+   "cap": "2.18%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 22 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,498,760",
+   "cap": "2.29%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 118920,
+    "cap": 0.10896096756459617,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,617,800",
+   "cap": "2.33%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 119040,
+    "cap": 0.03921378031157152,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$4,306,281",
+   "cap": "3.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1688481,
+    "cap": 1.1537829564951045,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$12,405,000",
+   "cap": "9.12%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 8098719,
+    "cap": 5.6374188452648415,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$13,025,250",
+   "cap": "9.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 620250,
+    "cap": 0.14492237454149404,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$13,645,500",
+   "cap": "8.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 620250,
+    "cap": -0.44119415809900175,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$14,265,750",
+   "cap": "8.65%",
+   "payroll": "8.82%",
+   "delta": {
+    "salary": 620250,
+    "cap": -0.17569037107437246,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Charlotte Hornets Salaries",
+  "cta": {
+   "href": "/teams/charlotte-hornets/",
+   "text": "Charlotte Hornets"
+  },
+  "players": [
+   "coby-white",
+   "naz-reid",
+   "grayson-allen",
+   "brandon-miller",
+   "dennis-schroder",
+   "royce-oneale",
+   "kon-knueppel",
+   "tidjane-salaun",
+   "hannes-steinbach",
+   "christian-anderson",
+   "liam-mcneeley",
+   "moussa-diabate"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Grant Williams’s Career Earnings Since 2019",
+  "intro": "<p>Williams has signed two contracts in eight seasons, both arranged by Boston. Charlotte holds the current one.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2023 Sign-and-trade",
+    "range": "$12,405,000 – $14,265,750",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$53,341,500"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$12,405,000",
+       "n": 12405000,
+       "ch": {
+        "text": "+$8,098,719",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "9.12%",
+       "n": 9.1199153071952,
+       "ch": {
+        "text": "+5.64 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$13,025,250",
+       "n": 13025250,
+       "ch": {
+        "text": "+$620,250",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "9.26%",
+       "n": 9.2648376817367,
+       "ch": {
+        "text": "+0.14 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$13,645,500",
+       "n": 13645500,
+       "ch": {
+        "text": "+$620,250",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "8.82%",
+       "n": 8.8236435236377,
+       "ch": {
+        "text": "−0.44 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$14,265,750",
+       "n": 14265750,
+       "ch": {
+        "text": "+$620,250",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "8.65%",
+       "n": 8.6479531525633,
+       "ch": {
+        "text": "−0.18 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "8.82%",
+       "n": 8.822799646832,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2019 Rookie",
+    "range": "$2,379,840 – $4,306,281",
+    "facts": [
+     [
+      "Signed",
+      "11 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$11,802,681"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "20",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,379,840",
+       "n": 2379840,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.18%",
+       "n": 2.1805387575591,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "21",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,498,760",
+       "n": 2498760,
+       "ch": {
+        "text": "+$118,920",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "2.29%",
+       "n": 2.2894997251237,
+       "ch": {
+        "text": "+0.11 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,617,800",
+       "n": 2617800,
+       "ch": {
+        "text": "+$119,040",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "2.33%",
+       "n": 2.3287135054353,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$4,306,281",
+       "n": 4306281,
+       "ch": {
+        "text": "+$1,688,481",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "3.48%",
+       "n": 3.4824964619304,
+       "ch": {
+        "text": "+1.15 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Grant Williams’s Salary in 2026-27?",
+  "html": "<p>Williams earns <strong>$14.27m</strong> in 2026-27, sixth on the <a href=\"/teams/charlotte-hornets/\">Charlotte</a> payroll and the last year of his contract. It rises from <strong>$13.65m</strong> last season.</p><p>His career earnings come to <strong>$65.14m</strong> across eight seasons. The salary is <strong>8.82%</strong> of Charlotte’s <strong>$161.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Grant Williams Beyond 2026?",
+  "html": "<p>The contract expires at the end of this season and Williams becomes an unrestricted free agent in the summer of 2027 at 28. An expiring deal of this size is also the kind of contract clubs move at the trade deadline.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Grant Williams Earn Over Time?",
+  "intro": "<p>A <strong>$14.27m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,188,813"
+   },
+   {
+    "label": "Per Week",
+    "value": "$274,341"
+   },
+   {
+    "label": "Per Day",
+    "value": "$39,084"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,629"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$27"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Grant Williams’s Contract at Charlotte?",
+  "html": "<p>Williams signed a four-year deal worth <strong>$53.34m</strong> on July 12, 2023, fully guaranteed. <a href=\"/teams/boston-celtics/\">Boston</a> arranged it as a sign-and-trade, which let a club over the cap take him on at a salary it could not otherwise have offered.</p><p>He has been traded twice since, and the contract moved with him each time. It expires in the summer of 2027, when he becomes an unrestricted free agent at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Grant Williams’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.6479531525633,
+    "value": "8.65%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 8.822799646832,
+    "value": "8.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Williams's <strong>$14.27m</strong> takes up <strong>8.65%</strong> of the <strong>$164.96m</strong> salary cap and <strong>8.82%</strong> of Charlotte's <strong>$161.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Sign-and-trade",
+   "value": "$53,341,500",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "12 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$53,341,500"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Grant Williams",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Tennessee"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 22"
+    ],
+    [
+     "Team",
+     "Charlotte Hornets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Grant Williams Worth?",
+  "html": "<p>Williams’s net worth is estimated at around <strong>$26m</strong>, derived from his <strong>$65.14m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He spent three seasons at Tennessee before Boston drafted him 22nd in 2019, so the money started at 20. His second contract pays about four and a half times what his rookie deal did.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$26M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Grant Williams Paid $14.27m After His Trade?",
+  "html": "<p>Williams is paid <strong>$14.27m</strong> because he can defend bigger players and shoot from distance, and clubs pay for a forward who does both.</p><ul><li>He shot above 40% from three in 2021-22 at Boston, which is the season that set his price.</li><li>Boston used a sign-and-trade, so the receiving club could pay him more than the mid-level exception would have allowed.</li><li>He is 6’7″ and strong enough to guard centers for stretches, which keeps him usable in playoff matchups.</li><li>His scoring has stayed in single figures, which is why the number sits here instead of higher.</li><li>This is an expiring contract, so it also has value to a club as a trade piece.</li></ul><p>He is the only player on this roster whose deal was arranged as a sign-and-trade.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

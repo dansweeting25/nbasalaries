@@ -1,0 +1,578 @@
+{
+ "slug": "walter-clayton-jr",
+ "meta": {
+  "title": "Walter Clayton Jr. Salary 2026 | Dallas Two-Way Contract",
+  "description": "Walter Clayton Jr.'s salary is $674,980 on a prorated two-way contract with the Dallas Mavericks in 2026-27, after Memphis waived him on October 19, 2026.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/walter-clayton-jr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Walter Clayton Jr. Salary 2026 | Dallas Two-Way Contract",
+   "og:description": "Walter Clayton Jr.'s salary is $674,980 on a prorated two-way contract with the Dallas Mavericks in 2026-27, after Memphis waived him on October 19, 2026.",
+   "og:url": "https://nbasalaries.com/players/walter-clayton-jr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:26:24+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642383.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642383.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/walter-clayton-jr/",
+     "url": "https://nbasalaries.com/players/walter-clayton-jr/",
+     "name": "Walter Clayton Jr. Salary 2026 | Dallas Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:38:25+00:00",
+     "dateModified": "2026-12-02T23:26:24+00:00",
+     "description": "Walter Clayton Jr.'s salary is $674,980 on a prorated two-way contract with the Dallas Mavericks in 2026-27, after Memphis waived him on October 19, 2026.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/walter-clayton-jr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/walter-clayton-jr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/walter-clayton-jr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/walter-clayton-jr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Walter Clayton Jr."
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/walter-clayton-jr/#player",
+     "name": "Walter Clayton Jr.",
+     "url": "https://nbasalaries.com/players/walter-clayton-jr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642383.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642383/"
+     ],
+     "birthDate": "2003-03-06",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 674980
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Walter Clayton Jr.",
+ "wpId": 1271,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642383.png",
+ "nbaId": "1642383",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Guard",
+  "#1"
+ ],
+ "ticker": {
+  "rate": 0.021403475393201,
+  "base": 8856820,
+  "annual": 674980,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Walter Clayton Jr. Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$8,856,820",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $8,856,820 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/walter-clayton-jr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Walter Clayton Jr.’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.67M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#514 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#18 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$8.86M",
+    "change": {
+     "text": "+$674,980",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Walter Clayton Jr.’s Salary Trajectory",
+ "graphIntro": "<p>See how Clayton's pay has moved from <strong>$3.99m</strong> as a rookie in 2025-26 to <strong>$675k</strong> this season on a two-way deal at Dallas. Memphis still owes him the <strong>$4.19m</strong> left on his rookie contract for 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$3,991,320",
+   "cap": "2.58%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 18 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$674,980",
+   "cap": "0.41%",
+   "payroll": "0.38%",
+   "delta": {
+    "salary": -3316340,
+    "cap": -2.1717475032075595,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "kyrie-irving",
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Walter Clayton Jr.’s Career Earnings Since 2025",
+  "intro": "<p>Clayton has signed two contracts in two seasons: the rookie deal that followed the 2025 draft and a two-way contract with Dallas in October 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2026 Two-way",
+    "range": "$674,980 – $674,980",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$674,980"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$674,980",
+       "n": 674980,
+       "ch": {
+        "text": "−$3,316,340",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.40917550208837,
+       "ch": {
+        "text": "−2.17 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.38%",
+       "n": 0.38092591125906,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26 to 2026-27 (waived October 19, 2026)",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2025 Rookie",
+    "range": "$3,991,320 – $3,991,320",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$19,324,472"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$3,991,320",
+       "n": 3991320,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.58%",
+       "n": 2.5809230052959,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Walter Clayton Jr.’s Salary at Dallas in 2026-27?",
+  "html": "<p>Clayton earns <strong>$675k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/dallas-mavericks/\">Dallas</a>, the league-wide two-way rate prorated from the day he signed. He joined after <a href=\"/teams/memphis-grizzlies/\">Memphis</a> waived him on October 19, 2026, in the second year of his rookie contract.</p><p>Memphis still owes him the <strong>$4.19m</strong> he was due this season, which stays on its books as dead money. Two-way contracts sit outside the salary cap, so it is not counted in the Mavericks’ <strong>$177.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Walter Clayton Jr. Beyond 2026?",
+  "html": "<p>Dallas can convert the two-way contract to a standard deal at any point this season. The length of the two-way deal was not reported.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Walter Clayton Jr. Earn Over Time?",
+  "intro": "<p>A <strong>$675k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,248"
+   },
+   {
+    "label": "Per Week",
+    "value": "$12,980"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,849"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Walter Clayton Jr.’s Contract?",
+  "html": "<p>Clayton signed a two-way contract with Dallas on October 21, 2026, after clearing waivers. It pays <strong>$674,980</strong> for 2026-27, the <strong>$678,882</strong> two-way rate prorated from the day he signed. The length of the deal was not reported.</p><p>He had been on a four-year rookie-scale contract worth <strong>$19.32m</strong>, signed with <a href=\"/teams/utah-jazz/\">Utah</a> in 2025. Memphis waived him on October 19, 2026, which ended the club options on the last two seasons, and it still owes the <strong>$4.19m</strong> guaranteed for this season.</p>"
+ },
+ "proportions": {
+  "heading": "Walter Clayton Jr.’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.40917550208837,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.38092591125906,
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Clayton's <strong>$675k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$674,980",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "21 Oct 2026"
+    ],
+    [
+     "Starts",
+     "21 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Walter Clayton Jr.",
+   "value": "#1",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Florida"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 18"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Walter Clayton Jr.’s Net Worth Today?",
+  "html": "<p>Clayton’s net worth is estimated at around <strong>$3.54m</strong>, taken from his <strong>$8.86m</strong> in career earnings, which include the <strong>$4.19m</strong> Memphis still owes him this season. No outlet publishes a figure for him.</p><p>He played at Iona before two seasons at Florida, where he won a national title in 2025. He was drafted 18th that summer, three months after he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Walter Clayton Jr. Paid a Two-Way Salary?",
+  "html": "<p>Clayton is paid <strong>$675k</strong> because the two-way rate is fixed league-wide and prorated from the day he signed, and Dallas signed him to one after Memphis waived him from his rookie contract.</p><ul><li>He went 18th in 2025, so his rookie salary was set by the scale.</li><li>Memphis waived him on October 19, 2026, and still owes him <strong>$4.19m</strong> for this season.</li><li>No team claimed him off waivers, which left him free to sign with any club.</li><li>He was named the most outstanding player of the 2025 tournament.</li><li>The two-way rate is <strong>$678,882</strong> for every two-way player this season.</li></ul><p>The deal adds a guard to Dallas without touching its salary cap position.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "slug": "daniss-jenkins",
+ "meta": {
+  "title": "Daniss Jenkins Salary 2026: Detroit Pay in 2026-27",
+  "description": "How much is Daniss Jenkins's salary? $4,000,000 at the Detroit Pistons for 2026-27, due for free agency in 2027, on a deal worth $7,809,524.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/daniss-jenkins/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Daniss Jenkins Salary 2026: Detroit Pay in 2026-27",
+   "og:description": "How much is Daniss Jenkins's salary? $4,000,000 at the Detroit Pistons for 2026-27, due for free agency in 2027, on a deal worth $7,809,524.",
+   "og:url": "https://nbasalaries.com/players/daniss-jenkins/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:11:07+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642450.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642450.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/daniss-jenkins/",
+     "url": "https://nbasalaries.com/players/daniss-jenkins/",
+     "name": "Daniss Jenkins Salary 2026: Detroit Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:28:10+00:00",
+     "dateModified": "2026-10-12T02:11:07+00:00",
+     "description": "How much is Daniss Jenkins's salary? $4,000,000 at the Detroit Pistons for 2026-27, due for free agency in 2027, on a deal worth $7,809,524.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/daniss-jenkins/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/daniss-jenkins/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/daniss-jenkins/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/daniss-jenkins/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Daniss Jenkins"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/daniss-jenkins/#player",
+     "name": "Daniss Jenkins",
+     "url": "https://nbasalaries.com/players/daniss-jenkins/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642450.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642450/"
+     ],
+     "birthDate": "2001-08-17",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Daniss Jenkins",
+ "wpId": 1251,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642450.png",
+ "nbaId": "1642450",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Guard",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.12683916793506,
+  "base": 4000000,
+  "annual": 4000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Daniss Jenkins Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$4,000,000",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $4,000,000 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/daniss-jenkins",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Daniss Jenkins’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#283 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$4.00M",
+    "change": {
+     "text": "+$4,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Daniss Jenkins’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$4,000,000",
+   "cap": "2.42%",
+   "payroll": "2.10%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "javonte-green",
+   "taurean-prince"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Daniss Jenkins’s Career Earnings",
+  "intro": "<p>Jenkins has signed three contracts in three seasons, every one of them at Detroit.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2026 Rest-of-season",
+    "range": "$4,000,000 – $4,000,000",
+    "facts": [
+     [
+      "Signed",
+      "9 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bi-Annual"
+     ],
+     [
+      "Contract Base Value",
+      "$7,809,524"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$4,000,000",
+       "n": 4000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.42%",
+       "n": 2.4248155624663,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "2.10%",
+       "n": 2.0977299116834,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Daniss Jenkins’s Salary in 2026-27?",
+  "html": "<p>Jenkins earns <strong>$4m</strong> in 2026-27, eleventh at <a href=\"/teams/detroit-pistons/\">Detroit</a> and the first standard salary of his career.</p><p>Neither of his two-way seasons published a figure, so this is the whole of his published career earnings. The salary is <strong>2.10%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Daniss Jenkins Beyond 2026?",
+  "html": "<p>The contract ends after this season. He reaches free agency in the summer of 2027 at 25, with one guaranteed season behind him for the first time.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Daniss Jenkins Earn Over Time?",
+  "intro": "<p>A <strong>$4m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$333,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$76,923"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,959"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$457"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$8"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Daniss Jenkins’s Contract?",
+  "html": "<p>Jenkins is in the second year of a two-year contract worth <strong>$7.81m</strong> that he signed with Detroit in 2026 out of the bi-annual exception, of which <strong>$3.81m</strong> was guaranteed.</p><p>Detroit exercised the club option on this season on June 29, 2026. He reaches free agency in 2027 at 25.</p>"
+ },
+ "proportions": {
+  "heading": "Daniss Jenkins’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.4248155624663,
+    "value": "2.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.0977299116834,
+    "value": "2.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jenkins's <strong>$4m</strong> takes up <strong>2.42%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.10%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rest-of-season",
+   "value": "$7,809,524",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bi-Annual"
+    ],
+    [
+     "Guaranteed",
+     "$3,809,524"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Daniss Jenkins",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Iona"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Daniss Jenkins’s Net Worth?",
+  "html": "<p>Jenkins’s net worth is estimated at around <strong>$1.6m</strong>, taken from the <strong>$4m</strong> he is contracted to earn this season. Nothing he was paid before this year was published.</p><p>He played at Pacific, Odessa and Iona across his college career, and went undrafted in 2024 at 22. Detroit is the only club he has been on.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Daniss Jenkins on a Rest-of-Season Contract?",
+  "html": "<p>Jenkins is paid <strong>$4m</strong> because the bi-annual exception is what a club has left once the larger tools are spent, and two two-way seasons is what earned him it.</p><ul><li>He went undrafted in 2024 and spent two seasons on two-way contracts.</li><li>Neither of those seasons published a salary figure at all.</li><li>Detroit exercised the club option on this season on June 29, 2026.</li><li>He is 6’4″ and 165 pounds, level with Joe as the lightest player at the club.</li><li>He played at three colleges before turning professional.</li></ul><p>He has signed three contracts with Detroit and no other club has signed him at all.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

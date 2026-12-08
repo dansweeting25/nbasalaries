@@ -1,0 +1,650 @@
+{
+ "slug": "ben-sheppard",
+ "meta": {
+  "title": "Ben Sheppard Salary 2026 | Indiana Contract and Pay",
+  "description": "Ben Sheppard's salary at the Pacers is $5,031,669 for 2026-27, due for free agency in 2027. The deal is worth $13,023,429 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/ben-sheppard/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Ben Sheppard Salary 2026 | Indiana Contract and Pay",
+   "og:description": "Ben Sheppard's salary at the Pacers is $5,031,669 for 2026-27, due for free agency in 2027. The deal is worth $13,023,429 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/ben-sheppard/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:18+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641767.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641767.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/ben-sheppard/",
+     "url": "https://nbasalaries.com/players/ben-sheppard/",
+     "name": "Ben Sheppard Salary 2026 | Indiana Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:52:50+00:00",
+     "dateModified": "2026-09-21T20:34:18+00:00",
+     "description": "Ben Sheppard's salary at the Pacers is $5,031,669 for 2026-27, due for free agency in 2027. The deal is worth $13,023,429 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/ben-sheppard/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/ben-sheppard/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/ben-sheppard/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/ben-sheppard/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ben Sheppard"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/indiana-pacers/#team",
+     "name": "Indiana Pacers",
+     "url": "https://nbasalaries.com/teams/indiana-pacers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/ben-sheppard/#player",
+     "name": "Ben Sheppard",
+     "url": "https://nbasalaries.com/players/ben-sheppard/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641767.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641767/"
+     ],
+     "birthDate": "2001-07-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 5031669
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/indiana-pacers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Ben Sheppard",
+ "wpId": 1117,
+ "accent": "#002D62",
+ "accentText": "#002D62",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641767.png",
+ "nbaId": "1641767",
+ "team": {
+  "slug": "indiana-pacers",
+  "name": "Indiana Pacers"
+ },
+ "identity": [
+  "Forward",
+  "#26"
+ ],
+ "ticker": {
+  "rate": 0.15955317732116,
+  "base": 13023429,
+  "annual": 5031669,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Ben Sheppard Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$13,023,429",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $13,023,429 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/ben-sheppard",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Ben Sheppard’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$5.03M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#264 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Indiana Pacers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$13.02M",
+    "change": {
+     "text": "+$5,031,669",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Ben Sheppard’s Salary Trajectory",
+ "graphIntro": "<p>See how Sheppard's pay has moved from <strong>$2.54m</strong> as a rookie in 2023-24 to <strong>$5.03m</strong> this season. The first three years rise in small steps and the fourth nearly doubles.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,537,160",
+   "cap": "1.87%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 26 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,663,880",
+   "cap": "1.89%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 126720,
+    "cap": 0.029542409303560335,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,790,720",
+   "cap": "1.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 126840,
+    "cap": -0.0902389245355073,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$5,031,669",
+   "cap": "3.05%",
+   "payroll": "2.44%",
+   "delta": {
+    "salary": 2240949,
+    "cap": 1.2456430355537862,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Indiana Pacers Salaries",
+  "cta": {
+   "href": "/teams/indiana-pacers/",
+   "text": "Indiana Pacers"
+  },
+  "players": [
+   "tyrese-haliburton",
+   "pascal-siakam",
+   "ivica-zubac",
+   "andrew-nembhard",
+   "obi-toppin",
+   "aaron-nesmith",
+   "tj-mcconnell",
+   "jarace-walker",
+   "kelly-oubre-jr",
+   "larry-nance-jr",
+   "jay-huff",
+   "quenton-jackson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Ben Sheppard’s Career Earnings Since 2023",
+  "intro": "<p>Sheppard has signed one contract in four seasons, the rookie deal from the 2023 draft.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2023 Rookie",
+    "range": "$2,537,160 – $5,031,669",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$13,023,429"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,537,160",
+       "n": 2537160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.87%",
+       "n": 1.8652708037729,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,663,880",
+       "n": 2663880,
+       "ch": {
+        "text": "+$126,720",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.89%",
+       "n": 1.8948132130765,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,790,720",
+       "n": 2790720,
+       "ch": {
+        "text": "+$126,840",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.80%",
+       "n": 1.804574288541,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$5,031,669",
+       "n": 5031669,
+       "ch": {
+        "text": "+$2,240,949",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.05%",
+       "n": 3.0502173240948,
+       "ch": {
+        "text": "+1.25 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.44%",
+       "n": 2.4390065970646,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Ben Sheppard’s Salary at Indiana?",
+  "html": "<p>Sheppard earns <strong>$5.03m</strong> in 2026-27, tenth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the last year of his rookie contract. It rises from <strong>$2.79m</strong> last season.</p><p>His career earnings come to <strong>$13.02m</strong> across four seasons, all at Indiana. The salary is <strong>2.44%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Ben Sheppard Beyond 2026?",
+  "html": "<p>The contract expires at the end of this season and he becomes a restricted free agent in 2027 at 25. Indiana holds the right to match any offer he signs elsewhere.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Ben Sheppard Earn Over Time?",
+  "intro": "<p>A <strong>$5.03m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$419,306"
+   },
+   {
+    "label": "Per Week",
+    "value": "$96,763"
+   },
+   {
+    "label": "Per Day",
+    "value": "$13,785"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$574"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$10"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Ben Sheppard’s Contract at Indiana?",
+  "html": "<p>Sheppard is in the final season of the four-year rookie contract worth <strong>$13.02m</strong> he signed on July 1, 2023, fully guaranteed.</p><p>Indiana exercised both club options early, in October 2024 and October 2025. He becomes a restricted free agent in the summer of 2027 at 25.</p>"
+ },
+ "proportions": {
+  "heading": "Ben Sheppard’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.0502173240948,
+    "value": "3.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.4390065970646,
+    "value": "2.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Sheppard's <strong>$5.03m</strong> takes up <strong>3.05%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.44%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie",
+   "value": "$13,023,429",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$13,023,429"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Ben Sheppard",
+   "value": "#26",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Belmont"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 26"
+    ],
+    [
+     "Team",
+     "Indiana Pacers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Ben Sheppard’s Net Worth Today?",
+  "html": "<p>Sheppard’s net worth is estimated at around <strong>$5.2m</strong>, taken from his <strong>$13.02m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played four seasons at Belmont, a small school in Nashville, and Indiana took him 26th in 2023. Very few players from that level are drafted in the first round at all.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$5M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Ben Sheppard Paid on the Rookie Scale?",
+  "html": "<p>Sheppard is paid <strong>$5.03m</strong> because the 26th pick in the draft carries that figure on the rookie scale, and because the fourth year of these contracts always jumps.</p><ul><li>He went 26th in 2023, so his whole rookie contract is worth about half of what the eighth pick that year signed.</li><li>He shoots from distance, which is what a club drafts a wing at that stage for.</li><li>His minutes have come and gone depending on the health of the players ahead of him.</li><li>Indiana exercised both club options early, a fortnight before each deadline.</li><li>The jump from <strong>$2.79m</strong> to <strong>$5.03m</strong> is written into the scale and has nothing to do with how he has played.</li></ul><p>He and Walker were both drafted by Indiana in 2023 and both reach free agency at the end of this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

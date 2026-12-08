@@ -1,0 +1,554 @@
+{
+ "slug": "drake-powell",
+ "meta": {
+  "title": "Drake Powell Salary 2026 and Nets Contract Explained",
+  "description": "Drake Powell's salary at the Nets is $3,540,600 for 2026-27, with a team option for 2027-28. The deal is worth $16,723,992 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/drake-powell/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Drake Powell Salary 2026 and Nets Contract Explained",
+   "og:description": "Drake Powell's salary at the Nets is $3,540,600 for 2026-27, with a team option for 2027-28. The deal is worth $16,723,992 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/drake-powell/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:01:48+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642962.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642962.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/drake-powell/",
+     "url": "https://nbasalaries.com/players/drake-powell/",
+     "name": "Drake Powell Salary 2026 and Nets Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:58:44+00:00",
+     "dateModified": "2026-12-01T23:01:48+00:00",
+     "description": "Drake Powell's salary at the Nets is $3,540,600 for 2026-27, with a team option for 2027-28. The deal is worth $16,723,992 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/drake-powell/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/drake-powell/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/drake-powell/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/drake-powell/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Drake Powell"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/drake-powell/#player",
+     "name": "Drake Powell",
+     "url": "https://nbasalaries.com/players/drake-powell/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642962.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642962/"
+     ],
+     "birthDate": "2005-09-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3540600
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Drake Powell",
+ "wpId": 959,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642962.png",
+ "nbaId": "1642962",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Forward",
+  "#4"
+ ],
+ "ticker": {
+  "rate": 0.11227168949772,
+  "base": 6912840,
+  "annual": 3540600,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Drake Powell Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$6,912,840",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $6,912,840 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/drake-powell",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Drake Powell’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.54M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#312 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.21%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$6.91M",
+    "change": {
+     "text": "+$3,540,600",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Drake Powell’s Salary Trajectory",
+ "graphIntro": "<p>See how Powell's pay has moved from <strong>$3.37m</strong> as a rookie in 2025-26 to <strong>$3.54m</strong> this season. Rookie scale contracts rise by a fixed percentage each year.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$3,372,240",
+   "cap": "2.18%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 22 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$3,540,600",
+   "cap": "2.15%",
+   "payroll": "2.21%",
+   "delta": {
+    "salary": 168360,
+    "cap": -0.034279366276986245,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "michael-porter-jr",
+   "julius-randle",
+   "terance-mann",
+   "dayron-sharpe",
+   "moritz-wagner",
+   "keon-ellis",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "ben-saraf"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Drake Powell’s Career Earnings Since 2025",
+  "intro": "<p>Powell has signed one contract, the rookie deal Brooklyn gave him in July 2025.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2025 Rookie",
+    "range": "$3,372,240 – $3,540,600",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$16,723,992"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "20",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$3,372,240",
+       "n": 3372240,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.18%",
+       "n": 2.180604861394,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$3,540,600",
+       "n": 3540600,
+       "ch": {
+        "text": "+$168,360",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.15%",
+       "n": 2.146325495117,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.21%",
+       "n": 2.2120958168997,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Drake Powell’s Salary in 2026-27?",
+  "html": "<p>Powell earns <strong>$3.54m</strong> in 2026-27, up from <strong>$3.37m</strong> as a rookie. He’s twelfth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$6.91m</strong> across two seasons. The salary accounts for <strong>2.21%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Drake Powell Beyond 2026?",
+  "html": "<p>Brooklyn exercised the 2027-28 club option, worth <strong>$3.71m</strong>, before the November 2, 2026 deadline. Exercising the 2028-29 option as well takes him to restricted free agency in 2029 at 23, which is where a wing defender either proves he can shoot or settles into a lower price.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Drake Powell Earn Over Time?",
+  "intro": "<p>A <strong>$3.54m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$295,050"
+   },
+   {
+    "label": "Per Week",
+    "value": "$68,088"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,700"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$404"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Drake Powell’s Contract Worth at Brooklyn?",
+  "html": "<p>Powell signed his rookie contract on July 8, 2025, four years and <strong>$16.72m</strong> with <strong>$6.91m</strong> guaranteed. The third and fourth seasons were club options, and Brooklyn exercised the first, worth <strong>$3.71m</strong>, before the November 2, 2026 deadline.</p><p>He was the 22nd pick, and the rookie scale sets first-round money by slot. Brooklyn drafted four players in the first round that year, and his contract is the third largest of them.</p>"
+ },
+ "proportions": {
+  "heading": "Drake Powell’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.146325495117,
+    "value": "2.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.2120958168997,
+    "value": "2.21%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Powell's <strong>$3.54m</strong> takes up <strong>2.15%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.21%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$16,723,992",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$10,622,160"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Drake Powell",
+   "value": "#4",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "North Carolina"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 22"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Drake Powell’s Estimated Net Worth?",
+  "html": "<p>Powell’s net worth is estimated at around <strong>$2.8m</strong>, derived from his <strong>$6.91m</strong> in career earnings. No outlet publishes a figure for a player in his second season.</p><p>He played one season at North Carolina before the draft and was 19 when the money started. College players can now earn from name and likeness deals, though none of that appears in the NBA record.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Drake Powell on a Rookie Contract?",
+  "html": "<p>Powell is paid <strong>$3.54m</strong> because he went 22nd in 2025, and the rookie scale handles the rest.</p><ul><li>Draft slot fixes the money, so nothing he does across four seasons changes it.</li><li>He defends at a high level on the wing, which is the trait that gets a player drafted in the twenties ahead of better scorers.</li><li>He averaged single figures at North Carolina, so the club drafted him on athleticism and defense.</li><li>He’s 6’5″, which is small for a wing defender, and that limits who he can guard at this level.</li><li>Brooklyn exercised the 2027-28 option before the November 2, 2026 deadline, so it has committed <strong>$10.62m</strong>, and 2028-29 is still a club option.</li></ul><p>He’s one of eight players on this roster still on a first-round rookie contract.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "slug": "david-jones-garcia",
+ "meta": {
+  "title": "David Jones Garcia Salary 2026 | Spurs Pay and Contract",
+  "description": "How much is David Jones Garcia's salary? $678,882 at the San Antonio Spurs for 2026-27, on a two-way contract. See the contract terms in full.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/david-jones-garcia/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "David Jones Garcia Salary 2026 | Spurs Pay and Contract",
+   "og:description": "How much is David Jones Garcia's salary? $678,882 at the San Antonio Spurs for 2026-27, on a two-way contract. See the contract terms in full.",
+   "og:url": "https://nbasalaries.com/players/david-jones-garcia/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:40:33+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642357.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642357.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/david-jones-garcia/",
+     "url": "https://nbasalaries.com/players/david-jones-garcia/",
+     "name": "David Jones Garcia Salary 2026 | Spurs Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:59:43+00:00",
+     "dateModified": "2026-10-21T23:40:33+00:00",
+     "description": "How much is David Jones Garcia's salary? $678,882 at the San Antonio Spurs for 2026-27, on a two-way contract. See the contract terms in full.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/david-jones-garcia/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/david-jones-garcia/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/david-jones-garcia/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/david-jones-garcia/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "David Jones Garcia"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/david-jones-garcia/#player",
+     "name": "David Jones Garcia",
+     "url": "https://nbasalaries.com/players/david-jones-garcia/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642357.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642357/"
+     ],
+     "birthDate": "2001-11-24",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "David Jones Garcia",
+ "wpId": 1495,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642357.png",
+ "nbaId": "1642357",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Forward",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, David Jones Garcia Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/david-jones-garcia",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "David Jones Garcia’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing David Jones Garcia’s Salary Trajectory",
+ "graphIntro": "<p>Jones Garcia's chart starts at <strong>$679k</strong> this season. His first two years, at Philadelphia, Utah and San Antonio, carry no published figure.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "harrison-barnes",
+   "carter-bryant",
+   "jayden-quaintance"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "David Jones Garcia’s Career Earnings",
+  "intro": "<p>Jones Garcia has signed two contracts at San Antonio, both two-way deals. He was paid by Philadelphia and Utah before that.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "22 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.3423855724164,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is David Jones Garcia’s 2026-27 Salary?",
+  "html": "<p>Jones Garcia earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with two teammates at the bottom of the <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> salary list.</p><p>It is the first published salary of his career. Two earlier seasons carry no figure. The salary is not counted in the club’s <strong>$198.28m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for David Jones Garcia Beyond 2026?",
+  "html": "<p>The contract covers this season only. The guarantee starts at <strong>$91k</strong> and rises to half the total if he is still on the roster past an early-season date.</p>"
+ },
+ "time": {
+  "heading": "How Much Does David Jones Garcia Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does David Jones Garcia’s Contract Expire?",
+  "html": "<p>Jones Garcia signed a two-way contract with San Antonio in 2026 worth <strong>$679k</strong>, of which <strong>$91k</strong> is guaranteed.</p><p>The guarantee rises to half the contract if San Antonio has not waived him by a set date early in the season. A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27, and lets a player move between the NBA and its development league. Only <strong>$91k</strong> of it is guaranteed.</p>"
+ },
+ "proportions": {
+  "heading": "David Jones Garcia’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.3423855724164,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jones Garcia's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$0",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "22 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "David Jones Garcia",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "DePaul; St. John's; Memphis"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is David Jones Garcia’s Estimated Net Worth?",
+  "html": "<p>Jones Garcia’s net worth is estimated at around <strong>$270k</strong>, taken from the <strong>$679k</strong> recorded against his name. Neither of his earlier seasons carries a published salary, so the real figure is higher.</p><p>He is from the Dominican Republic and played at DePaul, then St. John’s, then Memphis. He went undrafted in 2024, at 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$270k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is David Jones Garcia on a Two-Way Contract?",
+  "html": "<p>Jones Garcia is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and an undrafted player has no route to anything above it.</p><ul><li>He went undrafted in 2024 after playing at three colleges.</li><li>His first season was split between <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> and <a href=\"/teams/utah-jazz/\">Utah</a> with no published figure.</li><li>This is his second straight two-way contract at San Antonio.</li><li>The rate is <strong>$678,882</strong> for every two-way player this season.</li><li>Only <strong>$91k</strong> of it is guaranteed.</li></ul><p>He has yet to sign a standard NBA contract.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

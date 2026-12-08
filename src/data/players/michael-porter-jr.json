@@ -1,0 +1,914 @@
+{
+ "slug": "michael-porter-jr",
+ "meta": {
+  "title": "Michael Porter Jr. Salary 2026 | $40.81M at Brooklyn",
+  "description": "See Michael Porter Jr.'s $40,806,150 salary at the Nets for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/michael-porter-jr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Michael Porter Jr. Salary 2026 | $40.81M at Brooklyn",
+   "og:description": "See Michael Porter Jr.'s $40,806,150 salary at the Nets for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/michael-porter-jr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:52+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/michael-porter-jr/",
+     "url": "https://nbasalaries.com/players/michael-porter-jr/",
+     "name": "Michael Porter Jr. Salary 2026 | $40.81M at Brooklyn",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:42:50+00:00",
+     "dateModified": "2026-09-21T20:34:52+00:00",
+     "description": "See Michael Porter Jr.'s $40,806,150 salary at the Nets for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/michael-porter-jr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/michael-porter-jr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/michael-porter-jr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/michael-porter-jr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Michael Porter Jr."
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/michael-porter-jr/#player",
+     "name": "Michael Porter Jr.",
+     "url": "https://nbasalaries.com/players/michael-porter-jr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629008/"
+     ],
+     "birthDate": "1998-06-29",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 40806150
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Michael Porter Jr.",
+ "wpId": 948,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png",
+ "nbaId": "1629008",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Forward",
+  "#17"
+ ],
+ "ticker": {
+  "rate": 1.2939545281583,
+  "base": 194392845,
+  "annual": 40806150,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Michael Porter Jr. Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$194,392,845",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $194,392,845 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/michael-porter-jr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Michael Porter Jr.’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$40.81M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#39 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "24.74%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "25.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$194.39M",
+    "change": {
+     "text": "+$40,806,150",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Michael Porter Jr.’s Salary Trajectory",
+ "graphIntro": "<p>See how Porter's pay has climbed from <strong>$2.89m</strong> as a rookie in 2018-19 to <strong>$40.81m</strong> this season. The jump came in 2022-23, when his extension took him from <strong>$5.26m</strong> to <strong>$30.91m</strong> in a single step.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,894,160",
+   "cap": "2.84%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 14 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,389,400",
+   "cap": "3.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 495240,
+    "cap": 0.2644919235734804,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,550,800",
+   "cap": "3.25%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 161400,
+    "cap": 0.14788345244639878,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$5,258,735",
+   "cap": "4.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1707935,
+    "cap": 1.4245712338960521,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$30,913,750",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 25655015,
+    "cap": 20.321992812283167,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$33,386,850",
+   "cap": "24.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2473100,
+    "cap": -0.45463568125509823,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$35,859,950",
+   "cap": "25.51%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2473100,
+    "cap": 0.9617557768535825,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$38,333,050",
+   "cap": "24.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2473100,
+    "cap": -0.7196686739737537,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$40,806,150",
+   "cap": "24.74%",
+   "payroll": "25.49%",
+   "delta": {
+    "salary": 2473100,
+    "cap": -0.05060453054138492,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "julius-randle",
+   "terance-mann",
+   "dayron-sharpe",
+   "keon-ellis",
+   "moritz-wagner",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "drake-powell",
+   "ben-saraf"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Michael Porter Jr.’s Career Earnings Since 2018",
+  "intro": "<p>Porter has signed two contracts, and this section covers both.</p>",
+  "stints": [
+   {
+    "years": "2022-23 to 2026-27",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2021 Designated Rookie Extension",
+    "range": "$30,913,750 – $40,806,150",
+    "facts": [
+     [
+      "Signed",
+      "29 Sep 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$179,299,750"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$30,913,750",
+       "n": 30913750,
+       "ch": {
+        "text": "+$25,655,015",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+20.32 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$33,386,850",
+       "n": 33386850,
+       "ch": {
+        "text": "+$2,473,100",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "24.55%",
+       "n": 24.545364318745,
+       "ch": {
+        "text": "−0.45 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$35,859,950",
+       "n": 35859950,
+       "ch": {
+        "text": "+$2,473,100",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "25.51%",
+       "n": 25.507120095598,
+       "ch": {
+        "text": "+0.96 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$38,333,050",
+       "n": 38333050,
+       "ch": {
+        "text": "+$2,473,100",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "24.79%",
+       "n": 24.787451421625,
+       "ch": {
+        "text": "−0.72 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$40,806,150",
+       "n": 40806150,
+       "ch": {
+        "text": "+$2,473,100",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "24.74%",
+       "n": 24.736846891083,
+       "ch": {
+        "text": "−0.05 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "25.49%",
+       "n": 25.494863503017,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2018 Rookie",
+    "range": "$2,894,160 – $5,258,735",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$15,093,095"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,894,160",
+       "n": 2894160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.84%",
+       "n": 2.8410605778009,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,389,400",
+       "n": 3389400,
+       "ch": {
+        "text": "+$495,240",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "3.11%",
+       "n": 3.1055525013744,
+       "ch": {
+        "text": "+0.26 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,550,800",
+       "n": 3550800,
+       "ch": {
+        "text": "+$161,400",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "3.25%",
+       "n": 3.2534359538208,
+       "ch": {
+        "text": "+0.15 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$5,258,735",
+       "n": 5258735,
+       "ch": {
+        "text": "+$1,707,935",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "4.68%",
+       "n": 4.6780071877168,
+       "ch": {
+        "text": "+1.42 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Michael Porter Jr.’s Salary in 2026-27?",
+  "html": "<p>Porter earns <strong>$40.81m</strong> in 2026-27, up from <strong>$38.33m</strong> last season and the final year of his contract. He’s the highest paid player in the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> squad by <strong>$7.47m</strong>.</p><p>He’s been paid about <strong>$194.39m</strong> across nine seasons. This year’s salary takes up <strong>25.49%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll, so a quarter of what the club spends goes to one player whose deal expires in June.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Michael Porter Jr. Beyond 2026?",
+  "html": "<p>Porter's contract expires after this season and he becomes an unrestricted free agent in the summer of 2027 at 29. Unrestricted means no club can match an offer, so the open market will set his price for the first time in his career.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Michael Porter Jr. Earn Over Time?",
+  "intro": "<p>A <strong>$40.81m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,400,513"
+   },
+   {
+    "label": "Per Week",
+    "value": "$784,734"
+   },
+   {
+    "label": "Per Day",
+    "value": "$111,798"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,658"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$78"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Michael Porter Jr.’s Contract Worth at Brooklyn?",
+  "html": "<p>Porter signed a five-year designated rookie extension on September 29, 2021 worth <strong>$179.30m</strong>, fully guaranteed. This is its last season.</p><p>The designated rookie tag lets a club pay a player above the standard extension maximum, and a team can only carry one such contract at a time. He signed it having played 28 games across his first two seasons, which is about as early as a club can commit that much money.</p>"
+ },
+ "proportions": {
+  "heading": "Michael Porter Jr.’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 24.736846891083,
+    "value": "24.74%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 25.494863503017,
+    "value": "25.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Porter's <strong>$40.81m</strong> takes up <strong>24.74%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.49%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2021 Designated Rookie Extension",
+   "value": "$179,299,750",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "29 Sep 2021"
+    ],
+    [
+     "Starts",
+     "1 Jul 2022"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2022-23 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$179,299,750"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Michael Porter Jr.",
+   "value": "#17",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Missouri"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 14"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Michael Porter Jr.’s Net Worth in 2026?",
+  "html": "<p>Celebrity Net Worth puts Porter’s net worth at around <strong>$40m</strong>, well below his <strong>$194.39m</strong> in career earnings.</p><p>The gap is mostly tax, at close to half of gross pay before agent fees and escrow. His first four seasons paid under <strong>$5.30m</strong> each, so almost all of that total has arrived since 2022-23, and published estimates tend to trail a jump of that size by a year or two.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$40M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Michael Porter Jr. Paid $40.81m on His Rookie Extension?",
+  "html": "<p>Porter is paid <strong>$40.81m</strong> because a club decided in 2021 that he would become a franchise scorer, and the contract has run its full term regardless of what happened next.</p><ul><li>He’s one of the most accurate high-volume three-point shooters in the league at 6’10”, which is a combination almost nobody else offers.</li><li>He rebounds well for a wing, so he can play next to a single big man without the club losing the glass.</li><li>Back surgery cost him most of two seasons early on, and the designated extension was signed with that already on the record.</li><li>He isn’t a primary creator, so the money assumes he’s the second or third option rather than the first.</li><li>The deal expires next summer, which makes him the largest piece of cap flexibility Brooklyn has.</li></ul><p>He reaches unrestricted free agency at 29, which is the age most players sign their largest contract.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

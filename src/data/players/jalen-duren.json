@@ -1,0 +1,720 @@
+{
+ "slug": "jalen-duren",
+ "meta": {
+  "title": "Jalen Duren Salary 2026-27: Pistons Contract and Pay",
+  "description": "Jalen Duren earns a $40,160,643 salary at the Detroit Pistons in 2026-27, the first year of a $200,000,000 deal. See the full contract and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jalen-duren/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jalen Duren Salary 2026-27: Pistons Contract and Pay",
+   "og:description": "Jalen Duren earns a $40,160,643 salary at the Detroit Pistons in 2026-27, the first year of a $200,000,000 deal. See the full contract and career earnings.",
+   "og:url": "https://nbasalaries.com/players/jalen-duren/",
+   "og:site_name": "NBA Salaries",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631105.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631105.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jalen-duren/",
+     "url": "https://nbasalaries.com/players/jalen-duren/",
+     "name": "Jalen Duren Salary 2026-27: Pistons Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-11T23:26:21+00:00",
+     "description": "Jalen Duren earns a $40,160,643 salary at the Detroit Pistons in 2026-27, the first year of a $200,000,000 deal. See the full contract and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jalen-duren/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jalen-duren/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jalen-duren/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jalen-duren/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jalen Duren"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jalen-duren/#player",
+     "name": "Jalen Duren",
+     "url": "https://nbasalaries.com/players/jalen-duren/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631105.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631105/"
+     ],
+     "birthDate": "2003-11-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 40160643
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jalen Duren",
+ "wpId": 2224,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631105.png",
+ "nbaId": "1631105",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Center",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 1.2734856354642,
+  "base": 59635587,
+  "annual": 40160643,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jalen Duren Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$59,635,587",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $59,635,587 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jalen-duren",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jalen Duren’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$40.16M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#43 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "24.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "21.06%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$59.64M",
+    "change": {
+     "text": "+$40,160,643",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jalen Duren’s Salary Trajectory",
+ "graphIntro": "<p>See how Duren's pay has moved from <strong>$4.12m</strong> as a rookie in 2022-23 to <strong>$6.48m</strong> in 2025-26 and <strong>$40.16m</strong> this season. The jump is his new contract starting.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$4,124,280",
+   "cap": "3.34%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 13 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$4,230,680",
+   "cap": "3.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 106400,
+    "cap": -0.2249981080566852,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$4,536,840",
+   "cap": "3.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 306160,
+    "cap": 0.11673255650167791,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$6,483,144",
+   "cap": "4.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1946304,
+    "cap": 0.9651745885191372,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$40,160,643",
+   "cap": "24.35%",
+   "payroll": "21.06%",
+   "delta": {
+    "salary": 33677499,
+    "cap": 20.153317042645394,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green",
+   "taurean-prince"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jalen Duren’s Career Earnings Since 2022",
+  "intro": "<p>Duren has signed two contracts in five seasons, both of them at Detroit.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2030-31",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2026 Free Agent",
+    "range": "$40,160,643 – $40,160,643",
+    "facts": [
+     [
+      "Signed",
+      "2 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$200,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$40,160,643",
+       "n": 40160643,
+       "ch": {
+        "text": "+$33,677,499",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "24.35%",
+       "n": 24.345538036263,
+       "ch": {
+        "text": "+20.15 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "21.06%",
+       "n": 21.061545523385,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2022 Rookie",
+    "range": "$4,124,280 – $6,483,144",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$19,474,944"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "18",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$4,124,280",
+       "n": 4124280,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.34%",
+       "n": 3.3353119566536,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$4,230,680",
+       "n": 4230680,
+       "ch": {
+        "text": "+$106,400",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.11%",
+       "n": 3.1103138485969,
+       "ch": {
+        "text": "−0.22 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "20",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$4,536,840",
+       "n": 4536840,
+       "ch": {
+        "text": "+$306,160",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "3.23%",
+       "n": 3.2270464050986,
+       "ch": {
+        "text": "+0.12 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$6,483,144",
+       "n": 6483144,
+       "ch": {
+        "text": "+$1,946,304",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "4.19%",
+       "n": 4.1922209936177,
+       "ch": {
+        "text": "+0.97 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jalen Duren’s Salary in 2026-27?",
+  "html": "<p>Duren earns <strong>$40.16m</strong> in 2026-27, the second-largest salary at <a href=\"/teams/detroit-pistons/\">Detroit</a> behind Cade Cunningham. It is the first year of the five-year deal he signed in October, and more than six times the <strong>$6.48m</strong> he was paid last season.</p><p>His career earnings reach <strong>$59.64m</strong> across five seasons, all of them at Detroit. The salary is <strong>21.06%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jalen Duren Beyond 2026?",
+  "html": "<p>Four seasons remain after this one, worth <strong>$159.84m</strong> in total and all of it guaranteed. He reaches unrestricted free agency in 2031 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jalen Duren Earn Over Time?",
+  "intro": "<p>A <strong>$40.16m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,346,720"
+   },
+   {
+    "label": "Per Week",
+    "value": "$772,320"
+   },
+   {
+    "label": "Per Day",
+    "value": "$110,029"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,585"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$76"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Jalen Duren’s Contract With the Pistons?",
+  "html": "<p>Duren signed a five-year, <strong>$200m</strong> contract with Detroit on October 2, 2026, fully guaranteed with no options. He was a restricted free agent and re-signed using Bird rights rather than accept the one-year qualifying offer of <strong>$9.62m</strong>.</p><p>The salary dips to <strong>$36.95m</strong> in 2027-28, then rises each year to <strong>$42.97m</strong> in 2030-31. He becomes an unrestricted free agent in 2031 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Jalen Duren’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 24.345538036263,
+    "value": "24.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 21.061545523385,
+    "value": "21.06%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Duren's <strong>$40.16m</strong> takes up <strong>24.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>21.06%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$200,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Oct 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2031"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2030-31"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$200,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jalen Duren",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Memphis"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 13"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Jalen Duren’s Net Worth?",
+  "html": "<p>Duren’s net worth is estimated at around <strong>$23.85m</strong>, taken from his <strong>$59.64m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Memphis and was taken 13th in 2022 at 18, with his rights going to Detroit in a draft-night trade. Detroit is the only club he has played for.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$24M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did Jalen Duren Re-Sign for $200 Million?",
+  "html": "<p>Duren is paid <strong>$40.16m</strong> because Detroit needed to keep a 23-year-old All-Star center who had the leverage of restricted free agency, and he took less than the maximum in return for a long, fully guaranteed deal.</p><ul><li>He made his first All-Star team and the All-NBA Third Team in 2025-26, averaging 19.5 points and 10.5 rebounds.</li><li>He was paid <strong>$6.48m</strong> in the last year of his rookie contract, so the new deal is a rise of more than <strong>$33m</strong>.</li><li>He had sought a five-year maximum of about <strong>$287m</strong> before settling at <strong>$200m</strong>.</li><li>All five years are fully guaranteed, with no options.</li><li>The salary drops in the second year and rises after that, an unusual shape for a deal this size.</li></ul><p>He has spent his whole career in Detroit.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

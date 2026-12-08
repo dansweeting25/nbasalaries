@@ -1,0 +1,554 @@
+{
+ "slug": "vj-edgecombe",
+ "meta": {
+  "title": "What Is VJ Edgecombe's Salary? Philadelphia Pay 2026",
+  "description": "VJ Edgecombe's salary for 2026-27 is $11,663,880 at the 76ers, running to free agency in 2029. The contract is worth $50,438,478 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/vj-edgecombe/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is VJ Edgecombe's Salary? Philadelphia Pay 2026",
+   "og:description": "VJ Edgecombe's salary for 2026-27 is $11,663,880 at the 76ers, running to free agency in 2029. The contract is worth $50,438,478 across its full term.",
+   "og:url": "https://nbasalaries.com/players/vj-edgecombe/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T22:36:01+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/vj-edgecombe/",
+     "url": "https://nbasalaries.com/players/vj-edgecombe/",
+     "name": "What Is VJ Edgecombe's Salary? Philadelphia Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:13:24+00:00",
+     "dateModified": "2026-10-21T22:36:01+00:00",
+     "description": "VJ Edgecombe's salary for 2026-27 is $11,663,880 at the 76ers, running to free agency in 2029. The contract is worth $50,438,478 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/vj-edgecombe/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/vj-edgecombe/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/vj-edgecombe/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/vj-edgecombe/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "VJ Edgecombe"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team",
+     "name": "Philadelphia 76ers",
+     "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/vj-edgecombe/#player",
+     "name": "VJ Edgecombe",
+     "url": "https://nbasalaries.com/players/vj-edgecombe/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642845/"
+     ],
+     "birthDate": "2005-07-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 11663880
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "VJ Edgecombe",
+ "wpId": 1407,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642845.png",
+ "nbaId": "1642845",
+ "team": {
+  "slug": "philadelphia-76ers",
+  "name": "Philadelphia 76ers"
+ },
+ "identity": [
+  "Guard",
+  "#77"
+ ],
+ "ticker": {
+  "rate": 0.36985920852359,
+  "base": 22772760,
+  "annual": 11663880,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, VJ Edgecombe Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$22,772,760",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $22,772,760 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/vj-edgecombe",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "VJ Edgecombe’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$11.66M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#156 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "7.07%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.63%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Philadelphia 76ers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$22.77M",
+    "change": {
+     "text": "+$11,663,880",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing VJ Edgecombe’s Salary Trajectory",
+ "graphIntro": "<p>See how Edgecombe's pay has moved from <strong>$11.11m</strong> as a rookie in 2025-26 to <strong>$11.66m</strong> this season. The rise is written into the rookie scale.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$11,108,880",
+   "cap": "7.18%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 3 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$11,663,880",
+   "cap": "7.07%",
+   "payroll": "5.63%",
+   "delta": {
+    "salary": 555000,
+    "cap": -0.11268948534179746,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Philadelphia 76ers Salaries",
+  "cta": {
+   "href": "/teams/philadelphia-76ers/",
+   "text": "Philadelphia 76ers"
+  },
+  "players": [
+   "joel-embiid",
+   "jaylen-brown",
+   "tyrese-maxey",
+   "dean-wade",
+   "anfernee-simons",
+   "lebron-james",
+   "kentavious-caldwell-pope",
+   "labaron-philon",
+   "dominick-barlow",
+   "ariel-hukporti",
+   "jabari-walker",
+   "justin-edwards"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "VJ Edgecombe’s Career Earnings Since 2025",
+  "intro": "<p>Edgecombe has signed one contract in two seasons, with Philadelphia.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2025 Rookie",
+    "range": "$11,108,880 – $11,663,880",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$50,438,478"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "20",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$11,108,880",
+       "n": 11108880,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "7.18%",
+       "n": 7.1833789210266,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$11,663,880",
+       "n": 11663880,
+       "ch": {
+        "text": "+$555,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "7.07%",
+       "n": 7.0706894356848,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.63%",
+       "n": 5.6296532719569,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is VJ Edgecombe’s Salary at Philadelphia?",
+  "html": "<p>Edgecombe earns <strong>$11.66m</strong> in 2026-27, fourth at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> and the second year of his rookie contract. It rises from <strong>$11.11m</strong> last season.</p><p>His career earnings come to <strong>$22.77m</strong> across two seasons, both at Philadelphia. The salary is <strong>5.63%</strong> of the club’s <strong>$207.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for VJ Edgecombe Beyond 2026?",
+  "html": "<p>Philadelphia exercised the 2027-28 club option, worth <strong>$12.22m</strong>, on October 19, 2026. The 2028-29 season is a club option worth <strong>$15.45m</strong> with a deadline of October 31, 2027. Of the <strong>$50.44m</strong> total, <strong>$34.99m</strong> is now guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does VJ Edgecombe Earn Over Time?",
+  "intro": "<p>A <strong>$11.66m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$971,990"
+   },
+   {
+    "label": "Per Week",
+    "value": "$224,305"
+   },
+   {
+    "label": "Per Day",
+    "value": "$31,956"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,331"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$22"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of VJ Edgecombe’s Contract?",
+  "html": "<p>Edgecombe signed the rookie scale with Philadelphia in 2025, four years and <strong>$50.44m</strong> of which <strong>$34.99m</strong> is now guaranteed.</p><p>Philadelphia exercised the club option on 2027-28, worth <strong>$12.22m</strong>, on October 19, 2026. The 2028-29 season is a club option with a deadline of October 31, 2027, and he would reach restricted free agency in 2029 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "VJ Edgecombe’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 7.0706894356848,
+    "value": "7.07%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.6296532719569,
+    "value": "5.63%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Edgecombe's <strong>$11.66m</strong> takes up <strong>7.07%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.63%</strong> of the 76ers' <strong>$207.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$50,438,478",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$34,992,600"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "VJ Edgecombe",
+   "value": "#77",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Baylor"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 3"
+    ],
+    [
+     "Team",
+     "Philadelphia 76ers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is VJ Edgecombe’s Net Worth?",
+  "html": "<p>Edgecombe’s net worth is estimated at around <strong>$9.11m</strong>, taken from his <strong>$22.77m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Baylor and Philadelphia took him third in 2025, a month before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$9M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the 76ers Pay VJ Edgecombe Rookie Money?",
+  "html": "<p>Edgecombe is paid <strong>$11.66m</strong> because the rookie scale pays by draft position, and the third pick is near the top of it.</p><ul><li>He went third in 2025, the same slot <a href=\"/players/joel-embiid/\">Joel Embiid</a> and <a href=\"/players/jaylen-brown/\">Jaylen Brown</a> were taken in.</li><li>The four years are worth <strong>$50.44m</strong> in total.</li><li><strong>$34.99m</strong> of that is now guaranteed, the first three seasons.</li><li>Philadelphia exercised the 2027-28 option in October 2026, and the final year is still a club option.</li><li>He earns more in one season than most second-round picks earn in four.</li></ul><p>At 21 he is the second youngest player Philadelphia is paying.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

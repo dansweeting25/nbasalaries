@@ -1,0 +1,71 @@
+{
+ "name": "404",
+ "meta": {
+  "title": "Page not found - NBA Salaries",
+  "robots": "noindex, follow",
+  "og": {
+   "og:locale": "en_US",
+   "og:title": "Page not found - NBA Salaries",
+   "og:site_name": "NBA Salaries"
+  },
+  "twitter": {},
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "html",
+   "html": "<p>Page Not Found</p>"
+  },
+  {
+   "type": "h1",
+   "text": "We Couldn't Find That Page"
+  },
+  {
+   "type": "html",
+   "html": "<p>If you were looking for a player, he may no longer be on an NBA roster. Every current player and team is listed in the directories below, or you can use the search at the top of the page.</p>"
+  }
+ ]
+}

@@ -1,0 +1,938 @@
+{
+ "slug": "trae-young",
+ "meta": {
+  "title": "Trae Young Salary 2026: $49.49M Washington Contract",
+  "description": "Trae Young's salary at the Washington Wizards is $49,488,300 for 2026-27, fully guaranteed. The deal is worth $212,799,690 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/trae-young/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Trae Young Salary 2026: $49.49M Washington Contract",
+   "og:description": "Trae Young's salary at the Washington Wizards is $49,488,300 for 2026-27, fully guaranteed. The deal is worth $212,799,690 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/trae-young/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:37:50+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/trae-young/",
+     "url": "https://nbasalaries.com/players/trae-young/",
+     "name": "Trae Young Salary 2026: $49.49M Washington Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:22:49+00:00",
+     "dateModified": "2026-10-22T02:37:50+00:00",
+     "description": "Trae Young's salary at the Washington Wizards is $49,488,300 for 2026-27, fully guaranteed. The deal is worth $212,799,690 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/trae-young/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/trae-young/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/trae-young/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/trae-young/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Trae Young"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/trae-young/#player",
+     "name": "Trae Young",
+     "url": "https://nbasalaries.com/players/trae-young/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629027/"
+     ],
+     "birthDate": "1998-09-19",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 49488300
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Trae Young",
+ "wpId": 1541,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
+ "nbaId": "1629027",
+ "team": {
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
+ },
+ "identity": [
+  "Guard",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 1.5692636986301,
+  "base": 242602771,
+  "annual": 49488300,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Trae Young Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$242,602,771",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $242,602,771 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/trae-young",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Trae Young’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$49.49M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#17 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "30.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "25.45%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Washington Wizards"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$242.60M",
+    "change": {
+     "text": "+$49,488,300",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Trae Young’s Salary Trajectory",
+ "graphIntro": "<p>See how Young's pay has moved from <strong>$5.36m</strong> as a rookie in 2018-19 to <strong>$49.49m</strong> this season. The jump in 2022-23 is his Atlanta extension starting.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$5,356,440",
+   "cap": "5.26%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 5 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$6,273,000",
+   "cap": "5.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 916560,
+    "cap": 0.48949865334652376,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$6,571,800",
+   "cap": "6.02%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 298800,
+    "cap": 0.27377680043980224,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$8,326,471",
+   "cap": "7.41%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1754671,
+    "cap": 1.3855294206066002,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$37,096,500",
+   "cap": "30.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 28770029,
+    "cap": 22.59303022755173,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$40,064,220",
+   "cap": "29.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2967720,
+    "cap": -0.54556281750612,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$43,031,940",
+   "cap": "30.61%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2967720,
+    "cap": 1.1541069322243054,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$46,394,100",
+   "cap": "30.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3362160,
+    "cap": -0.6085441147181854,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$49,488,300",
+   "cap": "30.00%",
+   "payroll": "25.45%",
+   "delta": {
+    "salary": 3094200,
+    "cap": 0,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Washington Wizards Salaries",
+  "cta": {
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
+  },
+  "players": [
+   "anthony-davis",
+   "aj-dybantsa",
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley",
+   "kyshawn-george",
+   "anthony-gill"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Trae Young’s Career Earnings Since 2018",
+  "intro": "<p>Young has signed three contracts in nine seasons, two at Atlanta and one at Washington.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2026 Free Agent",
+    "range": "$49,488,300 – $49,488,300",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$212,799,690"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$49,488,300",
+       "n": 49488300,
+       "ch": {
+        "text": "+$3,094,200",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "25.45%",
+       "n": 25.448759343221,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2026-27",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2021 Designated Rookie Extension",
+    "range": "$37,096,500 – $46,394,100",
+    "facts": [
+     [
+      "Signed",
+      "6 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$215,159,700"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$37,096,500",
+       "n": 37096500,
+       "ch": {
+        "text": "+$28,770,029",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "+22.59 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$40,064,220",
+       "n": 40064220,
+       "ch": {
+        "text": "+$2,967,720",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "29.45%",
+       "n": 29.454437182494,
+       "ch": {
+        "text": "−0.55 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$43,031,940",
+       "n": 43031940,
+       "ch": {
+        "text": "+$2,967,720",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "30.61%",
+       "n": 30.608544114718,
+       "ch": {
+        "text": "+1.15 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$46,394,100",
+       "n": 46394100,
+       "ch": {
+        "text": "+$3,362,160",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "−0.61 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2018 Rookie",
+    "range": "$5,356,440 – $8,326,471",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$26,527,711"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$5,356,440",
+       "n": 5356440,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.26%",
+       "n": 5.2581648980553,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$6,273,000",
+       "n": 6273000,
+       "ch": {
+        "text": "+$916,560",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "5.75%",
+       "n": 5.7476635514019,
+       "ch": {
+        "text": "+0.49 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$6,571,800",
+       "n": 6571800,
+       "ch": {
+        "text": "+$298,800",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "6.02%",
+       "n": 6.0214403518417,
+       "ch": {
+        "text": "+0.27 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$8,326,471",
+       "n": 8326471,
+       "ch": {
+        "text": "+$1,754,671",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "7.41%",
+       "n": 7.4069697724483,
+       "ch": {
+        "text": "+1.39 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Trae Young’s Salary With the Wizards?",
+  "html": "<p>Young earns <strong>$49.49m</strong> in 2026-27, second at <a href=\"/teams/washington-wizards/\">Washington</a> and the first year of a new four-year contract. It rises from <strong>$46.39m</strong> last season.</p><p>His career earnings come to <strong>$242.6m</strong> across nine seasons. The salary is <strong>25.45%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Trae Young Beyond 2026?",
+  "html": "<p>Two more guaranteed seasons follow this one, then a player option on 2029-30 he can decline by June 29, 2029. Declining it would put him in free agency at 31.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Trae Young Earn Over Time?",
+  "intro": "<p>A <strong>$49.49m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,124,025"
+   },
+   {
+    "label": "Per Week",
+    "value": "$951,698"
+   },
+   {
+    "label": "Per Day",
+    "value": "$135,584"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$5,649"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$94"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Trae Young’s Contract?",
+  "html": "<p>Young signed a four-year contract worth <strong>$212.8m</strong> with Washington in 2026 under Bird rights, all of it guaranteed, with a 7.5% trade bonus.</p><p>He declined the player option on his old deal days earlier. The final season is a player option with a June 29, 2029 deadline.</p>"
+ },
+ "proportions": {
+  "heading": "Trae Young’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 30,
+    "value": "30.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 25.448759343221,
+    "value": "25.45%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Young's <strong>$49.49m</strong> takes up <strong>30%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.45%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$212,799,690",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$212,799,690"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Trae Young",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "Oklahoma"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 5"
+    ],
+    [
+     "Team",
+     "Washington Wizards"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Trae Young’s Estimated Net Worth?",
+  "html": "<p>Young has a published net worth of around <strong>$80m</strong>, against <strong>$242.6m</strong> in career salary. He has endorsement income on top, which a figure like this is meant to include.</p><p>He played one season at Oklahoma and went fifth in the 2018 draft, three months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$80M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Wizards Pay Trae Young $49.49m?",
+  "html": "<p>Young is paid <strong>$49.49m</strong> because Washington traded for him and then held his Bird rights, which let it go past the cap to re-sign him.</p><ul><li>He went fifth in 2018 and his rookie contract was worth <strong>$26.53m</strong>.</li><li><a href=\"/teams/atlanta-hawks/\">Atlanta</a> extended him in 2021 for <strong>$215.16m</strong> across five years.</li><li>Its trade bonus paid him <strong>$394,440</strong> when Washington acquired him.</li><li>He declined the option on that deal on June 17, 2026.</li><li>The new contract is <strong>$212.8m</strong> across four years.</li></ul><p>At 164 pounds he is one of the lightest players on this site.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

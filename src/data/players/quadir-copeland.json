@@ -1,0 +1,506 @@
+{
+ "slug": "quadir-copeland",
+ "meta": {
+  "title": "Quadir Copeland Salary 2026 | Rockets Pay Explained",
+  "description": "How much is Quadir Copeland's salary? $678,882 at the Houston Rockets for 2026-27, the final season of the deal. See the contract terms in full.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/quadir-copeland/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Quadir Copeland Salary 2026 | Rockets Pay Explained",
+   "og:description": "How much is Quadir Copeland's salary? $678,882 at the Houston Rockets for 2026-27, the final season of the deal. See the contract terms in full.",
+   "og:url": "https://nbasalaries.com/players/quadir-copeland/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:42:41+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/quadir-copeland/",
+     "url": "https://nbasalaries.com/players/quadir-copeland/",
+     "name": "Quadir Copeland Salary 2026 | Rockets Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:39:06+00:00",
+     "dateModified": "2026-10-21T23:42:41+00:00",
+     "description": "How much is Quadir Copeland's salary? $678,882 at the Houston Rockets for 2026-27, the final season of the deal. See the contract terms in full.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/quadir-copeland/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/quadir-copeland/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/quadir-copeland/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/quadir-copeland/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Quadir Copeland"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/quadir-copeland/#player",
+     "name": "Quadir Copeland",
+     "url": "https://nbasalaries.com/players/quadir-copeland/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643595/"
+     ],
+     "birthDate": "2003-09-04",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Quadir Copeland",
+ "wpId": 1105,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643595.png",
+ "nbaId": "1643595",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Guard",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Quadir Copeland Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/quadir-copeland",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Quadir Copeland’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Quadir Copeland’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "kevin-durant",
+   "alperen-sengun",
+   "fred-vanvleet",
+   "jabari-smith-jr",
+   "tari-eason",
+   "steven-adams",
+   "amen-thompson",
+   "reed-sheppard",
+   "clint-capela",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Quadir Copeland’s Career Earnings",
+  "intro": "<p>Copeland has signed one contract, the two-way deal Houston gave him in July 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.33873993874168,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Quadir Copeland’s Salary at Houston?",
+  "html": "<p>Copeland earns <strong>$679k</strong> in 2026-27 on a two-way contract, his first NBA salary.</p><p>It is the whole of his career earnings so far. The salary is not counted in <a href=\"/teams/houston-rockets/\">Houston</a>‘s <strong>$200.41m</strong> payroll and does not count against the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Quadir Copeland Beyond 2026?",
+  "html": "<p>The contract covers this season only. Houston can convert it to a standard deal at any point, and if it does not he returns to free agency in the summer of 2027 at 23.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Quadir Copeland Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Quadir Copeland’s Contract Expire?",
+  "html": "<p>Copeland signed a two-way contract with Houston on July 7, 2026 worth <strong>$679k</strong> for this season.</p><p>Every two-way contract pays the same amount, set as a fraction of the rookie minimum. A club can carry three of them and can convert any one to a standard contract during the season.</p>"
+ },
+ "proportions": {
+  "heading": "Quadir Copeland’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.33873993874168,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Copeland's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Rockets' <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Quadir Copeland",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "North Carolina State"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Quadir Copeland’s Net Worth Today?",
+  "html": "<p>Copeland’s net worth is estimated at around <strong>$272k</strong>, taken from the <strong>$679k</strong> he is contracted to earn this season. He has not been paid an NBA salary before this year.</p><p>He went undrafted and turned 23 in September. A two-way contract is the most common route into the league for a player in that position, and it can be turned into a standard contract at any point in the season.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$272k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Quadir Copeland on a Two-Way Contract?",
+  "html": "<p>Copeland is paid <strong>$679k</strong> because the collective agreement fixes the two-way salary and no club can pay more or less than that figure.</p><ul><li>He went undrafted, which is where the great majority of two-way contracts come from.</li><li>He is 6’6″ and 203 pounds, a size that lets a club try him at more than one position.</li><li>Two-way players can spend a limited number of days with the NBA club and the rest in the development league.</li><li>The contract costs Houston nothing against the cap, so the decision to sign it was a cheap one.</li><li>He had not played an NBA game before this season, so there was nothing on the record to price him against.</li></ul><p>He is one of three players on two-way contracts at Houston this season, the most a club is allowed to carry.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

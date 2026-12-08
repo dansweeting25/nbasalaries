@@ -1,0 +1,674 @@
+{
+ "slug": "kobe-brown",
+ "meta": {
+  "title": "Kobe Brown Salary 2026 and Indiana Pacers Contract Explained",
+  "description": "Kobe Brown's salary is $678,882 with the Indiana Pacers in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/kobe-brown/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Kobe Brown Salary 2026 and Indiana Pacers Contract Explained",
+   "og:description": "Kobe Brown's salary is $678,882 with the Indiana Pacers in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/kobe-brown/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:32:55+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641738.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641738.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/kobe-brown/",
+     "url": "https://nbasalaries.com/players/kobe-brown/",
+     "name": "Kobe Brown Salary 2026 and Indiana Pacers Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:59:08+00:00",
+     "dateModified": "2026-12-02T00:32:55+00:00",
+     "description": "Kobe Brown's salary is $678,882 with the Indiana Pacers in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/kobe-brown/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/kobe-brown/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/kobe-brown/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/kobe-brown/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Kobe Brown"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/indiana-pacers/#team",
+     "name": "Indiana Pacers",
+     "url": "https://nbasalaries.com/teams/indiana-pacers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/kobe-brown/#player",
+     "name": "Kobe Brown",
+     "url": "https://nbasalaries.com/players/kobe-brown/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641738.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641738/"
+     ],
+     "birthDate": "2000-01-01",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/indiana-pacers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Kobe Brown",
+ "wpId": 1124,
+ "accent": "#002D62",
+ "accentText": "#002D62",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641738.png",
+ "nbaId": "1641738",
+ "team": {
+  "slug": "indiana-pacers",
+  "name": "Indiana Pacers"
+ },
+ "identity": [
+  "Forward",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 8281002,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Kobe Brown Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$8,281,002",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $8,281,002 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/kobe-brown",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Kobe Brown’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Indiana Pacers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$8.28M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Kobe Brown’s Salary Trajectory",
+ "graphIntro": "<p>See how Brown's pay has moved from <strong>$2.41m</strong> as a rookie in 2023-24 to a peak of <strong>$2.65m</strong> in 2025-26 and <strong>$679k</strong> this season. The fall is a club option being declined.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "LA Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$2,413,320",
+   "cap": "1.77%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 30 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "LA Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$2,533,920",
+   "cap": "1.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 120600,
+    "cap": 0.028146852374266063,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,654,880",
+   "cap": "1.72%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 120960,
+    "cap": -0.08563735781863357,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.33%",
+   "delta": {
+    "salary": -1975998,
+    "cap": -1.3051946235124627,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Indiana Pacers Salaries",
+  "cta": {
+   "href": "/teams/indiana-pacers/",
+   "text": "Indiana Pacers"
+  },
+  "players": [
+   "pascal-siakam",
+   "tyrese-haliburton",
+   "ivica-zubac",
+   "andrew-nembhard",
+   "obi-toppin",
+   "aaron-nesmith",
+   "tj-mcconnell",
+   "jarace-walker",
+   "kelly-oubre-jr",
+   "ben-sheppard",
+   "larry-nance-jr",
+   "jay-huff"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Kobe Brown’s Career Earnings Since 2023",
+  "intro": "<p>Brown has signed two contracts in four seasons, the rookie deal at the Clippers and this one.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$1,975,998",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−1.31 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.33%",
+       "n": 0.32907523857957,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "LA Clippers",
+    "short": "LAC",
+    "tagline": "2023 Rookie",
+    "range": "$2,413,320 – $2,654,880",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$12,394,179"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$2,413,320",
+       "n": 2413320,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.77%",
+       "n": 1.7742260386264,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$2,533,920",
+       "n": 2533920,
+       "ch": {
+        "text": "+$120,600",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.80%",
+       "n": 1.8023728910007,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,654,880",
+       "n": 2654880,
+       "ch": {
+        "text": "+$120,960",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.72%",
+       "n": 1.716735533182,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Kobe Brown’s Salary in 2026-27?",
+  "html": "<p>Brown earns <strong>$679k</strong> in 2026-27 on a two-way contract. He was paid <strong>$2.65m</strong> last season on the last guaranteed year of his rookie deal.</p><p>His career earnings come to <strong>$8.28m</strong> across four seasons. The salary is not counted in <a href=\"/teams/indiana-pacers/\">Indiana</a>‘s <strong>$206.30m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Kobe Brown Beyond 2026?",
+  "html": "<p>The contract covers this season only. Indiana can convert it to a standard deal at any point, and if it does not he returns to free agency in the summer of 2027 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Kobe Brown Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Kobe Brown’s Contract at Indiana?",
+  "html": "<p>Brown signed a two-way contract with Indiana on July 9, 2026 worth <strong>$679k</strong>, of which <strong>$91k</strong> was protected at signing, rising to half the value when he was still on the roster at opening night.</p><p>Indiana had declined the club option on the last year of his rookie contract on October 31, 2025, which is what brought him to this.</p>"
+ },
+ "proportions": {
+  "heading": "Kobe Brown’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.32907523857957,
+    "value": "0.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Brown's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Pacers' <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$339,441"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Kobe Brown",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Missouri"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 30"
+    ],
+    [
+     "Team",
+     "Indiana Pacers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Kobe Brown’s Net Worth in 2026?",
+  "html": "<p>Brown’s net worth is estimated at around <strong>$3.31m</strong>, taken from his <strong>$8.28m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played four seasons at Missouri and the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> took him 30th in 2023, the last pick of the first round. That pick carries a guaranteed rookie contract, which the 31st pick does not.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Pacers Have Kobe Brown on a Two-Way Deal?",
+  "html": "<p>Brown is paid <strong>$679k</strong> because a declined club option puts a player back on the market, and a two-way contract is where he landed.</p><ul><li>He went 30th in 2023, so his rookie contract was worth <strong>$12.39m</strong> and paid him <strong>$7.6m</strong> of it.</li><li>The option on this season was declined in October 2025, which is a club saying it will not pay the scale figure.</li><li>His pay has fallen by almost <strong>$2m</strong> from last season.</li><li>He is a 6’7″ forward at 250 pounds who has not yet found a settled NBA role.</li><li>Only <strong>$91k</strong> was protected at signing, though that rose to half the contract when he was still here on opening night.</li></ul><p>Three years ago he was the last pick of the first round. Now he is on the smallest contract the league writes.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

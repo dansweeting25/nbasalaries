@@ -1,0 +1,1034 @@
+{
+ "slug": "buddy-hield",
+ "meta": {
+  "title": "Buddy Hield Salary 2026 and Chicago Bulls Contract Explained",
+  "description": "Buddy Hield takes a $9,658,536 salary from the Bulls this season, due for free agency in 2028. His current deal is worth $37,756,096 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/buddy-hield/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Buddy Hield Salary 2026 and Chicago Bulls Contract Explained",
+   "og:description": "Buddy Hield takes a $9,658,536 salary from the Bulls this season, due for free agency in 2028. His current deal is worth $37,756,096 over its full term.",
+   "og:url": "https://nbasalaries.com/players/buddy-hield/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-11T23:50:27+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627741.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627741.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/buddy-hield/",
+     "url": "https://nbasalaries.com/players/buddy-hield/",
+     "name": "Buddy Hield Salary 2026 and Chicago Bulls Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:59:12+00:00",
+     "dateModified": "2026-10-11T23:50:27+00:00",
+     "description": "Buddy Hield takes a $9,658,536 salary from the Bulls this season, due for free agency in 2028. His current deal is worth $37,756,096 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/buddy-hield/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/buddy-hield/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/buddy-hield/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/buddy-hield/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Buddy Hield"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/buddy-hield/#player",
+     "name": "Buddy Hield",
+     "url": "https://nbasalaries.com/players/buddy-hield/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627741.png",
+     "sameAs": [
+      "https://www.nba.com/player/1627741/"
+     ],
+     "birthDate": "1992-12-17",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 9658536
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Buddy Hield",
+ "wpId": 1196,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627741.png",
+ "nbaId": "1627741",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Guard",
+  "#7"
+ ],
+ "ticker": {
+  "rate": 0.3062701674277,
+  "base": 131748139,
+  "annual": 9658536,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Buddy Hield Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$131,748,139",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $131,748,139 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/buddy-hield",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Buddy Hield’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$9.66M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#175 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$131.75M",
+    "change": {
+     "text": "+$9,658,536",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Buddy Hield’s Salary Trajectory",
+ "graphIntro": "<p>See how Hield's pay has moved from <strong>$3.52m</strong> as a rookie in 2016-17 to a peak of <strong>$24.7m</strong> in 2020-21 and <strong>$9.66m</strong> this season. The step at 2020-21 is the Sacramento extension starting, and the fall at 2024-25 is the move to Golden State.</p>",
+ "graph": [
+  {
+   "season": "2016-17",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$3,517,200",
+   "cap": "3.74%",
+   "payroll": "Not verified",
+   "draft": "2016 round 1, 6 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$3,675,480",
+   "cap": "3.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 158280,
+    "cap": -0.02689687585838829,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$3,833,760",
+   "cap": "3.76%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 158280,
+    "cap": 0.05429991524466837,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$4,861,208",
+   "cap": "4.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1027448,
+    "cap": 0.6906813376159735,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$24,701,834",
+   "cap": "22.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19840626,
+    "cap": 18.179059923034632,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$22,477,273",
+   "cap": "20.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -2224561,
+    "cap": -2.638079557416493,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$21,177,750",
+   "cap": "17.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1299523,
+    "cap": -2.8686024177482423,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$19,845,098",
+   "cap": "14.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1332652,
+    "cap": -2.536749937439568,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$8,780,488",
+   "cap": "6.25%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -11064610,
+    "cap": -8.344185147133576,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$9,219,512",
+   "cap": "5.96%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 439024,
+    "cap": -0.28389641641396235,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$9,658,536",
+   "cap": "5.86%",
+   "payroll": "5.86%",
+   "delta": {
+    "salary": 439024,
+    "cap": -0.10660733301177583,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "anthony-davis",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Buddy Hield’s Career Earnings Since 2016",
+  "intro": "<p>Hield has signed three contracts in eleven seasons, at New Orleans, Sacramento and Golden State. Chicago now holds the third of them.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2024 Sign-and-trade",
+    "range": "$8,780,488 – $9,658,536",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$37,756,096"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "31",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$8,780,488",
+       "n": 8780488,
+       "ch": {
+        "text": "−$11,064,610",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "6.25%",
+       "n": 6.2455458502859,
+       "ch": {
+        "text": "−8.34 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "32",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$9,219,512",
+       "n": 9219512,
+       "ch": {
+        "text": "+$439,024",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.96%",
+       "n": 5.961649433872,
+       "ch": {
+        "text": "−0.28 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "33",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$9,658,536",
+       "n": 9658536,
+       "ch": {
+        "text": "+$439,024",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.86%",
+       "n": 5.8550421008602,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.86%",
+       "n": 5.8645120073865,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2019 Rookie Extension",
+    "range": "$19,845,098 – $24,701,834",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$94,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "27",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$24,701,834",
+       "n": 24701834,
+       "ch": {
+        "text": "+$19,840,626",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "22.63%",
+       "n": 22.633162910024,
+       "ch": {
+        "text": "+18.18 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "28",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$22,477,273",
+       "n": 22477273,
+       "ch": {
+        "text": "−$2,224,561",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "20.00%",
+       "n": 19.995083352607,
+       "ch": {
+        "text": "−2.64 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "29",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$21,177,750",
+       "n": 21177750,
+       "ch": {
+        "text": "−$1,299,523",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "17.13%",
+       "n": 17.126480934859,
+       "ch": {
+        "text": "−2.87 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "30",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$19,845,098",
+       "n": 19845098,
+       "ch": {
+        "text": "−$1,332,652",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "14.59%",
+       "n": 14.58973099742,
+       "ch": {
+        "text": "−2.54 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2019-20",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2016 Rookie",
+    "range": "$3,517,200 – $4,861,208",
+    "facts": [
+     [
+      "Signed",
+      "22 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$15,887,648"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "23",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$3,517,200",
+       "n": 3517200,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.74%",
+       "n": 3.7360186099869,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "24",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$3,675,480",
+       "n": 3675480,
+       "ch": {
+        "text": "+$158,280",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "3.71%",
+       "n": 3.7091217341285,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "25",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$3,833,760",
+       "n": 3833760,
+       "ch": {
+        "text": "+$158,280",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "3.76%",
+       "n": 3.7634216493732,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "26",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$4,861,208",
+       "n": 4861208,
+       "ch": {
+        "text": "+$1,027,448",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "4.45%",
+       "n": 4.4541029869892,
+       "ch": {
+        "text": "+0.69 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Buddy Hield’s Salary at Chicago in 2026-27?",
+  "html": "<p>Hield earns <strong>$9.66m</strong> in 2026-27, seventh at <a href=\"/teams/chicago-bulls/\">Chicago</a> and the third year of his contract. Atlanta traded him to Charlotte in September and Charlotte sent him on to the Bulls five days later. The salary rises from <strong>$9.22m</strong> last season.</p><p>His career earnings reach <strong>$131.75m</strong> across eleven seasons. The salary is <strong>5.86%</strong> of the club’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Buddy Hield Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth about <strong>$10.1m</strong> with a deadline of June 29, 2027 and <strong>$3.14m</strong> guaranteed. He turns 35 that December.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Buddy Hield Earn Over Time?",
+  "intro": "<p>A <strong>$9.66m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$804,878"
+   },
+   {
+    "label": "Per Week",
+    "value": "$185,741"
+   },
+   {
+    "label": "Per Day",
+    "value": "$26,462"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,103"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$18"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Buddy Hield’s Contract With the Bulls?",
+  "html": "<p>Hield is in the third year of a four-year contract worth <strong>$37.76m</strong> that he joined <a href=\"/teams/golden-state-warriors/\">Golden State</a> on in 2024, arranged as a sign-and-trade with <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> under Bird rights. Atlanta traded him to Charlotte on September 22, 2026, and Charlotte sent him to <a href=\"/teams/chicago-bulls/\">Chicago</a> on September 27.</p><p>The last season is a player option with <strong>$3.14m</strong> guaranteed, and it becomes fully guaranteed the day after the 2027 draft if he takes it. He reaches free agency in 2028 at 35.</p>"
+ },
+ "proportions": {
+  "heading": "Buddy Hield’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.8550421008602,
+    "value": "5.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.8645120073865,
+    "value": "5.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Hield's <strong>$9.66m</strong> takes up <strong>5.86%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.86%</strong> of the Bulls' <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Sign-and-trade",
+   "value": "$37,756,096",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$37,756,096"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Buddy Hield",
+   "value": "#7",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Oklahoma"
+    ],
+    [
+     "Draft",
+     "2016 · Round 1 · No. 6"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Buddy Hield’s Net Worth in 2026?",
+  "html": "<p>Hield’s net worth is estimated at around <strong>$52.7m</strong>, taken from his <strong>$131.75m</strong> in career earnings. Celebrity Net Worth publishes <strong>$6m</strong> for him, which is so far below what he has been paid in salary that this site uses the earnings figure instead.</p><p>He is from the Bahamas and played four seasons at Oklahoma. <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> took him sixth in 2016 and traded him to Sacramento seven months later.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$53M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Buddy Hield Paid $9.66m After His Trade?",
+  "html": "<p>Hield is paid <strong>$9.66m</strong> because he shoots threes in volume and almost nothing else about his game holds the number up at 33.</p><ul><li>Sacramento extended him at <strong>$94m</strong> over four years in 2019, and he was paid <strong>$24.7m</strong> in the first season of it.</li><li>His pay has fallen every year since 2020-21 apart from the last two.</li><li>He has played for six clubs in eleven seasons, and Chicago will be the seventh.</li><li>He is 6’4″ and has never been asked to defend the other team’s best player.</li><li>The last year of this contract is a player option with only <strong>$3.14m</strong> guaranteed.</li></ul><p>He has earned <strong>$131.75m</strong> and the current contract accounts for under a third of it.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

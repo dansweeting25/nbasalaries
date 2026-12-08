@@ -1,0 +1,722 @@
+{
+ "slug": "nikola-jovic",
+ "meta": {
+  "title": "Nikola Jović Salary 2026 and Miami Heat Contract Explained",
+  "description": "Nikola Jović's salary for 2026-27 is $16,200,000 at the Miami Heat, running to free agency in 2030. The contract is worth $62,400,000 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/nikola-jovic/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Nikola Jović Salary 2026 and Miami Heat Contract Explained",
+   "og:description": "Nikola Jović's salary for 2026-27 is $16,200,000 at the Miami Heat, running to free agency in 2030. The contract is worth $62,400,000 across its full term.",
+   "og:url": "https://nbasalaries.com/players/nikola-jovic/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:11+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631107.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631107.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/nikola-jovic/",
+     "url": "https://nbasalaries.com/players/nikola-jovic/",
+     "name": "Nikola Jović Salary 2026 and Miami Heat Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:43:06+00:00",
+     "dateModified": "2026-09-21T20:33:11+00:00",
+     "description": "Nikola Jović's salary for 2026-27 is $16,200,000 at the Miami Heat, running to free agency in 2030. The contract is worth $62,400,000 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/nikola-jovic/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/nikola-jovic/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/nikola-jovic/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/nikola-jovic/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Nikola Jović"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/miami-heat/#team",
+     "name": "Miami Heat",
+     "url": "https://nbasalaries.com/teams/miami-heat/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/nikola-jovic/#player",
+     "name": "Nikola Jović",
+     "url": "https://nbasalaries.com/players/nikola-jovic/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631107.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631107/"
+     ],
+     "birthDate": "2003-06-09",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 16200000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/miami-heat/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Nikola Jović",
+ "wpId": 1284,
+ "accent": "#98002E",
+ "accentText": "#98002E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631107.png",
+ "nbaId": "1631107",
+ "team": {
+  "slug": "miami-heat",
+  "name": "Miami Heat"
+ },
+ "identity": [
+  "Forward",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.51369863013699,
+  "base": 27701537,
+  "annual": 16200000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Nikola Jović Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$27,701,537",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $27,701,537 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/nikola-jovic",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Nikola Jović’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$16.20M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#112 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "9.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.84%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Miami Heat"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$27.70M",
+    "change": {
+     "text": "+$16,200,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Nikola Jović’s Salary Trajectory",
+ "graphIntro": "<p>See how Jović's pay has moved from <strong>$2.24m</strong> as a rookie in 2022-23 to <strong>$16.2m</strong> this season. The step this year is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$2,239,920",
+   "cap": "1.81%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 27 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$2,352,000",
+   "cap": "1.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 112080,
+    "cap": -0.08228218961393452,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$2,464,200",
+   "cap": "1.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 112200,
+    "cap": 0.023636411791427392,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$4,445,417",
+   "cap": "2.87%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1981217,
+    "cap": 1.1217763645189673,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$16,200,000",
+   "cap": "9.82%",
+   "payroll": "7.84%",
+   "delta": {
+    "salary": 11754583,
+    "cap": 6.945945487266661,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Miami Heat Salaries",
+  "cta": {
+   "href": "/teams/miami-heat/",
+   "text": "Miami Heat"
+  },
+  "players": [
+   "giannis-antetokounmpo",
+   "bam-adebayo",
+   "andrew-wiggins",
+   "bobby-portis-jr",
+   "davion-mitchell",
+   "tim-hardaway-jr",
+   "klay-thompson",
+   "nick-richards",
+   "simone-fontecchio",
+   "dru-smith",
+   "myron-gardner",
+   "pelle-larsson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Nikola Jović’s Career Earnings Since 2022",
+  "intro": "<p>Jović has signed two contracts in five seasons, both of them at Miami.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2025 Rookie Extension",
+    "range": "$16,200,000 – $16,200,000",
+    "facts": [
+     [
+      "Signed",
+      "3 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$62,400,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$16,200,000",
+       "n": 16200000,
+       "ch": {
+        "text": "+$11,754,583",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "9.82%",
+       "n": 9.8205030279884,
+       "ch": {
+        "text": "+6.95 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.84%",
+       "n": 7.840370900264,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2022 Rookie",
+    "range": "$2,239,920 – $4,445,417",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$11,501,537"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "19",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$2,239,920",
+       "n": 2239920,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.81%",
+       "n": 1.8114269540253,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$2,352,000",
+       "n": 2352000,
+       "ch": {
+        "text": "+$112,080",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.73%",
+       "n": 1.7291447644114,
+       "ch": {
+        "text": "−0.08 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$2,464,200",
+       "n": 2464200,
+       "ch": {
+        "text": "+$112,200",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.75%",
+       "n": 1.7527811762028,
+       "ch": {
+        "text": "+0.02 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$4,445,417",
+       "n": 4445417,
+       "ch": {
+        "text": "+$1,981,217",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "2.87%",
+       "n": 2.8745575407218,
+       "ch": {
+        "text": "+1.12 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Nikola Jović’s Salary in 2026-27?",
+  "html": "<p>Jović earns <strong>$16.2m</strong> in 2026-27, fourth at <a href=\"/teams/miami-heat/\">Miami</a> and the first year of his extension. It rises from <strong>$4.45m</strong> last season.</p><p>His career earnings reach <strong>$27.7m</strong> across five seasons, all of them at Miami. The salary is <strong>7.84%</strong> of the club’s <strong>$206.62m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Nikola Jović Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$46.2m</strong> between them and all of it guaranteed. He reaches unrestricted free agency in 2030 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Nikola Jović Earn Over Time?",
+  "intro": "<p>A <strong>$16.2m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,350,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$311,538"
+   },
+   {
+    "label": "Per Day",
+    "value": "$44,384"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,849"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$31"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Nikola Jović’s Contract With the Heat?",
+  "html": "<p>Jović signed a four-year extension worth <strong>$62.4m</strong> with Miami in 2025 under Bird rights, fully guaranteed, and it starts this season.</p><p>There are no options in it. He becomes an unrestricted free agent in 2030 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Nikola Jović’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 9.8205030279884,
+    "value": "9.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.840370900264,
+    "value": "7.84%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jović's <strong>$16.2m</strong> takes up <strong>9.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.84%</strong> of the Heat's <strong>$206.62m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie Extension",
+   "value": "$62,400,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Oct 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$62,400,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Nikola Jović",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 27"
+    ],
+    [
+     "Team",
+     "Miami Heat"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Nikola Jović Worth?",
+  "html": "<p>Jović’s net worth is estimated at around <strong>$11.08m</strong>, taken from his <strong>$27.7m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Serbian and never played college basketball, arriving from the Adriatic league at 19. Miami took him 27th in 2022.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$11M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Nikola Jović Paid $16.2m on His Rookie Extension?",
+  "html": "<p>Jović is paid <strong>$16.2m</strong> because a 6’10” forward who passes and shoots is worth keeping, and Miami extended him before he could reach the market.</p><ul><li>His pay went from <strong>$4.45m</strong> to <strong>$16.2m</strong>, close to four times over.</li><li>He went 27th in 2022, so the rookie scale paid him only <strong>$11.5m</strong> across four years.</li><li>The extension is fully guaranteed with no option anywhere in it.</li><li>He was 19 when he was drafted, arriving straight from Europe.</li><li>He has never started a full season.</li></ul><p>This one extension is worth more than five times his whole rookie contract.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

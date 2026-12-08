@@ -1,0 +1,1106 @@
+{
+ "slug": "myles-turner",
+ "meta": {
+  "title": "Myles Turner Salary 2026: Milwaukee Contract Guide",
+  "description": "Myles Turner is paid a salary of $26,584,164 by the Milwaukee Bucks in 2026-27, running to free agency in 2029, as part of a contract worth $108,868,482.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/myles-turner/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Myles Turner Salary 2026: Milwaukee Contract Guide",
+   "og:description": "Myles Turner is paid a salary of $26,584,164 by the Milwaukee Bucks in 2026-27, running to free agency in 2029, as part of a contract worth $108,868,482.",
+   "og:url": "https://nbasalaries.com/players/myles-turner/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:44:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626167.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626167.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/myles-turner/",
+     "url": "https://nbasalaries.com/players/myles-turner/",
+     "name": "Myles Turner Salary 2026: Milwaukee Contract Guide",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:50:35+00:00",
+     "dateModified": "2026-10-22T01:44:28+00:00",
+     "description": "Myles Turner is paid a salary of $26,584,164 by the Milwaukee Bucks in 2026-27, running to free agency in 2029, as part of a contract worth $108,868,482.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/myles-turner/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/myles-turner/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/myles-turner/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/myles-turner/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Myles Turner"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team",
+     "name": "Milwaukee Bucks",
+     "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/myles-turner/#player",
+     "name": "Myles Turner",
+     "url": "https://nbasalaries.com/players/myles-turner/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626167.png",
+     "sameAs": [
+      "https://www.nba.com/player/1626167/"
+     ],
+     "birthDate": "1996-03-24",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 26584164
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Myles Turner",
+ "wpId": 1300,
+ "accent": "#00471B",
+ "accentText": "#00471B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626167.png",
+ "nbaId": "1626167",
+ "team": {
+  "slug": "milwaukee-bucks",
+  "name": "Milwaukee Bucks"
+ },
+ "identity": [
+  "Center",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.84297831050228,
+  "base": 191177219,
+  "annual": 26584164,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Myles Turner Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$191,177,219",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $191,177,219 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/myles-turner",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Myles Turner’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$26.58M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#72 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "16.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "16.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Milwaukee Bucks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$191.18M",
+    "change": {
+     "text": "+$26,584,164",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Myles Turner’s Salary Trajectory",
+ "graphIntro": "<p>See how Turner's pay has moved from <strong>$2.36m</strong> as a rookie in 2015-16 to a peak of <strong>$35.07m</strong> in 2022-23 and <strong>$26.58m</strong> this season. The spike in 2022-23 is a renegotiation that added money to a season already under contract.</p>",
+ "graph": [
+  {
+   "season": "2015-16",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,357,760",
+   "cap": "3.37%",
+   "payroll": "Not verified",
+   "draft": "2015 round 1, 11 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,463,840",
+   "cap": "2.62%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 106080,
+    "cap": -0.7511035594786653,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,569,920",
+   "cap": "2.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 106080,
+    "cap": -0.023682488260039047,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$3,410,284",
+   "cap": "3.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 840364,
+    "cap": 0.7542726791687064,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$17,500,000",
+   "cap": "16.03%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 14089716,
+    "cap": 12.686735960784453,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$17,500,000",
+   "cap": "16.03%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": 0,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$17,500,000",
+   "cap": "15.57%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.46699515282587,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$35,069,500",
+   "cap": "28.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 17569500,
+    "cap": 12.793305786117863,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$20,975,000",
+   "cap": "15.42%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -14094500,
+    "cap": -12.940348772475561,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$19,928,500",
+   "cap": "14.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1046500,
+    "cap": -1.245305618421959,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$25,318,251",
+   "cap": "16.37%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5389751,
+    "cap": 2.196533168949406,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$26,584,164",
+   "cap": "16.12%",
+   "payroll": "16.57%",
+   "delta": {
+    "salary": 1265913,
+    "cap": -0.25621692939794727,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Milwaukee Bucks Salaries",
+  "cta": {
+   "href": "/teams/milwaukee-bucks/",
+   "text": "Milwaukee Bucks"
+  },
+  "players": [
+   "tyler-herro",
+   "kyle-kuzma",
+   "gary-trent-jr",
+   "caris-levert",
+   "aj-green",
+   "brayden-burries",
+   "jaime-jaquez-jr",
+   "ousmane-dieng",
+   "nate-ament",
+   "kelel-ware",
+   "ryan-rollins",
+   "kasparas-jakucionis"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Myles Turner’s Career Earnings Since 2015",
+  "intro": "<p>Turner has signed four contracts in twelve seasons, three at Indiana and one at Milwaukee.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2025 Free Agent",
+    "range": "$25,318,251 – $26,584,164",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$108,868,482"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "29",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$25,318,251",
+       "n": 25318251,
+       "ch": {
+        "text": "+$5,389,751",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "16.37%",
+       "n": 16.371640574987,
+       "ch": {
+        "text": "+2.20 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$26,584,164",
+       "n": 26584164,
+       "ch": {
+        "text": "+$1,265,913",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "16.12%",
+       "n": 16.115423645589,
+       "ch": {
+        "text": "−0.26 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "16.57%",
+       "n": 16.574456752525,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2023 Veteran Extension",
+    "range": "$19,928,500 – $20,975,000",
+    "facts": [
+     [
+      "Signed",
+      "30 Jan 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$40,903,500"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$20,975,000",
+       "n": 20975000,
+       "ch": {
+        "text": "−$14,094,500",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "15.42%",
+       "n": 15.420413024459,
+       "ch": {
+        "text": "−12.94 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$19,928,500",
+       "n": 19928500,
+       "ch": {
+        "text": "−$1,046,500",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "14.18%",
+       "n": 14.175107406037,
+       "ch": {
+        "text": "−1.25 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2018 Rookie Extension",
+    "range": "$17,500,000 – $35,069,500",
+    "facts": [
+     [
+      "Signed",
+      "15 Oct 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$80,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$17,500,000",
+       "n": 17500000,
+       "ch": {
+        "text": "+$14,089,716",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "16.03%",
+       "n": 16.034451163643,
+       "ch": {
+        "text": "+12.69 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$17,500,000",
+       "n": 17500000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "16.03%",
+       "n": 16.034451163643,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$17,500,000",
+       "n": 17500000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "15.57%",
+       "n": 15.567456010817,
+       "ch": {
+        "text": "−0.47 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$35,069,500",
+       "n": 35069500,
+       "ch": {
+        "text": "+$17,569,500",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "28.36%",
+       "n": 28.360761796935,
+       "ch": {
+        "text": "+12.79 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2018-19",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2015 Rookie",
+    "range": "$2,357,760 – $3,410,284",
+    "facts": [
+     [
+      "Signed",
+      "13 Jul 2015"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$10,801,804"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "19",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,357,760",
+       "n": 2357760,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.37%",
+       "n": 3.3682285714286,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "20",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,463,840",
+       "n": 2463840,
+       "ch": {
+        "text": "+$106,080",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "2.62%",
+       "n": 2.6171250119499,
+       "ch": {
+        "text": "−0.75 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "21",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,569,920",
+       "n": 2569920,
+       "ch": {
+        "text": "+$106,080",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "2.59%",
+       "n": 2.5934425236899,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "22",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$3,410,284",
+       "n": 3410284,
+       "ch": {
+        "text": "+$840,364",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "3.35%",
+       "n": 3.3477152028586,
+       "ch": {
+        "text": "+0.75 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Myles Turner Paid in 2026-27?",
+  "html": "<p>Turner earns <strong>$26.58m</strong> in 2026-27, second at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the second year of his contract. It rises from <strong>$25.32m</strong> last season.</p><p>His career earnings reach <strong>$191.18m</strong> across twelve seasons. The salary is <strong>16.57%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Myles Turner Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$56.97m</strong> between them, and the last is a player option. He would reach free agency in 2029 at 33.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Myles Turner Earn Over Time?",
+  "intro": "<p>A <strong>$26.58m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,215,347"
+   },
+   {
+    "label": "Per Week",
+    "value": "$511,234"
+   },
+   {
+    "label": "Per Day",
+    "value": "$72,833"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,035"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$51"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Myles Turner’s Contract Worth at Milwaukee?",
+  "html": "<p>Turner is in the second year of a four-year contract worth <strong>$108.87m</strong> that he signed with Milwaukee in 2025 using cap space, fully guaranteed, with a 15% trade bonus.</p><p>The last season is a player option with a deadline of June 29, 2028. He would reach free agency in 2029 at 33.</p>"
+ },
+ "proportions": {
+  "heading": "Myles Turner’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 16.115423645589,
+    "value": "16.12%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 16.574456752525,
+    "value": "16.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Turner's <strong>$26.58m</strong> takes up <strong>16.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>16.57%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$108,868,482",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "cap-space"
+    ],
+    [
+     "Guaranteed",
+     "$108,868,482"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Myles Turner",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Texas"
+    ],
+    [
+     "Draft",
+     "2015 · Round 1 · No. 11"
+    ],
+    [
+     "Team",
+     "Milwaukee Bucks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Myles Turner’s Net Worth?",
+  "html": "<p>Turner’s net worth is estimated at around <strong>$76.47m</strong>, taken from his <strong>$191.18m</strong> in career earnings. Distractify publishes <strong>$16m</strong> for him, which is under a tenth of what he has been paid in salary alone.</p><p>He played one season at Texas and <a href=\"/teams/indiana-pacers/\">Indiana</a> took him 11th in 2015, three months after he turned 19. He spent ten seasons there.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$76M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Myles Turner on $26.58m in 2026-27?",
+  "html": "<p>Turner is paid <strong>$26.58m</strong> because a center who blocks shots and shoots from distance is rare, and Milwaukee had the cap space to take him off Indiana.</p><ul><li>He has led the league in blocks per game in more than one season.</li><li>Indiana renegotiated his contract in 2023, which doubled the 2022-23 salary from <strong>$17.5m</strong> to <strong>$35.07m</strong>.</li><li>He was paid a flat <strong>$17.5m</strong> for three straight seasons before that.</li><li>Milwaukee signed him with cap space, which is the only way a club can take a player at this price outright.</li><li>The last season is a player option, so nothing past 2027-28 is settled.</li></ul><p>He played ten seasons at Indiana and has now been paid by Milwaukee for two.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

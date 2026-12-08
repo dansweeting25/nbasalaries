@@ -1,0 +1,506 @@
+{
+ "slug": "baba-miller",
+ "meta": {
+  "title": "Baba Miller Salary 2026: Full LA Clippers Contract Breakdown",
+  "description": "Baba Miller's salary for 2026-27 is $1,705,630 at the LA Clippers, with 2027-28 also under contract. The contract is worth $9,612,515 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/baba-miller/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Baba Miller Salary 2026: Full LA Clippers Contract Breakdown",
+   "og:description": "Baba Miller's salary for 2026-27 is $1,705,630 at the LA Clippers, with 2027-28 also under contract. The contract is worth $9,612,515 across its full term.",
+   "og:url": "https://nbasalaries.com/players/baba-miller/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:16:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/baba-miller/",
+     "url": "https://nbasalaries.com/players/baba-miller/",
+     "name": "Baba Miller Salary 2026: Full LA Clippers Contract Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T04:38:24+00:00",
+     "dateModified": "2026-10-22T01:16:28+00:00",
+     "description": "Baba Miller's salary for 2026-27 is $1,705,630 at the LA Clippers, with 2027-28 also under contract. The contract is worth $9,612,515 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/baba-miller/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/baba-miller/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/baba-miller/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/baba-miller/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Baba Miller"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/baba-miller/#player",
+     "name": "Baba Miller",
+     "url": "https://nbasalaries.com/players/baba-miller/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642394/"
+     ],
+     "birthDate": "2004-02-07",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 1705630
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Baba Miller",
+ "wpId": 1130,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642394.png",
+ "nbaId": "1642394",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Center",
+  "#18"
+ ],
+ "ticker": {
+  "rate": 0.054085172501268,
+  "base": 1705630,
+  "annual": 1705630,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Baba Miller Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,705,630",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,705,630 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/baba-miller",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Baba Miller’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$1.71M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#425 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.71M",
+    "change": {
+     "text": "+$1,705,630",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Baba Miller’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,705,630",
+   "cap": "1.03%",
+   "payroll": "0.94%",
+   "draft": "2026 round 2, 36 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Baba Miller’s Career Earnings Since 2026",
+  "intro": "<p>Miller has signed one contract, the deal the Clippers gave him after the 2026 draft.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Rookie",
+    "range": "$1,705,630 – $1,705,630",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$9,612,515"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,705,630",
+       "n": 1705630,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.03%",
+       "n": 1.0339595419523,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.94%",
+       "n": 0.94277644415434,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Baba Miller’s Salary With the Clippers?",
+  "html": "<p>Miller earns <strong>$1.71m</strong> in 2026-27, fifteenth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the first season of his career.</p><p>It is the whole of his career earnings so far. The salary is <strong>0.94%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Baba Miller Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$7.91m</strong> in total with <strong>$4m</strong> of the contract guaranteed. The last year is a team option with a deadline in June 2029.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Baba Miller Earn Over Time?",
+  "intro": "<p>A <strong>$1.71m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$142,136"
+   },
+   {
+    "label": "Per Week",
+    "value": "$32,801"
+   },
+   {
+    "label": "Per Day",
+    "value": "$4,673"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$195"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$3"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Baba Miller’s Contract With the Clippers?",
+  "html": "<p>Miller signed a four-year contract worth <strong>$9.61m</strong> with the Clippers on July 9, 2026 under the second-round exception, of which <strong>$4m</strong> is guaranteed.</p><p>The last season is a team option with a deadline of June 29, 2029. He reaches free agency in 2030 at 26 if the contract runs its course.</p>"
+ },
+ "proportions": {
+  "heading": "Baba Miller’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.0339595419523,
+    "value": "1.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.94277644415434,
+    "value": "0.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Miller's <strong>$1.71m</strong> takes up <strong>1.03%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.94%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$9,612,515",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$4,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Baba Miller",
+   "value": "#18",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Cincinnati"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 36"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Baba Miller’s Net Worth?",
+  "html": "<p>Miller’s net worth is estimated at around <strong>$682k</strong>, taken from the <strong>$1.71m</strong> he is contracted to earn this season. He has not been paid an NBA salary before this year.</p><p>He is Spanish, and he came to the United States for college before the Clippers took him 36th in the 2026 draft. He was 22 on draft night.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$682k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Clippers Pay Baba Miller Rookie Money?",
+  "html": "<p>Miller is paid <strong>$1.71m</strong> because the second round has no pay scale and a club sets the number itself, usually close to the minimum.</p><ul><li>He went 36th in 2026, six picks into the second round.</li><li>He is 6’11” and 204 pounds, which is tall and light for a center in this league.</li><li>Only <strong>$4m</strong> of the <strong>$9.61m</strong> is guaranteed.</li><li>The last season is a team option, so the club holds every decision after the guarantee.</li><li>He had not played an NBA game before this season, so there was nothing on the record to price him against.</li></ul><p>His four-year contract is worth less than Garland earns in twelve weeks.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

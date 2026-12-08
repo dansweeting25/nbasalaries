@@ -1,0 +1,650 @@
+{
+ "slug": "julian-strawther",
+ "meta": {
+  "title": "Julian Strawther Salary 2026: What Nuggets Pay Him",
+  "description": "Julian Strawther's salary is $4,826,931 with the Denver Nuggets in 2026-27, before free agency in 2027, on a contract worth $12,484,731 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/julian-strawther/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Julian Strawther Salary 2026: What Nuggets Pay Him",
+   "og:description": "Julian Strawther's salary is $4,826,931 with the Denver Nuggets in 2026-27, before free agency in 2027, on a contract worth $12,484,731 in total.",
+   "og:url": "https://nbasalaries.com/players/julian-strawther/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631124.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631124.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/julian-strawther/",
+     "url": "https://nbasalaries.com/players/julian-strawther/",
+     "name": "Julian Strawther Salary 2026: What Nuggets Pay Him",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:48:53+00:00",
+     "dateModified": "2026-09-21T20:34:31+00:00",
+     "description": "Julian Strawther's salary is $4,826,931 with the Denver Nuggets in 2026-27, before free agency in 2027, on a contract worth $12,484,731 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/julian-strawther/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/julian-strawther/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/julian-strawther/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/julian-strawther/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Julian Strawther"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/julian-strawther/#player",
+     "name": "Julian Strawther",
+     "url": "https://nbasalaries.com/players/julian-strawther/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631124.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631124/"
+     ],
+     "birthDate": "2002-04-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4826931
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Julian Strawther",
+ "wpId": 997,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631124.png",
+ "nbaId": "1631124",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#1"
+ ],
+ "ticker": {
+  "rate": 0.15306097792998,
+  "base": 12484731,
+  "annual": 4826931,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Julian Strawther Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$12,484,731",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $12,484,731 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/julian-strawther",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Julian Strawther’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.83M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#270 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.93%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.22%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#8 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$12.48M",
+    "change": {
+     "text": "+$4,826,931",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Julian Strawther’s Salary Trajectory",
+ "graphIntro": "<p>See how Strawther's pay has moved from <strong>$2.43m</strong> as a rookie in 2023-24 to <strong>$4.83m</strong> this season. Rookie scale contracts step up each year, and the fourth season is the largest by some distance.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,431,080",
+   "cap": "1.79%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 29 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,552,520",
+   "cap": "1.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 121440,
+    "cap": 0.028320192635045816,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,674,200",
+   "cap": "1.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 121680,
+    "cap": -0.08637453762832603,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$4,826,931",
+   "cap": "2.93%",
+   "payroll": "2.22%",
+   "delta": {
+    "salary": 2152731,
+    "cap": 1.1968758508998836,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Julian Strawther’s Career Earnings Since 2023",
+  "intro": "<p>Strawther has signed one contract, the rookie deal Denver gave him in July 2023.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2023 Rookie",
+    "range": "$2,431,080 – $4,826,931",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$12,484,731"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,431,080",
+       "n": 2431080,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.79%",
+       "n": 1.7872828460311,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,552,520",
+       "n": 2552520,
+       "ch": {
+        "text": "+$121,440",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.82%",
+       "n": 1.8156030386662,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,674,200",
+       "n": 2674200,
+       "ch": {
+        "text": "+$121,680",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.73%",
+       "n": 1.7292285010378,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$4,826,931",
+       "n": 4826931,
+       "ch": {
+        "text": "+$2,152,731",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.93%",
+       "n": 2.9261043519377,
+       "ch": {
+        "text": "+1.20 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.22%",
+       "n": 2.2196816128162,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Julian Strawther’s Salary in 2026-27?",
+  "html": "<p>Strawther earns <strong>$4.83m</strong> in 2026-27, eighth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the last year of his rookie contract. It rises from <strong>$2.67m</strong> last season.</p><p>His career earnings come to <strong>$12.48m</strong> across four seasons. The salary is <strong>2.22%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Julian Strawther Beyond 2026?",
+  "html": "<p>This is the last season of the rookie deal. He becomes a restricted free agent in the summer of 2027 at 25, with Denver able to match any offer another club makes. The club's payroll position will shape how willing it is to do that.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Julian Strawther Earn Over Time?",
+  "intro": "<p>A <strong>$4.83m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$402,244"
+   },
+   {
+    "label": "Per Week",
+    "value": "$92,826"
+   },
+   {
+    "label": "Per Day",
+    "value": "$13,224"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$551"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$9"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Julian Strawther’s Contract Worth at Denver?",
+  "html": "<p>Strawther signed his rookie contract on July 6, 2023, four years and <strong>$12.48m</strong> with everything guaranteed. Denver exercised the club option on 2025-26 in October 2024 and the one on this season in October 2025.</p><p>He went 29th, near the end of the first round, which is why the whole contract is worth less than what <a href=\"/players/christian-braun/\">Christian Braun</a> now earns in a season. He becomes a restricted free agent in the summer of 2027.</p>"
+ },
+ "proportions": {
+  "heading": "Julian Strawther’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.9261043519377,
+    "value": "2.93%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.2196816128162,
+    "value": "2.22%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Strawther's <strong>$4.83m</strong> takes up <strong>2.93%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.22%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie",
+   "value": "$12,484,731",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$12,484,731"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Julian Strawther",
+   "value": "#1",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Gonzaga"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 29"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Julian Strawther’s Net Worth in 2026?",
+  "html": "<p>Strawther’s net worth is estimated at around <strong>$5m</strong>, derived from his <strong>$12.48m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Gonzaga and was 21 when Denver drafted him 29th in 2023. He turns 25 in April.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$5M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Julian Strawther on a Rookie Contract?",
+  "html": "<p>Strawther is paid <strong>$4.83m</strong> because he went 29th in 2023, and the rookie scale fixes what a pick at the end of the first round earns.</p><ul><li>Draft slot set every figure in the contract before he played a game.</li><li>He is a 6’6″ wing who shoots from distance, which is the profile clubs take late in the round.</li><li>Denver exercised both club options at the first opportunity, which is a sign the club wanted to keep him.</li><li>He is behind Christian Braun and <a href=\"/players/cameron-johnson/\">Cameron Johnson</a> for minutes at the same position.</li><li>This is his contract year, so what he does across it decides the next deal.</li></ul><p>His whole four-year contract is worth less than <a href=\"/players/nikola-jokic/\">Nikola Jokić</a> earns in three months.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

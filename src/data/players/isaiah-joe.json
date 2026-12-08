@@ -1,0 +1,842 @@
+{
+ "slug": "isaiah-joe",
+ "meta": {
+  "title": "Isaiah Joe Salary 2026 and Detroit Contract Explained",
+  "description": "Isaiah Joe's salary at the Pistons is $11,323,006 for 2026-27, running to free agency in 2028. The deal is worth $48,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/isaiah-joe/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Isaiah Joe Salary 2026 and Detroit Contract Explained",
+   "og:description": "Isaiah Joe's salary at the Pistons is $11,323,006 for 2026-27, running to free agency in 2028. The deal is worth $48,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/isaiah-joe/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:07:33+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630198.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630198.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/isaiah-joe/",
+     "url": "https://nbasalaries.com/players/isaiah-joe/",
+     "name": "Isaiah Joe Salary 2026 and Detroit Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:23:27+00:00",
+     "dateModified": "2026-10-12T02:07:33+00:00",
+     "description": "Isaiah Joe's salary at the Pistons is $11,323,006 for 2026-27, running to free agency in 2028. The deal is worth $48,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/isaiah-joe/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/isaiah-joe/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/isaiah-joe/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/isaiah-joe/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Isaiah Joe"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/isaiah-joe/#player",
+     "name": "Isaiah Joe",
+     "url": "https://nbasalaries.com/players/isaiah-joe/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630198.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630198/"
+     ],
+     "birthDate": "1999-07-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 11323006
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Isaiah Joe",
+ "wpId": 1245,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630198.png",
+ "nbaId": "1630198",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Guard",
+  "#17"
+ ],
+ "ticker": {
+  "rate": 0.35905016489092,
+  "base": 42926613,
+  "annual": 11323006,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Isaiah Joe Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$42,926,613",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $42,926,613 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/isaiah-joe",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Isaiah Joe’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$11.32M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#158 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "6.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$42.93M",
+    "change": {
+     "text": "+$11,323,006",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Isaiah Joe’s Salary Trajectory",
+ "graphIntro": "<p>See how Joe's pay has moved from <strong>$898k</strong> as a rookie in 2020-21 to a peak of <strong>$12.99m</strong> in 2024-25 and <strong>$11.32m</strong> this season. The step at 2024-25 is the four-year contract starting.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$898,310",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2020 round 2, 49 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$1,517,981",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 619671,
+    "cap": 0.5272682638825186,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$1,836,090",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 318109,
+    "cap": 0.1345002639560422,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$1,997,238",
+   "cap": "1.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 161148,
+    "cap": -0.016518349552550715,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$12,991,650",
+   "cap": "9.24%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 10994412,
+    "cap": 7.772607434729248,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$12,362,338",
+   "cap": "7.99%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -629312,
+    "cap": -1.2470306451959114,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$11,323,006",
+   "cap": "6.86%",
+   "payroll": "5.94%",
+   "delta": {
+    "salary": -1039332,
+    "cap": -1.1298571242767048,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green",
+   "taurean-prince"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Isaiah Joe’s Career Earnings Since 2020",
+  "intro": "<p>Joe has signed three contracts in seven seasons, one at Philadelphia and two at Oklahoma City.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2024 Free Agent",
+    "range": "$11,323,006 – $12,991,650",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$48,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$12,991,650",
+       "n": 12991650,
+       "ch": {
+        "text": "+$10,994,412",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "9.24%",
+       "n": 9.2409380601474,
+       "ch": {
+        "text": "+7.77 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$12,362,338",
+       "n": 12362338,
+       "ch": {
+        "text": "−$629,312",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "7.99%",
+       "n": 7.9939074149515,
+       "ch": {
+        "text": "−1.25 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$11,323,006",
+       "n": 11323006,
+       "ch": {
+        "text": "−$1,039,332",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "6.86%",
+       "n": 6.8640502906748,
+       "ch": {
+        "text": "−1.13 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.94%",
+       "n": 5.9381520940927,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2022 Free Agent",
+    "range": "$1,836,090 – $1,997,238",
+    "facts": [
+     [
+      "Signed",
+      "16 Oct 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$5,998,321"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$1,836,090",
+       "n": 1836090,
+       "ch": {
+        "text": "+$318,109",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848489749707,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$1,997,238",
+       "n": 1997238,
+       "ch": {
+        "text": "+$161,148",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.47%",
+       "n": 1.4683306254181,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2022-23",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2020 Rookie",
+    "range": "$898,310 – $1,517,981",
+    "facts": [
+     [
+      "Signed",
+      "27 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$4,198,912"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "21",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$898,310",
+       "n": 898310,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308044713212,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$619,671",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3503487110146,
+       "ch": {
+        "text": "+0.53 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Isaiah Joe’s Salary in 2026-27?",
+  "html": "<p>Joe earns <strong>$11.32m</strong> in 2026-27, fifth at <a href=\"/teams/detroit-pistons/\">Detroit</a> and the third year of his contract. It falls from <strong>$12.36m</strong> at <a href=\"/teams/oklahoma-city-thunder/\">Oklahoma City</a> last season.</p><p>His career earnings reach <strong>$42.93m</strong> across seven seasons. The salary is <strong>5.94%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Isaiah Joe Beyond 2026?",
+  "html": "<p>One season remains after this one, a club option worth about <strong>$11.32m</strong> with a deadline of June 29, 2027. He would reach free agency in 2028 at 28.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Isaiah Joe Earn Over Time?",
+  "intro": "<p>A <strong>$11.32m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$943,584"
+   },
+   {
+    "label": "Per Week",
+    "value": "$217,750"
+   },
+   {
+    "label": "Per Day",
+    "value": "$31,022"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,293"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$22"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Isaiah Joe’s Contract Expire?",
+  "html": "<p>Joe is in the third year of a four-year contract worth <strong>$48m</strong> that he signed with Oklahoma City in 2024 under Early Bird rights, of which <strong>$36.68m</strong> is guaranteed.</p><p>Detroit took the contract on this summer. The last season is a club option with a deadline of June 29, 2027, and he reaches free agency in 2028 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Isaiah Joe’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 6.8640502906748,
+    "value": "6.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.9381520940927,
+    "value": "5.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Joe's <strong>$11.32m</strong> takes up <strong>6.86%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.94%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$48,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Early Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$36,676,994"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Isaiah Joe",
+   "value": "#17",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Arkansas"
+    ],
+    [
+     "Draft",
+     "2020 · Round 2 · No. 49"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Isaiah Joe’s Estimated Net Worth?",
+  "html": "<p>Joe’s net worth is estimated at around <strong>$17.17m</strong>, taken from his <strong>$42.93m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played two seasons at Arkansas and <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> took him 49th in 2020, four months after he turned 21. He won the championship with Oklahoma City in 2025.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$17M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Isaiah Joe on $11.32m in 2026-27?",
+  "html": "<p>Joe is paid <strong>$11.32m</strong> because he is among the most accurate three-point shooters in the league, and Oklahoma City paid to keep him before anyone else could bid.</p><ul><li>He went 49th in 2020, and his first four seasons paid him <strong>$6.26m</strong> in total.</li><li>Oklahoma City declined a club option on him in June 2024 and gave him <strong>$48m</strong> over four years instead.</li><li>His pay went from <strong>$2m</strong> to <strong>$12.99m</strong> in that one summer.</li><li>He is 6’4″ and 165 pounds, the lightest player at Detroit.</li><li>The contract pays less each season, which lowers what a club carries in the later years.</li></ul><p>He was paid <strong>$898k</strong> as a rookie and has now earned <strong>$42.93m</strong>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

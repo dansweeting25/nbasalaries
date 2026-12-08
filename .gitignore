@@ -6,3 +6,6 @@ dist/
 .env
 .env.*
 .DS_Store
+.cache/
+# WordPress pages saved by npm run sync (input to scripts/extract)
+scripts/port-snapshot/

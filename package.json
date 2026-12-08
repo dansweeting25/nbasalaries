@@ -8,13 +8,19 @@
     "build": "astro build",
     "preview": "astro build && wrangler dev",
     "deploy": "astro build && wrangler deploy",
-    "verify": "node scripts/port/verify.mjs ."
+    "deploy:staging": "astro build && wrangler deploy --env staging",
+    "sync": "node scripts/sync.mjs",
+    "images": "node scripts/images.mjs"
   },
   "dependencies": {
     "astro": "7.4.7"
   },
   "devDependencies": {
-    "wrangler": "4.158.0",
-    "cheerio": "^1.0.0"
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/archivo": "^5.3.1",
+    "cheerio": "^1.0.0",
+    "satori": "^0.64.3",
+    "sharp": "^0.35.5",
+    "wrangler": "4.158.0"
   }
 }

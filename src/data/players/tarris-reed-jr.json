@@ -1,0 +1,506 @@
+{
+ "slug": "tarris-reed-jr",
+ "meta": {
+  "title": "Tarris Reed Jr. Salary 2026 | Spurs Latest Figures",
+  "description": "Tarris Reed Jr.'s salary for 2026-27 is $3,076,920 at the Spurs, due for free agency in 2030. The contract is worth $15,794,138 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/tarris-reed-jr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Tarris Reed Jr. Salary 2026 | Spurs Latest Figures",
+   "og:description": "Tarris Reed Jr.'s salary for 2026-27 is $3,076,920 at the Spurs, due for free agency in 2030. The contract is worth $15,794,138 across its full term.",
+   "og:url": "https://nbasalaries.com/players/tarris-reed-jr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:18:09+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/tarris-reed-jr/",
+     "url": "https://nbasalaries.com/players/tarris-reed-jr/",
+     "name": "Tarris Reed Jr. Salary 2026 | Spurs Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:57:26+00:00",
+     "dateModified": "2026-09-21T23:18:09+00:00",
+     "description": "Tarris Reed Jr.'s salary for 2026-27 is $3,076,920 at the Spurs, due for free agency in 2030. The contract is worth $15,794,138 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/tarris-reed-jr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/tarris-reed-jr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/tarris-reed-jr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/tarris-reed-jr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Tarris Reed Jr."
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/tarris-reed-jr/#player",
+     "name": "Tarris Reed Jr.",
+     "url": "https://nbasalaries.com/players/tarris-reed-jr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643542/"
+     ],
+     "birthDate": "2003-08-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3076920
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Tarris Reed Jr.",
+ "wpId": 1493,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643542.png",
+ "nbaId": "1643542",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Center",
+  "#10"
+ ],
+ "ticker": {
+  "rate": 0.097568493150685,
+  "base": 3076920,
+  "annual": 3076920,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Tarris Reed Jr. Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,076,920",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,076,920 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/tarris-reed-jr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Tarris Reed Jr.’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.08M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#337 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.87%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#14 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.08M",
+    "change": {
+     "text": "+$3,076,920",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Tarris Reed Jr.’s Salary Trajectory",
+ "graphIntro": "<p>This is Reed's first NBA season, so there is one figure on the chart: the <strong>$3.08m</strong> his rookie contract pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$3,076,920",
+   "cap": "1.87%",
+   "payroll": "1.55%",
+   "draft": "2026 round 1, 26 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "harrison-barnes",
+   "carter-bryant",
+   "jayden-quaintance"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Tarris Reed Jr.’s Career Earnings Since 2026",
+  "intro": "<p>Reed has signed one contract, with San Antonio in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Rookie",
+    "range": "$3,076,920 – $3,076,920",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$15,794,138"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$3,076,920",
+       "n": 3076920,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.87%",
+       "n": 1.8652408751159,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.55%",
+       "n": 1.5518057858059,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Tarris Reed Jr. Paid in 2026-27?",
+  "html": "<p>Reed earns <strong>$3.08m</strong> in 2026-27, fourteenth at <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>1.55%</strong> of the club’s <strong>$198.28m</strong> payroll and <strong>1.87%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Tarris Reed Jr. Beyond 2026?",
+  "html": "<p>Next season is guaranteed. The two after that are club options, with deadlines of October 31, 2027 and October 31, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Tarris Reed Jr. Earn Over Time?",
+  "intro": "<p>A <strong>$3.08m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$256,410"
+   },
+   {
+    "label": "Per Week",
+    "value": "$59,172"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,430"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$351"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Tarris Reed Jr.’s Contract With the Spurs?",
+  "html": "<p>Reed signed the rookie scale with San Antonio in 2026, four years and <strong>$15.79m</strong> of which <strong>$6.31m</strong> is guaranteed.</p><p>The last two seasons are club options, with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Tarris Reed Jr.’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.8652408751159,
+    "value": "1.87%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.5518057858059,
+    "value": "1.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Reed's <strong>$3.08m</strong> takes up <strong>1.87%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.55%</strong> of the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$15,794,138",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$6,307,440"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Tarris Reed Jr.",
+   "value": "#10",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Connecticut"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 26"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Tarris Reed Jr.’s Net Worth?",
+  "html": "<p>Reed’s net worth is estimated at around <strong>$1.23m</strong>, taken from the <strong>$3.08m</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He played at Connecticut and San Antonio took him 26th in 2026, a year after he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Tarris Reed Jr. Paid on the Rookie Scale?",
+  "html": "<p>Reed is paid <strong>$3.08m</strong> because the rookie scale pays by pick number, and the 26th pick sits near the bottom of the first round.</p><ul><li>He went 26th in 2026, his first NBA contract.</li><li>The four years are worth <strong>$15.79m</strong> in total.</li><li>Only <strong>$6.31m</strong> of that is guaranteed, the first two seasons.</li><li>The last two years are club options San Antonio decides on.</li><li>He is 6 foot 11 and 265 pounds, the heaviest player San Antonio is paying.</li></ul><p>He is one of two Connecticut players on the San Antonio payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

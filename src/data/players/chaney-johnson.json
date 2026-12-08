@@ -1,0 +1,578 @@
+{
+ "slug": "chaney-johnson",
+ "meta": {
+  "title": "Chaney Johnson Salary 2026 | Brooklyn Latest Figures",
+  "description": "Chaney Johnson earns a $679,042 salary at the Brooklyn Nets in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/chaney-johnson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Chaney Johnson Salary 2026 | Brooklyn Latest Figures",
+   "og:description": "Chaney Johnson earns a $679,042 salary at the Brooklyn Nets in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+   "og:url": "https://nbasalaries.com/players/chaney-johnson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T04:13:21+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643052.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643052.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/chaney-johnson/",
+     "url": "https://nbasalaries.com/players/chaney-johnson/",
+     "name": "Chaney Johnson Salary 2026 | Brooklyn Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:01:29+00:00",
+     "dateModified": "2026-10-22T04:13:21+00:00",
+     "description": "Chaney Johnson earns a $679,042 salary at the Brooklyn Nets in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/chaney-johnson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/chaney-johnson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/chaney-johnson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/chaney-johnson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Chaney Johnson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/chaney-johnson/#player",
+     "name": "Chaney Johnson",
+     "url": "https://nbasalaries.com/players/chaney-johnson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643052.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643052/"
+     ],
+     "birthDate": "2002-06-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 679042
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Chaney Johnson",
+ "wpId": 963,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643052.png",
+ "nbaId": "1643052",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Forward",
+  "#31"
+ ],
+ "ticker": {
+  "rate": 0.021532280568239,
+  "base": 679042,
+  "annual": 679042,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Chaney Johnson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$679,042",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $679,042 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/chaney-johnson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Chaney Johnson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#437 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$679,042",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Chaney Johnson’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$0",
+   "cap": "0.00%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$679,042",
+   "cap": "0.41%",
+   "payroll": "0.42%",
+   "delta": {
+    "salary": 679042,
+    "cap": 0.4116379022920569,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "michael-porter-jr",
+   "julius-randle",
+   "terance-mann",
+   "dayron-sharpe",
+   "moritz-wagner",
+   "keon-ellis",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "drake-powell"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Chaney Johnson’s Career Earnings",
+  "intro": "<p>Johnson has signed three contracts in two seasons, all with Brooklyn, and this section covers them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2026 Two-way",
+    "range": "$679,042 – $679,042",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$679,042"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$679,042",
+       "n": 679042,
+       "ch": {
+        "text": "+$679,042",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41163790229206,
+       "ch": {
+        "text": "+0.41 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.42%",
+       "n": 0.42425181260216,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2025 Exhibit-10",
+    "range": "$0 – $0",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$1,272,870"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$0",
+       "n": 0,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.00%",
+       "n": 0,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Chaney Johnson Paid in 2026-27?",
+  "html": "<p>Johnson earns <strong>$679.04k</strong> in 2026-27 on a two-way contract, and only <strong>$91k</strong> of it is guaranteed. He’s one of three players on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> roster in that position.</p><p>Last season produced no published figure at all, because he spent it on a two-way and a camp contract. Two-way pay doesn’t count against the cap, so it sits outside Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Chaney Johnson Beyond 2026?",
+  "html": "<p>Johnson's two-way runs to the end of this season with almost nothing guaranteed. Converting to a standard contract is the outcome he's playing for, and a place in Brooklyn's G League affiliate the more common one. He'll be 25 next summer.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Chaney Johnson Earn Over Time?",
+  "intro": "<p>A <strong>$679.04k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,587"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,059"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$78"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Chaney Johnson’s Contract With the Nets Include?",
+  "html": "<p>Johnson signed a one-year two-way contract with Brooklyn worth <strong>$679.04k</strong> with <strong>$91k</strong> guaranteed.</p><p>It’s the third contract of his career and the second two-way. These deals let a club move a player between its NBA roster and its G League affiliate without using one of the fifteen standard roster places.</p>"
+ },
+ "proportions": {
+  "heading": "Chaney Johnson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41163790229206,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.42425181260216,
+    "value": "0.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Johnson's <strong>$679.04k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$679,042",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Chaney Johnson",
+   "value": "#31",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Auburn"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Chaney Johnson Worth?",
+  "html": "<p>Johnson’s net worth is estimated at around <strong>$300k</strong>, based on the one published salary of his career. Nobody publishes a figure for a player at this stage.</p><p>He went undrafted out of Auburn in 2025 after five college seasons, having started at a Division II program before transferring. Arriving at 23 with no draft position means starting from nothing.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$300k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Chaney Johnson on a Two-Way Contract?",
+  "html": "<p>Johnson is on a two-way contract because he went undrafted, and that is the entry point for players nobody selected.</p><ul><li>No club was obliged to guarantee him anything, so his first two seasons have been spent on deals that could end at any time.</li><li>He’s a 6’7″ forward who rebounds and defends, which is what keeps an undrafted player in a camp each September.</li><li>He came through Division II before Auburn, a route that gets very little scouting attention.</li><li>Two-way contracts cost a club nothing against the cap, which is why every team carries several.</li><li>Only <strong>$91k</strong> is guaranteed, roughly what <a href=\"/players/michael-porter-jr/\">Michael Porter Jr.</a> earns in a day and a half.</li></ul><p>A conversion to a standard contract is what would change his situation.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

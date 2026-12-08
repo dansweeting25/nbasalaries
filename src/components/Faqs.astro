@@ -1,0 +1,13 @@
+---
+// FAQ accordions. The page adds the matching FAQPage schema (see faqLd in src/lib/schema.ts).
+interface Props { items: { q: string; a: string }[]; open?: boolean }
+const { items, open = true } = Astro.props;
+---
+<div class="faq">
+  {items.map((f, i) => (
+    <details class="acc rv" open={open && i === 0 ? true : undefined}>
+      <summary>{f.q}</summary>
+      <div class="acc-b prose" set:html={f.a} />
+    </details>
+  ))}
+</div>

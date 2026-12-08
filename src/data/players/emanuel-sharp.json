@@ -1,0 +1,506 @@
+{
+ "slug": "emanuel-sharp",
+ "meta": {
+  "title": "Emanuel Sharp Salary 2026 and Kings Contract Explained",
+  "description": "Emanuel Sharp's 2026-27 salary at the Kings is $1,357,763, running to free agency in 2029. See the full contract, worth $6,346,496, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/emanuel-sharp/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Emanuel Sharp Salary 2026 and Kings Contract Explained",
+   "og:description": "Emanuel Sharp's 2026-27 salary at the Kings is $1,357,763, running to free agency in 2029. See the full contract, worth $6,346,496, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/emanuel-sharp/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:11:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/emanuel-sharp/",
+     "url": "https://nbasalaries.com/players/emanuel-sharp/",
+     "name": "Emanuel Sharp Salary 2026 and Kings Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:50:23+00:00",
+     "dateModified": "2026-12-02T00:11:40+00:00",
+     "description": "Emanuel Sharp's 2026-27 salary at the Kings is $1,357,763, running to free agency in 2029. See the full contract, worth $6,346,496, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/emanuel-sharp/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/emanuel-sharp/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/emanuel-sharp/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/emanuel-sharp/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Emanuel Sharp"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/emanuel-sharp/#player",
+     "name": "Emanuel Sharp",
+     "url": "https://nbasalaries.com/players/emanuel-sharp/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643567/"
+     ],
+     "birthDate": "2004-03-07",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 1357763
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Emanuel Sharp",
+ "wpId": 1477,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
+ "nbaId": "1643567",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Guard",
+  "#34"
+ ],
+ "ticker": {
+  "rate": 0.043054382293252,
+  "base": 1357763,
+  "annual": 1357763,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Emanuel Sharp Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,357,763",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,357,763 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/emanuel-sharp",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Emanuel Sharp’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$1.36M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#426 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.36M",
+    "change": {
+     "text": "+$1,357,763",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Emanuel Sharp’s Salary Trajectory",
+ "graphIntro": "<p>This is Sharp's first NBA season, so there is one figure on the chart: the <strong>$1.36m</strong> his rookie contract pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$1,357,763",
+   "cap": "0.82%",
+   "payroll": "0.70%",
+   "draft": "2026 round 2, 45 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Emanuel Sharp’s Career Earnings Since 2026",
+  "intro": "<p>Sharp has signed one contract, with Sacramento in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Rookie",
+    "range": "$1,357,763 – $1,357,763",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$6,346,496"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$1,357,763",
+       "n": 1357763,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308121313523,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.70%",
+       "n": 0.69702524844355,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Emanuel Sharp’s 2026-27 Salary?",
+  "html": "<p>Sharp earns <strong>$1.36m</strong> in 2026-27, fifteenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>0.7%</strong> of the club’s <strong>$194.79m</strong> payroll and <strong>0.82%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Emanuel Sharp Beyond 2026?",
+  "html": "<p>Next season is guaranteed. The one after is a club option with a June 29, 2028 deadline that guarantees fully on January 10, 2029.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Emanuel Sharp Earn Over Time?",
+  "intro": "<p>A <strong>$1.36m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$113,147"
+   },
+   {
+    "label": "Per Week",
+    "value": "$26,111"
+   },
+   {
+    "label": "Per Day",
+    "value": "$3,720"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$155"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$3"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Emanuel Sharp’s Contract Expire?",
+  "html": "<p>Sharp signed a three-year contract worth <strong>$6.35m</strong> with Sacramento in 2026 under the second-round exception, of which <strong>$3.65m</strong> is guaranteed.</p><p>The final season is a club option with a June 29, 2028 deadline that guarantees fully on January 10, 2029. He would reach restricted free agency in 2029 at 25.</p>"
+ },
+ "proportions": {
+  "heading": "Emanuel Sharp’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.82308121313523,
+    "value": "0.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.69702524844355,
+    "value": "0.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Sharp's <strong>$1.36m</strong> takes up <strong>0.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.7%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$6,346,496",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$3,652,133"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Emanuel Sharp",
+   "value": "#34",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "Houston"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 45"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Emanuel Sharp’s Net Worth Today?",
+  "html": "<p>Sharp’s net worth is estimated at around <strong>$540k</strong>, taken from the <strong>$1.36m</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He is Israeli and played at Houston. Sacramento took him 45th in 2026, five months after he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$540k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Emanuel Sharp on a Rookie Contract?",
+  "html": "<p>Sharp is paid <strong>$1.36m</strong> because the second-round exception has no fixed scale, and a 45th pick is written near the bottom of what clubs offer.</p><ul><li>He went 45th in 2026, in the middle of the second round.</li><li>The three years are worth <strong>$6.35m</strong> in total.</li><li><strong>$3.65m</strong> of that is guaranteed.</li><li>His first season pays under a sixth of what the seventh pick earns.</li><li>The final season is a club option.</li></ul><p>He is one of three players Sacramento drafted in 2026.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

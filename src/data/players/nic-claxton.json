@@ -1,0 +1,890 @@
+{
+ "slug": "nic-claxton",
+ "meta": {
+  "title": "Nic Claxton Salary 2026 and Chicago Contract Explained",
+  "description": "Nic Claxton is paid a salary of $23,147,727 by the Chicago Bulls in 2026-27, with 2027-28 also under contract, as part of a contract worth $97,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/nic-claxton/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Nic Claxton Salary 2026 and Chicago Contract Explained",
+   "og:description": "Nic Claxton is paid a salary of $23,147,727 by the Chicago Bulls in 2026-27, with 2027-28 also under contract, as part of a contract worth $97,000,000.",
+   "og:url": "https://nbasalaries.com/players/nic-claxton/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:33:27+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629651.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629651.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/nic-claxton/",
+     "url": "https://nbasalaries.com/players/nic-claxton/",
+     "name": "Nic Claxton Salary 2026 and Chicago Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:03:41+00:00",
+     "dateModified": "2026-10-12T01:33:27+00:00",
+     "description": "Nic Claxton is paid a salary of $23,147,727 by the Chicago Bulls in 2026-27, with 2027-28 also under contract, as part of a contract worth $97,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/nic-claxton/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/nic-claxton/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/nic-claxton/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/nic-claxton/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Nic Claxton"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/nic-claxton/#player",
+     "name": "Nic Claxton",
+     "url": "https://nbasalaries.com/players/nic-claxton/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629651.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629651/"
+     ],
+     "birthDate": "1999-04-17",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 23147727
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Nic Claxton",
+ "wpId": 932,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629651.png",
+ "nbaId": "1629651",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Center",
+  "#9"
+ ],
+ "ticker": {
+  "rate": 0.73400960806697,
+  "base": 98380728,
+  "annual": 23147727,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Nic Claxton Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$98,380,728",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $98,380,728 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/nic-claxton",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Nic Claxton’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$23.15M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#82 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "14.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "14.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$98.38M",
+    "change": {
+     "text": "+$23,147,727",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Nic Claxton’s Salary Trajectory",
+ "graphIntro": "<p>See how Claxton's pay rose from <strong>$898.31k</strong> as a rookie in 2019-20 to a peak of <strong>$27.56m</strong> in 2024-25, and has fallen each season since. The decline is built into the contract rather than a sign of anything going wrong.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$898,310",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2019 round 2, 31 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$1,517,981",
+   "cap": "1.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 619671,
+    "cap": 0.5677762506871908,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$1,782,621",
+   "cap": "1.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264640,
+    "cap": 0.1949075308354793,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$8,500,000",
+   "cap": "6.87%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6717379,
+    "cap": 5.288199622382366,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$9,625,000",
+   "cap": "7.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1125000,
+    "cap": 0.2021493961820191,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$27,556,817",
+   "cap": "19.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 17931817,
+    "cap": 12.525002779753247,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$25,352,272",
+   "cap": "16.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -2204545,
+    "cap": -3.2074763184750097,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$23,147,727",
+   "cap": "14.03%",
+   "payroll": "14.05%",
+   "delta": {
+    "salary": -2204545,
+    "cap": -2.361397542167195,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Nic Claxton’s Career Earnings Since 2019",
+  "intro": "<p>Claxton has signed three contracts, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2024 Free Agent",
+    "range": "$23,147,727 – $27,556,817",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$97,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$27,556,817",
+       "n": 27556817,
+       "ch": {
+        "text": "+$17,931,817",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "19.60%",
+       "n": 19.601116026972,
+       "ch": {
+        "text": "+12.53 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$25,352,272",
+       "n": 25352272,
+       "ch": {
+        "text": "−$2,204,545",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "16.39%",
+       "n": 16.393639708497,
+       "ch": {
+        "text": "−3.21 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$23,147,727",
+       "n": 23147727,
+       "ch": {
+        "text": "−$2,204,545",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "14.03%",
+       "n": 14.03224216633,
+       "ch": {
+        "text": "−2.36 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "14.05%",
+       "n": 14.054937822378,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2023-24",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2022 Free Agent",
+    "range": "$8,500,000 – $9,625,000",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$17,250,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$8,500,000",
+       "n": 8500000,
+       "ch": {
+        "text": "+$6,717,379",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "6.87%",
+       "n": 6.8739638510372,
+       "ch": {
+        "text": "+5.29 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$9,625,000",
+       "n": 9625000,
+       "ch": {
+        "text": "+$1,125,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.08%",
+       "n": 7.0761132472192,
+       "ch": {
+        "text": "+0.20 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2021-22",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2019 Rookie",
+    "range": "$898,310 – $1,782,621",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$4,198,912"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "20",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$898,310",
+       "n": 898310,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308044713212,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "21",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$619,671",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "1.39%",
+       "n": 1.3908566978193,
+       "ch": {
+        "text": "+0.57 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$1,782,621",
+       "n": 1782621,
+       "ch": {
+        "text": "+$264,640",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.59%",
+       "n": 1.5857642286548,
+       "ch": {
+        "text": "+0.19 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Nic Claxton’s Salary in 2026-27?",
+  "html": "<p>Claxton earns <strong>$23.15m</strong> in 2026-27, down from <strong>$25.35m</strong> last season. His contract was built to decline, so his pay falls again next year while the cap keeps rising.</p><p>He’s been paid about <strong>$98.38m</strong> across eight seasons, third on this roster behind <a href=\"/players/norman-powell/\">Norman Powell</a> and <a href=\"/players/buddy-hield/\">Buddy Hield</a>. This year’s salary is <strong>14.05%</strong> of <a href=\"/teams/chicago-bulls/\">Chicago</a>‘s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Nic Claxton Beyond 2026?",
+  "html": "<p>Claxton's deal runs through 2027-28 with no option, so he reaches free agency in the summer of 2028 at 29. Centers who defend at his level and stay healthy are usually paid again at that age, and Chicago will hold his Bird rights when the time comes.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Nic Claxton Earn Over Time?",
+  "intro": "<p>A <strong>$23.15m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,928,977"
+   },
+   {
+    "label": "Per Week",
+    "value": "$445,149"
+   },
+   {
+    "label": "Per Day",
+    "value": "$63,418"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,642"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$44"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Nic Claxton’s Contract Expire?",
+  "html": "<p>Claxton signed a four-year contract on July 6, 2024 worth <strong>$97m</strong>, fully guaranteed, with no option attached.</p><p>It was signed through Bird rights and front-loaded, paying <strong>$27.56m</strong> in the first season and dropping by about <strong>$2.20m</strong> a year after that. Clubs structure deals this way to free up room in later summers, and the player accepts it because the total stays the same.</p>"
+ },
+ "proportions": {
+  "heading": "Nic Claxton’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 14.03224216633,
+    "value": "14.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 14.054937822378,
+    "value": "14.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Claxton's <strong>$23.15m</strong> takes up <strong>14.03%</strong> of the <strong>$164.96m</strong> salary cap and <strong>14.05%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$97,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$97,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Nic Claxton",
+   "value": "#9",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Georgia"
+    ],
+    [
+     "Draft",
+     "2019 · Round 2 · No. 31"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Nic Claxton’s Estimated Net Worth?",
+  "html": "<p>Claxton’s net worth is estimated at around <strong>$39.4m</strong>, worked back from his <strong>$98.38m</strong> in career earnings. No outlet publishes a figure for him.</p><p>Three of his first four seasons paid under <strong>$1.80m</strong>, because he went 31st in the draft and second-round picks start near the bottom. More than three quarters of his career total has arrived since 2024-25.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$39M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Bulls Pay Nic Claxton $23.15m?",
+  "html": "<p>Claxton is paid at this level because he protects the rim and moves like a much smaller player, which is the combination clubs pay most for in a center.</p><ul><li>He blocks shots at one of the highest rates in the league and can switch onto guards without being attacked, so defenses don’t have to hide him.</li><li>He finishes around the basket and sets screens, which is enough offense for the role without needing plays called.</li><li>He doesn’t shoot from outside and has struggled from the free throw line, and both of those cap how much a club will pay.</li><li>He went 31st in 2019, one pick into the second round, so he spent three seasons under <strong>$1.80m</strong> before anyone had to pay him properly.</li><li>The deal is front-loaded, so its cost to the club falls every year while the cap rises, which makes it easier to trade.</li></ul><p>He’ll be 29 when it ends, with one more large contract realistically available.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

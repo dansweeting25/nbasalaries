@@ -1,0 +1,626 @@
+{
+ "slug": "dominick-barlow",
+ "meta": {
+  "title": "Dominick Barlow Salary 2026 | Philadelphia Latest Figures",
+  "description": "Dominick Barlow's salary is $3,415,000 with the Philadelphia 76ers in 2026-27, due for free agency in 2027, on a contract worth $6,830,000 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/dominick-barlow/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Dominick Barlow Salary 2026 | Philadelphia Latest Figures",
+   "og:description": "Dominick Barlow's salary is $3,415,000 with the Philadelphia 76ers in 2026-27, due for free agency in 2027, on a contract worth $6,830,000 in total.",
+   "og:url": "https://nbasalaries.com/players/dominick-barlow/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:31:59+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631230.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631230.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/dominick-barlow/",
+     "url": "https://nbasalaries.com/players/dominick-barlow/",
+     "name": "Dominick Barlow Salary 2026 | Philadelphia Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:18:33+00:00",
+     "dateModified": "2026-09-21T20:31:59+00:00",
+     "description": "Dominick Barlow's salary is $3,415,000 with the Philadelphia 76ers in 2026-27, due for free agency in 2027, on a contract worth $6,830,000 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/dominick-barlow/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/dominick-barlow/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/dominick-barlow/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/dominick-barlow/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Dominick Barlow"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team",
+     "name": "Philadelphia 76ers",
+     "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/dominick-barlow/#player",
+     "name": "Dominick Barlow",
+     "url": "https://nbasalaries.com/players/dominick-barlow/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631230.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631230/"
+     ],
+     "birthDate": "2003-05-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3415000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Dominick Barlow",
+ "wpId": 1413,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631230.png",
+ "nbaId": "1631230",
+ "team": {
+  "slug": "philadelphia-76ers",
+  "name": "Philadelphia 76ers"
+ },
+ "identity": [
+  "Forward",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.10828893962456,
+  "base": 7285620,
+  "annual": 3415000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Dominick Barlow Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$7,285,620",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $7,285,620 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/dominick-barlow",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Dominick Barlow’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.42M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#322 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.07%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.65%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Philadelphia 76ers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$7.29M",
+    "change": {
+     "text": "+$3,415,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Dominick Barlow’s Salary Trajectory",
+ "graphIntro": "<p>See how Barlow's pay has moved from <strong>$456k</strong> in 2023-24 to <strong>$3.42m</strong> this season. Two seasons are missing because he was on two-way contracts with no published figure.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$455,620",
+   "cap": "0.33%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$3,415,000",
+   "cap": "2.21%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$3,415,000",
+   "cap": "2.07%",
+   "payroll": "1.65%",
+   "delta": {
+    "salary": 0,
+    "cap": -0.1380686425116746,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Philadelphia 76ers Salaries",
+  "cta": {
+   "href": "/teams/philadelphia-76ers/",
+   "text": "Philadelphia 76ers"
+  },
+  "players": [
+   "joel-embiid",
+   "jaylen-brown",
+   "tyrese-maxey",
+   "vj-edgecombe",
+   "dean-wade",
+   "anfernee-simons",
+   "lebron-james",
+   "kentavious-caldwell-pope",
+   "labaron-philon",
+   "ariel-hukporti",
+   "jabari-walker",
+   "justin-edwards"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Dominick Barlow’s Career Earnings",
+  "intro": "<p>Barlow has signed seven contracts in five seasons, three at San Antonio, two at Atlanta and two at Philadelphia.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2026 Rest-of-season",
+    "range": "$3,415,000 – $3,415,000",
+    "facts": [
+     [
+      "Signed",
+      "5 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$6,830,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$3,415,000",
+       "n": 3415000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.21%",
+       "n": 2.2082549289673,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$3,415,000",
+       "n": 3415000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.07%",
+       "n": 2.0701862864556,
+       "ch": {
+        "text": "−0.14 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.65%",
+       "n": 1.6482736382518,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2024 Rest-of-season",
+    "range": "$455,620 – $455,620",
+    "facts": [
+     [
+      "Signed",
+      "2 Mar 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$455,620"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$455,620",
+       "n": 455620,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.33%",
+       "n": 0.33496298365694,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Dominick Barlow’s Salary With the 76ers?",
+  "html": "<p>Barlow earns <strong>$3.42m</strong> in 2026-27, tenth at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> and the second year of a contract signed mid-season. It is level with last season.</p><p>His published career earnings come to <strong>$7.29m</strong> across five seasons, because three of them were two-way years with no published figure. The salary is <strong>1.65%</strong> of the club’s <strong>$207.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Dominick Barlow Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 24. Of the <strong>$6.83m</strong> total, <strong>$3.42m</strong> is guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Dominick Barlow Earn Over Time?",
+  "intro": "<p>A <strong>$3.42m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$284,583"
+   },
+   {
+    "label": "Per Week",
+    "value": "$65,673"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,356"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$390"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Dominick Barlow’s Contract?",
+  "html": "<p>Barlow signed a contract worth <strong>$6.83m</strong> with Philadelphia in 2026 using the taxpayer mid-level exception, of which <strong>$3.42m</strong> is guaranteed.</p><p>The club exercised the option on this season on June 29, 2026. He reaches free agency in 2027 at 24.</p>"
+ },
+ "proportions": {
+  "heading": "Dominick Barlow’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.0701862864556,
+    "value": "2.07%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.6482736382518,
+    "value": "1.65%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Barlow's <strong>$3.42m</strong> takes up <strong>2.07%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.65%</strong> of the 76ers' <strong>$207.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rest-of-season",
+   "value": "$6,830,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "5 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$3,415,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Dominick Barlow",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Philadelphia 76ers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Dominick Barlow’s Net Worth?",
+  "html": "<p>Barlow’s net worth is estimated at around <strong>$2.91m</strong>, taken from the <strong>$7.29m</strong> published against his name. Three of his five seasons carry no published salary, so the real figure is higher.</p><p>He never played college basketball and went undrafted in 2022. <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> signed him that summer, at 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the 76ers Sign Dominick Barlow for the Rest of the Season?",
+  "html": "<p>Barlow is paid <strong>$3.42m</strong> because an undrafted player who spent three seasons on two-way contracts finally has a standard deal, paid through the taxpayer exception.</p><ul><li>He went undrafted in 2022 at 19, with no college season behind him.</li><li>He signed three two-way contracts across San Antonio, <a href=\"/teams/atlanta-hawks/\">Atlanta</a> and Philadelphia.</li><li>His first published salary was <strong>$456k</strong> in 2023-24.</li><li>The current deal is <strong>$6.83m</strong> with <strong>$3.42m</strong> guaranteed.</li><li>He has now signed seven contracts with three clubs.</li></ul><p>He reaches free agency next summer at 24, having never been drafted.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

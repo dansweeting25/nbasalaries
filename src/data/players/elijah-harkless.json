@@ -1,0 +1,506 @@
+{
+ "slug": "elijah-harkless",
+ "meta": {
+  "title": "Elijah Harkless Salary 2026 | Pistons Latest Figures",
+  "description": "Elijah Harkless earns a $678,882 salary at the Detroit Pistons in 2026-27, on a two-way contract. See the full contract terms and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/elijah-harkless/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Elijah Harkless Salary 2026 | Pistons Latest Figures",
+   "og:description": "Elijah Harkless earns a $678,882 salary at the Detroit Pistons in 2026-27, on a two-way contract. See the full contract terms and career earnings.",
+   "og:url": "https://nbasalaries.com/players/elijah-harkless/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:33:06+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641989.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641989.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/elijah-harkless/",
+     "url": "https://nbasalaries.com/players/elijah-harkless/",
+     "name": "Elijah Harkless Salary 2026 | Pistons Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:30:47+00:00",
+     "dateModified": "2026-12-02T00:33:06+00:00",
+     "description": "Elijah Harkless earns a $678,882 salary at the Detroit Pistons in 2026-27, on a two-way contract. See the full contract terms and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/elijah-harkless/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/elijah-harkless/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/elijah-harkless/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/elijah-harkless/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Elijah Harkless"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/elijah-harkless/#player",
+     "name": "Elijah Harkless",
+     "url": "https://nbasalaries.com/players/elijah-harkless/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641989.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641989/"
+     ],
+     "birthDate": "2000-02-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Elijah Harkless",
+ "wpId": 1258,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641989.png",
+ "nbaId": "1641989",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Guard",
+  "#94"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Elijah Harkless Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/elijah-harkless",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Elijah Harkless’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.36%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Elijah Harkless’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.36%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Elijah Harkless’s Career Earnings",
+  "intro": "<p>Harkless has signed four contracts in three seasons, two at the Clippers, one at Utah and one at Detroit.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.36%",
+       "n": 0.35602776947587,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Pistons Paying Elijah Harkless in 2026-27?",
+  "html": "<p>Harkless earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with Onyenso and Jones at the bottom of the <a href=\"/teams/detroit-pistons/\">Detroit</a> salary list.</p><p>None of his earlier seasons published a figure, so this is the whole of his published career earnings. Two-way contracts sit outside the salary cap, so it is not counted in the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Elijah Harkless Beyond 2026?",
+  "html": "<p>The contract covers this season only, and half of it has been protected since opening night. Detroit can convert it to a standard deal at any point.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Elijah Harkless Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Elijah Harkless’s Contract With the Pistons?",
+  "html": "<p>Harkless signed a two-way contract with Detroit in 2026 covering this season, of which <strong>$91k</strong> was protected at signing, rising to half the value when he was still on the roster on the first day of the regular season.</p><p>It is the fourth NBA agreement of his career and the first at this club.</p>"
+ },
+ "proportions": {
+  "heading": "Elijah Harkless’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.35602776947587,
+    "value": "0.36%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Harkless's <strong>$679k</strong> is equal to <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so his salary is not counted in the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$339,441"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Elijah Harkless",
+   "value": "#94",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "UNLV"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Elijah Harkless Worth?",
+  "html": "<p>Harkless’s net worth is estimated at around <strong>$272k</strong>, taken from the <strong>$679k</strong> he is contracted to earn this season. Nothing he was paid before this year was published.</p><p>He played at Cal State Northridge and Oklahoma before finishing at UNLV. He went undrafted and was 26 by the time a club published a salary for him.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$272k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Elijah Harkless on a Two-Way Contract?",
+  "html": "<p>Harkless is paid <strong>$679k</strong> because the two-way figure is set by the collective agreement, and three years of camp deals and two-ways has not moved him off it.</p><ul><li>He went undrafted and has never held a standard roster place.</li><li>The <a href=\"/teams/los-angeles-clippers/\">Clippers</a> gave him two separate training camp contracts in the same year, neither of which paid out as salary.</li><li>A two-way season at <a href=\"/teams/utah-jazz/\">Utah</a> published no figure either.</li><li>Only <strong>$91k</strong> was protected at signing, rising to half the contract on opening night.</li><li>He is 6’3″ and 195 pounds, and defends, which is what keeps a guard this size employed.</li></ul><p>This is the first NBA salary of his career to be published at all.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

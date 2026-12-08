@@ -1,0 +1,698 @@
+{
+ "slug": "ryan-rollins",
+ "meta": {
+  "title": "Ryan Rollins Salary 2026 | Milwaukee Bucks Contract Details",
+  "description": "See Ryan Rollins's $4,000,000 salary at the Milwaukee Bucks for 2026-27, running to free agency in 2028, plus the $12,000,000 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/ryan-rollins/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Ryan Rollins Salary 2026 | Milwaukee Bucks Contract Details",
+   "og:description": "See Ryan Rollins's $4,000,000 salary at the Milwaukee Bucks for 2026-27, running to free agency in 2028, plus the $12,000,000 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/ryan-rollins/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:51:17+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/ryan-rollins/",
+     "url": "https://nbasalaries.com/players/ryan-rollins/",
+     "name": "Ryan Rollins Salary 2026 | Milwaukee Bucks Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:23:29+00:00",
+     "dateModified": "2026-10-22T01:51:17+00:00",
+     "description": "See Ryan Rollins's $4,000,000 salary at the Milwaukee Bucks for 2026-27, running to free agency in 2028, plus the $12,000,000 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/ryan-rollins/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/ryan-rollins/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/ryan-rollins/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/ryan-rollins/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ryan Rollins"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team",
+     "name": "Milwaukee Bucks",
+     "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/ryan-rollins/#player",
+     "name": "Ryan Rollins",
+     "url": "https://nbasalaries.com/players/ryan-rollins/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631157/"
+     ],
+     "birthDate": "2002-07-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Ryan Rollins",
+ "wpId": 1311,
+ "accent": "#00471B",
+ "accentText": "#00471B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png",
+ "nbaId": "1631157",
+ "team": {
+  "slug": "milwaukee-bucks",
+  "name": "Milwaukee Bucks"
+ },
+ "identity": [
+  "Guard",
+  "#13"
+ ],
+ "ticker": {
+  "rate": 0.12683916793506,
+  "base": 10737645,
+  "annual": 4000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Ryan Rollins Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$10,737,645",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $10,737,645 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/ryan-rollins",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Ryan Rollins’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#283 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within Milwaukee Bucks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$10.74M",
+    "change": {
+     "text": "+$4,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Ryan Rollins’s Salary Trajectory",
+ "graphIntro": "<p>See how Rollins's pay has moved from <strong>$1.02m</strong> as a rookie in 2022-23 to a flat <strong>$4m</strong> across the last two seasons. The 2024-25 season is missing because he played at two clubs on short deals and no single figure was published.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$1,017,781",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2022 round 2, 44 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$1,719,864",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 702083,
+    "cap": 0.4413294892658002,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$4,000,000",
+   "cap": "2.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$4,000,000",
+   "cap": "2.42%",
+   "payroll": "2.49%",
+   "delta": {
+    "salary": 0,
+    "cap": -0.16172022548951626,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Milwaukee Bucks Salaries",
+  "cta": {
+   "href": "/teams/milwaukee-bucks/",
+   "text": "Milwaukee Bucks"
+  },
+  "players": [
+   "tyler-herro",
+   "myles-turner",
+   "kyle-kuzma",
+   "gary-trent-jr",
+   "caris-levert",
+   "aj-green",
+   "brayden-burries",
+   "jaime-jaquez-jr",
+   "ousmane-dieng",
+   "nate-ament",
+   "kelel-ware",
+   "kasparas-jakucionis"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Ryan Rollins’s Career Earnings Since 2022",
+  "intro": "<p>Rollins has signed four contracts in five seasons, one at Golden State and three at Milwaukee.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2025 Free Agent",
+    "range": "$4,000,000 – $4,000,000",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$12,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$4,000,000",
+       "n": 4000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.59%",
+       "n": 2.5865357879558,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$4,000,000",
+       "n": 4000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.42%",
+       "n": 2.4248155624663,
+       "ch": {
+        "text": "−0.16 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.49%",
+       "n": 2.4938842165622,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Milwaukee Bucks",
+    "short": "MIL",
+    "tagline": "2024 Two-way",
+    "range": "$1,719,864 – $1,719,864",
+    "facts": [
+     [
+      "Signed",
+      "20 Feb 2024"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$1,719,864",
+       "n": 1719864,
+       "ch": {
+        "text": "+$702,083",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644106424743,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2022 Rookie",
+    "range": "$1,017,781 – $1,017,781",
+    "facts": [
+     [
+      "Signed",
+      "28 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$4,757,344"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$1,017,781",
+       "n": 1017781,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308115320852,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Bucks Paying Ryan Rollins in 2026-27?",
+  "html": "<p>Rollins earns <strong>$4m</strong> in 2026-27, twelfth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the second year of his contract. It is the same figure he was paid last season.</p><p>His published career earnings come to <strong>$10.74m</strong> across five seasons. The salary is <strong>2.49%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Ryan Rollins Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth <strong>$4m</strong> with a deadline of June 29, 2027. He would reach free agency in 2028 at 26.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Ryan Rollins Earn Over Time?",
+  "intro": "<p>A <strong>$4m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$333,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$76,923"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,959"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$457"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$8"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Ryan Rollins’s Contract Worth at Milwaukee?",
+  "html": "<p>Rollins is in the second year of a three-year contract worth <strong>$12m</strong> that he signed with Milwaukee in 2025 under Early Bird rights, fully guaranteed.</p><p>It pays a flat <strong>$4m</strong> a year. The last season is a player option and he would reach free agency in 2028 at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Ryan Rollins’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.4248155624663,
+    "value": "2.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.4938842165622,
+    "value": "2.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Rollins's <strong>$4m</strong> takes up <strong>2.42%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.49%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$12,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Early Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$12,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Ryan Rollins",
+   "value": "#13",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "Toledo"
+    ],
+    [
+     "Draft",
+     "2022 · Round 2 · No. 44"
+    ],
+    [
+     "Team",
+     "Milwaukee Bucks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Ryan Rollins’s Net Worth in 2026?",
+  "html": "<p>Rollins’s net worth is estimated at around <strong>$4.3m</strong>, taken from his <strong>$10.74m</strong> in published career earnings. One of his five seasons published no figure at all.</p><p>He played two seasons at Toledo and went 44th in 2022, starting his career at <a href=\"/teams/golden-state-warriors/\">Golden State</a>. Milwaukee is his third club.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Ryan Rollins Paid $4m?",
+  "html": "<p>Rollins is paid <strong>$4m</strong> because a second-round guard who works his way into a rotation gets paid out of Early Bird rights, and that is a modest number by design.</p><ul><li>He went 44th in 2022 and his first contract was worth <strong>$4.76m</strong> across three years.</li><li>He spent part of 2024-25 on a two-way contract that published no salary.</li><li>A rest-of-season deal in 2025 paid him <strong>$492k</strong>.</li><li>The contract pays a flat <strong>$4m</strong> in all three seasons.</li><li>He is 6’3″ and 180 pounds, light for a guard at this level.</li></ul><p>He was on a two-way contract two seasons ago and is now twelfth on this payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

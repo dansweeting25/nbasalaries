@@ -1,0 +1,1202 @@
+{
+ "slug": "rudy-gobert",
+ "meta": {
+  "title": "Rudy Gobert Salary 2026: $36.50M Timberwolves Contract",
+  "description": "Rudy Gobert earns a $36,500,000 salary at the Timberwolves in 2026-27, with a player option for 2027-28. The full deal is worth $109,500,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/rudy-gobert/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Rudy Gobert Salary 2026: $36.50M Timberwolves Contract",
+   "og:description": "Rudy Gobert earns a $36,500,000 salary at the Timberwolves in 2026-27, with a player option for 2027-28. The full deal is worth $109,500,000.",
+   "og:url": "https://nbasalaries.com/players/rudy-gobert/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:29:19+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203497.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203497.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/rudy-gobert/",
+     "url": "https://nbasalaries.com/players/rudy-gobert/",
+     "name": "Rudy Gobert Salary 2026: $36.50M Timberwolves Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:27:57+00:00",
+     "dateModified": "2026-09-21T22:29:19+00:00",
+     "description": "Rudy Gobert earns a $36,500,000 salary at the Timberwolves in 2026-27, with a player option for 2027-28. The full deal is worth $109,500,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/rudy-gobert/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/rudy-gobert/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/rudy-gobert/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/rudy-gobert/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Rudy Gobert"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/rudy-gobert/#player",
+     "name": "Rudy Gobert",
+     "url": "https://nbasalaries.com/players/rudy-gobert/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203497.png",
+     "sameAs": [
+      "https://www.nba.com/player/203497/"
+     ],
+     "birthDate": "1992-06-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 36500000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Rudy Gobert",
+ "wpId": 1321,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203497.png",
+ "nbaId": "203497",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Center",
+  "#27"
+ ],
+ "ticker": {
+  "rate": 1.1574074074074,
+  "base": 333098196,
+  "annual": 36500000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Rudy Gobert Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$333,098,196",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $333,098,196 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/rudy-gobert",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Rudy Gobert’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$36.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#48 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "22.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "17.11%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$333.10M",
+    "change": {
+     "text": "+$36,500,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Rudy Gobert’s Salary Trajectory",
+ "graphIntro": "<p>See how Gobert's pay has moved from <strong>$1.08m</strong> as a rookie in 2013-14 to a peak of <strong>$43.83m</strong> in 2024-25 and <strong>$36.5m</strong> this season. The step at 2017-18 is the first Utah extension starting.</p>",
+ "graph": [
+  {
+   "season": "2013-14",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$1,078,800",
+   "cap": "1.84%",
+   "payroll": "Not verified",
+   "draft": "2013 round 1, 27 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$1,127,400",
+   "cap": "1.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 48600,
+    "cap": -0.050797759909782636,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$1,175,880",
+   "cap": "1.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 48480,
+    "cap": -0.10785080699052019,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$2,121,288",
+   "cap": "2.25%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 945408,
+    "cap": 0.5734329562474108,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$21,974,719",
+   "cap": "22.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19853431,
+    "cap": 19.922592468065393,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$23,241,573",
+   "cap": "22.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1266854,
+    "cap": 0.6393037067981631,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$25,008,427",
+   "cap": "22.91%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1766854,
+    "cap": 0.09892237809084747,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$27,525,281",
+   "cap": "25.22%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2516854,
+    "cap": 2.3060784313725478,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$35,344,828",
+   "cap": "31.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7819547,
+    "cap": 6.221501779419842,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$38,172,414",
+   "cap": "30.87%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2827586,
+    "cap": -0.5715668863845629,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$41,000,000",
+   "cap": "30.14%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2827586,
+    "cap": -0.7276889233772899,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$43,827,586",
+   "cap": "31.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2827586,
+    "cap": 1.032081249695949,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$35,000,000",
+   "cap": "22.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -8827586,
+    "cap": -8.542297586743654,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$36,500,000",
+   "cap": "22.13%",
+   "payroll": "17.11%",
+   "delta": {
+    "salary": 1500000,
+    "cap": -0.5057461371084138,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "anthony-edwards",
+   "lamelo-ball",
+   "jaden-mcdaniels",
+   "ayo-dosunmu",
+   "donte-divincenzo",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "trey-lyles",
+   "jaylen-clark",
+   "bones-hyland",
+   "terrence-shannon-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Rudy Gobert’s Career Earnings Since 2013",
+  "intro": "<p>Gobert has signed four contracts in fourteen seasons, three at Utah and one at Minnesota.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2024 Veteran Extension",
+    "range": "$35,000,000 – $36,500,000",
+    "facts": [
+     [
+      "Signed",
+      "24 Oct 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$109,500,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "33",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$35,000,000",
+       "n": 35000000,
+       "ch": {
+        "text": "−$8,827,586",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "22.63%",
+       "n": 22.632188144613,
+       "ch": {
+        "text": "−8.54 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "34",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$36,500,000",
+       "n": 36500000,
+       "ch": {
+        "text": "+$1,500,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "22.13%",
+       "n": 22.126442007505,
+       "ch": {
+        "text": "−0.51 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "17.11%",
+       "n": 17.114261977508,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2025-26",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2020 Maximum Veteran Extension",
+    "range": "$35,344,828 – $43,827,586",
+    "facts": [
+     [
+      "Signed",
+      "20 Dec 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$205,000,002"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "29",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$35,344,828",
+       "n": 35344828,
+       "ch": {
+        "text": "+$7,819,547",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "31.44%",
+       "n": 31.441660291423,
+       "ch": {
+        "text": "+6.22 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "30",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$38,172,414",
+       "n": 38172414,
+       "ch": {
+        "text": "+$2,827,586",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "30.87%",
+       "n": 30.870093405038,
+       "ch": {
+        "text": "−0.57 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "31",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$41,000,000",
+       "n": 41000000,
+       "ch": {
+        "text": "+$2,827,586",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "30.14%",
+       "n": 30.142404481661,
+       "ch": {
+        "text": "−0.73 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "32",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$43,827,586",
+       "n": 43827586,
+       "ch": {
+        "text": "+$2,827,586",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "31.17%",
+       "n": 31.174485731357,
+       "ch": {
+        "text": "+1.03 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2020-21",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2016 Rookie Extension",
+    "range": "$21,974,719 – $27,525,281",
+    "facts": [
+     [
+      "Signed",
+      "31 Oct 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$102,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "25",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$21,974,719",
+       "n": 21974719,
+       "ch": {
+        "text": "+$19,853,431",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "22.18%",
+       "n": 22.175853995741,
+       "ch": {
+        "text": "+19.92 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "26",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$23,241,573",
+       "n": 23241573,
+       "ch": {
+        "text": "+$1,266,854",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "22.82%",
+       "n": 22.81515770254,
+       "ch": {
+        "text": "+0.64 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "27",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$25,008,427",
+       "n": 25008427,
+       "ch": {
+        "text": "+$1,766,854",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "22.91%",
+       "n": 22.91408008063,
+       "ch": {
+        "text": "+0.10 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "28",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$27,525,281",
+       "n": 27525281,
+       "ch": {
+        "text": "+$2,516,854",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "25.22%",
+       "n": 25.220158512003,
+       "ch": {
+        "text": "+2.31 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2013-14 to 2016-17",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2013 Rookie",
+    "range": "$1,078,800 – $2,121,288",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2013"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$5,503,368"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2013-14",
+      "age": "21",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$1,078,800",
+       "n": 1078800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.84%",
+       "n": 1.8384771383289,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "22",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$1,127,400",
+       "n": 1127400,
+       "ch": {
+        "text": "+$48,600",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "1.79%",
+       "n": 1.7876793784191,
+       "ch": {
+        "text": "−0.05 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "23",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$1,175,880",
+       "n": 1175880,
+       "ch": {
+        "text": "+$48,480",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "1.68%",
+       "n": 1.6798285714286,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "24",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$2,121,288",
+       "n": 2121288,
+       "ch": {
+        "text": "+$945,408",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "2.25%",
+       "n": 2.253261527676,
+       "ch": {
+        "text": "+0.57 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Rudy Gobert’s Salary in 2026-27?",
+  "html": "<p>Gobert earns <strong>$36.5m</strong> in 2026-27, third at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> and the second year of his extension. It rises from <strong>$35m</strong> last season.</p><p>His career earnings reach <strong>$333.1m</strong> across fourteen seasons. The salary is <strong>17.11%</strong> of the club’s <strong>$213.27m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Rudy Gobert Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth about <strong>$38m</strong> with a deadline of June 29, 2027. He turns 35 that June.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Rudy Gobert Earn Over Time?",
+  "intro": "<p>A <strong>$36.5m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,041,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$701,923"
+   },
+   {
+    "label": "Per Day",
+    "value": "$100,000"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,167"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$69"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Rudy Gobert’s Contract With the Timberwolves?",
+  "html": "<p>Gobert is in the second year of a three-year extension worth <strong>$109.5m</strong> that he signed with Minnesota in 2024 under Bird rights, fully guaranteed, with a 7.5% trade bonus.</p><p>He gave up a player option worth more than <strong>$46m</strong> to sign it. The last season is a player option and he would reach free agency in 2028 at 36.</p>"
+ },
+ "proportions": {
+  "heading": "Rudy Gobert’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 22.126442007505,
+    "value": "22.13%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 17.114261977508,
+    "value": "17.11%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Gobert's <strong>$36.5m</strong> takes up <strong>22.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>17.11%</strong> of the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Veteran Extension",
+   "value": "$109,500,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "24 Oct 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$109,500,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Rudy Gobert",
+   "value": "#27",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-1"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2013 · Round 1 · No. 27"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Rudy Gobert Worth?",
+  "html": "<p>Gobert’s net worth is published at around <strong>$100m</strong> by Celebrity Net Worth, against <strong>$333.1m</strong> in career salary.</p><p>He is French and never played college basketball, arriving from the French league at 21. <a href=\"/teams/utah-jazz/\">Utah</a> took him 27th in 2013 and he spent nine seasons there.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$100M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Rudy Gobert Paid $36.5m on His Extension?",
+  "html": "<p>Gobert is paid <strong>$36.5m</strong> because he has been named the best defensive player in the league four times, and no other center in the game has that record.</p><ul><li>He won Defensive Player of the Year in 2018, 2019, 2021 and 2024.</li><li>Utah gave him <strong>$205m</strong> over five years in 2020, one of the largest contracts ever given to a center.</li><li>He was paid above <strong>$35m</strong> in five consecutive seasons.</li><li>He went 27th in 2013, so the rookie scale paid him only <strong>$5.5m</strong> across four years.</li><li>He has never averaged much scoring and has never needed to.</li></ul><p>He was the 27th pick and has earned <strong>$333.1m</strong>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

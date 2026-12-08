@@ -1,0 +1,14 @@
+---
+// "Sources & Methodology" disclosure. `html` is extracted markup (a list of links); `items` are {href,text}.
+interface Props { html?: string; items?: { href: string; text: string }[]; note?: string; label?: string }
+const { html, items, note, label = 'Sources & Methodology' } = Astro.props;
+const has = (html && html.trim()) || items?.length || note;
+---
+{has && (
+  <details class="note-box">
+    <summary>{label}</summary>
+    {note && <p set:html={note} />}
+    {items?.length ? <ul>{items.map((s) => <li><a href={s.href} rel="nofollow noopener" target="_blank">{s.text}</a></li>)}</ul> : null}
+    {html && <div set:html={html} />}
+  </details>
+)}

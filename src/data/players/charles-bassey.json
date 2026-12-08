@@ -1,0 +1,866 @@
+{
+ "slug": "charles-bassey",
+ "meta": {
+  "title": "Charles Bassey Salary 2026 | Warriors Contract and Pay",
+  "description": "Charles Bassey's salary is $2,845,883 with the Golden State Warriors in 2026-27, due for free agency in 2027, on a contract worth $2,845,883 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/charles-bassey/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Charles Bassey Salary 2026 | Warriors Contract and Pay",
+   "og:description": "Charles Bassey's salary is $2,845,883 with the Golden State Warriors in 2026-27, due for free agency in 2027, on a contract worth $2,845,883 in total.",
+   "og:url": "https://nbasalaries.com/players/charles-bassey/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629646.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629646.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/charles-bassey/",
+     "url": "https://nbasalaries.com/players/charles-bassey/",
+     "name": "Charles Bassey Salary 2026 | Warriors Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:50:09+00:00",
+     "dateModified": "2026-09-21T20:35:00+00:00",
+     "description": "Charles Bassey's salary is $2,845,883 with the Golden State Warriors in 2026-27, due for free agency in 2027, on a contract worth $2,845,883 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/charles-bassey/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/charles-bassey/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/charles-bassey/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/charles-bassey/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Charles Bassey"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/charles-bassey/#player",
+     "name": "Charles Bassey",
+     "url": "https://nbasalaries.com/players/charles-bassey/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629646.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629646/"
+     ],
+     "birthDate": "2000-10-28",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2845883
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Charles Bassey",
+ "wpId": 923,
+ "accent": "#1D428A",
+ "accentText": "#1D428A",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629646.png",
+ "nbaId": "1629646",
+ "team": {
+  "slug": "golden-state-warriors",
+  "name": "Golden State Warriors"
+ },
+ "identity": [
+  "Center",
+  "#28"
+ ],
+ "ticker": {
+  "rate": 0.090242357940132,
+  "base": 8458660,
+  "annual": 2845883,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Charles Bassey Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$8,458,660",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $8,458,660 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/charles-bassey",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Charles Bassey’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.85M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#356 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.73%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.29%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Golden State Warriors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$8.46M",
+    "change": {
+     "text": "+$2,845,883",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Charles Bassey’s Salary Trajectory",
+ "graphIntro": "<p>See how Bassey's pay has moved from <strong>$925.26k</strong> as a rookie in 2021-22 to <strong>$2.85m</strong> this season. Two seasons show no figure, 2022-23 on a two-way contract and 2025-26 because his pay came from six separate short deals.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$925,258",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2021 round 2, 53 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$0",
+   "cap": "0.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -925258,
+    "cap": -0.8230807550660949,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,600,000",
+   "cap": "1.91%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2600000,
+    "cap": 1.9114695524955705,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,087,519",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -512481,
+    "cap": -0.4266209167656363,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$0",
+   "cap": "0.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -2087519,
+    "cap": -1.4848486357299342,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$2,845,883",
+   "cap": "1.73%",
+   "payroll": "1.29%",
+   "delta": {
+    "salary": 2845883,
+    "cap": 1.725185346839556,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Golden State Warriors Salaries",
+  "cta": {
+   "href": "/teams/golden-state-warriors/",
+   "text": "Golden State Warriors"
+  },
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "al-horford",
+   "yaxel-lendeborg",
+   "deanthony-melton",
+   "brandin-podziemski",
+   "gui-santos",
+   "gary-payton-ii",
+   "georges-niang"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Charles Bassey’s Career Earnings Since 2021",
+  "intro": "<p>Bassey has signed twelve contracts in six seasons, six of them inside 2025-26 alone, and this section covers them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2026 Free Agent",
+    "range": "$2,845,883 – $2,845,883",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,845,883"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$2,845,883",
+       "n": 2845883,
+       "ch": {
+        "text": "+$2,845,883",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.73%",
+       "n": 1.7251853468396,
+       "ch": {
+        "text": "+1.73 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.29%",
+       "n": 1.2886719826013,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2026 Rest-of-season",
+    "range": "$0 – $0",
+    "facts": [
+     [
+      "Signed",
+      "5 Apr 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$113,171"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$0",
+       "n": 0,
+       "ch": {
+        "text": "−$2,087,519",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "0.00%",
+       "n": 0,
+       "ch": {
+        "text": "−1.48 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2024 Free Agent",
+    "range": "$2,087,519 – $2,087,519",
+    "facts": [
+     [
+      "Signed",
+      "17 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,162,606"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,087,519",
+       "n": 2087519,
+       "ch": {
+        "text": "−$512,481",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848486357299,
+       "ch": {
+        "text": "−0.43 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2023 Rest-of-season",
+    "range": "$2,600,000 – $2,600,000",
+    "facts": [
+     [
+      "Signed",
+      "14 Feb 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$10,200,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,600,000",
+       "n": 2600000,
+       "ch": {
+        "text": "+$2,600,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.91%",
+       "n": 1.9114695524956,
+       "ch": {
+        "text": "+1.91 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2022 Two-way",
+    "range": "$0 – $0",
+    "facts": [
+     [
+      "Signed",
+      "24 Oct 2022"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$0",
+       "n": 0,
+       "ch": {
+        "text": "−$925,258",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "0.00%",
+       "n": 0,
+       "ch": {
+        "text": "−0.82 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2023-24",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2021 Rookie",
+    "range": "$925,258 – $925,258",
+    "facts": [
+     [
+      "Signed",
+      "24 Sep 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$4,324,872"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$925,258",
+       "n": 925258,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308075506609,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Charles Bassey’s 2026-27 Salary?",
+  "html": "<p>Bassey earns <strong>$2.85m</strong> in 2026-27, his first guaranteed money since 2024-25. He’s thirteenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>His career earnings come to about <strong>$8.46m</strong> across six seasons, and last season produced no published season total at all because he was paid through six separate short contracts. This year’s salary is <strong>1.29%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Charles Bassey Beyond 2026?",
+  "html": "<p>Bassey's deal runs to the end of this season and only <strong>$1.40m</strong> is guaranteed, so the first question is whether he's still on the roster in January. He reaches free agency in the summer of 2027 at 26, which is young enough for a longer contract if he plays.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Charles Bassey Earn Over Time?",
+  "intro": "<p>A <strong>$2.85m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$237,157"
+   },
+   {
+    "label": "Per Week",
+    "value": "$54,729"
+   },
+   {
+    "label": "Per Day",
+    "value": "$7,797"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$325"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Charles Bassey’s Contract With the Warriors?",
+  "html": "<p>Bassey signed with Golden State on July 9, 2026, one year at the veteran minimum of <strong>$2.85m</strong>, with <strong>$1.40m</strong> guaranteed.</p><p>It’s the twelfth contract of his career and the first with real guaranteed money since 2024. Half of it is protected, so the club can waive him in midseason and pay <strong>$1.40m</strong> instead of the full figure.</p>"
+ },
+ "proportions": {
+  "heading": "Charles Bassey’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.7251853468396,
+    "value": "1.73%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.2886719826013,
+    "value": "1.29%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Bassey's <strong>$2.85m</strong> takes up <strong>1.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.29%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$2,845,883",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$1,400,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Charles Bassey",
+   "value": "#28",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Western Kentucky"
+    ],
+    [
+     "Draft",
+     "2021 · Round 2 · No. 53"
+    ],
+    [
+     "Team",
+     "Golden State Warriors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Charles Bassey’s Net Worth in 2026?",
+  "html": "<p>Bassey’s net worth is estimated at around <strong>$3.4m</strong>, derived from his <strong>$8.46m</strong> in career earnings. Nobody publishes a figure for him.</p><p>His earnings have arrived in fragments. He made <strong>$925.26k</strong> as a rookie, nothing published in 2022-23, then <strong>$2.60m</strong> and <strong>$2.09m</strong>, then spent 2025-26 on five ten-day contracts and a rest-of-season deal worth <strong>$141.46k</strong> or less each. He came to the United States from Nigeria as a teenager.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Warriors Pay Charles Bassey $2.85m?",
+  "html": "<p>Bassey is on a partially guaranteed minimum because rim protection has value and everything else about his situation works against him.</p><ul><li>He blocks shots and finishes around the basket at a high rate, which is enough to keep clubs calling.</li><li>He went 53rd in 2021, so nobody was ever obliged to guarantee him anything.</li><li>A serious knee injury in 2024 cost him most of a season, and he’s been on short contracts ever since.</li><li>He doesn’t shoot from outside, and centers who can’t stretch the floor are the easiest players for a club to replace cheaply.</li><li>Golden State already has <a href=\"/players/al-horford/\">Al Horford</a> and <a href=\"/players/draymond-green/\">Draymond Green</a> taking minutes at that position, so the role he’s competing for is a small one.</li></ul><p>Half the contract being guaranteed is more security than he’s had in two years.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

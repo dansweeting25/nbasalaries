@@ -1,0 +1,938 @@
+{
+ "slug": "ben-simmons",
+ "meta": {
+  "title": "Ben Simmons Salary 2026: Full Sacramento Contract Breakdown",
+  "description": "Ben Simmons's salary at the Kings is $3,524,115 for 2026-27, the final season of the deal. The deal is worth $3,524,115 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/ben-simmons/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Ben Simmons Salary 2026: Full Sacramento Contract Breakdown",
+   "og:description": "Ben Simmons's salary at the Kings is $3,524,115 for 2026-27, the final season of the deal. The deal is worth $3,524,115 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/ben-simmons/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:11:03+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/ben-simmons/",
+     "url": "https://nbasalaries.com/players/ben-simmons/",
+     "name": "Ben Simmons Salary 2026: Full Sacramento Contract Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:47:49+00:00",
+     "dateModified": "2026-12-02T00:11:03+00:00",
+     "description": "Ben Simmons's salary at the Kings is $3,524,115 for 2026-27, the final season of the deal. The deal is worth $3,524,115 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/ben-simmons/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/ben-simmons/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/ben-simmons/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/ben-simmons/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ben Simmons"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/ben-simmons/#player",
+     "name": "Ben Simmons",
+     "url": "https://nbasalaries.com/players/ben-simmons/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
+     "sameAs": [
+      "https://www.nba.com/player/1627732/"
+     ],
+     "birthDate": "1996-07-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3524115
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Ben Simmons",
+ "wpId": 1471,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
+ "nbaId": "1627732",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Guard",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.11174895357686,
+  "base": 167049781,
+  "annual": 3524115,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Ben Simmons Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$167,049,781",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $167,049,781 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/ben-simmons",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Ben Simmons’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.52M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#313 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#8 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$167.05M",
+    "change": {
+     "text": "+$3,524,115",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Ben Simmons’s Salary Trajectory",
+ "graphIntro": "<p>See how Simmons's pay has moved from <strong>$5.9m</strong> in 2016-17 to a peak of <strong>$37.89m</strong> and <strong>$3.52m</strong> this season. The 2024-25 season is missing because he was paid by two clubs, and 2025-26 carries no NBA contract at all.</p>",
+ "graph": [
+  {
+   "season": "2016-17",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$5,903,160",
+   "cap": "6.27%",
+   "payroll": "Not verified",
+   "draft": "2016 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$6,168,840",
+   "cap": "6.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 265680,
+    "cap": -0.04511490327174705,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$6,434,520",
+   "cap": "6.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 265680,
+    "cap": 0.09116176144175547,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$8,113,930",
+   "cap": "7.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1679410,
+    "cap": 1.11795841180058,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$30,559,200",
+   "cap": "28.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 22445270,
+    "cap": 20.565576323987543,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$33,003,936",
+   "cap": "29.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444736,
+    "cap": 1.3592755350756995,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$35,448,672",
+   "cap": "28.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444736,
+    "cap": -0.6918767238670966,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$37,893,408",
+   "cap": "27.86%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444736,
+    "cap": -0.8089004910962707,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$3,524,115",
+   "cap": "2.14%",
+   "payroll": "1.81%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden",
+   "maxime-raynaud"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Ben Simmons’s Career Earnings Since 2016",
+  "intro": "<p>Simmons has signed four contracts in ten seasons, two at Philadelphia, one with the Clippers and one at Sacramento. He was paid by Brooklyn in between without signing there.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Free Agent",
+    "range": "$3,524,115 – $3,524,115",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,524,115"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$3,524,115",
+       "n": 3524115,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.14%",
+       "n": 2.1363322239802,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.81%",
+       "n": 1.809150148751,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2024-25",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2020 Designated Rookie Extension",
+    "range": "$30,559,200 – $37,893,408",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$177,243,360"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$30,559,200",
+       "n": 30559200,
+       "ch": {
+        "text": "+$22,445,270",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "28.00%",
+       "n": 28,
+       "ch": {
+        "text": "+20.57 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$33,003,936",
+       "n": 33003936,
+       "ch": {
+        "text": "+$2,444,736",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "29.36%",
+       "n": 29.359275535076,
+       "ch": {
+        "text": "+1.36 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$35,448,672",
+       "n": 35448672,
+       "ch": {
+        "text": "+$2,444,736",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "28.67%",
+       "n": 28.667398811209,
+       "ch": {
+        "text": "−0.69 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$37,893,408",
+       "n": 37893408,
+       "ch": {
+        "text": "+$2,444,736",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "27.86%",
+       "n": 27.858498320112,
+       "ch": {
+        "text": "−0.81 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2019-20",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2016 Rookie",
+    "range": "$5,903,160 – $8,113,930",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$26,620,450"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "20",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$5,903,160",
+       "n": 5903160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "6.27%",
+       "n": 6.2704184060419,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "21",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$6,168,840",
+       "n": 6168840,
+       "ch": {
+        "text": "+$265,680",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "6.23%",
+       "n": 6.2253035027701,
+       "ch": {
+        "text": "−0.05 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "22",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$6,434,520",
+       "n": 6434520,
+       "ch": {
+        "text": "+$265,680",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "6.32%",
+       "n": 6.3164652642119,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "23",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$8,113,930",
+       "n": 8113930,
+       "ch": {
+        "text": "+$1,679,410",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "7.43%",
+       "n": 7.4344236760125,
+       "ch": {
+        "text": "+1.12 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Ben Simmons Paid in 2026-27?",
+  "html": "<p>Simmons earns <strong>$3.52m</strong> in 2026-27 at the veteran minimum, eighth at <a href=\"/teams/sacramento-kings/\">Sacramento</a>. The full amount is now owed after he tore his Achilles on October 18, 2026.</p><p>His career earnings come to <strong>$167.05m</strong> across nine recorded seasons. The salary is <strong>1.81%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Ben Simmons Beyond 2026?",
+  "html": "<p>The full <strong>$3.52m</strong> is now owed after he tore his Achilles on October 18, 2026. The contract covers this season only, and he reaches free agency again in 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Ben Simmons Earn Over Time?",
+  "intro": "<p>A <strong>$3.52m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$293,676"
+   },
+   {
+    "label": "Per Week",
+    "value": "$67,771"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,655"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$402"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Ben Simmons’s Contract Worth at Sacramento?",
+  "html": "<p>Simmons signed a one-year contract worth <strong>$3.52m</strong> with Sacramento in 2026 at the veteran minimum, with nothing guaranteed at signing.</p><p>He tore his Achilles on October 18, 2026, and the full <strong>$3.52m</strong> is now owed to him as a result of the injury. He reaches free agency again in 2027 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Ben Simmons’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.1363322239802,
+    "value": "2.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.809150148751,
+    "value": "1.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Simmons's <strong>$3.52m</strong> takes up <strong>2.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.81%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,524,115",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$3,524,115"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Ben Simmons",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "LSU"
+    ],
+    [
+     "Draft",
+     "2016 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Ben Simmons’s Net Worth in 2026?",
+  "html": "<p>Simmons has a published net worth of around <strong>$80m</strong>, against <strong>$167.05m</strong> in career salary. Most of that salary came on one contract signed in 2020.</p><p>He is Australian and played one season at LSU. <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> took him first overall in 2016, a month before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$80M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Ben Simmons on $3.52m in 2026-27?",
+  "html": "<p>Simmons is paid <strong>$3.52m</strong> because a maximum contract ended and what replaced it is a minimum deal with none of it guaranteed at signing.</p><ul><li>He went first overall in 2016 and his rookie contract was worth <strong>$26.62m</strong>.</li><li>Philadelphia extended him in 2020 for <strong>$177.24m</strong> across five years.</li><li>That deal’s 15% trade bonus was voided when he was traded to <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>.</li><li>He earned <strong>$37.89m</strong> in 2023-24 and <strong>$1.08m</strong> the season after.</li><li>He tore his Achilles on October 18, 2026, so the full salary is now owed.</li></ul><p>He is a first overall pick on the veteran minimum at 30.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,1154 @@
+{
+ "slug": "clint-capela",
+ "meta": {
+  "title": "How Much Is Clint Capela Paid? Houston Rockets Salary 2026",
+  "description": "Clint Capela is paid a salary of $7,035,000 by the Houston Rockets in 2026-27, due for free agency in 2028, as part of a contract worth $21,105,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/clint-capela/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Clint Capela Paid? Houston Rockets Salary 2026",
+   "og:description": "Clint Capela is paid a salary of $7,035,000 by the Houston Rockets in 2026-27, due for free agency in 2028, as part of a contract worth $21,105,000.",
+   "og:url": "https://nbasalaries.com/players/clint-capela/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:53:26+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203991.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203991.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/clint-capela/",
+     "url": "https://nbasalaries.com/players/clint-capela/",
+     "name": "How Much Is Clint Capela Paid? Houston Rockets Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:29:10+00:00",
+     "dateModified": "2026-09-21T22:53:26+00:00",
+     "description": "Clint Capela is paid a salary of $7,035,000 by the Houston Rockets in 2026-27, due for free agency in 2028, as part of a contract worth $21,105,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/clint-capela/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/clint-capela/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/clint-capela/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/clint-capela/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Clint Capela"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/clint-capela/#player",
+     "name": "Clint Capela",
+     "url": "https://nbasalaries.com/players/clint-capela/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203991.png",
+     "sameAs": [
+      "https://www.nba.com/player/203991/"
+     ],
+     "birthDate": "1994-05-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 7035000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Clint Capela",
+ "wpId": 1096,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203991.png",
+ "nbaId": "203991",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Center",
+  "#30"
+ ],
+ "ticker": {
+  "rate": 0.22307838660578,
+  "base": 144678961,
+  "annual": 7035000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Clint Capela Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$144,678,961",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $144,678,961 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/clint-capela",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Clint Capela’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$7.04M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#217 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.51%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$144.68M",
+    "change": {
+     "text": "+$7,035,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Clint Capela’s Salary Trajectory",
+ "graphIntro": "<p>See how Capela's pay has moved from <strong>$1.19m</strong> as a rookie in 2014-15 to a peak of <strong>$22.27m</strong> in 2024-25 and <strong>$7.04m</strong> this season. The drop at 2025-26 is the sign-and-trade back to Houston.</p>",
+ "graph": [
+  {
+   "season": "2014-15",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$1,189,200",
+   "cap": "1.89%",
+   "payroll": "Not verified",
+   "draft": "2014 round 1, 25 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$1,242,720",
+   "cap": "1.78%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 53520,
+    "cap": -0.11035922574214796,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$1,296,240",
+   "cap": "1.38%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 53520,
+    "cap": -0.39843018386922013,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$2,334,520",
+   "cap": "2.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1038280,
+    "cap": 0.9790038014377094,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$15,293,104",
+   "cap": "15.01%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 12958584,
+    "cap": 12.656632097895208,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$14,896,552",
+   "cap": "13.65%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -396552,
+    "cap": -1.3634893982826188,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$16,000,000",
+   "cap": "14.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1103448,
+    "cap": 1.011039032435404,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$17,103,448",
+   "cap": "15.21%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1103448,
+    "cap": 0.5546260431434415,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$18,706,897",
+   "cap": "15.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1603449,
+    "cap": -0.08639759105356326,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$20,616,000",
+   "cap": "15.16%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1909103,
+    "cap": 0.028185102674997964,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$22,265,280",
+   "cap": "15.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1649280,
+    "cap": 0.6807717676532388,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$6,700,000",
+   "cap": "4.33%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -15565280,
+    "cap": -11.504807512922927,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$7,035,000",
+   "cap": "4.26%",
+   "payroll": "3.51%",
+   "delta": {
+    "salary": 335000,
+    "cap": -0.06780307433838839,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "kevin-durant",
+   "alperen-sengun",
+   "fred-vanvleet",
+   "jabari-smith-jr",
+   "tari-eason",
+   "steven-adams",
+   "amen-thompson",
+   "reed-sheppard",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate",
+   "isaiah-crawford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Clint Capela’s Career Earnings Since 2014",
+  "intro": "<p>Capela has signed four contracts in thirteen seasons, three of them with Houston and one with Atlanta.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2025 Sign-and-trade",
+    "range": "$6,700,000 – $7,035,000",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$21,105,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "31",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$6,700,000",
+       "n": 6700000,
+       "ch": {
+        "text": "−$15,565,280",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "4.33%",
+       "n": 4.332447444826,
+       "ch": {
+        "text": "−11.50 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "32",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$7,035,000",
+       "n": 7035000,
+       "ch": {
+        "text": "+$335,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "4.26%",
+       "n": 4.2646443704876,
+       "ch": {
+        "text": "−0.07 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "3.51%",
+       "n": 3.5102351646497,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2023 Veteran Extension",
+    "range": "$20,616,000 – $22,265,280",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$45,881,280"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "29",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$20,616,000",
+       "n": 20616000,
+       "ch": {
+        "text": "+$1,909,103",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "15.16%",
+       "n": 15.156483190096,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "30",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$22,265,280",
+       "n": 22265280,
+       "ch": {
+        "text": "+$1,649,280",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "15.84%",
+       "n": 15.837254957749,
+       "ch": {
+        "text": "+0.68 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2022-23",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2018 Contract",
+    "range": "$14,896,552 – $18,706,897",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$90,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "24",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$15,293,104",
+       "n": 15293104,
+       "ch": {
+        "text": "+$12,958,584",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "15.01%",
+       "n": 15.012520001178,
+       "ch": {
+        "text": "+12.66 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "25",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$14,896,552",
+       "n": 14896552,
+       "ch": {
+        "text": "−$396,552",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "13.65%",
+       "n": 13.649030602895,
+       "ch": {
+        "text": "−1.36 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "26",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$16,000,000",
+       "n": 16000000,
+       "ch": {
+        "text": "+$1,103,448",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "14.66%",
+       "n": 14.660069635331,
+       "ch": {
+        "text": "+1.01 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "27",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$17,103,448",
+       "n": 17103448,
+       "ch": {
+        "text": "+$1,103,448",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "15.21%",
+       "n": 15.214695678474,
+       "ch": {
+        "text": "+0.55 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "28",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$18,706,897",
+       "n": 18706897,
+       "ch": {
+        "text": "+$1,603,449",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "15.13%",
+       "n": 15.128298087421,
+       "ch": {
+        "text": "−0.09 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2014-15 to 2017-18",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2014 Rookie",
+    "range": "$1,189,200 – $2,334,520",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$6,062,688"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2014-15",
+      "age": "20",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$1,189,200",
+       "n": 1189200,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.89%",
+       "n": 1.8856735114564,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "21",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$1,242,720",
+       "n": 1242720,
+       "ch": {
+        "text": "+$53,520",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "1.78%",
+       "n": 1.7753142857143,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "22",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$1,296,240",
+       "n": 1296240,
+       "ch": {
+        "text": "+$53,520",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "1.38%",
+       "n": 1.3768841018451,
+       "ch": {
+        "text": "−0.40 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "23",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$2,334,520",
+       "n": 2334520,
+       "ch": {
+        "text": "+$1,038,280",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "2.36%",
+       "n": 2.3558879032828,
+       "ch": {
+        "text": "+0.98 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Clint Capela’s Salary at Houston in 2026-27?",
+  "html": "<p>Capela earns <strong>$7.04m</strong> in 2026-27, ninth on the <a href=\"/teams/houston-rockets/\">Houston</a> payroll. It rises from <strong>$6.70m</strong> last season, the second year of the deal that brought him back.</p><p>His career earnings reach <strong>$144.68m</strong> across thirteen seasons. The salary is <strong>3.51%</strong> of Houston’s <strong>$200.41m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Clint Capela Beyond 2026?",
+  "html": "<p>One season remains after this one, worth about <strong>$7.37m</strong> and fully guaranteed. He reaches unrestricted free agency in the summer of 2028 at 34, by which point he will have played fourteen seasons.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Clint Capela Earn Over Time?",
+  "intro": "<p>A <strong>$7.04m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$586,250"
+   },
+   {
+    "label": "Per Week",
+    "value": "$135,288"
+   },
+   {
+    "label": "Per Day",
+    "value": "$19,274"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$803"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$13"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Clint Capela’s Contract Worth?",
+  "html": "<p>Capela returned to Houston in a sign-and-trade with <a href=\"/teams/atlanta-hawks/\">Atlanta</a> in July 2025, on a three-year contract worth <strong>$21.11m</strong> with every dollar guaranteed and a 5% trade bonus attached.</p><p>He had been paid <strong>$22.27m</strong> in his last Atlanta season, so the move cut his annual pay by about two thirds. He becomes an unrestricted free agent in 2028 at 34.</p>"
+ },
+ "proportions": {
+  "heading": "Clint Capela’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.2646443704876,
+    "value": "4.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.5102351646497,
+    "value": "3.51%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Capela's <strong>$7.04m</strong> takes up <strong>4.26%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.51%</strong> of Houston's <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Sign-and-trade",
+   "value": "$21,105,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$21,105,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Clint Capela",
+   "value": "#30",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2014 · Round 1 · No. 25"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Clint Capela Worth?",
+  "html": "<p>Capela’s net worth is estimated at around <strong>$57.9m</strong>, taken from his <strong>$144.68m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He was born in Geneva to Angolan parents and never played college basketball. He signed with Chalon-sur-Saône in France at 16 and Houston drafted him 25th in 2014, a month after his twentieth birthday.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$58M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Clint Capela Paid $7.04m After His Trade?",
+  "html": "<p>Capela is paid <strong>$7.04m</strong> because he is a backup center at 32 whose value is in rebounding and rim protection, and because he accepted a large cut to come back.</p><ul><li>He averaged a double-double in six straight seasons between 2017 and 2023.</li><li>He led the league in rebounds per game in 2020-21, when he was paid <strong>$16m</strong>.</li><li>Houston already pays Sengun and Adams, so the third center is priced accordingly.</li><li>He has never attempted more than a handful of three pointers, which limits how he can be used.</li><li>The contract runs three years with nothing optional, so the club carries the whole commitment.</li></ul><p>He played his first six seasons at Houston, left in a trade in February 2020, and came back five years later.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,602 @@
+{
+ "slug": "daron-holmes-ii",
+ "meta": {
+  "title": "DaRon Holmes II Salary 2026 | Denver Pay and Contract",
+  "description": "See DaRon Holmes II's $3,372,120 salary at the Nuggets for 2026-27, with a team option for 2027-28, plus the $15,203,658 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/daron-holmes-ii/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "DaRon Holmes II Salary 2026 | Denver Pay and Contract",
+   "og:description": "See DaRon Holmes II's $3,372,120 salary at the Nuggets for 2026-27, with a team option for 2027-28, plus the $15,203,658 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/daron-holmes-ii/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:03:31+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641747.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641747.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/daron-holmes-ii/",
+     "url": "https://nbasalaries.com/players/daron-holmes-ii/",
+     "name": "DaRon Holmes II Salary 2026 | Denver Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:08:37+00:00",
+     "dateModified": "2026-12-01T23:03:31+00:00",
+     "description": "See DaRon Holmes II's $3,372,120 salary at the Nuggets for 2026-27, with a team option for 2027-28, plus the $15,203,658 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/daron-holmes-ii/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/daron-holmes-ii/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/daron-holmes-ii/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/daron-holmes-ii/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "DaRon Holmes II"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/daron-holmes-ii/#player",
+     "name": "DaRon Holmes II",
+     "url": "https://nbasalaries.com/players/daron-holmes-ii/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641747.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641747/"
+     ],
+     "birthDate": "2002-08-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3372120
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "DaRon Holmes II",
+ "wpId": 1081,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641747.png",
+ "nbaId": "1641747",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#14"
+ ],
+ "ticker": {
+  "rate": 0.10692922374429,
+  "base": 9656520,
+  "annual": 3372120,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, DaRon Holmes II Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$9,656,520",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $9,656,520 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/daron-holmes-ii",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "DaRon Holmes II’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.37M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#326 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.04%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$9.66M",
+    "change": {
+     "text": "+$3,372,120",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing DaRon Holmes II’s Salary Trajectory",
+ "graphIntro": "<p>See how Holmes's pay has moved from <strong>$3.07m</strong> in 2024-25 to <strong>$3.37m</strong> this season. The first of those seasons was spent injured, and the contract paid in full regardless.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,065,640",
+   "cap": "2.18%",
+   "payroll": "Not verified",
+   "draft": "2024 round 1, 22 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,218,760",
+   "cap": "2.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 153120,
+    "cap": -0.09922491944157041,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,372,120",
+   "cap": "2.04%",
+   "payroll": "1.55%",
+   "delta": {
+    "salary": 153360,
+    "cap": -0.03716721958420166,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "demar-derozan",
+   "tyus-jones",
+   "marvin-bagley-iii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "DaRon Holmes II’s Career Earnings Since 2024",
+  "intro": "<p>Holmes has signed one contract, the rookie deal Denver gave him in July 2024.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2024 Rookie",
+    "range": "$3,065,640 – $3,372,120",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$9,656,520"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,065,640",
+       "n": 3065640,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.18%",
+       "n": 2.1805844026517,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,218,760",
+       "n": 3218760,
+       "ch": {
+        "text": "+$153,120",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "2.08%",
+       "n": 2.0813594832101,
+       "ch": {
+        "text": "−0.10 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,372,120",
+       "n": 3372120,
+       "ch": {
+        "text": "+$153,360",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.04%",
+       "n": 2.0441922636259,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.55%",
+       "n": 1.5506815324706,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Nuggets Paying DaRon Holmes II in 2026-27?",
+  "html": "<p>Holmes earns <strong>$3.37m</strong> in 2026-27, twelfth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and his third season under contract. It rises from <strong>$3.22m</strong> last year.</p><p>His career earnings come to <strong>$9.66m</strong>. The salary is <strong>1.55%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for DaRon Holmes II Beyond 2026?",
+  "html": "<p>Denver declined the 2027-28 club option, worth <strong>$5.55m</strong>, before the November 2, 2026 deadline, so this is the last season of his rookie contract. He becomes an unrestricted free agent in 2027 at 24, and Denver cannot offer him a starting salary above <strong>$5.55m</strong> to keep him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does DaRon Holmes II Earn Over Time?",
+  "intro": "<p>A <strong>$3.37m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$281,010"
+   },
+   {
+    "label": "Per Week",
+    "value": "$64,848"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,239"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$385"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of DaRon Holmes II’s Contract?",
+  "html": "<p>Holmes signed his rookie contract on July 9, 2024, four years and <strong>$15.20m</strong> with <strong>$9.66m</strong> guaranteed. Denver exercised the club option on this season in October 2025.</p><p>Denver declined the 2027-28 option, worth <strong>$5.55m</strong>, before the November 2, 2026 deadline, so the deal ends after this season at <strong>$9.66m</strong>. He becomes an unrestricted free agent in 2027 at 24, and Denver cannot offer him a starting salary above <strong>$5.55m</strong> to re-sign him. He tore an Achilles tendon in his first summer league game and missed the whole of his rookie season, so the contract has paid him for longer than he has played.</p>"
+ },
+ "proportions": {
+  "heading": "DaRon Holmes II’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.0441922636259,
+    "value": "2.04%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.5506815324706,
+    "value": "1.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Holmes's <strong>$3.37m</strong> takes up <strong>2.04%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.55%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Rookie",
+   "value": "$9,656,520",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$9,656,520"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "DaRon Holmes II",
+   "value": "#14",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Dayton"
+    ],
+    [
+     "Draft",
+     "2024 · Round 1 · No. 22"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is DaRon Holmes II Worth?",
+  "html": "<p>Holmes’s net worth is estimated at around <strong>$3.9m</strong>, derived from his <strong>$9.66m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Dayton and was 21 when Denver drafted him 22nd in 2024. He turns 25 in August.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is DaRon Holmes II on a Rookie Contract?",
+  "html": "<p>Holmes is paid <strong>$3.37m</strong> because he went 22nd in 2024, and the rookie scale sets what that slot earns whether a player appears or not.</p><ul><li>Draft position fixed all four seasons before he had played a professional minute.</li><li>A rookie scale contract keeps paying through injury, which is why he was paid in full for a season he missed entirely.</li><li>He is a 6’9″ big man who blocks shots and can step out to shoot, which is the reason he went in the first round.</li><li>An Achilles injury at 21 is the kind that changes what a player is, and nobody yet knows what he is after it.</li><li>Denver declined the 2027-28 option before the November 2, 2026 deadline, so the contract ends after this season.</li></ul><p>He has been paid <strong>$9.66m</strong> so far for parts of two seasons of basketball.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

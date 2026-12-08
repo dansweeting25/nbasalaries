@@ -1,0 +1,272 @@
+{
+ "name": "how-we-use-ai",
+ "meta": {
+  "title": "How NBA Salaries Uses AI to Research and Check Contracts",
+  "description": "How NBA Salaries uses AI to research NBA contracts, check figures against their sources and write player pages, and what AI is never used for on the site.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/how-we-use-ai/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How We Use AI",
+   "og:description": "How NBA Salaries uses AI to research NBA contracts, check figures against their sources and write player pages, and what AI is never used for on the site.",
+   "og:url": "https://nbasalaries.com/how-we-use-ai/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T22:11:32+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/how-we-use-ai/",
+     "url": "https://nbasalaries.com/how-we-use-ai/",
+     "name": "How NBA Salaries Uses AI to Research and Check Contracts",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-21T22:10:35+00:00",
+     "dateModified": "2026-10-21T22:11:32+00:00",
+     "description": "How NBA Salaries uses AI to research NBA contracts, check figures against their sources and write player pages, and what AI is never used for on the site.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/how-we-use-ai/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/how-we-use-ai/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/how-we-use-ai/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "How We Use AI"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "h1",
+   "text": "How We Use AI"
+  },
+  {
+   "type": "html",
+   "html": "<p>AI tools help research, write and build NBA Salaries. Every contract figure is checked against its source before it is published, and a person decides what goes live.</p>"
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "#purpose",
+     "text": "Our tools"
+    },
+    {
+     "type": "button",
+     "href": "#coverage",
+     "text": "How a page is built"
+    },
+    {
+     "type": "button",
+     "href": "#standards",
+     "text": "What AI doesn't do"
+    },
+    {
+     "type": "button",
+     "href": "#questions",
+     "text": "Questions"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "purpose"
+  },
+  {
+   "type": "h2",
+   "text": "AI Is a Tool, Not the Author",
+   "id": "purpose"
+  },
+  {
+   "type": "html",
+   "html": "<p>NBA Salaries covers every player under contract and all 30 team payrolls. Keeping that accurate through a season of trades, waivers and extensions is a lot of data for one editor, and AI makes it manageable.</p><p>Claude, made by Anthropic, does most of the work: it reads transaction reports, compares contract figures across sources, drafts the copy on player and team pages, and helps build the page templates. Dan Sweeting sets the rules it works to and decides what is published.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "coverage"
+  },
+  {
+   "type": "h2",
+   "text": "How a Page Is Built",
+   "id": "coverage"
+  },
+  {
+   "type": "cards",
+   "items": [
+    {
+     "type": "card",
+     "title": "Every Move, With a Source",
+     "html": "<p>AI reads the NBA's transaction log, team announcements, Basketball-Reference, RealGM and Hoops Rumors, and records each signing, trade, waiver and option decision with where it came from.</p>",
+     "eyebrow": "Research"
+    },
+    {
+     "type": "card",
+     "title": "Two Sources, and the Sums",
+     "html": "<p>Each change is matched against a second source, and team payrolls are recalculated from the individual contracts. When sources disagree, the change waits until it is settled.</p>",
+     "eyebrow": "Check"
+    },
+    {
+     "type": "card",
+     "title": "Copy From Checked Data",
+     "html": "<p>Claude writes the explanations from the checked figures only, so the copy never quotes a number the database doesn't hold.</p>",
+     "eyebrow": "Write"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "standards"
+  },
+  {
+   "type": "h2",
+   "text": "What AI Doesn't Do",
+   "id": "standards"
+  },
+  {
+   "type": "cards",
+   "items": [
+    {
+     "type": "card",
+     "title": "No AI Images",
+     "html": "<p>Every image on the site is a team logo or an official player headshot. Nothing is AI-generated.</p>"
+    },
+    {
+     "type": "card",
+     "title": "No Invented Figures",
+     "html": "<p>If a salary, guarantee or option hasn't been reported, the page says so rather than filling the gap with a guess.</p>"
+    },
+    {
+     "type": "card",
+     "title": "No AI Bylines",
+     "html": "<p>Articles carry the name of the person responsible for them. AI tools are never listed as authors.</p>"
+    }
+   ]
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "/methodology/",
+     "text": "Read our methodology"
+    },
+    {
+     "type": "button",
+     "href": "/who-runs-nba-salaries/",
+     "text": "Who runs NBA Salaries"
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "questions"
+  },
+  {
+   "type": "h2",
+   "text": "How We Use AI: Questions",
+   "id": "questions"
+  },
+  {
+   "type": "faqs",
+   "items": [
+    {
+     "type": "faq",
+     "q": "Is NBA Salaries written by AI?",
+     "a": "<p>Partly. AI drafts much of the copy from checked data. Dan Sweeting decides how pages are structured, which sources count and what is published.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Which AI tools does NBA Salaries use?",
+     "a": "<p>Mainly Claude, made by Anthropic, for research, writing and building page templates.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Can AI see private contract details?",
+     "a": "<p>No. Every figure comes from public reporting and official announcements, and player pages list the sources behind their contracts.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "How do you catch AI mistakes?",
+     "a": "<p>Payroll totals are recalculated from player contracts and checked automatically, roster changes are cross-checked against more than one source, and readers can report errors through the <a href=\"/contact/\">contact form</a>.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Are any figures calculated rather than reported?",
+     "a": "<p>Yes. Percentages of the salary cap and of a team's payroll are worked out from reported salaries, and net worth is an estimate. The <a href=\"/methodology/\">methodology page</a> explains how each one is calculated.</p>"
+    }
+   ]
+  }
+ ]
+}

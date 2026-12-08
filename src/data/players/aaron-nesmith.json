@@ -1,0 +1,845 @@
+{
+ "slug": "aaron-nesmith",
+ "meta": {
+  "title": "Aaron Nesmith Salary and Contract 2026 | Indiana Pacers Pay",
+  "description": "Aaron Nesmith's salary at the Pacers is $11,000,000 for 2026-27, fully guaranteed. The deal is worth $33,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/aaron-nesmith/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Aaron Nesmith Salary and Contract 2026 | Indiana Pacers Pay",
+   "og:description": "Aaron Nesmith's salary at the Pacers is $11,000,000 for 2026-27, fully guaranteed. The deal is worth $33,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/aaron-nesmith/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630174.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630174.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/aaron-nesmith/",
+     "url": "https://nbasalaries.com/players/aaron-nesmith/",
+     "name": "Aaron Nesmith Salary and Contract 2026 | Indiana Pacers Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:47:32+00:00",
+     "dateModified": "2026-09-21T20:34:20+00:00",
+     "description": "Aaron Nesmith's salary at the Pacers is $11,000,000 for 2026-27, fully guaranteed. The deal is worth $33,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/aaron-nesmith/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/aaron-nesmith/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/aaron-nesmith/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/aaron-nesmith/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Aaron Nesmith"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/indiana-pacers/#team",
+     "name": "Indiana Pacers",
+     "url": "https://nbasalaries.com/teams/indiana-pacers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/aaron-nesmith/#player",
+     "name": "Aaron Nesmith",
+     "url": "https://nbasalaries.com/players/aaron-nesmith/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630174.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630174/"
+     ],
+     "birthDate": "1999-10-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 11000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/indiana-pacers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Aaron Nesmith",
+ "wpId": 1113,
+ "accent": "#002D62",
+ "accentText": "#002D62",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630174.png",
+ "nbaId": "1630174",
+ "team": {
+  "slug": "indiana-pacers",
+  "name": "Indiana Pacers"
+ },
+ "identity": [
+  "Forward",
+  "#23"
+ ],
+ "ticker": {
+  "rate": 0.34880771182141,
+  "base": 49528217,
+  "annual": 11000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Aaron Nesmith Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$49,528,217",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $49,528,217 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/aaron-nesmith",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Aaron Nesmith’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$11.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#161 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "6.67%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Indiana Pacers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$49.53M",
+    "change": {
+     "text": "+$11,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Aaron Nesmith’s Salary Trajectory",
+ "graphIntro": "<p>See how Nesmith's pay has moved from <strong>$3.46m</strong> as a rookie in 2020-21 to <strong>$11m</strong> this season. The line is flat across the last three years because the extension pays the same figure every season.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$3,458,400",
+   "cap": "3.17%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 14 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$3,631,200",
+   "cap": "3.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 172800,
+    "cap": 0.061428592122069414,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$3,804,360",
+   "cap": "3.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 173160,
+    "cap": -0.15361051246567037,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$5,634,257",
+   "cap": "4.14%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1829897,
+    "cap": 1.0656042942187924,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$11,000,000",
+   "cap": "7.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5365743,
+    "cap": 3.682084451905599,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$11,000,000",
+   "cap": "7.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.7113074605790972,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$11,000,000",
+   "cap": "6.67%",
+   "payroll": "5.33%",
+   "delta": {
+    "salary": 0,
+    "cap": -0.4447306200961689,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Indiana Pacers Salaries",
+  "cta": {
+   "href": "/teams/indiana-pacers/",
+   "text": "Indiana Pacers"
+  },
+  "players": [
+   "pascal-siakam",
+   "tyrese-haliburton",
+   "andrew-nembhard",
+   "ivica-zubac",
+   "obi-toppin",
+   "tj-mcconnell",
+   "jarace-walker",
+   "kelly-oubre-jr",
+   "ben-sheppard",
+   "larry-nance-jr",
+   "jay-huff",
+   "quenton-jackson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Aaron Nesmith’s Career Earnings Since 2020",
+  "intro": "<p>Nesmith has signed three contracts in seven seasons, the rookie deal at Boston and two at Indiana.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2023 Rookie Extension",
+    "range": "$11,000,000 – $11,000,000",
+    "facts": [
+     [
+      "Signed",
+      "23 Oct 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$33,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$11,000,000",
+       "n": 11000000,
+       "ch": {
+        "text": "+$5,365,743",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "7.82%",
+       "n": 7.8242808774575,
+       "ch": {
+        "text": "+3.68 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$11,000,000",
+       "n": 11000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "7.11%",
+       "n": 7.1129734168784,
+       "ch": {
+        "text": "−0.71 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$11,000,000",
+       "n": 11000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "6.67%",
+       "n": 6.6682427967823,
+       "ch": {
+        "text": "−0.44 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.33%",
+       "n": 5.3320424232419,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2020 Rookie",
+    "range": "$3,458,400 – $5,634,257",
+    "facts": [
+     [
+      "Signed",
+      "24 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$16,528,217"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$3,458,400",
+       "n": 3458400,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.17%",
+       "n": 3.1687740516767,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$3,631,200",
+       "n": 3631200,
+       "ch": {
+        "text": "+$172,800",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "3.23%",
+       "n": 3.2302026437988,
+       "ch": {
+        "text": "+0.06 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$3,804,360",
+       "n": 3804360,
+       "ch": {
+        "text": "+$173,160",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "3.08%",
+       "n": 3.0765921313331,
+       "ch": {
+        "text": "−0.15 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$5,634,257",
+       "n": 5634257,
+       "ch": {
+        "text": "+$1,829,897",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "4.14%",
+       "n": 4.1421964255519,
+       "ch": {
+        "text": "+1.07 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Pacers Paying Aaron Nesmith in 2026-27?",
+  "html": "<p>Nesmith earns <strong>$11m</strong> in 2026-27, level with McConnell as the sixth largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It has been <strong>$11m</strong> in each of the last three seasons.</p><p>His career earnings come to <strong>$49.53m</strong> across seven seasons. The salary is <strong>5.33%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Aaron Nesmith Beyond 2026?",
+  "html": "<p>The extension agreed in October 2025 takes over in 2027-28, two years and <strong>$40.39m</strong> fully guaranteed with a 7.5% trade bonus. He reaches free agency in 2029 at 29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Aaron Nesmith Earn Over Time?",
+  "intro": "<p>A <strong>$11m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$916,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$211,538"
+   },
+   {
+    "label": "Per Day",
+    "value": "$30,137"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,256"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$21"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Aaron Nesmith’s Contract at Indiana?",
+  "html": "<p>Nesmith is in the last season of a three-year rookie extension worth <strong>$33m</strong> that he signed on October 23, 2023, fully guaranteed and paying a flat <strong>$11m</strong> a year.</p><p>Indiana agreed a further two years worth <strong>$40.39m</strong> with him on October 20, 2025, carrying a 7.5% trade bonus. It starts in 2027-28 and almost doubles his pay.</p>"
+ },
+ "proportions": {
+  "heading": "Aaron Nesmith’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 6.6682427967823,
+    "value": "6.67%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.3320424232419,
+    "value": "5.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Nesmith's <strong>$11m</strong> takes up <strong>6.67%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.33%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie Extension2025 Veteran Extension",
+   "value": "$33,000,000$40,389,440",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "23 Oct 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$33,000,000"
+    ],
+    [
+     "Status",
+     "Agreed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Oct 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$40,389,440"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Aaron Nesmith",
+   "value": "#23",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Vanderbilt"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 14"
+    ],
+    [
+     "Team",
+     "Indiana Pacers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Aaron Nesmith’s Net Worth Today?",
+  "html": "<p>Nesmith’s net worth is estimated at around <strong>$19.8m</strong>, taken from his <strong>$49.53m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played two seasons at Vanderbilt and <a href=\"/teams/boston-celtics/\">Boston</a> took him 14th in 2020. Indiana acquired him in 2022 in the trade that sent Malcolm Brogdon the other way.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$20M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Pacers Extend Aaron Nesmith?",
+  "html": "<p>Nesmith is paid <strong>$11m</strong> because he shoots from the corners and defends the opposition’s best wing, and because he signed his extension before the market knew that.</p><ul><li>He has shot above 40% from three in multiple seasons on high volume.</li><li>The contract he is on pays exactly <strong>$11m</strong> in each of its three years, which is unusual and made it easy for Indiana to plan around.</li><li>He signed it in October 2023, before the Finals run that raised his standing.</li><li>Ankle problems have cost him stretches of the last two seasons.</li><li>The extension already agreed for 2027-28 is worth about <strong>$20.19m</strong> a year, which is what the market says now.</li></ul><p>The first year of his next contract pays almost twice what this one does.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

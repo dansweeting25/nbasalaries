@@ -1,0 +1,650 @@
+{
+ "slug": "kevin-mccullar-jr",
+ "meta": {
+  "title": "Kevin McCullar Jr. Salary 2026-27: Raptors Two-Way Deal",
+  "description": "Kevin McCullar Jr. earns a $616,456 salary on a prorated two-way contract with the Toronto Raptors in 2026-27, signed in November after the Knicks waived him.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/kevin-mccullar-jr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Kevin McCullar Jr. Salary 2026-27: Raptors Two-Way Deal",
+   "og:description": "Kevin McCullar Jr. earns a $616,456 salary on a prorated two-way contract with the Toronto Raptors in 2026-27, signed in November after the Knicks waived him.",
+   "og:url": "https://nbasalaries.com/players/kevin-mccullar-jr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:28:12+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641755.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641755.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/kevin-mccullar-jr/",
+     "url": "https://nbasalaries.com/players/kevin-mccullar-jr/",
+     "name": "Kevin McCullar Jr. Salary 2026-27: Raptors Two-Way Deal",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-11T23:35:08+00:00",
+     "dateModified": "2026-12-02T23:28:12+00:00",
+     "description": "Kevin McCullar Jr. earns a $616,456 salary on a prorated two-way contract with the Toronto Raptors in 2026-27, signed in November after the Knicks waived him.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/kevin-mccullar-jr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/kevin-mccullar-jr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/kevin-mccullar-jr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/kevin-mccullar-jr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Kevin McCullar Jr."
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/toronto-raptors/#team",
+     "name": "Toronto Raptors",
+     "url": "https://nbasalaries.com/teams/toronto-raptors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/kevin-mccullar-jr/#player",
+     "name": "Kevin McCullar Jr.",
+     "url": "https://nbasalaries.com/players/kevin-mccullar-jr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641755.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641755/"
+     ],
+     "birthDate": "2001-03-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 616456
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/toronto-raptors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Kevin McCullar Jr.",
+ "wpId": 2230,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641755.png",
+ "nbaId": "1641755",
+ "team": {
+  "slug": "toronto-raptors",
+  "name": "Toronto Raptors"
+ },
+ "identity": [
+  "Guard",
+  "#"
+ ],
+ "ticker": {
+  "rate": 0.019547691527144,
+  "base": 1922468,
+  "annual": 616456,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Kevin McCullar Jr. Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,922,468",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,922,468 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/kevin-mccullar-jr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Kevin McCullar Jr.’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.62M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#519 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.37%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.31%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#17 within Toronto Raptors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.92M",
+    "change": {
+     "text": "+$616,456",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Kevin McCullar Jr.’s Salary Trajectory",
+ "graphIntro": "<p>See how McCullar's pay has moved from <strong>$579k</strong> in 2024-25 to <strong>$636k</strong> in 2025-26, both full-season two-way salaries, and <strong>$616k</strong> this season with Toronto, prorated from the day he signed.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$578,577",
+   "cap": "0.41%",
+   "payroll": "Not verified",
+   "draft": "2024 round 2, 56 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "New York Knicks",
+   "teamSlug": "new-york-knicks",
+   "color": "#006BB6",
+   "salary": "$636,435",
+   "cap": "0.41%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 57858,
+    "cap": -3.3824233813817273e-7,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$616,456",
+   "cap": "0.37%",
+   "payroll": "0.31%",
+   "delta": {
+    "salary": -19979,
+    "cap": -0.03784245045798351,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Toronto Raptors Salaries",
+  "cta": {
+   "href": "/teams/toronto-raptors/",
+   "text": "Toronto Raptors"
+  },
+  "players": [
+   "kawhi-leonard",
+   "scottie-barnes",
+   "immanuel-quickley",
+   "rj-barrett",
+   "jakob-poeltl",
+   "collin-murray-boyles",
+   "allen-graves",
+   "kyle-anderson",
+   "jakobe-walter",
+   "trayce-jackson-davis",
+   "jamal-shead",
+   "jamison-battle"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Kevin McCullar Jr.’s Career Earnings Since 2024",
+  "intro": "<p>McCullar has signed four contracts in three seasons, all two-way deals, three with New York and one with Toronto.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2026 Raptors Two-way",
+    "range": "$616,456 – $616,456",
+    "facts": [
+     [
+      "Signed",
+      "5 Nov 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$616,456"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$616,456",
+       "n": 616456,
+       "ch": {
+        "text": "−$19,979",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.37%",
+       "n": 0.37369802559393,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.31%",
+       "n": 0.30640658444317,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2025 Two-way",
+    "range": "$636,435 – $636,435",
+    "facts": [
+     [
+      "Signed",
+      "16 Sep 2025"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$636,435"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$636,435",
+       "n": 636435,
+       "ch": {
+        "text": "+$57,858",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154047605191,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "New York Knicks",
+    "short": "NYK",
+    "tagline": "2024 Two-way",
+    "range": "$578,577 – $578,577",
+    "facts": [
+     [
+      "Signed",
+      "5 Aug 2024"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$578,577"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "new-york-knicks",
+      "short": "NYK",
+      "salary": {
+       "v": "$578,577",
+       "n": 578577,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154081429425,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Kevin McCullar Jr.’s Salary in 2026-27?",
+  "html": "<p>McCullar earns <strong>$616k</strong> in 2026-27 on a two-way contract with the <a href=\"/teams/toronto-raptors/\">Raptors</a>, the two-way rate prorated from November 5, when he signed after the Knicks waived him in October. He was paid <strong>$636k</strong> last season.</p><p>His career earnings come to <strong>$1.92m</strong> across three seasons, including the <strong>$91k</strong> New York still owes him. Two-way contracts sit outside the salary cap, so his salary is not counted in the Raptors’ <strong>$201.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Kevin McCullar Jr. Beyond 2026?",
+  "html": "<p>The contract covers this season only. The Raptors can convert it to a standard deal at any point, and if they do not he returns to free agency in the summer of 2027 at 26.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Kevin McCullar Jr. Earn Over Time?",
+  "intro": "<p>A <strong>$616k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$51,371"
+   },
+   {
+    "label": "Per Week",
+    "value": "$11,855"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,689"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$70"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Kevin McCullar Jr.’s Contract With the Raptors?",
+  "html": "<p>McCullar signed a two-way contract with Toronto on November 5, 2026. It pays <strong>$616,456</strong>, the <strong>$678,882</strong> two-way rate prorated from the signing date. The protected amount was not disclosed.</p><p>New York had re-signed him to a third two-way deal in September with <strong>$91k</strong> protected, then waived him on October 23 to make room for Dalton Knecht. The Knicks had acquired his draft rights from Phoenix after he was taken 56th in 2024.</p>"
+ },
+ "proportions": {
+  "heading": "Kevin McCullar Jr.’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.37369802559393,
+    "value": "0.37%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.30640658444317,
+    "value": "0.31%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>McCullar's <strong>$616k</strong> takes up <strong>0.37%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Raptors' <strong>$201.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Raptors Two-way",
+   "value": "$616,456",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "5 Nov 2026"
+    ],
+    [
+     "Starts",
+     "5 Nov 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Kevin McCullar Jr.",
+   "value": "#",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Kansas"
+    ],
+    [
+     "Draft",
+     "2024 · Round 2 · No. 56"
+    ],
+    [
+     "Team",
+     "Toronto Raptors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Kevin McCullar Jr.’s Net Worth?",
+  "html": "<p>McCullar’s net worth is estimated at around <strong>$770k</strong>, taken from his <strong>$1.92m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played college basketball at Texas Tech and Kansas and was 23 when he was drafted. Toronto is his second club after New York.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$770k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Kevin McCullar Jr. on a Two-Way Contract?",
+  "html": "<p>McCullar is paid <strong>$616k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He was the 56th pick in 2024, near the end of the draft.</li><li>In 2025-26 he averaged 2.4 points in 21 NBA games for New York.</li><li>He averaged 16.8 points, 6.2 assists and 5.4 rebounds in 14 G League games for Westchester.</li><li>His two-way pay has risen each year with the league rate, from <strong>$579k</strong> to <strong>$679k</strong>.</li><li>Toronto took him for its last open two-way spot after New York waived him.</li></ul><p>He spent his first two professional seasons with the Knicks.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

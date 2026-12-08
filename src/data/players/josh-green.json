@@ -1,0 +1,818 @@
+{
+ "slug": "josh-green",
+ "meta": {
+  "title": "Josh Green Salary 2026 | Utah Jazz Contract and Pay",
+  "description": "Josh Green's 2026-27 salary at the Utah Jazz is $14,679,012, the final season of the deal. See the full contract, worth $41,000,000, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/josh-green/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Josh Green Salary 2026 | Utah Jazz Contract and Pay",
+   "og:description": "Josh Green's 2026-27 salary at the Utah Jazz is $14,679,012, the final season of the deal. See the full contract, worth $41,000,000, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/josh-green/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:17:35+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630182.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630182.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/josh-green/",
+     "url": "https://nbasalaries.com/players/josh-green/",
+     "name": "Josh Green Salary 2026 | Utah Jazz Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:09:48+00:00",
+     "dateModified": "2026-12-02T00:17:35+00:00",
+     "description": "Josh Green's 2026-27 salary at the Utah Jazz is $14,679,012, the final season of the deal. See the full contract, worth $41,000,000, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/josh-green/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/josh-green/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/josh-green/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/josh-green/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Josh Green"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/utah-jazz/#team",
+     "name": "Utah Jazz",
+     "url": "https://nbasalaries.com/teams/utah-jazz/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/josh-green/#player",
+     "name": "Josh Green",
+     "url": "https://nbasalaries.com/players/josh-green/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630182.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630182/"
+     ],
+     "birthDate": "2000-11-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 14679012
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/utah-jazz/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Josh Green",
+ "wpId": 1519,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630182.png",
+ "nbaId": "1630182",
+ "team": {
+  "slug": "utah-jazz",
+  "name": "Utah Jazz"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.46546841704718,
+  "base": 54638019,
+  "annual": 14679012,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Josh Green Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$54,638,019",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $54,638,019 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/josh-green",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Josh Green’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$14.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#127 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.90%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "8.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Utah Jazz"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$54.64M",
+    "change": {
+     "text": "+$14,679,012",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Josh Green’s Salary Trajectory",
+ "graphIntro": "<p>See how Green's pay has moved from <strong>$2.82m</strong> as a rookie in 2020-21 to <strong>$14.68m</strong> this season. The jump in 2024-25 is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$2,816,760",
+   "cap": "2.58%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 18 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$2,957,520",
+   "cap": "2.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 140760,
+    "cap": 0.05004924808050504,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$3,098,400",
+   "cap": "2.51%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 140880,
+    "cap": -0.12523672825892307,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$4,765,339",
+   "cap": "3.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1666939,
+    "cap": 0.9977036425216363,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$12,654,321",
+   "cap": "9.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7888982,
+    "cap": 5.497611757395372,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$13,666,667",
+   "cap": "8.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1012346,
+    "cap": -0.1636657044708656,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$14,679,012",
+   "cap": "8.90%",
+   "payroll": "8.03%",
+   "delta": {
+    "salary": 1012345,
+    "cap": 0.061143360413700165,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Utah Jazz Salaries",
+  "cta": {
+   "href": "/teams/utah-jazz/",
+   "text": "Utah Jazz"
+  },
+  "players": [
+   "jaren-jackson-jr",
+   "lauri-markkanen",
+   "darryn-peterson",
+   "jusuf-nurkic",
+   "ace-bailey",
+   "keyonte-george",
+   "josh-okogie",
+   "jaxson-hayes",
+   "brice-sensabaugh",
+   "svi-mykhailiuk",
+   "mo-bamba",
+   "kyle-filipowski"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Josh Green’s Career Earnings Since 2020",
+  "intro": "<p>Green has signed two contracts in seven seasons, both with Dallas. Charlotte and then Utah have paid the second since.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2023 Rookie Extension",
+    "range": "$12,654,321 – $14,679,012",
+    "facts": [
+     [
+      "Signed",
+      "23 Oct 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$41,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$12,654,321",
+       "n": 12654321,
+       "ch": {
+        "text": "+$7,888,982",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "9.00%",
+       "n": 9.0009965288645,
+       "ch": {
+        "text": "+5.50 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$13,666,667",
+       "n": 13666667,
+       "ch": {
+        "text": "+$1,012,346",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "8.84%",
+       "n": 8.8373308243936,
+       "ch": {
+        "text": "−0.16 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$14,679,012",
+       "n": 14679012,
+       "ch": {
+        "text": "+$1,012,345",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "8.90%",
+       "n": 8.8984741848073,
+       "ch": {
+        "text": "+0.06 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "8.03%",
+       "n": 8.0348859695488,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2020 Rookie",
+    "range": "$2,816,760 – $4,765,339",
+    "facts": [
+     [
+      "Signed",
+      "30 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$13,638,019"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$2,816,760",
+       "n": 2816760,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.58%",
+       "n": 2.5808686091259,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$2,957,520",
+       "n": 2957520,
+       "ch": {
+        "text": "+$140,760",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "2.63%",
+       "n": 2.6309178572064,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$3,098,400",
+       "n": 3098400,
+       "ch": {
+        "text": "+$140,880",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "2.51%",
+       "n": 2.5056811289475,
+       "ch": {
+        "text": "−0.13 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$4,765,339",
+       "n": 4765339,
+       "ch": {
+        "text": "+$1,666,939",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.50%",
+       "n": 3.5033847714691,
+       "ch": {
+        "text": "+1.00 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Josh Green’s Salary With the Jazz?",
+  "html": "<p>Green earns <strong>$14.68m</strong> in 2026-27, third at <a href=\"/teams/utah-jazz/\">Utah</a> and the last year of a three-year extension. It rises from <strong>$13.67m</strong> last season.</p><p>His career earnings come to <strong>$54.64m</strong> across seven seasons. The salary is <strong>8.03%</strong> of the club’s <strong>$182.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Josh Green Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 26. All of the <strong>$41m</strong> was guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Josh Green Earn Over Time?",
+  "intro": "<p>A <strong>$14.68m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,223,251"
+   },
+   {
+    "label": "Per Week",
+    "value": "$282,289"
+   },
+   {
+    "label": "Per Day",
+    "value": "$40,216"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,676"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$28"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Josh Green’s Contract Worth?",
+  "html": "<p>Green signed a three-year extension worth <strong>$41m</strong> with <a href=\"/teams/dallas-mavericks/\">Dallas</a> in 2023, all of it guaranteed. Utah is the third club to pay it.</p><p>He reaches free agency in 2027 at 26. There is no option year in the contract.</p>"
+ },
+ "proportions": {
+  "heading": "Josh Green’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.8984741848073,
+    "value": "8.90%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 8.0348859695488,
+    "value": "8.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Green's <strong>$14.68m</strong> takes up <strong>8.9%</strong> of the <strong>$164.96m</strong> salary cap and <strong>8.03%</strong> of the Jazz's <strong>$182.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie Extension",
+   "value": "$41,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "23 Oct 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$41,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Josh Green",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 18"
+    ],
+    [
+     "Team",
+     "Utah Jazz"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Josh Green’s Net Worth?",
+  "html": "<p>Green’s net worth is estimated at around <strong>$21.86m</strong>, taken from his <strong>$54.64m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Australian and played one season at Arizona. Dallas took him 18th in 2020, two days after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$22M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Jazz Extend Josh Green?",
+  "html": "<p>Green is paid <strong>$14.68m</strong> because Dallas extended him off his rookie contract, and two trades since have carried the contract across unchanged.</p><ul><li>He went 18th in 2020 and his rookie contract was worth <strong>$13.64m</strong>.</li><li>Dallas exercised both options on it, in 2021 and 2022.</li><li>The extension is <strong>$41m</strong> over three years, fully guaranteed.</li><li>He has been paid by <a href=\"/teams/charlotte-hornets/\">Charlotte</a> and now Utah on the same deal.</li><li>His salary rises every year of it.</li></ul><p>He and <a href=\"/players/lauri-markkanen/\">Lauri Markkanen</a> both played at Arizona.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

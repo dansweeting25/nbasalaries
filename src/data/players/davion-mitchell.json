@@ -1,0 +1,770 @@
+{
+ "slug": "davion-mitchell",
+ "meta": {
+  "title": "Davion Mitchell Salary and Contract 2026 | Miami Pay",
+  "description": "Davion Mitchell is paid a salary of $12,400,000 by the Heat in 2026-27, before free agency in 2027, as part of a contract worth $24,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/davion-mitchell/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Davion Mitchell Salary and Contract 2026 | Miami Pay",
+   "og:description": "Davion Mitchell is paid a salary of $12,400,000 by the Heat in 2026-27, before free agency in 2027, as part of a contract worth $24,000,000.",
+   "og:url": "https://nbasalaries.com/players/davion-mitchell/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:11+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630558.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630558.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/davion-mitchell/",
+     "url": "https://nbasalaries.com/players/davion-mitchell/",
+     "name": "Davion Mitchell Salary and Contract 2026 | Miami Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:45:28+00:00",
+     "dateModified": "2026-09-21T20:33:11+00:00",
+     "description": "Davion Mitchell is paid a salary of $12,400,000 by the Heat in 2026-27, before free agency in 2027, as part of a contract worth $24,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/davion-mitchell/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/davion-mitchell/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/davion-mitchell/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/davion-mitchell/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Davion Mitchell"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/miami-heat/#team",
+     "name": "Miami Heat",
+     "url": "https://nbasalaries.com/teams/miami-heat/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/davion-mitchell/#player",
+     "name": "Davion Mitchell",
+     "url": "https://nbasalaries.com/players/davion-mitchell/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630558.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630558/"
+     ],
+     "birthDate": "1998-09-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 12400000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/miami-heat/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Davion Mitchell",
+ "wpId": 1286,
+ "accent": "#98002E",
+ "accentText": "#98002E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630558.png",
+ "nbaId": "1630558",
+ "team": {
+  "slug": "miami-heat",
+  "name": "Miami Heat"
+ },
+ "identity": [
+  "Guard",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.39320142059868,
+  "base": 44951517,
+  "annual": 12400000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Davion Mitchell Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$44,951,517",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $44,951,517 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/davion-mitchell",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Davion Mitchell’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$12.40M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#150 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "7.52%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "6.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Miami Heat"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$44.95M",
+    "change": {
+     "text": "+$12,400,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Davion Mitchell’s Salary Trajectory",
+ "graphIntro": "<p>See how Mitchell's pay has moved from <strong>$4.6m</strong> as a rookie in 2021-22 to <strong>$12.4m</strong> this season. The step at 2025-26 is the Miami contract starting.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$4,603,200",
+   "cap": "4.09%",
+   "payroll": "Not verified",
+   "draft": "2021 round 1, 9 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$4,833,600",
+   "cap": "3.91%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 230400,
+    "cap": -0.18592343257084876,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$5,063,640",
+   "cap": "3.72%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 230040,
+    "cap": -0.1862503177457766,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$6,451,077",
+   "cap": "4.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1387437,
+    "cap": 0.8659499766954739,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$11,600,000",
+   "cap": "7.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5148923,
+    "cap": 2.912313929607615,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$12,400,000",
+   "cap": "7.52%",
+   "payroll": "6.00%",
+   "delta": {
+    "salary": 800000,
+    "cap": 0.015974458573659867,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Miami Heat Salaries",
+  "cta": {
+   "href": "/teams/miami-heat/",
+   "text": "Miami Heat"
+  },
+  "players": [
+   "giannis-antetokounmpo",
+   "bam-adebayo",
+   "andrew-wiggins",
+   "nikola-jovic",
+   "bobby-portis-jr",
+   "tim-hardaway-jr",
+   "klay-thompson",
+   "nick-richards",
+   "simone-fontecchio",
+   "dru-smith",
+   "myron-gardner",
+   "pelle-larsson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Davion Mitchell’s Career Earnings Since 2021",
+  "intro": "<p>Mitchell has signed two contracts in six seasons, the rookie deal at Sacramento and this one at Miami.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2025 Free Agent",
+    "range": "$11,600,000 – $12,400,000",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$24,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$11,600,000",
+       "n": 11600000,
+       "ch": {
+        "text": "+$5,148,923",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "7.50%",
+       "n": 7.5009537850718,
+       "ch": {
+        "text": "+2.91 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$12,400,000",
+       "n": 12400000,
+       "ch": {
+        "text": "+$800,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "7.52%",
+       "n": 7.5169282436455,
+       "ch": {
+        "text": "+0.02 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "6.00%",
+       "n": 6.0012715532885,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2021 Rookie",
+    "range": "$4,603,200 – $6,451,077",
+    "facts": [
+     [
+      "Signed",
+      "5 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$20,951,517"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$4,603,200",
+       "n": 4603200,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.09%",
+       "n": 4.0948636290853,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$4,833,600",
+       "n": 4833600,
+       "ch": {
+        "text": "+$230,400",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "3.91%",
+       "n": 3.9089401965145,
+       "ch": {
+        "text": "−0.19 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$5,063,640",
+       "n": 5063640,
+       "ch": {
+        "text": "+$230,040",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.72%",
+       "n": 3.7226898787687,
+       "ch": {
+        "text": "−0.19 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$6,451,077",
+       "n": 6451077,
+       "ch": {
+        "text": "+$1,387,437",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "4.59%",
+       "n": 4.5886398554642,
+       "ch": {
+        "text": "+0.87 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Davion Mitchell’s Salary at Miami in 2026-27?",
+  "html": "<p>Mitchell earns <strong>$12.4m</strong> in 2026-27, sixth at <a href=\"/teams/miami-heat/\">Miami</a> and the last year of his contract. It rises from <strong>$11.6m</strong> last season.</p><p>His career earnings reach <strong>$44.95m</strong> across six seasons. The salary is <strong>6.00%</strong> of the club’s <strong>$206.62m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Davion Mitchell Beyond 2026?",
+  "html": "<p>The contract ends after this season. He becomes an unrestricted free agent in the summer of 2027 at 28, with six NBA seasons behind him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Davion Mitchell Earn Over Time?",
+  "intro": "<p>A <strong>$12.4m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,033,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$238,462"
+   },
+   {
+    "label": "Per Day",
+    "value": "$33,973"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,416"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$24"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Davion Mitchell’s Contract Expire?",
+  "html": "<p>Mitchell is in the second year of a two-year contract worth <strong>$24m</strong> that he signed with Miami in 2025 under Bird rights, fully guaranteed.</p><p>There are no options in it. He becomes an unrestricted free agent in 2027 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Davion Mitchell’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 7.5169282436455,
+    "value": "7.52%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 6.0012715532885,
+    "value": "6.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Mitchell's <strong>$12.4m</strong> takes up <strong>7.52%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.00%</strong> of the Heat's <strong>$206.62m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$24,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$24,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Davion Mitchell",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-0"
+    ],
+    [
+     "College",
+     "Baylor"
+    ],
+    [
+     "Draft",
+     "2021 · Round 1 · No. 9"
+    ],
+    [
+     "Team",
+     "Miami Heat"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Davion Mitchell’s Estimated Net Worth?",
+  "html": "<p>Mitchell’s net worth is estimated at around <strong>$17.98m</strong>, taken from his <strong>$44.95m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played at Auburn before two seasons at Baylor, where he won a national title in 2021. <a href=\"/teams/sacramento-kings/\">Sacramento</a> took him ninth that summer, five weeks before he turned 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$18M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Davion Mitchell Paid $12.4m?",
+  "html": "<p>Mitchell is paid <strong>$12.4m</strong> because he defends the other team’s best guard every night, and Miami paid the going rate for a specialist at that.</p><ul><li>He went ninth in 2021, and the rookie scale paid him <strong>$20.95m</strong> across four years.</li><li>His pay went from <strong>$6.45m</strong> to <strong>$11.6m</strong> when this contract started.</li><li>He is 6’0″, which is small enough that his defending has to be the reason he plays.</li><li>He has never averaged double figures across a full season.</li><li>The contract is fully guaranteed with no options in it.</li></ul><p>He won a national title at Baylor and was drafted ninth three months later.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

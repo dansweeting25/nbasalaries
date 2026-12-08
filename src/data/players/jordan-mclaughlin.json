@@ -1,0 +1,818 @@
+{
+ "slug": "jordan-mclaughlin",
+ "meta": {
+  "title": "Jordan McLaughlin Salary 2026: Spurs Contract in Full",
+  "description": "Jordan McLaughlin takes a $3,286,399 salary from the San Antonio Spurs this season. His current deal is worth $3,286,399 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jordan-mclaughlin/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jordan McLaughlin Salary 2026: Spurs Contract in Full",
+   "og:description": "Jordan McLaughlin takes a $3,286,399 salary from the San Antonio Spurs this season. His current deal is worth $3,286,399 over its full term.",
+   "og:url": "https://nbasalaries.com/players/jordan-mclaughlin/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:18:44+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629162.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629162.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jordan-mclaughlin/",
+     "url": "https://nbasalaries.com/players/jordan-mclaughlin/",
+     "name": "Jordan McLaughlin Salary 2026: Spurs Contract in Full",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:57:24+00:00",
+     "dateModified": "2026-09-21T23:18:44+00:00",
+     "description": "Jordan McLaughlin takes a $3,286,399 salary from the San Antonio Spurs this season. His current deal is worth $3,286,399 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jordan-mclaughlin/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jordan-mclaughlin/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jordan-mclaughlin/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jordan-mclaughlin/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jordan McLaughlin"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jordan-mclaughlin/#player",
+     "name": "Jordan McLaughlin",
+     "url": "https://nbasalaries.com/players/jordan-mclaughlin/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629162.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629162/"
+     ],
+     "birthDate": "1996-04-09",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3286399
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jordan McLaughlin",
+ "wpId": 1492,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629162.png",
+ "nbaId": "1629162",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Guard",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 0.10421102866565,
+  "base": 14150192,
+  "annual": 3286399,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jordan McLaughlin Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$14,150,192",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $14,150,192 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jordan-mclaughlin",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jordan McLaughlin’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.29M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#328 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.99%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.66%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$14.15M",
+    "change": {
+     "text": "+$3,286,399",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jordan McLaughlin’s Salary Trajectory",
+ "graphIntro": "<p>See how McLaughlin's pay has moved from <strong>$2m</strong> in 2021-22 to <strong>$3.29m</strong> this season. His first two years are missing because he was on two-way contracts with no published figure.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$2,000,000",
+   "cap": "1.78%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$2,160,000",
+   "cap": "1.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 160000,
+    "cap": -0.03234231001470245,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$2,320,000",
+   "cap": "1.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 160000,
+    "cap": -0.04117653448923275,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,087,519",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -232481,
+    "cap": -0.2207703495738056,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,296,274",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 208755,
+    "cap": 8.425816777624107e-8,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$3,286,399",
+   "cap": "1.99%",
+   "payroll": "1.66%",
+   "delta": {
+    "salary": 990125,
+    "cap": 0.5073791399303031,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "harrison-barnes",
+   "carter-bryant",
+   "jayden-quaintance"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jordan McLaughlin’s Career Earnings",
+  "intro": "<p>McLaughlin has signed seven contracts in eight seasons, one at Brooklyn, four at Minnesota, one at Sacramento and two at San Antonio.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Free Agent",
+    "range": "$3,286,399 – $3,286,399",
+    "facts": [
+     [
+      "Signed",
+      "13 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,286,399"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$3,286,399",
+       "n": 3286399,
+       "ch": {
+        "text": "+$990,125",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.99%",
+       "n": 1.9922278599184,
+       "ch": {
+        "text": "+0.51 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.66%",
+       "n": 1.6574538768205,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2025 Free Agent",
+    "range": "$2,296,274 – $2,296,274",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,874,436"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "29",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,296,274",
+       "n": 2296274,
+       "ch": {
+        "text": "+$208,755",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848487199881,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2024 Free Agent",
+    "range": "$2,087,519 – $2,087,519",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,425,403"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,087,519",
+       "n": 2087519,
+       "ch": {
+        "text": "−$232,481",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848486357299,
+       "ch": {
+        "text": "−0.22 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2023-24",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2021 Free Agent",
+    "range": "$2,000,000 – $2,320,000",
+    "facts": [
+     [
+      "Signed",
+      "14 Sep 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$6,480,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$2,000,000",
+       "n": 2000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.78%",
+       "n": 1.7791378298077,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$2,160,000",
+       "n": 2160000,
+       "ch": {
+        "text": "+$160,000",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.75%",
+       "n": 1.746795519793,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$2,320,000",
+       "n": 2320000,
+       "ch": {
+        "text": "+$160,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.71%",
+       "n": 1.7056189853037,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jordan McLaughlin Paid in 2026-27?",
+  "html": "<p>McLaughlin earns <strong>$3.29m</strong> in 2026-27 at the veteran minimum, thirteenth at <a href=\"/teams/san-antonio-spurs/\">San Antonio</a>. It rises from <strong>$2.3m</strong> last season.</p><p>His published career earnings come to <strong>$14.15m</strong> across eight seasons. The salary is <strong>1.66%</strong> of the club’s <strong>$198.28m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jordan McLaughlin Beyond 2026?",
+  "html": "<p>The contract covers this season only and all of it is guaranteed. He reaches free agency again in 2027 at 31.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jordan McLaughlin Earn Over Time?",
+  "intro": "<p>A <strong>$3.29m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$273,867"
+   },
+   {
+    "label": "Per Week",
+    "value": "$63,200"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,004"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$375"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Jordan McLaughlin’s Contract With the Spurs?",
+  "html": "<p>McLaughlin signed a one-year contract worth <strong>$3.29m</strong> with San Antonio in 2026 at the veteran minimum, all of it guaranteed.</p><p>He waived an implicit no-trade clause to sign it, as he did the year before. He reaches free agency again in 2027 at 31.</p>"
+ },
+ "proportions": {
+  "heading": "Jordan McLaughlin’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.9922278599184,
+    "value": "1.99%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.6574538768205,
+    "value": "1.66%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>McLaughlin's <strong>$3.29m</strong> takes up <strong>1.99%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.66%</strong> of the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,286,399",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "13 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$3,286,399"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jordan McLaughlin",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "5-11"
+    ],
+    [
+     "College",
+     "USC"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jordan McLaughlin’s Net Worth in 2026?",
+  "html": "<p>McLaughlin’s net worth is estimated at around <strong>$5.66m</strong>, taken from his <strong>$14.15m</strong> in published career earnings. Two of his seasons carry no published figure, so the real total is higher.</p><p>He played four seasons at USC and went undrafted in 2018. <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> gave him a camp contract that summer, at 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$6M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Spurs Pay Jordan McLaughlin $3.29m?",
+  "html": "<p>McLaughlin is paid <strong>$3.29m</strong> because the veteran minimum is what an undrafted guard signs for, and it rises with years of service instead of performance.</p><ul><li>He went undrafted in 2018 out of USC.</li><li>He spent two seasons on two-way contracts at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> with no published salary.</li><li>Minnesota then paid him <strong>$6.48m</strong> across three years.</li><li>He has signed a one-year minimum deal in each of the last three summers.</li><li>At 5 foot 11 he is one of the shortest players on this site.</li></ul><p>He has been paid by four clubs in eight seasons.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

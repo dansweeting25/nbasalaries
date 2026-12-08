@@ -1,0 +1,1034 @@
+{
+ "slug": "dejounte-murray",
+ "meta": {
+  "title": "Dejounte Murray Salary 2026 | New Orleans Pelicans",
+  "description": "Dejounte Murray's salary is $28,767,536 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $114,238,204 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/dejounte-murray/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Dejounte Murray Salary 2026 | New Orleans Pelicans",
+   "og:description": "Dejounte Murray's salary is $28,767,536 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $114,238,204 in total.",
+   "og:url": "https://nbasalaries.com/players/dejounte-murray/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:09:15+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/dejounte-murray/",
+     "url": "https://nbasalaries.com/players/dejounte-murray/",
+     "name": "Dejounte Murray Salary 2026 | New Orleans Pelicans",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:35:38+00:00",
+     "dateModified": "2026-09-21T23:09:15+00:00",
+     "description": "Dejounte Murray's salary is $28,767,536 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $114,238,204 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/dejounte-murray/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/dejounte-murray/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/dejounte-murray/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/dejounte-murray/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Dejounte Murray"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
+     "name": "New Orleans Pelicans",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/dejounte-murray/#player",
+     "name": "Dejounte Murray",
+     "url": "https://nbasalaries.com/players/dejounte-murray/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png",
+     "sameAs": [
+      "https://www.nba.com/player/1627749/"
+     ],
+     "birthDate": "1996-09-19",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 28767536
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Dejounte Murray",
+ "wpId": 1338,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png",
+ "nbaId": "1627749",
+ "team": {
+  "slug": "new-orleans-pelicans",
+  "name": "New Orleans Pelicans"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.91221258244546,
+  "base": 159945151,
+  "annual": 28767536,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Dejounte Murray Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$159,945,151",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $159,945,151 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/dejounte-murray",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Dejounte Murray’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$28.77M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#65 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "17.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "14.64%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within New Orleans Pelicans"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$159.95M",
+    "change": {
+     "text": "+$28,767,536",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Dejounte Murray’s Salary Trajectory",
+ "graphIntro": "<p>See how Murray's pay has moved from <strong>$1.18m</strong> as a rookie in 2016-17 to a peak of <strong>$30.8m</strong> in 2025-26 and <strong>$28.77m</strong> this season. The step at 2020-21 is the San Antonio extension starting.</p>",
+ "graph": [
+  {
+   "season": "2016-17",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,180,080",
+   "cap": "1.25%",
+   "payroll": "Not verified",
+   "draft": "2016 round 1, 29 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,312,611",
+   "cap": "1.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 132531,
+    "cap": 0.07112801278784953,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,544,951",
+   "cap": "1.52%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 232340,
+    "cap": 0.19198028863548955,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,321,735",
+   "cap": "2.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 776784,
+    "cap": 0.6106941578464378,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$14,286,000",
+   "cap": "13.09%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11964265,
+    "cap": 10.962309877221918,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$15,428,880",
+   "cap": "13.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1142880,
+    "cap": 0.635442364135562,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$16,571,120",
+   "cap": "13.40%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1142240,
+    "cap": -0.3239602925816527,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$18,214,000",
+   "cap": "13.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1642880,
+    "cap": -0.010512351371282591,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$29,517,135",
+   "cap": "21.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11303135,
+    "cap": 7.604907416701645,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$30,801,103",
+   "cap": "19.92%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1283968,
+    "cap": -1.0784480080270704,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$28,767,536",
+   "cap": "17.44%",
+   "payroll": "14.64%",
+   "delta": {
+    "salary": -2033567,
+    "cap": -2.4780465578509236,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More New Orleans Pelicans Salaries",
+  "cta": {
+   "href": "/teams/new-orleans-pelicans/",
+   "text": "New Orleans Pelicans"
+  },
+  "players": [
+   "zion-williamson",
+   "jordan-poole",
+   "trey-murphy-iii",
+   "herbert-jones",
+   "jeremiah-fears",
+   "bennedict-mathurin",
+   "saddiq-bey",
+   "derik-queen",
+   "deandre-jordan",
+   "yves-missi",
+   "aj-johnson",
+   "trendon-watford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Dejounte Murray’s Career Earnings Since 2016",
+  "intro": "<p>Murray has signed three contracts in eleven seasons, two at San Antonio and one at Atlanta.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2023 Veteran Extension",
+    "range": "$28,767,536 – $30,801,103",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$114,238,204"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$29,517,135",
+       "n": 29517135,
+       "ch": {
+        "text": "+$11,303,135",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "21.00%",
+       "n": 20.99548681253,
+       "ch": {
+        "text": "+7.60 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "29",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$30,801,103",
+       "n": 30801103,
+       "ch": {
+        "text": "+$1,283,968",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "19.92%",
+       "n": 19.917038804503,
+       "ch": {
+        "text": "−1.08 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$28,767,536",
+       "n": 28767536,
+       "ch": {
+        "text": "−$2,033,567",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "17.44%",
+       "n": 17.438992246652,
+       "ch": {
+        "text": "−2.48 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "14.64%",
+       "n": 14.638036028702,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2019 Rookie Extension",
+    "range": "$14,286,000 – $18,214,000",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$64,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$14,286,000",
+       "n": 14286000,
+       "ch": {
+        "text": "+$11,964,265",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "13.09%",
+       "n": 13.089609675646,
+       "ch": {
+        "text": "+10.96 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$15,428,880",
+       "n": 15428880,
+       "ch": {
+        "text": "+$1,142,880",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "13.73%",
+       "n": 13.725052039782,
+       "ch": {
+        "text": "+0.64 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$16,571,120",
+       "n": 16571120,
+       "ch": {
+        "text": "+$1,142,240",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "13.40%",
+       "n": 13.4010917472,
+       "ch": {
+        "text": "−0.32 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$18,214,000",
+       "n": 18214000,
+       "ch": {
+        "text": "+$1,642,880",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "13.39%",
+       "n": 13.390579395829,
+       "ch": {
+        "text": "−0.01 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2019-20",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2016 Rookie",
+    "range": "$1,180,080 – $2,321,735",
+    "facts": [
+     [
+      "Signed",
+      "14 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$6,359,377"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "20",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,180,080",
+       "n": 1180080,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.25%",
+       "n": 1.2534973391543,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "21",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,312,611",
+       "n": 1312611,
+       "ch": {
+        "text": "+$132,531",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "1.32%",
+       "n": 1.3246253519421,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "22",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,544,951",
+       "n": 1544951,
+       "ch": {
+        "text": "+$232,340",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "1.52%",
+       "n": 1.5166056405776,
+       "ch": {
+        "text": "+0.19 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "23",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,321,735",
+       "n": 2321735,
+       "ch": {
+        "text": "+$776,784",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "2.13%",
+       "n": 2.127299798424,
+       "ch": {
+        "text": "+0.61 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Dejounte Murray’s 2026-27 Salary?",
+  "html": "<p>Murray earns <strong>$28.77m</strong> in 2026-27, third at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the third year of his extension. His base salary rises 8% a year, and the <strong>$30.8m</strong> listed for last season is higher because it counts part of his 15% trade bonus, which this season’s figure does not.</p><p>His career earnings reach <strong>$159.95m</strong> across eleven seasons. The salary is <strong>14.64%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Dejounte Murray Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth <strong>$30.75m</strong> with a deadline of June 29, 2027. He turns 31 that September.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Dejounte Murray Earn Over Time?",
+  "intro": "<p>A <strong>$28.77m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,397,295"
+   },
+   {
+    "label": "Per Week",
+    "value": "$553,222"
+   },
+   {
+    "label": "Per Day",
+    "value": "$78,815"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,284"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$55"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Dejounte Murray’s Contract With the Pelicans Include?",
+  "html": "<p>Murray is in the third year of a four-year extension worth <strong>$114.24m</strong> that he signed with <a href=\"/teams/atlanta-hawks/\">Atlanta</a> in 2023 under Bird rights, of which <strong>$111.1m</strong> is guaranteed.</p><p>A 15% trade bonus worth <strong>$12.05m</strong> was triggered when New Orleans acquired him and is spread across the contract. The last season is a player option.</p>"
+ },
+ "proportions": {
+  "heading": "Dejounte Murray’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 17.438992246652,
+    "value": "17.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 14.638036028702,
+    "value": "14.64%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Murray's <strong>$28.77m</strong> takes up <strong>17.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>14.64%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Veteran Extension",
+   "value": "$114,238,204",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$111,102,208"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Dejounte Murray",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Washington"
+    ],
+    [
+     "Draft",
+     "2016 · Round 1 · No. 29"
+    ],
+    [
+     "Team",
+     "New Orleans Pelicans"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Dejounte Murray’s Net Worth Today?",
+  "html": "<p>Murray’s net worth is estimated at around <strong>$63.98m</strong>, taken from his <strong>$159.95m</strong> in career earnings. Wealthy Gorilla publishes <strong>$30m</strong> for him, which is under a fifth of what the league has paid him.</p><p>He played one season at Washington and <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> took him 29th in 2016, three months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$64M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Pelicans Extend Dejounte Murray?",
+  "html": "<p>Murray is paid <strong>$28.77m</strong> because he was an All-Star and led the league in steals, and Atlanta extended him at that level before trading him.</p><ul><li>He led the league in steals per game in 2021-22 and was an All-Star that season.</li><li>San Antonio extended him at <strong>$64m</strong> over four years in 2019, which took him from <strong>$2.32m</strong> to <strong>$14.29m</strong>.</li><li>A 15% trade bonus worth <strong>$12.05m</strong> was triggered by the move to New Orleans.</li><li>He went 29th in 2016, so the rookie scale paid him only <strong>$6.36m</strong> across four years.</li><li>The last season is a player option, so nothing past 2026-27 is settled.</li></ul><p>He was the 29th pick in 2016 and has earned <strong>$159.95m</strong>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

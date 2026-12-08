@@ -1,0 +1,1082 @@
+{
+ "slug": "fred-vanvleet",
+ "meta": {
+  "title": "Fred VanVleet Salary 2026: Full Houston Contract Breakdown",
+  "description": "How much is Fred VanVleet's salary? $25,000,000 at the Houston Rockets for 2026-27, before free agency in 2027, on a deal worth $50,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/fred-vanvleet/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Fred VanVleet Salary 2026: Full Houston Contract Breakdown",
+   "og:description": "How much is Fred VanVleet's salary? $25,000,000 at the Houston Rockets for 2026-27, before free agency in 2027, on a deal worth $50,000,000.",
+   "og:url": "https://nbasalaries.com/players/fred-vanvleet/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:51:36+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627832.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627832.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/fred-vanvleet/",
+     "url": "https://nbasalaries.com/players/fred-vanvleet/",
+     "name": "Fred VanVleet Salary 2026: Full Houston Contract Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:20:58+00:00",
+     "dateModified": "2026-09-21T22:51:36+00:00",
+     "description": "How much is Fred VanVleet's salary? $25,000,000 at the Houston Rockets for 2026-27, before free agency in 2027, on a deal worth $50,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/fred-vanvleet/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/fred-vanvleet/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/fred-vanvleet/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/fred-vanvleet/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Fred VanVleet"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/fred-vanvleet/#player",
+     "name": "Fred VanVleet",
+     "url": "https://nbasalaries.com/players/fred-vanvleet/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627832.png",
+     "sameAs": [
+      "https://www.nba.com/player/1627832/"
+     ],
+     "birthDate": "1994-02-25",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 25000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Fred VanVleet",
+ "wpId": 1091,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627832.png",
+ "nbaId": "1627832",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.79274479959411,
+  "base": 215684923,
+  "annual": 25000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Fred VanVleet Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$215,684,923",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $215,684,923 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/fred-vanvleet",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Fred VanVleet’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$25.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#74 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "15.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "12.47%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$215.68M",
+    "change": {
+     "text": "+$25,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Fred VanVleet’s Salary Trajectory",
+ "graphIntro": "<p>See how VanVleet's pay has moved from <strong>$543k</strong> in 2016-17 to a peak of <strong>$42.85m</strong> in 2024-25 and <strong>$25m</strong> this season. The step at 2018-19 is where an undrafted player became a starter.</p>",
+ "graph": [
+  {
+   "season": "2016-17",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$543,471",
+   "cap": "0.58%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,312,611",
+   "cap": "1.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 769140,
+    "cap": 0.747342919897247,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$8,653,847",
+   "cap": "8.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7341236,
+    "cap": 7.170448713769731,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$9,346,153",
+   "cap": "8.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 692306,
+    "cap": 0.06837929694162703,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$21,250,000",
+   "cap": "19.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11903847,
+    "cap": 10.906951621770204,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$19,675,926",
+   "cap": "17.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1574074,
+    "cap": -1.9673128428754723,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$21,250,000",
+   "cap": "17.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1574074,
+    "cap": -0.3181825139553034,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$40,806,300",
+   "cap": "30.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19556300,
+    "cap": 12.815090372407099,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$42,846,615",
+   "cap": "30.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2040315,
+    "cap": 0.47672276438956374,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$25,000,000",
+   "cap": "16.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -17846615,
+    "cap": -14.310874089665838,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$25,000,000",
+   "cap": "15.16%",
+   "payroll": "12.47%",
+   "delta": {
+    "salary": 0,
+    "cap": -1.010751409309476,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "kevin-durant",
+   "alperen-sengun",
+   "jabari-smith-jr",
+   "tari-eason",
+   "steven-adams",
+   "amen-thompson",
+   "reed-sheppard",
+   "clint-capela",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate",
+   "isaiah-crawford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Fred VanVleet’s Career Earnings",
+  "intro": "<p>VanVleet has signed five contracts in eleven seasons, three at Toronto and two at Houston.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2025 Free Agent",
+    "range": "$25,000,000 – $25,000,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$50,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "31",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$25,000,000",
+       "n": 25000000,
+       "ch": {
+        "text": "−$17,846,615",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "16.17%",
+       "n": 16.165848674724,
+       "ch": {
+        "text": "−14.31 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "32",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$25,000,000",
+       "n": 25000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "15.16%",
+       "n": 15.155097265414,
+       "ch": {
+        "text": "−1.01 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "12.47%",
+       "n": 12.474183243247,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2023 Maximum",
+    "range": "$40,806,300 – $42,846,615",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$128,539,845"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "29",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$40,806,300",
+       "n": 40806300,
+       "ch": {
+        "text": "+$19,556,300",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "+12.82 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "30",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$42,846,615",
+       "n": 42846615,
+       "ch": {
+        "text": "+$2,040,315",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "30.48%",
+       "n": 30.47672276439,
+       "ch": {
+        "text": "+0.48 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2020 Free Agent",
+    "range": "$19,675,926 – $21,250,000",
+    "facts": [
+     [
+      "Signed",
+      "24 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$85,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "26",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$21,250,000",
+       "n": 21250000,
+       "ch": {
+        "text": "+$11,903,847",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "19.47%",
+       "n": 19.470404984424,
+       "ch": {
+        "text": "+10.91 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "27",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$19,675,926",
+       "n": 19675926,
+       "ch": {
+        "text": "−$1,574,074",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "17.50%",
+       "n": 17.503092141548,
+       "ch": {
+        "text": "−1.97 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "28",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$21,250,000",
+       "n": 21250000,
+       "ch": {
+        "text": "+$1,574,074",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "17.18%",
+       "n": 17.184909627593,
+       "ch": {
+        "text": "−0.32 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2019-20",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2018 Contract",
+    "range": "$8,653,847 – $9,346,153",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$18,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "24",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$8,653,847",
+       "n": 8653847,
+       "ch": {
+        "text": "+$7,341,236",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "8.50%",
+       "n": 8.4950740657118,
+       "ch": {
+        "text": "+7.17 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "25",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$9,346,153",
+       "n": 9346153,
+       "ch": {
+        "text": "+$692,306",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "8.56%",
+       "n": 8.5634533626535,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2017-18",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2016 Contract",
+    "range": "$543,471 – $1,312,611",
+    "facts": [
+     [
+      "Signed",
+      "18 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$1,448,720"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "22",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$543,471",
+       "n": 543471,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.58%",
+       "n": 0.57728243204487,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "23",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,312,611",
+       "n": 1312611,
+       "ch": {
+        "text": "+$769,140",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "1.32%",
+       "n": 1.3246253519421,
+       "ch": {
+        "text": "+0.75 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Fred VanVleet’s Salary at Houston?",
+  "html": "<p>VanVleet earns <strong>$25m</strong> in 2026-27, third on the <a href=\"/teams/houston-rockets/\">Houston</a> payroll and the last year of his contract. He was paid <strong>$42.85m</strong> in 2024-25.</p><p>His career earnings reach <strong>$215.68m</strong> across eleven seasons. The salary is <strong>12.47%</strong> of Houston’s <strong>$200.41m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Fred VanVleet Beyond 2026?",
+  "html": "<p>The contract expires at the end of this season and he becomes an unrestricted free agent in 2027 at 33. A point guard of his age and size usually signs shorter deals from that point, and Houston holds his Bird rights if it wants to keep him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Fred VanVleet Earn Over Time?",
+  "intro": "<p>A <strong>$25m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,083,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$480,769"
+   },
+   {
+    "label": "Per Day",
+    "value": "$68,493"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,854"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$48"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Fred VanVleet’s Contract Worth at Houston?",
+  "html": "<p>VanVleet signed a two-year contract worth <strong>$50m</strong> on July 6, 2025 under Early Bird rights, fully guaranteed, with a player option on this season that he exercised on June 29, 2026.</p><p>It replaced a maximum contract that had paid him <strong>$42.85m</strong>, so the new deal cut his pay by <strong>$17.85m</strong> a year. He becomes an unrestricted free agent in 2027 at 33.</p>"
+ },
+ "proportions": {
+  "heading": "Fred VanVleet’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 15.155097265414,
+    "value": "15.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 12.474183243247,
+    "value": "12.47%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>VanVleet's <strong>$25m</strong> takes up <strong>15.16%</strong> of the <strong>$164.96m</strong> salary cap and <strong>12.47%</strong> of Houston's <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$50,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Early Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$50,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Fred VanVleet",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-0"
+    ],
+    [
+     "College",
+     "Wichita State"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Fred VanVleet’s Net Worth?",
+  "html": "<p>Published estimates put VanVleet’s net worth at around <strong>$20m</strong>, against <strong>$215.68m</strong> in career earnings. That figure reads as a stale one given how much of the money arrived after 2020.</p><p>He went undrafted out of Wichita State in 2016 and his first NBA season paid <strong>$543k</strong>. He has since won a championship and been paid more than any other undrafted player in league history.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$20M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Fred VanVleet on $25m in 2026-27?",
+  "html": "<p>VanVleet is paid <strong>$25m</strong> because he runs an offense and defends the ball, and because he agreed to a smaller figure to stay at Houston.</p><ul><li>He won a championship at <a href=\"/teams/toronto-raptors/\">Toronto</a> in 2019 and was an All-Star in 2022.</li><li>He was paid <strong>$42.85m</strong> two seasons ago, and this contract is worth about 58% of that a year.</li><li>He went undrafted, so his first three seasons cost Toronto almost nothing before the money caught up.</li><li>He is listed at 6’0″, and guards his size are usually paid less as they reach their thirties.</li><li>He exercised the player option on this season, which means he chose the certainty over the market.</li></ul><p>He has earned more than any undrafted player in the history of the league.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

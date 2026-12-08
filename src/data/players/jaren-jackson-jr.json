@@ -1,0 +1,938 @@
+{
+ "slug": "jaren-jackson-jr",
+ "meta": {
+  "title": "Jaren Jackson Jr. Salary 2026: Jazz Pay in 2026-27",
+  "description": "Jaren Jackson Jr. takes a $49,000,000 salary from the Utah Jazz this season, fully guaranteed. His current deal is worth $205,000,000 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jaren-jackson-jr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jaren Jackson Jr. Salary 2026: Jazz Pay in 2026-27",
+   "og:description": "Jaren Jackson Jr. takes a $49,000,000 salary from the Utah Jazz this season, fully guaranteed. His current deal is worth $205,000,000 over its full term.",
+   "og:url": "https://nbasalaries.com/players/jaren-jackson-jr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:16:57+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628991.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628991.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jaren-jackson-jr/",
+     "url": "https://nbasalaries.com/players/jaren-jackson-jr/",
+     "name": "Jaren Jackson Jr. Salary 2026: Jazz Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:09:45+00:00",
+     "dateModified": "2026-12-02T00:16:57+00:00",
+     "description": "Jaren Jackson Jr. takes a $49,000,000 salary from the Utah Jazz this season, fully guaranteed. His current deal is worth $205,000,000 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jaren-jackson-jr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jaren-jackson-jr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jaren-jackson-jr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jaren-jackson-jr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jaren Jackson Jr."
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/utah-jazz/#team",
+     "name": "Utah Jazz",
+     "url": "https://nbasalaries.com/teams/utah-jazz/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jaren-jackson-jr/#player",
+     "name": "Jaren Jackson Jr.",
+     "url": "https://nbasalaries.com/players/jaren-jackson-jr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628991.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628991/"
+     ],
+     "birthDate": "1999-09-15",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 49000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/utah-jazz/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jaren Jackson Jr.",
+ "wpId": 1517,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628991.png",
+ "nbaId": "1628991",
+ "team": {
+  "slug": "utah-jazz",
+  "name": "Utah Jazz"
+ },
+ "identity": [
+  "Forward",
+  "#20"
+ ],
+ "ticker": {
+  "rate": 1.5537798072045,
+  "base": 194587045,
+  "annual": 49000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jaren Jackson Jr. Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$194,587,045",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $194,587,045 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jaren-jackson-jr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jaren Jackson Jr.’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$49.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#21 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "29.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "26.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Utah Jazz"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$194.59M",
+    "change": {
+     "text": "+$49,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jaren Jackson Jr.’s Salary Trajectory",
+ "graphIntro": "<p>See how Jackson's pay has moved from <strong>$5.92m</strong> as a rookie in 2018-19 to <strong>$49m</strong> this season. The dip across 2023-24 and 2024-25 is the declining shape of his first extension, and the jump this year is the second one starting.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$5,915,040",
+   "cap": "5.81%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 4 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$6,927,480",
+   "cap": "6.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1012440,
+    "cap": 0.5408174878373124,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$7,257,360",
+   "cap": "6.65%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329880,
+    "cap": 0.30225398570643236,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$9,180,560",
+   "cap": "8.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1923200,
+    "cap": 1.517153111868069,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$28,946,605",
+   "cap": "23.41%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19766045,
+    "cap": 15.24242583556119,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$27,102,202",
+   "cap": "19.93%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1844403,
+    "cap": -3.4841535835151696,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$25,257,798",
+   "cap": "17.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1844404,
+    "cap": -1.959185240538762,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$35,000,000",
+   "cap": "22.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 9742202,
+    "cap": 4.666360335696382,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$49,000,000",
+   "cap": "29.70%",
+   "payroll": "26.82%",
+   "delta": {
+    "salary": 14000000,
+    "cap": 7.071802495598714,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Utah Jazz Salaries",
+  "cta": {
+   "href": "/teams/utah-jazz/",
+   "text": "Utah Jazz"
+  },
+  "players": [
+   "lauri-markkanen",
+   "josh-green",
+   "darryn-peterson",
+   "jusuf-nurkic",
+   "ace-bailey",
+   "keyonte-george",
+   "josh-okogie",
+   "jaxson-hayes",
+   "brice-sensabaugh",
+   "svi-mykhailiuk",
+   "mo-bamba",
+   "kyle-filipowski"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jaren Jackson Jr.’s Career Earnings Since 2018",
+  "intro": "<p>Jackson has signed three contracts in nine seasons, all with Memphis. Utah has paid the last one since the trade.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2025 Veteran Extension",
+    "range": "$49,000,000 – $49,000,000",
+    "facts": [
+     [
+      "Signed",
+      "13 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$205,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$49,000,000",
+       "n": 49000000,
+       "ch": {
+        "text": "+$14,000,000",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "29.70%",
+       "n": 29.703990640212,
+       "ch": {
+        "text": "+7.07 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "26.82%",
+       "n": 26.821247404654,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2021 Rookie Extension",
+    "range": "$25,257,798 – $35,000,000",
+    "facts": [
+     [
+      "Signed",
+      "18 Oct 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$104,720,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$28,946,605",
+       "n": 28946605,
+       "ch": {
+        "text": "+$19,766,045",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "23.41%",
+       "n": 23.409166632971,
+       "ch": {
+        "text": "+15.24 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$27,102,202",
+       "n": 27102202,
+       "ch": {
+        "text": "−$1,844,403",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "19.93%",
+       "n": 19.925013049456,
+       "ch": {
+        "text": "−3.48 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$25,257,798",
+       "n": 25257798,
+       "ch": {
+        "text": "−$1,844,404",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "17.97%",
+       "n": 17.965827808917,
+       "ch": {
+        "text": "−1.96 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$35,000,000",
+       "n": 35000000,
+       "ch": {
+        "text": "+$9,742,202",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "22.63%",
+       "n": 22.632188144613,
+       "ch": {
+        "text": "+4.67 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2018 Rookie",
+    "range": "$5,915,040 – $9,180,560",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$29,280,440"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "19",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$5,915,040",
+       "n": 5915040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.81%",
+       "n": 5.8065162119978,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "20",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$6,927,480",
+       "n": 6927480,
+       "ch": {
+        "text": "+$1,012,440",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "6.35%",
+       "n": 6.3473336998351,
+       "ch": {
+        "text": "+0.54 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "21",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$7,257,360",
+       "n": 7257360,
+       "ch": {
+        "text": "+$329,880",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "6.65%",
+       "n": 6.6495876855415,
+       "ch": {
+        "text": "+0.30 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$9,180,560",
+       "n": 9180560,
+       "ch": {
+        "text": "+$1,923,200",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "8.17%",
+       "n": 8.1667407974096,
+       "ch": {
+        "text": "+1.52 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jaren Jackson Jr.’s Salary With the Jazz?",
+  "html": "<p>Jackson earns <strong>$49m</strong> in 2026-27, the largest salary at <a href=\"/teams/utah-jazz/\">Utah</a> and the first year of a four-year extension. It rises from <strong>$35m</strong> last season.</p><p>His career earnings come to <strong>$194.59m</strong> across nine seasons. The salary is <strong>26.82%</strong> of the club’s <strong>$182.69m</strong> payroll, so more than a quarter of what Utah spends goes to one player.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jaren Jackson Jr. Beyond 2026?",
+  "html": "<p>Two more guaranteed seasons follow this one, then a player option on 2029-30. Declining it would put him in free agency at 30.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jaren Jackson Jr. Earn Over Time?",
+  "intro": "<p>A <strong>$49m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,083,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$942,308"
+   },
+   {
+    "label": "Per Day",
+    "value": "$134,247"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$5,594"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$93"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Jaren Jackson Jr.’s Contract Expire?",
+  "html": "<p>Jackson signed a four-year extension worth <strong>$205m</strong> with <a href=\"/teams/memphis-grizzlies/\">Memphis</a> in 2025, all of it guaranteed. Utah took it on when it traded for him.</p><p>The final season is a player option. He would reach free agency in 2030 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Jaren Jackson Jr.’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 29.703990640212,
+    "value": "29.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 26.821247404654,
+    "value": "26.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jackson's <strong>$49m</strong> takes up <strong>29.7%</strong> of the <strong>$164.96m</strong> salary cap and <strong>26.82%</strong> of the Jazz's <strong>$182.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Veteran Extension",
+   "value": "$205,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "13 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$205,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jaren Jackson Jr.",
+   "value": "#20",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Michigan State"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 4"
+    ],
+    [
+     "Team",
+     "Utah Jazz"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jaren Jackson Jr.’s Estimated Net Worth?",
+  "html": "<p>Jackson’s net worth is estimated at around <strong>$77.84m</strong>, taken from his <strong>$194.59m</strong> in career earnings. One outlet puts him at <strong>$15m</strong>, which is under a twelfth of what he has been paid and predates this extension.</p><p>He played one season at Michigan State and Memphis took him fourth in 2018, three months before he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$78M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Jazz Extend Jaren Jackson Jr.?",
+  "html": "<p>Jackson is paid <strong>$49m</strong> because Memphis extended him before he could reach free agency, and a trade carries that contract across unchanged.</p><ul><li>He went fourth in 2018 and his rookie contract was worth <strong>$29.28m</strong>.</li><li>Memphis extended him in 2021 for <strong>$104.72m</strong> across four years.</li><li>That deal’s last season was renegotiated upward by <strong>$11.59m</strong> to <strong>$35m</strong>.</li><li>The new extension is <strong>$205m</strong> over four years, fully guaranteed.</li><li>His salary rose by <strong>$14m</strong> between last season and this one.</li></ul><p>He takes up more than a quarter of what Utah spends.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

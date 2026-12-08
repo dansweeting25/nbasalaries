@@ -1,0 +1,722 @@
+{
+ "slug": "peyton-watson",
+ "meta": {
+  "title": "Peyton Watson Salary and Contract 2026 | Cavaliers Pay",
+  "description": "Peyton Watson's salary is $20,465,116 at the Cleveland Cavaliers for 2026-27, on a sign-and-trade contract with 2027-28 also under contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/peyton-watson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Peyton Watson Salary and Contract 2026 | Cavaliers Pay",
+   "og:description": "Peyton Watson's salary is $20,465,116 at the Cleveland Cavaliers for 2026-27, on a sign-and-trade contract with 2027-28 also under contract.",
+   "og:url": "https://nbasalaries.com/players/peyton-watson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631212.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631212.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/peyton-watson/",
+     "url": "https://nbasalaries.com/players/peyton-watson/",
+     "name": "Peyton Watson Salary and Contract 2026 | Cavaliers Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:08:43+00:00",
+     "dateModified": "2026-09-21T20:33:40+00:00",
+     "description": "Peyton Watson's salary is $20,465,116 at the Cleveland Cavaliers for 2026-27, on a sign-and-trade contract with 2027-28 also under contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/peyton-watson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/peyton-watson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/peyton-watson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/peyton-watson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Peyton Watson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team",
+     "name": "Cleveland Cavaliers",
+     "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/peyton-watson/#player",
+     "name": "Peyton Watson",
+     "url": "https://nbasalaries.com/players/peyton-watson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631212.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631212/"
+     ],
+     "birthDate": "2002-09-11",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 20465116
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Peyton Watson",
+ "wpId": 1211,
+ "accent": "#860038",
+ "accentText": "#860038",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631212.png",
+ "nbaId": "1631212",
+ "team": {
+  "slug": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers"
+ },
+ "identity": [
+  "Guard",
+  "#8"
+ ],
+ "ticker": {
+  "rate": 0.64894457128361,
+  "base": 31732632,
+  "annual": 20465116,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Peyton Watson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$31,732,632",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $31,732,632 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/peyton-watson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Peyton Watson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$20.47M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#89 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "12.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "9.90%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Cleveland Cavaliers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$31.73M",
+    "change": {
+     "text": "+$20,465,116",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Peyton Watson’s Salary Trajectory",
+ "graphIntro": "<p>See how Watson's pay has moved from <strong>$2.19m</strong> as a rookie in 2022-23 to <strong>$20.47m</strong> this season. The rookie scale rose in small steps and the jump this year is the move to Cleveland.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,193,960",
+   "cap": "1.77%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 30 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,303,520",
+   "cap": "1.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 109560,
+    "cap": -0.08075581806863341,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,413,560",
+   "cap": "1.72%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 110040,
+    "cap": 0.02325782317273095,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$4,356,476",
+   "cap": "2.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1942916,
+    "cap": 1.1002842386065919,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$20,465,116",
+   "cap": "12.41%",
+   "payroll": "9.90%",
+   "delta": {
+    "salary": 16108640,
+    "cap": 9.588987670276788,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Cleveland Cavaliers Salaries",
+  "cta": {
+   "href": "/teams/cleveland-cavaliers/",
+   "text": "Cleveland Cavaliers"
+  },
+  "players": [
+   "evan-mobley",
+   "donovan-mitchell",
+   "james-harden",
+   "jarrett-allen",
+   "sam-merrill",
+   "jaylon-tyson",
+   "thomas-bryant",
+   "mario-hezonja",
+   "naeqwan-tomlin",
+   "craig-porter-jr",
+   "tyrese-proctor",
+   "meleek-thomas"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Peyton Watson’s Career Earnings Since 2022",
+  "intro": "<p>Watson has signed two contracts in five seasons, the rookie deal at Denver and the sign-and-trade that brought him to Cleveland.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2026 Sign-and-trade",
+    "range": "$20,465,116 – $20,465,116",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$88,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$20,465,116",
+       "n": 20465116,
+       "ch": {
+        "text": "+$16,108,640",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "12.41%",
+       "n": 12.406032941119,
+       "ch": {
+        "text": "+9.59 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "9.90%",
+       "n": 9.8996407057877,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2022 Rookie",
+    "range": "$2,193,960 – $4,356,476",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$11,267,516"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,193,960",
+       "n": 2193960,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.77%",
+       "n": 1.7742590271319,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,303,520",
+       "n": 2303520,
+       "ch": {
+        "text": "+$109,560",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.69%",
+       "n": 1.6935032090633,
+       "ch": {
+        "text": "−0.08 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,413,560",
+       "n": 2413560,
+       "ch": {
+        "text": "+$110,040",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.72%",
+       "n": 1.716761032236,
+       "ch": {
+        "text": "+0.02 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$4,356,476",
+       "n": 4356476,
+       "ch": {
+        "text": "+$1,942,916",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "2.82%",
+       "n": 2.8170452708426,
+       "ch": {
+        "text": "+1.10 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Peyton Watson’s Salary With the Cavaliers?",
+  "html": "<p>Watson earns <strong>$20.47m</strong> in 2026-27, fifth at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> and the first year of a new contract. He was paid <strong>$4.36m</strong> at <a href=\"/teams/denver-nuggets/\">Denver</a> last season.</p><p>His career earnings reach <strong>$31.73m</strong> across five seasons. The salary is <strong>9.90%</strong> of the club’s <strong>$206.73m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Peyton Watson Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$67.53m</strong> between them, and the last is a player option with a deadline of June 29, 2029. He would reach free agency in 2030 at 27.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Peyton Watson Earn Over Time?",
+  "intro": "<p>A <strong>$20.47m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,705,426"
+   },
+   {
+    "label": "Per Week",
+    "value": "$393,560"
+   },
+   {
+    "label": "Per Day",
+    "value": "$56,069"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,336"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$39"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Peyton Watson’s Contract Expire?",
+  "html": "<p>Watson joined Cleveland in 2026 on a four-year contract worth <strong>$88m</strong>, arranged as a sign-and-trade with Denver under Bird rights, fully guaranteed.</p><p>The last season is a player option with a deadline of June 29, 2029. He becomes an unrestricted free agent in 2030 at 27 if he declines it.</p>"
+ },
+ "proportions": {
+  "heading": "Peyton Watson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 12.406032941119,
+    "value": "12.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 9.8996407057877,
+    "value": "9.90%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Watson's <strong>$20.47m</strong> takes up <strong>12.41%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.90%</strong> of the Cavaliers' <strong>$206.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Sign-and-trade",
+   "value": "$88,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$88,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Peyton Watson",
+   "value": "#8",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "UCLA"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 30"
+    ],
+    [
+     "Team",
+     "Cleveland Cavaliers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Peyton Watson’s Net Worth?",
+  "html": "<p>Watson’s net worth is estimated at around <strong>$12.69m</strong>, taken from his <strong>$31.73m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at UCLA and went 30th in 2022, the last pick of the first round, eleven weeks before he turned 20. Denver was his only club until this summer.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$13M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Peyton Watson Paid $20.47m After His Trade?",
+  "html": "<p>Watson is paid <strong>$20.47m</strong> because Denver held his Bird rights and Cleveland had to build a sign-and-trade to get him, which is what a club over the cap does when it wants someone.</p><ul><li>His pay went from <strong>$4.36m</strong> to <strong>$20.47m</strong>, close to five times over.</li><li>He went 30th in 2022, so the rookie scale paid him only <strong>$11.27m</strong> across four years.</li><li>He is 6’8″ and defends across three positions, which is the part Cleveland paid for.</li><li>The whole four years are guaranteed, unusual for a player who has never started a full season.</li><li>He blocks shots at a rate almost no wing in the league matches.</li></ul><p>This one contract is worth nearly three times everything he earned at Denver.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,626 @@
+{
+ "slug": "devin-carter",
+ "meta": {
+  "title": "Devin Carter Salary 2026 | Celtics Two-Way Contract Details",
+  "description": "Devin Carter's salary is $678,882 on a two-way contract with the Boston Celtics in 2026-27, while Atlanta still owes him $5,158,080 for this season.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/devin-carter/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Devin Carter Salary 2026 | Celtics Two-Way Contract Details",
+   "og:description": "Devin Carter's salary is $678,882 on a two-way contract with the Boston Celtics in 2026-27, while Atlanta still owes him $5,158,080 for this season.",
+   "og:url": "https://nbasalaries.com/players/devin-carter/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:35:33+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642269.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642269.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/devin-carter/",
+     "url": "https://nbasalaries.com/players/devin-carter/",
+     "name": "Devin Carter Salary 2026 | Celtics Two-Way Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-22T00:35:24+00:00",
+     "dateModified": "2026-10-22T00:35:33+00:00",
+     "description": "Devin Carter's salary is $678,882 on a two-way contract with the Boston Celtics in 2026-27, while Atlanta still owes him $5,158,080 for this season.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/devin-carter/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/devin-carter/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/devin-carter/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/devin-carter/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Devin Carter"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/devin-carter/#player",
+     "name": "Devin Carter",
+     "url": "https://nbasalaries.com/players/devin-carter/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642269.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642269/"
+     ],
+     "birthDate": "2002-03-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Devin Carter",
+ "wpId": 2267,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642269.png",
+ "nbaId": "1642269",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Guard",
+  "#22"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 15249682,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Devin Carter Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$15,249,682",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $15,249,682 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/devin-carter",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Devin Carter’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$15.25M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Devin Carter’s Salary Trajectory",
+ "graphIntro": "<p>See how Carter's pay has moved from <strong>$4.59m</strong> as a rookie in 2024-25 to <strong>$679k</strong> from Boston this season. The <strong>$5.16m</strong> Atlanta owes him for 2026-27 is not part of that figure.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$4,589,000",
+   "cap": "3.26%",
+   "payroll": "Not verified",
+   "draft": "2024 round 1, 13 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$4,823,720",
+   "cap": "3.12%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 234720,
+    "cap": -0.14496661965343316,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "delta": {
+    "salary": -4144838,
+    "cap": -2.7076401930999747,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Devin Carter’s Career Earnings Since 2024",
+  "intro": "<p>Carter has signed two contracts: his rookie deal with Sacramento in 2024 and a camp deal with Boston in September 2026, which became the current two-way contract.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "17 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$4,144,838",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−2.71 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.34162327925921,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2024 Rookie",
+    "range": "$4,589,000 – $4,823,720",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$22,141,696"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$4,589,000",
+       "n": 4589000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.26%",
+       "n": 3.264147722423,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$4,823,720",
+       "n": 4823720,
+       "ch": {
+        "text": "+$234,720",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.12%",
+       "n": 3.1191811027695,
+       "ch": {
+        "text": "−0.14 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Devin Carter’s Salary at Boston in 2026-27?",
+  "html": "<p>Carter earns <strong>$679k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/boston-celtics/\">Boston</a>, the fixed league-wide rate. Boston converted his Exhibit 10 deal on October 17, 2026.</p><p>Two-way contracts sit outside the salary cap, so it is not counted in the Celtics’ <strong>$198.72m</strong> payroll. <a href=\"/teams/atlanta-hawks/\">Atlanta</a> still owes him the <strong>$5.16m</strong> guaranteed for this season after waiving him in September.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Devin Carter Beyond 2026?",
+  "html": "<p>The two-way deal covers this season, and its length beyond that was not reported. Boston can convert it to a standard contract at any point. Atlanta's payments on his old contract end after this season.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Devin Carter Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Devin Carter’s Contract?",
+  "html": "<p>Carter signed an Exhibit 10 contract with Boston on September 14, 2026, three days after Atlanta waived him, and Boston converted it to a two-way deal on October 17. He can play up to 50 regular-season games for the Celtics, and whether the deal covers one season or two was not reported.</p><p>A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27. Waiving him also ended Atlanta’s 2027-28 option on him, worth <strong>$7.37m</strong>.</p>"
+ },
+ "proportions": {
+  "heading": "Devin Carter’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.34162327925921,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Carter's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Celtics' <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "17 Oct 2026"
+    ],
+    [
+     "Starts",
+     "17 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Devin Carter",
+   "value": "#22",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "South Carolina; Providence"
+    ],
+    [
+     "Draft",
+     "2024 · Round 1 · No. 13"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Devin Carter’s Net Worth in 2026?",
+  "html": "<p>Carter’s net worth is estimated at around <strong>$6.10m</strong>, taken from about <strong>$15.25m</strong> in career earnings, including the money Atlanta owes him this season. No outlet publishes a verified figure.</p><p>He played at South Carolina and Providence, and <a href=\"/teams/sacramento-kings/\">Sacramento</a> took him 13th in the 2024 draft at 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$6M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Devin Carter Paid a Two-Way Salary?",
+  "html": "<p>Carter is paid <strong>$679k</strong> by Boston because the two-way rate is fixed league-wide, but his income this season is higher because Atlanta is still paying out his rookie contract.</p><ul><li>He went 13th in 2024, and his rookie scale deal was worth <strong>$22.14m</strong> over four years.</li><li>Sacramento traded him to Atlanta in June 2026.</li><li>Atlanta waived him on September 11, 2026, with <strong>$5.16m</strong> guaranteed for this season.</li><li>Boston signed him to a camp deal three days later and moved him to a two-way contract in October.</li><li>He is out for a few weeks with mononucleosis.</li></ul><p>The two-way deal lets Boston keep him without adding to a payroll that sits just under the tax line.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

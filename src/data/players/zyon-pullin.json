@@ -1,0 +1,554 @@
+{
+ "slug": "zyon-pullin",
+ "meta": {
+  "title": "Zyon Pullin Salary 2026: Timberwolves Pay, Full Breakdown",
+  "description": "How much is Zyon Pullin's salary? $678,882 at the Minnesota Timberwolves for 2026-27, on a two-way contract. See the contract terms in full.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/zyon-pullin/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Zyon Pullin Salary 2026: Timberwolves Pay, Full Breakdown",
+   "og:description": "How much is Zyon Pullin's salary? $678,882 at the Minnesota Timberwolves for 2026-27, on a two-way contract. See the contract terms in full.",
+   "og:url": "https://nbasalaries.com/players/zyon-pullin/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:31:06+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642389.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642389.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/zyon-pullin/",
+     "url": "https://nbasalaries.com/players/zyon-pullin/",
+     "name": "Zyon Pullin Salary 2026: Timberwolves Pay, Full Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:33:31+00:00",
+     "dateModified": "2026-12-02T23:31:06+00:00",
+     "description": "How much is Zyon Pullin's salary? $678,882 at the Minnesota Timberwolves for 2026-27, on a two-way contract. See the contract terms in full.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/zyon-pullin/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/zyon-pullin/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/zyon-pullin/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/zyon-pullin/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Zyon Pullin"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/zyon-pullin/#player",
+     "name": "Zyon Pullin",
+     "url": "https://nbasalaries.com/players/zyon-pullin/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642389.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642389/"
+     ],
+     "birthDate": "2001-03-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Zyon Pullin",
+ "wpId": 1335,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642389.png",
+ "nbaId": "1642389",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Guard",
+  "#15"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 836162,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Zyon Pullin Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$836,162",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $836,162 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/zyon-pullin",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Zyon Pullin’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.84M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Zyon Pullin’s Salary Trajectory",
+ "graphIntro": "<p>See how Pullin's pay has moved from <strong>$157k</strong> in 2025-26 to <strong>$679k</strong> this season. His first NBA year published no figure at all, which is common on two-way contracts.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$157,280",
+   "cap": "0.10%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.32%",
+   "delta": {
+    "salary": 521602,
+    "cap": 0.30983832248713633,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "anthony-edwards",
+   "lamelo-ball",
+   "rudy-gobert",
+   "jaden-mcdaniels",
+   "ayo-dosunmu",
+   "donte-divincenzo",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "trey-lyles",
+   "jaylen-clark",
+   "bones-hyland"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Zyon Pullin’s Career Earnings",
+  "intro": "<p>Pullin has signed five contracts in three seasons, at Miami, Memphis and Minnesota.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2026 Two-way",
+    "range": "$157,280 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "1 Mar 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$157,280",
+       "n": 157280,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.10%",
+       "n": 0.10170258718242,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "+$521,602",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "+0.31 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.32%",
+       "n": 0.31831683287163,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Zyon Pullin Paid in 2026-27?",
+  "html": "<p>Pullin earns <strong>$679k</strong> in 2026-27 on a two-way contract, up from <strong>$157k</strong> last season. He is level with Zikarsky on the <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> salary list, ahead of Johni Broome, whose <strong>$589k</strong> is prorated from his November signing.</p><p>His published career earnings come to <strong>$836k</strong> across three seasons. The salary is not counted in the club’s <strong>$213.27m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Zyon Pullin Beyond 2026?",
+  "html": "<p>The contract ends after this season and only <strong>$157k</strong> of it is protected. Minnesota can convert it to a standard deal at any point, and can end it at almost no cost.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Zyon Pullin Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Zyon Pullin’s Contract at Minnesota?",
+  "html": "<p>Pullin is in the second season of a two-way contract he signed with Minnesota in 2026, of which <strong>$157k</strong> is protected.</p><p>It is the fifth NBA agreement of his career and the third at a different club. He is a free agent again next summer.</p>"
+ },
+ "proportions": {
+  "heading": "Zyon Pullin’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.31831683287163,
+    "value": "0.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Pullin's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$0",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Mar 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$157,280"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Zyon Pullin",
+   "value": "#15",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Florida"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Zyon Pullin’s Net Worth?",
+  "html": "<p>Pullin’s net worth is estimated at around <strong>$334k</strong>, taken from the <strong>$836k</strong> he has been paid or is contracted to earn. Most of it is this season.</p><p>He played at California Riverside before two seasons at Florida, and went undrafted in 2024 at 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$334k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Timberwolves Have Zyon Pullin on a Two-Way Deal?",
+  "html": "<p>Pullin is paid <strong>$679k</strong> because the two-way rate is the same for everyone on one, and five agreements across three clubs has not changed that.</p><ul><li>He went undrafted in 2024 and has never held a standard roster place.</li><li>Two of his five agreements were training camp contracts that never paid out as salary.</li><li>He was paid <strong>$157k</strong> last season, which is a few weeks on an NBA roster.</li><li>Only <strong>$157k</strong> of this contract is protected.</li><li>He is 6’4″ and 206 pounds and passes, which is what a club looks at this far down a roster.</li></ul><p>He has been at three clubs in three seasons and never held a standard contract at any of them.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

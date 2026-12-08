@@ -1,0 +1,722 @@
+{
+ "slug": "chet-holmgren",
+ "meta": {
+  "title": "Chet Holmgren Salary 2026: $41.24M With Oklahoma City",
+  "description": "Chet Holmgren's salary at the Oklahoma City Thunder is $41,240,250 for 2026-27. The deal is worth $239,193,450 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/chet-holmgren/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Chet Holmgren Salary 2026: $41.24M With Oklahoma City",
+   "og:description": "Chet Holmgren's salary at the Oklahoma City Thunder is $41,240,250 for 2026-27. The deal is worth $239,193,450 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/chet-holmgren/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:13:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631096.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631096.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/chet-holmgren/",
+     "url": "https://nbasalaries.com/players/chet-holmgren/",
+     "name": "Chet Holmgren Salary 2026: $41.24M With Oklahoma City",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:52:47+00:00",
+     "dateModified": "2026-12-02T00:13:00+00:00",
+     "description": "Chet Holmgren's salary at the Oklahoma City Thunder is $41,240,250 for 2026-27. The deal is worth $239,193,450 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/chet-holmgren/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/chet-holmgren/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/chet-holmgren/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/chet-holmgren/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Chet Holmgren"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/oklahoma-city-thunder/#team",
+     "name": "Oklahoma City Thunder",
+     "url": "https://nbasalaries.com/teams/oklahoma-city-thunder/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/chet-holmgren/#player",
+     "name": "Chet Holmgren",
+     "url": "https://nbasalaries.com/players/chet-holmgren/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631096.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631096/"
+     ],
+     "birthDate": "2002-05-01",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 41240250
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/oklahoma-city-thunder/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Chet Holmgren",
+ "wpId": 1370,
+ "accent": "#007AC1",
+ "accentText": "#0070B1",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631096.png",
+ "nbaId": "1631096",
+ "team": {
+  "slug": "oklahoma-city-thunder",
+  "name": "Oklahoma City Thunder"
+ },
+ "identity": [
+  "Center",
+  "#7"
+ ],
+ "ticker": {
+  "rate": 1.3077197488584,
+  "base": 86129498,
+  "annual": 41240250,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Chet Holmgren Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$86,129,498",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $86,129,498 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/chet-holmgren",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Chet Holmgren’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$41.24M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#35 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "25.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "18.96%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Oklahoma City Thunder"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$86.13M",
+    "change": {
+     "text": "+$41,240,250",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Chet Holmgren’s Salary Trajectory",
+ "graphIntro": "<p>See how Holmgren's pay has moved from <strong>$9.89m</strong> in 2022-23 to <strong>$41.24m</strong> this season. The jump this year is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$9,891,240",
+   "cap": "8.00%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 2 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$10,386,000",
+   "cap": "7.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 494760,
+    "cap": -0.36347622448704975,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$10,880,640",
+   "cap": "7.74%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 494640,
+    "cap": 0.10379463533181532,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$13,731,368",
+   "cap": "8.88%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2850728,
+    "cap": 1.1397883704432452,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$41,240,250",
+   "cap": "25.00%",
+   "payroll": "18.96%",
+   "delta": {
+    "salary": 27508882,
+    "cap": 16.12083131260225,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Oklahoma City Thunder Salaries",
+  "cta": {
+   "href": "/teams/oklahoma-city-thunder/",
+   "text": "Oklahoma City Thunder"
+  },
+  "players": [
+   "jalen-williams",
+   "shai-gilgeous-alexander",
+   "isaiah-hartenstein",
+   "alex-caruso",
+   "jaylin-williams",
+   "cason-wallace",
+   "aday-mara",
+   "nikola-topic",
+   "kenrich-williams",
+   "thomas-sorber",
+   "bennett-stirtz",
+   "jared-mccain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Chet Holmgren’s Career Earnings Since 2022",
+  "intro": "<p>Holmgren has signed two contracts in five seasons, both with Oklahoma City.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2030-31",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2025 Rookie-maximum-extension",
+    "range": "$41,240,250 – $41,240,250",
+    "facts": [
+     [
+      "Signed",
+      "13 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$239,193,450"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$41,240,250",
+       "n": 41240250,
+       "ch": {
+        "text": "+$27,508,882",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+16.12 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "18.96%",
+       "n": 18.957296016824,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2022 Rookie",
+    "range": "$9,891,240 – $13,731,368",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$44,889,248"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$9,891,240",
+       "n": 9891240,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.00%",
+       "n": 7.9990619061097,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$10,386,000",
+       "n": 10386000,
+       "ch": {
+        "text": "+$494,760",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.64%",
+       "n": 7.6355856816227,
+       "ch": {
+        "text": "−0.36 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$10,880,640",
+       "n": 10880640,
+       "ch": {
+        "text": "+$494,640",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "7.74%",
+       "n": 7.7393803169545,
+       "ch": {
+        "text": "+0.10 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$13,731,368",
+       "n": 13731368,
+       "ch": {
+        "text": "+$2,850,728",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "8.88%",
+       "n": 8.8791686873978,
+       "ch": {
+        "text": "+1.14 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Chet Holmgren’s 2026-27 Salary?",
+  "html": "<p>Holmgren earns <strong>$41.24m</strong> in 2026-27, level with <a href=\"/players/jalen-williams/\">Jalen Williams</a> at the top of the <a href=\"/teams/oklahoma-city-thunder/\">Oklahoma City</a> payroll. It is the first year of a five-year extension and rises from <strong>$13.73m</strong> last season.</p><p>His career earnings come to <strong>$86.13m</strong> across five seasons, all at Oklahoma City. The salary is <strong>18.96%</strong> of the club’s <strong>$217.54m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Chet Holmgren Beyond 2026?",
+  "html": "<p>Four more guaranteed seasons follow this one, running to 2030-31. He reaches free agency in 2031 at 29, with no option year in between.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Chet Holmgren Earn Over Time?",
+  "intro": "<p>A <strong>$41.24m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,436,688"
+   },
+   {
+    "label": "Per Week",
+    "value": "$793,082"
+   },
+   {
+    "label": "Per Day",
+    "value": "$112,987"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,708"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$78"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Chet Holmgren’s Contract Worth at Oklahoma City?",
+  "html": "<p>Holmgren signed a five-year extension worth <strong>$239.19m</strong> with Oklahoma City in 2025, all of it guaranteed. It starts this season.</p><p>The figures are estimates built on a <strong>$165m</strong> cap, because a rookie maximum extension is written as a share of the cap. He would reach free agency in 2031 at 29.</p>"
+ },
+ "proportions": {
+  "heading": "Chet Holmgren’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 25,
+    "value": "25.00%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 18.957296016824,
+    "value": "18.96%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Holmgren's <strong>$41.24m</strong> takes up <strong>25%</strong> of the <strong>$164.96m</strong> salary cap and <strong>18.96%</strong> of the Thunder's <strong>$217.54m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie-maximum-extension",
+   "value": "$239,193,450",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "13 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2031"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2030-31"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$239,193,450"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Chet Holmgren",
+   "value": "#7",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-1"
+    ],
+    [
+     "College",
+     "Gonzaga"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 2"
+    ],
+    [
+     "Team",
+     "Oklahoma City Thunder"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Chet Holmgren’s Net Worth?",
+  "html": "<p>Holmgren’s net worth is estimated at around <strong>$34.45m</strong>, taken from his <strong>$86.13m</strong> in published career earnings. One outlet puts him at <strong>$4m</strong>, which is under a twentieth of what he has already been paid and predates this contract.</p><p>He played one season at Gonzaga and Oklahoma City took him second overall in 2022, two months after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$34M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Chet Holmgren on a Maximum Deal?",
+  "html": "<p>Holmgren is paid <strong>$41.24m</strong> because a second overall pick on a rookie maximum extension is paid a set share of the cap, and the number follows the draft slot more than anything else.</p><ul><li>He went second in 2022 and the rookie contract was worth <strong>$44.89m</strong>.</li><li>That is more than double what the 12th pick earned on his.</li><li>The club exercised both of its options, in October 2023 and October 2024.</li><li>The extension is <strong>$239.19m</strong> over five years, fully guaranteed.</li><li>He is 7 foot 1 and 208 pounds, light for his height by some margin.</li></ul><p>He and Jalen Williams signed identical extensions in the same year.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

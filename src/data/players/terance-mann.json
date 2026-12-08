@@ -1,0 +1,890 @@
+{
+ "slug": "terance-mann",
+ "meta": {
+  "title": "Terance Mann Salary 2026 | Brooklyn Contract and Pay",
+  "description": "Terance Mann's salary for 2026-27 is $15,500,000 at the Brooklyn Nets, due for free agency in 2028. The contract is worth $47,000,000 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/terance-mann/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Terance Mann Salary 2026 | Brooklyn Contract and Pay",
+   "og:description": "Terance Mann's salary for 2026-27 is $15,500,000 at the Brooklyn Nets, due for free agency in 2028. The contract is worth $47,000,000 across its full term.",
+   "og:url": "https://nbasalaries.com/players/terance-mann/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:52+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629611.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629611.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/terance-mann/",
+     "url": "https://nbasalaries.com/players/terance-mann/",
+     "name": "Terance Mann Salary 2026 | Brooklyn Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:44:34+00:00",
+     "dateModified": "2026-09-21T20:34:52+00:00",
+     "description": "Terance Mann's salary for 2026-27 is $15,500,000 at the Brooklyn Nets, due for free agency in 2028. The contract is worth $47,000,000 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/terance-mann/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/terance-mann/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/terance-mann/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/terance-mann/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Terance Mann"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/terance-mann/#player",
+     "name": "Terance Mann",
+     "url": "https://nbasalaries.com/players/terance-mann/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629611.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629611/"
+     ],
+     "birthDate": "1996-10-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 15500000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Terance Mann",
+ "wpId": 950,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629611.png",
+ "nbaId": "1629611",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Guard",
+  "#14"
+ ],
+ "ticker": {
+  "rate": 0.49150177574835,
+  "base": 59231286,
+  "annual": 15500000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Terance Mann Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$59,231,286",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $59,231,286 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/terance-mann",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Terance Mann’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$15.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#115 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "9.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "9.68%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$59.23M",
+    "change": {
+     "text": "+$15,500,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Terance Mann’s Salary Trajectory",
+ "graphIntro": "<p>See how Mann's pay has climbed from <strong>$1m</strong> as a rookie in 2019-20 to <strong>$15.50m</strong> this season. The step came in 2023-24, when his first extension took him from <strong>$1.93m</strong> to <strong>$10.58m</strong>.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,000,000",
+   "cap": "0.92%",
+   "payroll": "Not verified",
+   "draft": "2019 round 2, 48 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,517,984",
+   "cap": "1.39%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 517984,
+    "cap": 0.4746050943741983,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,782,621",
+   "cap": "1.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264637,
+    "cap": 0.19490478207242257,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,930,681",
+   "cap": "1.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 148060,
+    "cap": -0.024419357844879253,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$10,576,923",
+   "cap": "7.78%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 8646242,
+    "cap": 6.21460369595551,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$11,423,077",
+   "cap": "8.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 846154,
+    "cap": 0.3492662453095736,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$15,500,000",
+   "cap": "10.02%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4076923,
+    "cap": 1.8976113662537113,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$15,500,000",
+   "cap": "9.40%",
+   "payroll": "9.68%",
+   "delta": {
+    "salary": 0,
+    "cap": -0.6266658737718753,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "michael-porter-jr",
+   "julius-randle",
+   "dayron-sharpe",
+   "keon-ellis",
+   "moritz-wagner",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "drake-powell",
+   "ben-saraf"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Terance Mann’s Career Earnings Since 2019",
+  "intro": "<p>Mann has signed three contracts, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2024 Veteran Extension",
+    "range": "$15,500,000 – $15,500,000",
+    "facts": [
+     [
+      "Signed",
+      "1 Oct 2024"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$47,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "28",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$15,500,000",
+       "n": 15500000,
+       "ch": {
+        "text": "+$4,076,923",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "10.02%",
+       "n": 10.022826178329,
+       "ch": {
+        "text": "+1.90 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "29",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$15,500,000",
+       "n": 15500000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "9.40%",
+       "n": 9.3961603045568,
+       "ch": {
+        "text": "−0.63 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "9.68%",
+       "n": 9.6840889007358,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2021 Veteran Extension",
+    "range": "$10,576,923 – $11,423,077",
+    "facts": [
+     [
+      "Signed",
+      "12 Oct 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$22,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "26",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$10,576,923",
+       "n": 10576923,
+       "ch": {
+        "text": "+$8,646,242",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.78%",
+       "n": 7.7759485667654,
+       "ch": {
+        "text": "+6.21 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "27",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$11,423,077",
+       "n": 11423077,
+       "ch": {
+        "text": "+$846,154",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.13%",
+       "n": 8.125214812075,
+       "ch": {
+        "text": "+0.35 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2019 Rookie",
+    "range": "$1,000,000 – $1,930,681",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$4,300,602"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "22",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,000,000",
+       "n": 1000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.92%",
+       "n": 0.91625435220817,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "23",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,517,984",
+       "n": 1517984,
+       "ch": {
+        "text": "+$517,984",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "1.39%",
+       "n": 1.3908594465824,
+       "ch": {
+        "text": "+0.47 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "24",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,782,621",
+       "n": 1782621,
+       "ch": {
+        "text": "+$264,637",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.59%",
+       "n": 1.5857642286548,
+       "ch": {
+        "text": "+0.19 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "25",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,930,681",
+       "n": 1930681,
+       "ch": {
+        "text": "+$148,060",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.56%",
+       "n": 1.5613448708099,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Terance Mann Paid in 2026-27?",
+  "html": "<p>Mann earns <strong>$15.50m</strong> in 2026-27, the same figure as last season. He’s third on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll, and there’s a large gap below him. <a href=\"/players/dayron-sharpe/\">Day’Ron Sharpe</a> in fourth is on <strong>$5.50m</strong> less.</p><p>He’s been paid about <strong>$59.23m</strong> across eight seasons. This year’s salary is <strong>9.68%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Terance Mann Beyond 2026?",
+  "html": "<p>Mann is under contract through 2027-28 with no option either way, so nothing is decided until the summer of 2028. He'll be 31 by then, and it would be the first time in his career that other clubs could bid for him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Terance Mann Earn Over Time?",
+  "intro": "<p>A <strong>$15.50m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,291,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$298,077"
+   },
+   {
+    "label": "Per Day",
+    "value": "$42,466"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,769"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$29"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Terance Mann’s Contract Worth at Brooklyn?",
+  "html": "<p>Mann signed a three-year extension on October 1, 2024 worth <strong>$47m</strong>, fully guaranteed, with no option on either side.</p><p>It started in 2025-26 and runs to 2027-28, and it was agreed the day before the season began. Extensions signed at that point are usually the last chance to get a deal done before a player plays himself into a different price.</p>"
+ },
+ "proportions": {
+  "heading": "Terance Mann’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 9.3961603045568,
+    "value": "9.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 9.6840889007358,
+    "value": "9.68%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Mann's <strong>$15.50m</strong> takes up <strong>9.40%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.68%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Veteran Extension",
+   "value": "$47,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Oct 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$47,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Terance Mann",
+   "value": "#14",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Florida State"
+    ],
+    [
+     "Draft",
+     "2019 · Round 2 · No. 48"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Terance Mann Worth?",
+  "html": "<p>Celebrity Net Worth puts Mann’s net worth at around <strong>$4m</strong>, which sits a long way below his <strong>$59.23m</strong> in career earnings.</p><p>His first four seasons paid under <strong>$2m</strong> each, so more than four fifths of that total has arrived since 2023-24. Tax takes close to half of gross pay, and published estimates for players outside the top tier are often years out of date.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Nets Extend Terance Mann?",
+  "html": "<p>Mann is paid <strong>$15.50m</strong> because he defends several positions and never needs the ball, and clubs value that more than the scoring average suggests.</p><ul><li>He guards positions one through four at 6’6″, so a coach can start him next to almost any combination of teammates.</li><li>He cuts and finishes without plays being run for him, which is what makes him easy to fit alongside a primary scorer.</li><li>His outside shooting has never been reliable enough at volume, and that caps the ceiling on what anyone will pay him.</li><li>He went 48th in 2019 and spent four seasons under <strong>$2m</strong>, so his price was anchored low well past the point his role had grown.</li><li>He’s now signed two extensions in a row rather than reaching free agency, and a player who never tests the market rarely finds out what he’s worth.</li></ul><p>He’ll be 31 when this deal ends, having never once been an unrestricted free agent.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

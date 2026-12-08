@@ -1,0 +1,674 @@
+{
+ "slug": "gui-santos",
+ "meta": {
+  "title": "What Is Gui Santos's Salary? Golden State Warriors Pay 2026",
+  "description": "Gui Santos takes a $4,629,630 salary from the Warriors this season, due for free agency in 2029. His current deal is worth $15,000,000 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/gui-santos/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is Gui Santos's Salary? Golden State Warriors Pay 2026",
+   "og:description": "Gui Santos takes a $4,629,630 salary from the Warriors this season, due for free agency in 2029. His current deal is worth $15,000,000 over its full term.",
+   "og:url": "https://nbasalaries.com/players/gui-santos/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630611.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630611.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/gui-santos/",
+     "url": "https://nbasalaries.com/players/gui-santos/",
+     "name": "What Is Gui Santos's Salary? Golden State Warriors Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:44:12+00:00",
+     "dateModified": "2026-09-21T20:35:00+00:00",
+     "description": "Gui Santos takes a $4,629,630 salary from the Warriors this season, due for free agency in 2029. His current deal is worth $15,000,000 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/gui-santos/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/gui-santos/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/gui-santos/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/gui-santos/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Gui Santos"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/gui-santos/#player",
+     "name": "Gui Santos",
+     "url": "https://nbasalaries.com/players/gui-santos/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630611.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630611/"
+     ],
+     "birthDate": "2002-06-22",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4629630
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Gui Santos",
+ "wpId": 920,
+ "accent": "#1D428A",
+ "accentText": "#1D428A",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630611.png",
+ "nbaId": "1630611",
+ "team": {
+  "slug": "golden-state-warriors",
+  "name": "Golden State Warriors"
+ },
+ "identity": [
+  "Forward",
+  "#15"
+ ],
+ "ticker": {
+  "rate": 0.1468046042618,
+  "base": 9772647,
+  "annual": 4629630,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Gui Santos Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$9,772,647",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $9,772,647 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/gui-santos",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Gui Santos’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.63M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#274 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Golden State Warriors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$9.77M",
+    "change": {
+     "text": "+$4,629,630",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Gui Santos’s Salary Trajectory",
+ "graphIntro": "<p>See how Santos's pay has climbed from <strong>$1.03m</strong> in 2023-24 to <strong>$4.63m</strong> this season. The step came this year, when his extension took over from a second-round rookie deal that paid under <strong>$2.25m</strong> in every season it ran.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$1,029,483",
+   "cap": "0.76%",
+   "payroll": "Not verified",
+   "draft": "2022 round 2, 55 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$1,891,857",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 862374,
+    "cap": 0.5888186686129055,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$2,221,677",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329820,
+    "cap": 0.09093717217327812,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$4,629,630",
+   "cap": "2.81%",
+   "payroll": "2.10%",
+   "delta": {
+    "salary": 2407953,
+    "cap": 1.3698879506706236,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Golden State Warriors Salaries",
+  "cta": {
+   "href": "/teams/golden-state-warriors/",
+   "text": "Golden State Warriors"
+  },
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "al-horford",
+   "yaxel-lendeborg",
+   "deanthony-melton",
+   "brandin-podziemski",
+   "gary-payton-ii",
+   "georges-niang",
+   "charles-bassey"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Gui Santos’s Career Earnings Since 2022",
+  "intro": "<p>Santos has signed two contracts, both with Golden State.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2026 Veteran Extension",
+    "range": "$4,629,630 – $4,629,630",
+    "facts": [
+     [
+      "Signed",
+      "28 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$15,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$4,629,630",
+       "n": 4629630,
+       "ch": {
+        "text": "+$2,407,953",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.81%",
+       "n": 2.8064997181152,
+       "ch": {
+        "text": "+1.37 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.10%",
+       "n": 2.0963878243801,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2023 Rookie",
+    "range": "$1,029,483 – $2,221,677",
+    "facts": [
+     [
+      "Signed",
+      "7 Nov 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$5,143,017"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$1,029,483",
+       "n": 1029483,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.76%",
+       "n": 0.75685592665838,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$1,891,857",
+       "n": 1891857,
+       "ch": {
+        "text": "+$862,374",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3456745952713,
+       "ch": {
+        "text": "+0.59 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$2,221,677",
+       "n": 2221677,
+       "ch": {
+        "text": "+$329,820",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4366117674446,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Gui Santos’s Salary With the Warriors?",
+  "html": "<p>Santos earns <strong>$4.63m</strong> in 2026-27, more than double the <strong>$2.22m</strong> he was on last season. He’s tenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and the first season of a new extension is what moved him.</p><p>His career earnings come to <strong>$9.77m</strong> across four seasons, and nearly half of that is this year alone. The salary accounts for <strong>2.10%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Gui Santos Beyond 2026?",
+  "html": "<p>Santos is under contract through 2028-29, with a player option on that last season and a deadline of June 29, 2028. He'll be 26 when it comes round, which is early enough that declining it and signing a longer deal would make sense if he's still starting.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Gui Santos Earn Over Time?",
+  "intro": "<p>A <strong>$4.63m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$385,803"
+   },
+   {
+    "label": "Per Week",
+    "value": "$89,031"
+   },
+   {
+    "label": "Per Day",
+    "value": "$12,684"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$528"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$9"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Gui Santos’s Contract Worth at Golden State?",
+  "html": "<p>Santos signed a three-year extension on February 28, 2026, worth <strong>$15m</strong> and fully guaranteed, with a player option on the final season.</p><p>Golden State used his Bird rights, which the club had built by keeping him on its own contracts since drafting him. Agreeing it in February rather than waiting for the summer meant no other club got to bid, and it started the moment his rookie deal expired.</p>"
+ },
+ "proportions": {
+  "heading": "Gui Santos’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.8064997181152,
+    "value": "2.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.0963878243801,
+    "value": "2.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Santos's <strong>$4.63m</strong> takes up <strong>2.81%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.10%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Veteran Extension",
+   "value": "$15,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "28 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$15,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Gui Santos",
+   "value": "#15",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2022 · Round 2 · No. 55"
+    ],
+    [
+     "Team",
+     "Golden State Warriors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Gui Santos Worth?",
+  "html": "<p>Santos’s net worth is estimated at around <strong>$3.9m</strong>, worked back from his <strong>$9.77m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He was drafted in 2022 but didn’t sign an NBA contract until November 2023, so he has four seasons of pay rather than five. He played professionally in Brazil before that, and those earnings sit outside the NBA record and aren’t counted here.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Warriors Extend Gui Santos?",
+  "html": "<p>Santos is paid <strong>$4.63m</strong> because a second-round pick grew into a rotation player and Golden State moved before anyone else could.</p><ul><li>He went 55th in 2022, which is five picks from the end of the draft, so his first contract was signed through an exception and guaranteed him almost nothing.</li><li>He defends wings and forwards at 6’7″ and cuts hard without the ball, which is the role Golden State’s offense creates most often.</li><li>He came from Brazil with no college season, so his development happened inside the club rather than before it drafted him.</li><li>Keeping him on its own books continuously earned Golden State full Bird rights, and that’s what made a <strong>$15m</strong> extension possible without cap space.</li><li>Signing it in February 2026 meant he never reached restricted free agency, where an outside offer would have set the number.</li></ul><p>The player option on 2028-29 gives him the chance to reprice himself at 26.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,554 @@
+{
+ "slug": "yanic-konan-niederhauser",
+ "meta": {
+  "title": "Yanic Konan Niederhäuser Salary 2026 | LA Clippers",
+  "description": "What is Yanic Konan Niederhäuser's salary? He earns $2,880,960 at the Clippers in 2026-27, due for free agency in 2029, on a $14,091,596 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/yanic-konan-niederhauser/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Yanic Konan Niederhäuser Salary 2026 | LA Clippers",
+   "og:description": "What is Yanic Konan Niederhäuser's salary? He earns $2,880,960 at the Clippers in 2026-27, due for free agency in 2029, on a $14,091,596 contract.",
+   "og:url": "https://nbasalaries.com/players/yanic-konan-niederhauser/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:04:33+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642949.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642949.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/",
+     "url": "https://nbasalaries.com/players/yanic-konan-niederhauser/",
+     "name": "Yanic Konan Niederhäuser Salary 2026 | LA Clippers",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:44:40+00:00",
+     "dateModified": "2026-12-01T23:04:33+00:00",
+     "description": "What is Yanic Konan Niederhäuser's salary? He earns $2,880,960 at the Clippers in 2026-27, due for free agency in 2029, on a $14,091,596 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/yanic-konan-niederhauser/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Yanic Konan Niederhäuser"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/#player",
+     "name": "Yanic Konan Niederhäuser",
+     "url": "https://nbasalaries.com/players/yanic-konan-niederhauser/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642949.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642949/"
+     ],
+     "birthDate": "2003-03-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2880960
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Yanic Konan Niederhäuser",
+ "wpId": 1169,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642949.png",
+ "nbaId": "1642949",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Center",
+  "#14"
+ ],
+ "ticker": {
+  "rate": 0.091354642313546,
+  "base": 5624760,
+  "annual": 2880960,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Yanic Konan Niederhäuser Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,624,760",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,624,760 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/yanic-konan-niederhauser",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Yanic Konan Niederhäuser’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.88M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#354 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.75%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.59%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.62M",
+    "change": {
+     "text": "+$2,880,960",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Yanic Konan Niederhäuser’s Salary Trajectory",
+ "graphIntro": "<p>See how Konan Niederhäuser's pay has moved from <strong>$2.74m</strong> as a rookie in 2025-26 to <strong>$2.88m</strong> this season. Rookie scale contracts rise by a set amount each year, so the step is small.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$2,743,800",
+   "cap": "1.77%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 30 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$2,880,960",
+   "cap": "1.75%",
+   "payroll": "1.59%",
+   "delta": {
+    "salary": 137160,
+    "cap": -0.027785063037565116,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Yanic Konan Niederhäuser’s Career Earnings Since 2025",
+  "intro": "<p>Konan Niederhäuser has signed one contract in two seasons, the rookie deal from the 2025 draft.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2025 Rookie",
+    "range": "$2,743,800 – $2,880,960",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$14,091,596"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$2,743,800",
+       "n": 2743800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.77%",
+       "n": 1.7742342237483,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$2,880,960",
+       "n": 2880960,
+       "ch": {
+        "text": "+$137,160",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.75%",
+       "n": 1.7464491607107,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.59%",
+       "n": 1.5924328398016,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Yanic Konan Niederhäuser’s Salary at the Clippers in 2026-27?",
+  "html": "<p>Konan Niederhäuser earns <strong>$2.88m</strong> in 2026-27, thirteenth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the second year of his rookie contract. It rises from <strong>$2.74m</strong> last season.</p><p>His career earnings come to <strong>$5.62m</strong> across two seasons, both with the Clippers. The salary is <strong>1.59%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Yanic Konan Niederhäuser Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$8.47m</strong>. The Clippers exercised the 2027-28 option before the November 2, 2026 deadline, and 2028-29 is still a club option. The second deadline is October 31, 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Yanic Konan Niederhäuser Earn Over Time?",
+  "intro": "<p>A <strong>$2.88m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$240,080"
+   },
+   {
+    "label": "Per Week",
+    "value": "$55,403"
+   },
+   {
+    "label": "Per Day",
+    "value": "$7,893"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$329"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Yanic Konan Niederhäuser’s Contract With the Clippers?",
+  "html": "<p>Konan Niederhäuser signed a four-year contract worth <strong>$14.09m</strong> with the Clippers on July 7, 2025 on the rookie scale, of which <strong>$5.62m</strong> was guaranteed at signing.</p><p>The third and fourth seasons were club options, and the Clippers exercised the first, worth <strong>$3.02m</strong>, before the November 2, 2026 deadline. The second is due by October 31, 2027. He would reach restricted free agency in 2029 at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Yanic Konan Niederhäuser’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.7464491607107,
+    "value": "1.75%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.5924328398016,
+    "value": "1.59%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Konan Niederhäuser's <strong>$2.88m</strong> takes up <strong>1.75%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.59%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$14,091,596",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$8,643,240"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Yanic Konan Niederhäuser",
+   "value": "#14",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Penn State"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 30"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Yanic Konan Niederhäuser’s Net Worth?",
+  "html": "<p>Konan Niederhäuser’s net worth is estimated at around <strong>$2.25m</strong>, taken from his <strong>$5.62m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Swiss, born in Neuchâtel to an Ivorian father, and came to the United States for college. He played two seasons at Northern Illinois and one at Penn State before the Clippers took him 30th in 2025.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Yanic Konan Niederhäuser Paid on the Rookie Scale?",
+  "html": "<p>Konan Niederhäuser is paid <strong>$2.88m</strong> because the 30th pick sits at the bottom of the rookie scale, and the scale sets the figure before a player does anything.</p><ul><li>He went 30th, the last pick of the first round, which is where the guaranteed money stops.</li><li>He is 6’11” and blocks shots, which is what a club drafts at that stage of the round.</li><li>The first three seasons are now guaranteed, <strong>$8.64m</strong> of the <strong>$14.09m</strong>.</li><li>The Clippers exercised the 2027-28 option before the November 2, 2026 deadline.</li><li>He arrived in the NBA at 22 after three college seasons, older than most first-round picks.</li></ul><p>He is the first Swiss player the Clippers have drafted.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

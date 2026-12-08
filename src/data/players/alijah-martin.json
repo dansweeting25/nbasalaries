@@ -1,0 +1,506 @@
+{
+ "slug": "alijah-martin",
+ "meta": {
+  "title": "Alijah Martin 2026 Salary and Toronto Contract Details",
+  "description": "How much is Alijah Martin's salary? $2,185,116 at the Toronto Raptors for 2026-27, running to free agency in 2028, on a deal worth $4,757,011.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/alijah-martin/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Alijah Martin 2026 Salary and Toronto Contract Details",
+   "og:description": "How much is Alijah Martin's salary? $2,185,116 at the Toronto Raptors for 2026-27, running to free agency in 2028, on a deal worth $4,757,011.",
+   "og:url": "https://nbasalaries.com/players/alijah-martin/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T00:39:44+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642918.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642918.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/alijah-martin/",
+     "url": "https://nbasalaries.com/players/alijah-martin/",
+     "name": "Alijah Martin 2026 Salary and Toronto Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:07:30+00:00",
+     "dateModified": "2026-10-12T00:39:44+00:00",
+     "description": "How much is Alijah Martin's salary? $2,185,116 at the Toronto Raptors for 2026-27, running to free agency in 2028, on a deal worth $4,757,011.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/alijah-martin/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/alijah-martin/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/alijah-martin/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/alijah-martin/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Alijah Martin"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/toronto-raptors/#team",
+     "name": "Toronto Raptors",
+     "url": "https://nbasalaries.com/teams/toronto-raptors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/alijah-martin/#player",
+     "name": "Alijah Martin",
+     "url": "https://nbasalaries.com/players/alijah-martin/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642918.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642918/"
+     ],
+     "birthDate": "2001-12-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2185116
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/toronto-raptors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Alijah Martin",
+ "wpId": 1512,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642918.png",
+ "nbaId": "1642918",
+ "team": {
+  "slug": "toronto-raptors",
+  "name": "Toronto Raptors"
+ },
+ "identity": [
+  "Guard",
+  "#55"
+ ],
+ "ticker": {
+  "rate": 0.069289573820396,
+  "base": 2185116,
+  "annual": 2185116,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Alijah Martin Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,185,116",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,185,116 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/alijah-martin",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Alijah Martin’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.19M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#414 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Toronto Raptors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.19M",
+    "change": {
+     "text": "+$2,185,116",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Alijah Martin’s Salary Trajectory",
+ "graphIntro": "<p>Martin's chart starts at <strong>$2.19m</strong> this season. His first year, 2025-26, is missing because he was on a two-way contract and no figure was published.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$2,185,116",
+   "cap": "1.32%",
+   "payroll": "1.09%",
+   "draft": "2025 round 2, 39 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Toronto Raptors Salaries",
+  "cta": {
+   "href": "/teams/toronto-raptors/",
+   "text": "Toronto Raptors"
+  },
+  "players": [
+   "kawhi-leonard",
+   "scottie-barnes",
+   "immanuel-quickley",
+   "rj-barrett",
+   "jakob-poeltl",
+   "collin-murray-boyles",
+   "allen-graves",
+   "kyle-anderson",
+   "jakobe-walter",
+   "trayce-jackson-davis",
+   "jamal-shead",
+   "jamison-battle"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Alijah Martin’s Career Earnings Since 2025",
+  "intro": "<p>Martin has signed two contracts in two seasons, both with Toronto.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2026 Free Agent",
+    "range": "$2,185,116 – $2,185,116",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$4,757,011"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$2,185,116",
+       "n": 2185116,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.32%",
+       "n": 1.3246258206485,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.09%",
+       "n": 1.0861017334118,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Alijah Martin’s Salary at Toronto in 2026-27?",
+  "html": "<p>Martin earns <strong>$2.19m</strong> in 2026-27, thirteenth at <a href=\"/teams/toronto-raptors/\">Toronto</a> and the first year of a new two-year contract.</p><p>It is the first published salary of his career. His rookie season was spent on a two-way contract with no figure. The salary is <strong>1.09%</strong> of the club’s <strong>$201.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Alijah Martin Beyond 2026?",
+  "html": "<p>One more season follows this one, a player option carrying <strong>$500k</strong> guaranteed that becomes full on January 10, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Alijah Martin Earn Over Time?",
+  "intro": "<p>A <strong>$2.19m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$182,093"
+   },
+   {
+    "label": "Per Week",
+    "value": "$42,021"
+   },
+   {
+    "label": "Per Day",
+    "value": "$5,987"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$249"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Alijah Martin’s Contract Worth?",
+  "html": "<p>Martin signed a two-year contract worth <strong>$4.76m</strong> with Toronto in 2026 at the veteran minimum, of which <strong>$2.69m</strong> is guaranteed.</p><p>The second season is a player option carrying <strong>$500k</strong> guaranteed, which becomes full on January 10, 2028. He would reach free agency in 2028 at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Alijah Martin’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.3246258206485,
+    "value": "1.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.0861017334118,
+    "value": "1.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Martin's <strong>$2.19m</strong> takes up <strong>1.32%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.09%</strong> of the Raptors' <strong>$201.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$4,757,011",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$2,685,116"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Alijah Martin",
+   "value": "#55",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "Florida Atlantic; Florida"
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 39"
+    ],
+    [
+     "Team",
+     "Toronto Raptors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Alijah Martin’s Net Worth?",
+  "html": "<p>Martin’s net worth is estimated at around <strong>$870k</strong>, taken from the <strong>$2.19m</strong> recorded against his name. His first season carries no published salary, so the real figure is higher.</p><p>He played at Florida Atlantic and then Florida, and Toronto took him 39th in 2025, six months after he turned 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$870k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Alijah Martin on $2.19m in 2026-27?",
+  "html": "<p>Martin is paid <strong>$2.19m</strong> because a second-round pick who plays his way off a two-way contract gets a standard deal at the veteran minimum.</p><ul><li>He went 39th in 2025, early in the second round.</li><li>His first season was on a two-way contract with no published salary.</li><li>The new deal is <strong>$4.76m</strong> across two years.</li><li><strong>$2.69m</strong> of that is guaranteed.</li><li>The second season is a player option, so he decides on it.</li></ul><p>He has never been paid by another club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

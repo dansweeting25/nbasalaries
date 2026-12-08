@@ -1,0 +1,1903 @@
+{
+ "slug": "new-orleans-pelicans",
+ "meta": {
+  "title": "New Orleans Pelicans Salaries 2026-27, $196.5M Wage Bill",
+  "description": "New Orleans Pelicans salaries total $196,525,927 for 2026-27. Browse all 18 contracts on the roster, with Zion Williamson top on $42,166,510.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "New Orleans Pelicans Salaries 2026-27, $196.5M Wage Bill",
+   "og:description": "New Orleans Pelicans salaries total $196,525,927 for 2026-27. Browse all 18 contracts on the roster, with Zion Williamson top on $42,166,510.",
+   "og:url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-11T23:17:37+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/new-orleans-pelicans-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "name": "New Orleans Pelicans Salaries 2026-27, $196.5M Wage Bill",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/new-orleans-pelicans-logo.png",
+     "datePublished": "2026-09-14T04:53:39+00:00",
+     "dateModified": "2026-10-11T23:17:37+00:00",
+     "description": "New Orleans Pelicans salaries total $196,525,927 for 2026-27. Browse all 18 contracts on the roster, with Zion Williamson top on $42,166,510.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/new-orleans-pelicans/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/new-orleans-pelicans-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/new-orleans-pelicans-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "New Orleans Pelicans"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
+     "name": "New Orleans Pelicans",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612740/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/aj-johnson/#player",
+       "name": "AJ Johnson",
+       "url": "https://nbasalaries.com/players/aj-johnson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/bennedict-mathurin/#player",
+       "name": "Bennedict Mathurin",
+       "url": "https://nbasalaries.com/players/bennedict-mathurin/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/bryce-mcgowens/#player",
+       "name": "Bryce McGowens",
+       "url": "https://nbasalaries.com/players/bryce-mcgowens/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/deandre-jordan/#player",
+       "name": "DeAndre Jordan",
+       "url": "https://nbasalaries.com/players/deandre-jordan/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/dejounte-murray/#player",
+       "name": "Dejounte Murray",
+       "url": "https://nbasalaries.com/players/dejounte-murray/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/derik-queen/#player",
+       "name": "Derik Queen",
+       "url": "https://nbasalaries.com/players/derik-queen/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/herbert-jones/#player",
+       "name": "Herbert Jones",
+       "url": "https://nbasalaries.com/players/herbert-jones/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jaron-pierre-jr/#player",
+       "name": "Jaron Pierre Jr.",
+       "url": "https://nbasalaries.com/players/jaron-pierre-jr/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jeremiah-fears/#player",
+       "name": "Jeremiah Fears",
+       "url": "https://nbasalaries.com/players/jeremiah-fears/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jordan-poole/#player",
+       "name": "Jordan Poole",
+       "url": "https://nbasalaries.com/players/jordan-poole/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/julian-reese/#player",
+       "name": "Julian Reese",
+       "url": "https://nbasalaries.com/players/julian-reese/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/karlo-matkovic/#player",
+       "name": "Karlo Matković",
+       "url": "https://nbasalaries.com/players/karlo-matkovic/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/kobe-bufkin/#player",
+       "name": "Kobe Bufkin",
+       "url": "https://nbasalaries.com/players/kobe-bufkin/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/malik-dia/#player",
+       "name": "Malik Dia",
+       "url": "https://nbasalaries.com/players/malik-dia/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/saddiq-bey/#player",
+       "name": "Saddiq Bey",
+       "url": "https://nbasalaries.com/players/saddiq-bey/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/trendon-watford/#player",
+       "name": "Trendon Watford",
+       "url": "https://nbasalaries.com/players/trendon-watford/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/trey-murphy-iii/#player",
+       "name": "Trey Murphy III",
+       "url": "https://nbasalaries.com/players/trey-murphy-iii/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/yves-missi/#player",
+       "name": "Yves Missi",
+       "url": "https://nbasalaries.com/players/yves-missi/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/zion-williamson/#player",
+       "name": "Zion Williamson",
+       "url": "https://nbasalaries.com/players/zion-williamson/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 1144,
+ "accent": "#0C2340",
+ "name": "New Orleans Pelicans",
+ "h1": "New Orleans Pelicans Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Western Conference · Southwest Division",
+ "nbaTeamId": "1610612740",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$196.53M",
+   "note": "#16 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$196.67M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "+$9.07M",
+    "dir": "up"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "119.23%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−2.09 pp",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "55.46%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "How Much Have the Pelicans Spent Each Season?",
+  "intro": "<p>Track New Orleans Pelicans payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 147340203,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 164937685,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 177005502,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 171332025,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 183649143,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 187602890,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 205279998,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 196674755,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/new-orleans-pelicans/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "+$17.60M",
+     "dir": "up",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "+$6.39M",
+     "dir": "up",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$16.27M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "New Orleans Pelicans Salaries by Player in 2026-27",
+  "intro": "<p>New Orleans Pelicans have 15 standard contracts in this snapshot, with $196.53M in active cap charges. Zion Williamson carries the largest cap hit at $42.17M.</p>",
+  "players": [
+   "zion-williamson",
+   "jordan-poole",
+   "dejounte-murray",
+   "trey-murphy-iii",
+   "herbert-jones",
+   "jeremiah-fears",
+   "bennedict-mathurin",
+   "saddiq-bey",
+   "derik-queen",
+   "deandre-jordan",
+   "yves-missi",
+   "aj-johnson",
+   "trendon-watford",
+   "bryce-mcgowens",
+   "karlo-matkovic"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "jaron-pierre-jr",
+     "name": "Jaron Pierre Jr.",
+     "pos": "F",
+     "nba": "1643555",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "malik-dia",
+     "name": "Malik Dia",
+     "pos": "F",
+     "nba": "1643738",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "julian-reese",
+     "name": "Julian Reese",
+     "pos": "PF",
+     "nba": "1642882",
+     "type": "Two-way",
+     "salary": "$678,882"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "How Does the New Orleans Pelicans’ Payroll Compare With Southwest Rivals?",
+  "intro": "<p>Explore the other Southwest Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "What Is the New Orleans Pelicans’ Payroll in 2026-27?",
+  "prose": "<p>New Orleans Pelicans salaries put <strong>$196.67 million</strong> on the books for 2026–27, which is <strong>$31.71 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$0.15 million</strong> in dead cap on top of a standard roster of <strong>$196.53 million</strong>.</p><p>Zion Williamson tops the payroll at <strong>$42.17 million</strong>, ahead of Jordan Poole on <strong>$34.04 million</strong> and Dejounte Murray on <strong>$28.77 million</strong>, together about <strong>53.4%</strong> of the roster total. Their tax salary is <strong>$3.75 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$5.92 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The New Orleans Pelicans standard roster accounts for $196.53M. Add $0.15M in dead cap to reach $196.67M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$31.71M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 98.127384896322,
+    "status": "$3.75M below",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 97.166976532785,
+    "status": "$5.92M below",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 91.613162761744,
+    "status": "$18.59M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$0.00M",
+   "rate": "Standard tax rates",
+   "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Below tax"
+    ],
+    [
+     "2023–24",
+     "Below tax"
+    ],
+    [
+     "2024–25",
+     "Below tax"
+    ],
+    [
+     "2025–26",
+     "Below tax"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "",
+   "bands": []
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $22.92M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "How Have the Pelicans Spent Across Different Eras?",
+  "items": [
+   {
+    "title": "2002 · New Orleans NBA Era",
+    "html": "<p>The franchise’s New Orleans record begins with the 2002–03 season.</p>"
+   },
+   {
+    "title": "2013 · The Pelicans Name",
+    "html": "<p>New Orleans adopted the Pelicans identity in 2013.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $147.34M to $187.60M. The current roster puts 55.46% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "What Contracts Do the Pelicans Have on the Books?",
+  "prose": "<p>The contracts the Pelicans have on the books run mostly to 2027–28. Williamson’s designated rookie extension is worth <strong>$197.23 million</strong> and Murray’s veteran extension <strong>$114.24 million</strong>, both ending that season.</p><p>Four deals expire after this one: Jordan Poole, AJ Johnson, Trendon Watford and Karlo Matković. Johnson joined the list on October 20, when New Orleans declined his 2027–28 club option. Herbert Jones and Saddiq Bey are carried furthest, to 2029–30, after Bey signed a three-year, <strong>$55.50 million</strong> extension in September. Trey Murphy III, Jeremiah Fears and Derik Queen run to 2028–29.</p><p>For each player’s 2026–27 figure, see the full list of New Orleans Pelicans salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "zion-williamson",
+    "name": "Zion Williamson",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$42.17M",
+      "badge": "",
+      "detail": [
+       "$42,166,510 scheduled cap charge.",
+       "Protected salary: $42,166,510"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$44.89M",
+      "badge": "",
+      "detail": [
+       "$44,886,930 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jordan-poole",
+    "name": "Jordan Poole",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$34.04M",
+      "badge": "",
+      "detail": [
+       "$34,044,642 scheduled cap charge.",
+       "Protected salary: $34,044,642"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "dejounte-murray",
+    "name": "Dejounte Murray",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$32.79M",
+      "badge": "",
+      "detail": [
+       "$32,785,071 scheduled cap charge.",
+       "Protected salary: $28,767,536"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$30.75M",
+      "badge": "PO",
+      "detail": [
+       "$30,751,504 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $30,751,504"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "trey-murphy-iii",
+    "name": "Trey Murphy III",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$27.00M",
+      "badge": "",
+      "detail": [
+       "$27,000,000 scheduled cap charge.",
+       "Protected salary: $27,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$29.00M",
+      "badge": "",
+      "detail": [
+       "$29,000,000 scheduled cap charge.",
+       "Protected salary: $29,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$31.00M",
+      "badge": "",
+      "detail": [
+       "$31,000,000 scheduled cap charge.",
+       "Protected salary: $31,000,000"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "herbert-jones",
+    "name": "Herb Jones",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$14.90M",
+      "badge": "",
+      "detail": [
+       "$14,898,786 scheduled cap charge.",
+       "Protected salary: $14,898,786"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$20.86M",
+      "badge": "",
+      "detail": [
+       "$20,858,300 scheduled cap charge.",
+       "Protected salary: $20,858,300"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$22.53M",
+      "badge": "",
+      "detail": [
+       "$22,526,964 scheduled cap charge.",
+       "Protected salary: $22,526,964"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$24.20M",
+      "badge": "PO",
+      "detail": [
+       "$24,195,628 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $24,195,628"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jeremiah-fears",
+    "name": "Jeremiah Fears",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.90M",
+      "badge": "",
+      "detail": [
+       "$7,896,240 scheduled cap charge.",
+       "Protected salary: $7,896,240"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$8.27M",
+      "badge": "",
+      "detail": [
+       "$8,271,960 scheduled cap charge.",
+       "Protected salary: $8,271,960"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$10.51M",
+      "badge": "TO",
+      "detail": [
+       "$10,505,389 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "bennedict-mathurin",
+    "name": "Bennedict Mathurin",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.80M",
+      "badge": "",
+      "detail": [
+       "$7,804,878 scheduled cap charge.",
+       "Protected salary: $7,804,878"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$8.20M",
+      "badge": "PO",
+      "detail": [
+       "$8,195,122 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $8,195,122"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "saddiq-bey",
+    "name": "Saddiq Bey",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$6.56M",
+      "badge": "",
+      "detail": [
+       "$6,557,080 scheduled cap charge.",
+       "Protected salary: $6,440,678"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$20.11M",
+      "badge": "EST",
+      "detail": [
+       "$20,108,695 scheduled cap charge.",
+       "Protected salary: $20,108,695"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$18.50M",
+      "badge": "EST",
+      "detail": [
+       "$18,500,000 scheduled cap charge.",
+       "Protected salary: $18,500,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$16.89M",
+      "badge": "EST",
+      "detail": [
+       "$16,891,305 scheduled cap charge.",
+       "Protected salary: $16,891,305"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "derik-queen",
+    "name": "Derik Queen",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.42M",
+      "badge": "",
+      "detail": [
+       "$5,416,080 scheduled cap charge.",
+       "Protected salary: $5,416,080"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.67M",
+      "badge": "",
+      "detail": [
+       "$5,673,840 scheduled cap charge.",
+       "Protected salary: $5,673,840"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.11M",
+      "badge": "TO",
+      "detail": [
+       "$8,107,918 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "deandre-jordan",
+    "name": "DeAndre Jordan",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$3.88M",
+      "badge": "",
+      "detail": [
+       "$3,876,529 scheduled cap charge.",
+       "Protected salary: $3,876,529"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$4.07M",
+      "badge": "",
+      "detail": [
+       "$4,070,355 scheduled cap charge.",
+       "Protected salary: $4,070,355"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "yves-missi",
+    "name": "Yves Missi",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$3.51M",
+      "badge": "",
+      "detail": [
+       "$3,512,760 scheduled cap charge.",
+       "Protected salary: $3,512,760"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.60M",
+      "badge": "",
+      "detail": [
+       "$5,595,827 scheduled cap charge.",
+       "Protected salary: $5,595,827"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "aj-johnson",
+    "name": "AJ Johnson",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$3.24M",
+      "badge": "",
+      "detail": [
+       "$3,237,120 scheduled cap charge.",
+       "Protected salary: $3,237,120"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "bryce-mcgowens",
+    "name": "Bryce McGowens",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.58M",
+      "badge": "",
+      "detail": [
+       "$2,584,539 scheduled cap charge.",
+       "Protected salary: $2,584,539"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$2.93M",
+      "badge": "TO",
+      "detail": [
+       "$2,934,742 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "trendon-watford",
+    "name": "Trendon Watford",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $500,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "karlo-matkovic",
+    "name": "Karlo Matkovic",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.30M",
+      "badge": "",
+      "detail": [
+       "$2,296,271 scheduled cap charge.",
+       "Protected salary: $2,296,271"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$180.35M",
+    "rank": "#20 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$90.64M",
+    "rank": "#20 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$41.09M",
+    "rank": "#21 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "New Orleans Pelicans’ Payroll Against the Rest of the League",
+  "intro": "<p>New Orleans Pelicans rank #19 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "Common Questions About Pelicans Salaries",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the New Orleans Pelicans?",
+    "a": "<p>Zion Williamson has the largest current cap hit at $42,166,510. His listed cash salary is $42,166,510.</p>"
+   },
+   {
+    "q": "What Is the New Orleans Pelicans Payroll?",
+    "a": "<p>The active roster cap payroll is $196,525,927 for 2026–27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 119.13% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/new-orleans-pelicans/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/pelicans/news/5-things-to-know-about-the-pelicans-on-sept-30-2024\">www.nba.com</a></li><li><a href=\"https://www.nba.com/pelicans/news/new-orleans-pelicans-officially-adopt-new-namesake\">www.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/new-orleans-pelicans/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/pelicans/news/5-things-to-know-about-the-pelicans-on-sept-30-2024",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/pelicans/news/new-orleans-pelicans-officially-adopt-new-namesake",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

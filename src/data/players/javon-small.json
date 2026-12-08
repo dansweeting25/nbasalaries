@@ -1,0 +1,506 @@
+{
+ "slug": "javon-small",
+ "meta": {
+  "title": "Javon Small Salary 2026 and Grizzlies Contract Explained",
+  "description": "Javon Small earns a $678,882 salary at the Memphis Grizzlies in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/javon-small/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Javon Small Salary 2026 and Grizzlies Contract Explained",
+   "og:description": "Javon Small earns a $678,882 salary at the Memphis Grizzlies in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+   "og:url": "https://nbasalaries.com/players/javon-small/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:30:56+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642914.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642914.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/javon-small/",
+     "url": "https://nbasalaries.com/players/javon-small/",
+     "name": "Javon Small Salary 2026 and Grizzlies Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:40:36+00:00",
+     "dateModified": "2026-12-02T23:30:56+00:00",
+     "description": "Javon Small earns a $678,882 salary at the Memphis Grizzlies in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/javon-small/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/javon-small/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/javon-small/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/javon-small/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Javon Small"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/memphis-grizzlies/#team",
+     "name": "Memphis Grizzlies",
+     "url": "https://nbasalaries.com/teams/memphis-grizzlies/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/javon-small/#player",
+     "name": "Javon Small",
+     "url": "https://nbasalaries.com/players/javon-small/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642914.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642914/"
+     ],
+     "birthDate": "2002-12-19",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/memphis-grizzlies/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Javon Small",
+ "wpId": 1279,
+ "accent": "#5D76A9",
+ "accentText": "#556C9B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642914.png",
+ "nbaId": "1642914",
+ "team": {
+  "slug": "memphis-grizzlies",
+  "name": "Memphis Grizzlies"
+ },
+ "identity": [
+  "Guard",
+  "#10"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Javon Small Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/javon-small",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Javon Small’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.56%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Memphis Grizzlies"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Javon Small’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.56%",
+   "draft": "2025 round 2, 48 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Memphis Grizzlies Salaries",
+  "cta": {
+   "href": "/teams/memphis-grizzlies/",
+   "text": "Memphis Grizzlies"
+  },
+  "players": [
+   "jerami-grant",
+   "isaiah-stewart",
+   "cameron-boozer",
+   "ty-jerome",
+   "quinten-post",
+   "taylor-hendricks",
+   "zach-edey",
+   "cedric-coward",
+   "kris-murray",
+   "karim-lopez",
+   "olivier-maxence-prosper",
+   "scotty-pippen-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Javon Small’s Career Earnings Since 2025",
+  "intro": "<p>Small has signed one contract, the two-way deal Memphis gave him after the 2025 draft.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2025 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.56%",
+       "n": 0.56314896364405,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Javon Small’s Salary With the Grizzlies?",
+  "html": "<p>Small earns <strong>$679k</strong> in 2026-27 on a two-way contract, the same figure as Mashack. Richie Saunders, the third two-way player at <a href=\"/teams/memphis-grizzlies/\">Memphis</a>, earns <strong>$609k</strong> because he signed in November and his pay is prorated.</p><p>His first season published no figure, so this is the whole of his published career earnings. Two-way contracts sit outside the salary cap, so the figure is not counted in the club’s <strong>$120.55m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Javon Small Beyond 2026?",
+  "html": "<p>The contract ends after this season. Memphis can convert it to a standard deal at any point, and can end it at almost no cost.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Javon Small Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Javon Small’s Contract With the Grizzlies?",
+  "html": "<p>Small is in the second season of a two-way contract he signed with Memphis in 2025, covering that season and this one.</p><p>Two seasons is unusual on a deal of this kind and gives the club a second look at him without committing a roster place. Every two-way contract pays the same figure.</p>"
+ },
+ "proportions": {
+  "heading": "Javon Small’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.56314896364405,
+    "value": "0.56%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Small's <strong>$679k</strong> is equal to <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so his salary is not counted in the Grizzlies' <strong>$120.55m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Two-way",
+   "value": "$0",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Javon Small",
+   "value": "#10",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-1"
+    ],
+    [
+     "College",
+     "West Virginia"
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 48"
+    ],
+    [
+     "Team",
+     "Memphis Grizzlies"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Javon Small’s Net Worth in 2026?",
+  "html": "<p>Small’s net worth is estimated at around <strong>$272k</strong>, taken from the <strong>$679k</strong> he is contracted to earn this season. Nothing he was paid last year was published.</p><p>He played at East Carolina and Oklahoma State before a final season at West Virginia. Memphis took him 48th in 2025, six months after he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$272k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Javon Small on a Two-Way Contract?",
+  "html": "<p>Small is paid <strong>$679k</strong> because the collective agreement fixes what a two-way contract pays, and a 48th pick is rarely offered anything else.</p><ul><li>He went 48th in 2025, where clubs almost never commit a standard roster place.</li><li>The contract covers two seasons, so Memphis has longer than usual to decide about him.</li><li>He is 6’1″ and 190 pounds, small for a guard at this level.</li><li>He played at three colleges across four seasons.</li><li>Most of his basketball last season was played in the development league.</li></ul><p>He is one of three players on a two-way contract at Memphis this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,578 @@
+{
+ "slug": "moussa-cisse",
+ "meta": {
+  "title": "Moussa Cisse Salary 2026 | Dallas Contract and Pay",
+  "description": "Moussa Cisse's salary is $2,185,116 at the Dallas Mavericks in 2026-27, fully guaranteed since October 1, on a two-year, $4,757,011 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/moussa-cisse/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Moussa Cisse Salary 2026 | Dallas Contract and Pay",
+   "og:description": "Moussa Cisse's salary is $2,185,116 at the Dallas Mavericks in 2026-27, fully guaranteed since October 1, on a two-year, $4,757,011 contract.",
+   "og:url": "https://nbasalaries.com/players/moussa-cisse/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T00:20:39+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630619.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630619.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/moussa-cisse/",
+     "url": "https://nbasalaries.com/players/moussa-cisse/",
+     "name": "Moussa Cisse Salary 2026 | Dallas Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:21:09+00:00",
+     "dateModified": "2026-10-12T00:20:39+00:00",
+     "description": "Moussa Cisse's salary is $2,185,116 at the Dallas Mavericks in 2026-27, fully guaranteed since October 1, on a two-year, $4,757,011 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/moussa-cisse/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/moussa-cisse/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/moussa-cisse/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/moussa-cisse/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Moussa Cisse"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/moussa-cisse/#player",
+     "name": "Moussa Cisse",
+     "url": "https://nbasalaries.com/players/moussa-cisse/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630619.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630619/"
+     ],
+     "birthDate": "2002-09-10",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2185116
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Moussa Cisse",
+ "wpId": 1238,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630619.png",
+ "nbaId": "1630619",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Center",
+  "#30"
+ ],
+ "ticker": {
+  "rate": 0.069289573820396,
+  "base": 2270416,
+  "annual": 2185116,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Moussa Cisse Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,270,416",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,270,416 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/moussa-cisse",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Moussa Cisse’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.19M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#414 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.23%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.27M",
+    "change": {
+     "text": "+$2,185,116",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Moussa Cisse’s Salary Trajectory",
+ "graphIntro": "<p>See how Cisse's pay has moved from <strong>$85k</strong> on a two-way deal in 2025-26 to <strong>$2.19m</strong> this season.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$85,300",
+   "cap": "0.06%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$2,185,116",
+   "cap": "1.32%",
+   "payroll": "1.23%",
+   "delta": {
+    "salary": 2099816,
+    "cap": 1.2694679449703594,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "kyrie-irving",
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Moussa Cisse’s Career Earnings",
+  "intro": "<p>Cisse has signed three contracts in two seasons, every one of them at Dallas.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2026 Free Agent",
+    "range": "$2,185,116 – $2,185,116",
+    "facts": [
+     [
+      "Signed",
+      "22 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$4,757,011"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$2,185,116",
+       "n": 2185116,
+       "ch": {
+        "text": "+$2,099,816",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.32%",
+       "n": 1.3246258206485,
+       "ch": {
+        "text": "+1.27 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.23%",
+       "n": 1.2331732844036,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2025 Two-way",
+    "range": "$85,300 – $85,300",
+    "facts": [
+     [
+      "Signed",
+      "18 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$85,300",
+       "n": 85300,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.06%",
+       "n": 0.055157875678157,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Moussa Cisse’s 2026-27 Salary?",
+  "html": "<p>Cisse earns <strong>$2.19m</strong> in 2026-27 at <a href=\"/teams/dallas-mavericks/\">Dallas</a>, and it became fully guaranteed on October 1, 2026, when he stayed on the roster past the contract’s guarantee date.</p><p>The salary is <strong>1.23%</strong> of the club’s <strong>$177.19m</strong> payroll and <strong>1.32%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Moussa Cisse Beyond 2026?",
+  "html": "<p>This season is fully guaranteed. The final season, 2027-28, is worth <strong>$2.57m</strong> and still non-guaranteed, and he is due to become a free agent in 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Moussa Cisse Earn Over Time?",
+  "intro": "<p>A <strong>$2.19m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$182,093"
+   },
+   {
+    "label": "Per Week",
+    "value": "$42,021"
+   },
+   {
+    "label": "Per Day",
+    "value": "$5,987"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$249"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Moussa Cisse’s Contract at Dallas?",
+  "html": "<p>Cisse’s two-year Dallas contract is worth <strong>$4.76m</strong> at the veteran minimum: <strong>$2.19m</strong> in 2026-27 and <strong>$2.57m</strong> in 2027-28.</p><p>This season became fully guaranteed on October 1, 2026, up from <strong>$1.09m</strong> protected before that date. The second season is still non-guaranteed.</p>"
+ },
+ "proportions": {
+  "heading": "Moussa Cisse’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.3246258206485,
+    "value": "1.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.2331732844036,
+    "value": "1.23%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Cisse's <strong>$2.19m</strong> takes up <strong>1.32%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.23%</strong> of the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$4,757,011",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "22 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$2,185,116"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Moussa Cisse",
+   "value": "#30",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Memphis"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Moussa Cisse’s Net Worth in 2026?",
+  "html": "<p>Cisse’s net worth is estimated at around <strong>$910k</strong>, taken from the <strong>$2.27m</strong> he has been paid or is contracted to earn. Almost all of that is this season.</p><p>He is from Guinea and played college basketball at Oklahoma State, Ole Miss and Memphis. He went undrafted and Dallas is the only club he has been on.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$910k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Moussa Cisse Paid $2.19m?",
+  "html": "<p>Cisse is paid <strong>$2.19m</strong> because the veteran minimum is what a club offers a player it has already had on a training camp deal and a two-way, and guarantee dates do the rest of the work.</p><ul><li>He went undrafted, so no club owed him a guaranteed dollar.</li><li>His two-way season paid him <strong>$85k</strong>, which is a few weeks on an NBA roster.</li><li>Nothing in this contract was guaranteed on the day he signed it.</li><li>This season’s salary became fully guaranteed on October 1, 2026.</li><li>Dallas already pays Gafford, Lively, Aldama and Johnson to play near the basket.</li></ul><p>He has signed three contracts with Dallas and no other club has signed him at all.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

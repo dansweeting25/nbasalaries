@@ -1,0 +1,626 @@
+{
+ "slug": "bryce-mcgowens",
+ "meta": {
+  "title": "Bryce McGowens Salary 2026 | New Orleans Contract and Pay",
+  "description": "What is Bryce McGowens's salary? He earns $2,584,539 at the New Orleans Pelicans in 2026-27, running to free agency in 2028, on a $6,243,879 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/bryce-mcgowens/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Bryce McGowens Salary 2026 | New Orleans Contract and Pay",
+   "og:description": "What is Bryce McGowens's salary? He earns $2,584,539 at the New Orleans Pelicans in 2026-27, running to free agency in 2028, on a $6,243,879 contract.",
+   "og:url": "https://nbasalaries.com/players/bryce-mcgowens/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:31:35+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631121.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631121.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/bryce-mcgowens/",
+     "url": "https://nbasalaries.com/players/bryce-mcgowens/",
+     "name": "Bryce McGowens Salary 2026 | New Orleans Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:42:41+00:00",
+     "dateModified": "2026-12-02T00:31:35+00:00",
+     "description": "What is Bryce McGowens's salary? He earns $2,584,539 at the New Orleans Pelicans in 2026-27, running to free agency in 2028, on a $6,243,879 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/bryce-mcgowens/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/bryce-mcgowens/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/bryce-mcgowens/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/bryce-mcgowens/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bryce McGowens"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
+     "name": "New Orleans Pelicans",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/bryce-mcgowens/#player",
+     "name": "Bryce McGowens",
+     "url": "https://nbasalaries.com/players/bryce-mcgowens/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631121.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631121/"
+     ],
+     "birthDate": "2002-11-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2584539
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Bryce McGowens",
+ "wpId": 1351,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631121.png",
+ "nbaId": "1631121",
+ "team": {
+  "slug": "new-orleans-pelicans",
+  "name": "New Orleans Pelicans"
+ },
+ "identity": [
+  "Guard",
+  "#11"
+ ],
+ "ticker": {
+  "rate": 0.081955194063927,
+  "base": 5379403,
+  "annual": 2584539,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Bryce McGowens Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,379,403",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,379,403 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/bryce-mcgowens",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Bryce McGowens’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.58M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#377 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#14 within New Orleans Pelicans"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.38M",
+    "change": {
+     "text": "+$2,584,539",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Bryce McGowens’s Salary Trajectory",
+ "graphIntro": "<p>See how McGowens's pay has moved from <strong>$1.08m</strong> as a rookie in 2022-23 to <strong>$2.58m</strong> this season. The two seasons in between are missing because he spent them on two-way contracts, which published no figures.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$1,075,000",
+   "cap": "0.87%",
+   "payroll": "Not verified",
+   "draft": "2022 round 2, 40 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$1,719,864",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 644864,
+    "cap": 0.3950563907255066,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$2,584,539",
+   "cap": "1.57%",
+   "payroll": "1.32%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More New Orleans Pelicans Salaries",
+  "cta": {
+   "href": "/teams/new-orleans-pelicans/",
+   "text": "New Orleans Pelicans"
+  },
+  "players": [
+   "zion-williamson",
+   "jordan-poole",
+   "dejounte-murray",
+   "trey-murphy-iii",
+   "herbert-jones",
+   "jeremiah-fears",
+   "bennedict-mathurin",
+   "saddiq-bey",
+   "derik-queen",
+   "deandre-jordan",
+   "yves-missi",
+   "aj-johnson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Bryce McGowens’s Career Earnings Since 2022",
+  "intro": "<p>McGowens has signed five contracts in five seasons, at Charlotte, Portland and New Orleans.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2026 Rest-of-season",
+    "range": "$2,584,539 – $2,584,539",
+    "facts": [
+     [
+      "Signed",
+      "20 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$6,243,879"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$2,584,539",
+       "n": 2584539,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.57%",
+       "n": 1.5667575972503,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.32%",
+       "n": 1.3151135015381,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2023 Rest-of-season",
+    "range": "$1,075,000 – $1,719,864",
+    "facts": [
+     [
+      "Signed",
+      "26 Feb 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$7,002,014"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "19",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$1,075,000",
+       "n": 1075000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.87%",
+       "n": 0.86935425174882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$1,719,864",
+       "n": 1719864,
+       "ch": {
+        "text": "+$644,864",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644106424743,
+       "ch": {
+        "text": "+0.40 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Bryce McGowens’s Salary With the Pelicans?",
+  "html": "<p>McGowens earns <strong>$2.58m</strong> in 2026-27, fourteenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the first salary he has been paid in three years.</p><p>His published career earnings come to <strong>$5.38m</strong> across five seasons. The salary is <strong>1.32%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Bryce McGowens Beyond 2026?",
+  "html": "<p>One season remains after this one, a club option worth <strong>$2.93m</strong> with a deadline of June 29, 2027. He would reach free agency in 2028 at 25.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Bryce McGowens Earn Over Time?",
+  "intro": "<p>A <strong>$2.58m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$215,378"
+   },
+   {
+    "label": "Per Week",
+    "value": "$49,703"
+   },
+   {
+    "label": "Per Day",
+    "value": "$7,081"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$295"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Bryce McGowens’s Contract at New Orleans?",
+  "html": "<p>McGowens is in the second year of a three-year contract worth <strong>$6.24m</strong> that he signed with New Orleans in February 2026 out of the non-taxpayer mid-level exception, of which <strong>$3.31m</strong> is guaranteed.</p><p>The last season is a club option with a deadline of June 29, 2027. He reaches free agency in 2028 at 25.</p>"
+ },
+ "proportions": {
+  "heading": "Bryce McGowens’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.5667575972503,
+    "value": "1.57%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.3151135015381,
+    "value": "1.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>McGowens's <strong>$2.58m</strong> takes up <strong>1.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.32%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rest-of-season",
+   "value": "$6,243,879",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$3,309,137"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Bryce McGowens",
+   "value": "#11",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Nebraska"
+    ],
+    [
+     "Draft",
+     "2022 · Round 2 · No. 40"
+    ],
+    [
+     "Team",
+     "New Orleans Pelicans"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Bryce McGowens Worth?",
+  "html": "<p>McGowens’s net worth is estimated at around <strong>$2.15m</strong>, taken from his <strong>$5.38m</strong> in published career earnings. Two of his five seasons published no figure at all.</p><p>He played one season at Nebraska and <a href=\"/teams/charlotte-hornets/\">Charlotte</a> took him 40th in 2022, five months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Bryce McGowens on a Rest-of-Season Contract?",
+  "html": "<p>McGowens is paid <strong>$2.58m</strong> because two seasons on two-way contracts leaves a player with no standing, and the mid-level exception is what a club uses to bring him back.</p><ul><li>He went 40th in 2022, ten picks into the second round.</li><li>Charlotte paid him <strong>$2.79m</strong> across two seasons before letting him go.</li><li>Neither 2024-25 nor 2025-26 published a salary figure for him.</li><li>Only <strong>$3.31m</strong> of this contract is guaranteed.</li><li>He is 6’6″ and 190 pounds and scores, which is a narrow case to make this far down a roster.</li></ul><p>He is 24 and this is the first full salary he has been paid since 2023-24.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

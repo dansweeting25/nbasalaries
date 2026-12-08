@@ -1,0 +1,794 @@
+{
+ "slug": "sam-hauser",
+ "meta": {
+  "title": "Sam Hauser Salary 2026: Boston Celtics Contract Guide",
+  "description": "Sam Hauser's 2026-27 salary at the Celtics is $10,848,215, due for free agency in 2029. See the full contract, worth $45,000,000, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/sam-hauser/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Sam Hauser Salary 2026: Boston Celtics Contract Guide",
+   "og:description": "Sam Hauser's 2026-27 salary at the Celtics is $10,848,215, due for free agency in 2029. See the full contract, worth $45,000,000, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/sam-hauser/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:07+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630573.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630573.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/sam-hauser/",
+     "url": "https://nbasalaries.com/players/sam-hauser/",
+     "name": "Sam Hauser Salary 2026: Boston Celtics Contract Guide",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:18:21+00:00",
+     "dateModified": "2026-09-21T20:35:07+00:00",
+     "description": "Sam Hauser's 2026-27 salary at the Celtics is $10,848,215, due for free agency in 2029. See the full contract, worth $45,000,000, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/sam-hauser/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/sam-hauser/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/sam-hauser/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/sam-hauser/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sam Hauser"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/sam-hauser/#player",
+     "name": "Sam Hauser",
+     "url": "https://nbasalaries.com/players/sam-hauser/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630573.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630573/"
+     ],
+     "birthDate": "1997-12-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 10848215
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Sam Hauser",
+ "wpId": 890,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630573.png",
+ "nbaId": "1630573",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Forward",
+  "#30"
+ ],
+ "ticker": {
+  "rate": 0.34399464104515,
+  "base": 26864802,
+  "annual": 10848215,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Sam Hauser Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$26,864,802",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $26,864,802 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/sam-hauser",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Sam Hauser’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$10.85M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#164 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "6.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$26.86M",
+    "change": {
+     "text": "+$10,848,215",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Sam Hauser’s Salary Trajectory",
+ "graphIntro": "<p>See how Hauser's pay has climbed from <strong>$313.74k</strong> in 2021-22, when he was on a two-way contract, to <strong>$10.85m</strong> this season. The jump arrived in 2025-26, when his extension took him from <strong>$2.09m</strong> to <strong>$10.04m</strong>.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$313,737",
+   "cap": "0.28%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$1,637,966",
+   "cap": "1.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1324229,
+    "cap": 1.045535090665748,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$1,927,896",
+   "cap": "1.42%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 289930,
+    "cap": 0.09272595913214388,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,092,344",
+   "cap": "1.49%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 164448,
+    "cap": 0.07092891738901463,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$10,044,644",
+   "cap": "6.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7952300,
+    "cap": 5.006927145976773,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$10,848,215",
+   "cap": "6.58%",
+   "payroll": "5.46%",
+   "delta": {
+    "salary": 803571,
+    "cap": 0.08102234342616832,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman",
+   "neemias-queta"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Sam Hauser’s Career Earnings",
+  "intro": "<p>Hauser has signed four contracts, all with Boston, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2024 Veteran Extension",
+    "range": "$10,044,644 – $10,848,215",
+    "facts": [
+     [
+      "Signed",
+      "23 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$45,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$10,044,644",
+       "n": 10044644,
+       "ch": {
+        "text": "+$7,952,300",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "6.50%",
+       "n": 6.4952077958189,
+       "ch": {
+        "text": "+5.01 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$10,848,215",
+       "n": 10848215,
+       "ch": {
+        "text": "+$803,571",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "6.58%",
+       "n": 6.576230139245,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.46%",
+       "n": 5.4589792959733,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2022 Free Agent",
+    "range": "$1,637,966 – $2,092,344",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$5,658,206"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$1,637,966",
+       "n": 1637966,
+       "ch": {
+        "text": "+$1,324,229",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.32%",
+       "n": 1.3246257733209,
+       "ch": {
+        "text": "+1.05 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$1,927,896",
+       "n": 1927896,
+       "ch": {
+        "text": "+$289,930",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.42%",
+       "n": 1.4173517324531,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,092,344",
+       "n": 2092344,
+       "ch": {
+        "text": "+$164,448",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.49%",
+       "n": 1.4882806498421,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2021-22",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2021 Two-way",
+    "range": "$313,737 – $313,737",
+    "facts": [
+     [
+      "Signed",
+      "13 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$313,737",
+       "n": 313737,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.28%",
+       "n": 0.27909068265519,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Sam Hauser’s Salary With the Celtics?",
+  "html": "<p>Hauser earns <strong>$10.85m</strong> in 2026-27, up slightly from <strong>$10.04m</strong> last season. He’s fifth on the <a href=\"/teams/boston-celtics/\">Boston</a> payroll, which is a long way from where he started. Four years ago he was on <strong>$313.74k</strong>.</p><p>His career earnings come to about <strong>$26.86m</strong> across six seasons, and roughly three quarters of that has arrived in the last two years. This season’s salary is <strong>5.46%</strong> of Boston’s <strong>$198.72m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Sam Hauser Beyond 2026?",
+  "html": "<p>Hauser is under contract through 2028-29 with no option either way, so nothing is decided until the summer of 2029. He'll be 31 then, which is about the age shooting specialists start being paid less. Boston holds his Bird rights and can exceed the cap to keep him if it wants to.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Sam Hauser Earn Over Time?",
+  "intro": "<p>A <strong>$10.85m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$904,018"
+   },
+   {
+    "label": "Per Week",
+    "value": "$208,620"
+   },
+   {
+    "label": "Per Day",
+    "value": "$29,721"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,238"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$21"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Sam Hauser’s Contract Worth at Boston?",
+  "html": "<p>Hauser signed a four-year extension on July 23, 2024, worth <strong>$45m</strong> and fully guaranteed. It started in 2025-26 and runs through 2028-29 with no option on either side.</p><p>Boston used his Bird rights, which the club had acquired by keeping him on its own contracts since 2021. Boston signed him to a two-way deal in 2021 and kept him on its own books from then on. That is how a club earns full Bird rights, and it is why the extension needed no cap room.</p>"
+ },
+ "proportions": {
+  "heading": "Sam Hauser’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 6.576230139245,
+    "value": "6.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.4589792959733,
+    "value": "5.46%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Hauser's <strong>$10.85m</strong> takes up <strong>6.58%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.46%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Veteran Extension",
+   "value": "$45,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "23 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$45,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Sam Hauser",
+   "value": "#30",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Virginia"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Sam Hauser Worth?",
+  "html": "<p>Hauser’s net worth is estimated at around <strong>$11m</strong>. Nobody publishes a figure for him, so that’s derived from his <strong>$26.86m</strong> in career earnings.</p><p>His earning pattern is unusual. He made under $2.1m in each of his first four seasons, and then jumped to <strong>$10.04m</strong> in 2025-26. Most of what he’s been paid has arrived in the last two years, so there’s been less time for it to accumulate than the total suggests.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$11M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Celtics Extend Sam Hauser?",
+  "html": "<p>Hauser is paid $10.85m because he does one thing at an elite level and Boston built a role that only requires that one thing.</p><ul><li>He’s one of the most accurate high-volume three-point shooters in the league, and that skill alone changes how defenses guard everyone else on the floor.</li><li>He went undrafted out of Virginia in 2021, so his first NBA money was a two-way contract and he had no bargaining position at all for three years.</li><li>Boston kept him on its own books continuously, which built the Bird rights that made the extension possible without using cap space.</li><li>He isn’t asked to create offense or defend the opposing team’s best player, so the club is paying for a specialist, and specialists cost less.</li><li>Shooting at his level is scarce enough that other teams would have bid if Boston hadn’t extended him first.</li></ul><p>An undrafted shooter reached $45m guaranteed by being the best in the league at the narrow thing his club needed.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

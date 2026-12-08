@@ -1,0 +1,818 @@
+{
+ "slug": "paul-reed",
+ "meta": {
+  "title": "Paul Reed Salary 2026: Detroit Pistons Pay in 2026-27",
+  "description": "Paul Reed takes a $5,602,689 salary from the Pistons this season, before free agency in 2027. His current deal is worth $10,938,583 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/paul-reed/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Paul Reed Salary 2026: Detroit Pistons Pay in 2026-27",
+   "og:description": "Paul Reed takes a $5,602,689 salary from the Pistons this season, before free agency in 2027. His current deal is worth $10,938,583 over its full term.",
+   "og:url": "https://nbasalaries.com/players/paul-reed/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:09:50+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630194.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630194.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/paul-reed/",
+     "url": "https://nbasalaries.com/players/paul-reed/",
+     "name": "Paul Reed Salary 2026: Detroit Pistons Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:25:43+00:00",
+     "dateModified": "2026-10-12T02:09:50+00:00",
+     "description": "Paul Reed takes a $5,602,689 salary from the Pistons this season, before free agency in 2027. His current deal is worth $10,938,583 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/paul-reed/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/paul-reed/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/paul-reed/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/paul-reed/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Paul Reed"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/paul-reed/#player",
+     "name": "Paul Reed",
+     "url": "https://nbasalaries.com/players/paul-reed/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630194.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630194/"
+     ],
+     "birthDate": "1999-06-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 5602689
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Paul Reed",
+ "wpId": 1249,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630194.png",
+ "nbaId": "1630194",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Center",
+  "#7"
+ ],
+ "ticker": {
+  "rate": 0.17766010273973,
+  "base": 22571313,
+  "annual": 5602689,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Paul Reed Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$22,571,313",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $22,571,313 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/paul-reed",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Paul Reed’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$5.60M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#250 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$22.57M",
+    "change": {
+     "text": "+$5,602,689",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Paul Reed’s Salary Trajectory",
+ "graphIntro": "<p>See how Reed's pay has moved from <strong>$609k</strong> as a rookie in 2020-21 to a peak of <strong>$7.72m</strong> in 2023-24 and <strong>$5.6m</strong> this season. The 2024-25 season is missing because he was waived and claimed part way through it and no single figure was published.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$609,128",
+   "cap": "0.56%",
+   "payroll": "Not verified",
+   "draft": "2020 round 2, 58 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$1,517,981",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 908853,
+    "cap": 0.7922325299627824,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$1,782,621",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264640,
+    "cap": 0.09125979652650029,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$7,723,000",
+   "cap": "5.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 5940379,
+    "cap": 4.236191243967815,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$5,335,894",
+   "cap": "3.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$5,602,689",
+   "cap": "3.40%",
+   "payroll": "2.94%",
+   "delta": {
+    "salary": 266795,
+    "cap": -0.053998328219991176,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "duncan-robinson",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green",
+   "taurean-prince"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Paul Reed’s Career Earnings Since 2020",
+  "intro": "<p>Reed has signed five contracts in seven seasons, three at Philadelphia and two at Detroit.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2025 Free Agent",
+    "range": "$5,335,894 – $5,602,689",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$10,938,583"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$5,335,894",
+       "n": 5335894,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.45%",
+       "n": 3.4503701979347,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$5,602,689",
+       "n": 5602689,
+       "ch": {
+        "text": "+$266,795",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.40%",
+       "n": 3.3963718697147,
+       "ch": {
+        "text": "−0.05 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.94%",
+       "n": 2.9382320752899,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2023 Free Agent",
+    "range": "$7,723,000 – $7,723,000",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$23,555,150"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$7,723,000",
+       "n": 7723000,
+       "ch": {
+        "text": "+$5,940,379",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "5.68%",
+       "n": 5.677799751509,
+       "ch": {
+        "text": "+4.24 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2020 Two-way",
+    "range": "$609,128 – $609,128",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "21",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$609,128",
+       "n": 609128,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.56%",
+       "n": 0.55811618105186,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2022-23",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2020 Rest-of-season",
+    "range": "$1,517,981 – $1,782,621",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,909,730"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$908,853",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3503487110146,
+       "ch": {
+        "text": "+0.79 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$1,782,621",
+       "n": 1782621,
+       "ch": {
+        "text": "+$264,640",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4416085075411,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Paul Reed Paid in 2026-27?",
+  "html": "<p>Reed earns <strong>$5.6m</strong> in 2026-27, ninth at <a href=\"/teams/detroit-pistons/\">Detroit</a> and the last year of his contract. It rises from <strong>$5.34m</strong> last season.</p><p>His career earnings reach <strong>$22.57m</strong> across seven seasons. The salary is <strong>2.94%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Paul Reed Beyond 2026?",
+  "html": "<p>The contract ends after this season. He becomes an unrestricted free agent in the summer of 2027 at 28, with seven NBA seasons behind him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Paul Reed Earn Over Time?",
+  "intro": "<p>A <strong>$5.6m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$466,891"
+   },
+   {
+    "label": "Per Week",
+    "value": "$107,744"
+   },
+   {
+    "label": "Per Day",
+    "value": "$15,350"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$640"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$11"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Paul Reed’s Contract Worth?",
+  "html": "<p>Reed is in the second year of a two-year contract worth <strong>$10.94m</strong> that he signed with Detroit in 2025 under Early Bird rights, of which <strong>$5.34m</strong> was guaranteed.</p><p>This season was unprotected until January 10, 2027. He becomes an unrestricted free agent in 2027 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Paul Reed’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.3963718697147,
+    "value": "3.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.9382320752899,
+    "value": "2.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Reed's <strong>$5.6m</strong> takes up <strong>3.4%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.94%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$10,938,583",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Early Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$5,335,894"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Paul Reed",
+   "value": "#7",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "DePaul"
+    ],
+    [
+     "Draft",
+     "2020 · Round 2 · No. 58"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Paul Reed’s Net Worth in 2026?",
+  "html": "<p>Reed’s net worth is estimated at around <strong>$9.03m</strong>, taken from his <strong>$22.57m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at DePaul and <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> took him 58th in 2020, two picks from the end of that draft. He turned 21 a week after it.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$9M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Paul Reed on $5.6m in 2026-27?",
+  "html": "<p>Reed is paid <strong>$5.6m</strong> because a center who rebounds and defends is useful at almost any price, and a 58th pick never gets to argue about what that price is.</p><ul><li>He went 58th in 2020 and his first three seasons paid him <strong>$3.91m</strong> in total.</li><li>Philadelphia gave him <strong>$23.56m</strong> over three years in 2023 with only <strong>$7.72m</strong> of it guaranteed.</li><li>Two seasons of that contract were tied to Philadelphia winning a playoff round.</li><li>He was waived inside it and claimed by Detroit, which is why 2024-25 has no published figure.</li><li>This season started out unprotected until January 10, 2027.</li></ul><p>Almost every contract he has signed has had a guarantee date attached to it.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,722 @@
+{
+ "slug": "jordan-goodwin",
+ "meta": {
+  "title": "Jordan Goodwin Salary 2026: Phoenix Pay in 2026-27",
+  "description": "Jordan Goodwin's salary at the Suns is $5,864,198 for 2026-27, fully guaranteed. The deal is worth $19,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jordan-goodwin/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jordan Goodwin Salary 2026: Phoenix Pay in 2026-27",
+   "og:description": "Jordan Goodwin's salary at the Suns is $5,864,198 for 2026-27, fully guaranteed. The deal is worth $19,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/jordan-goodwin/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:03:15+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630692.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630692.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jordan-goodwin/",
+     "url": "https://nbasalaries.com/players/jordan-goodwin/",
+     "name": "Jordan Goodwin Salary 2026: Phoenix Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:28:23+00:00",
+     "dateModified": "2026-10-22T02:03:15+00:00",
+     "description": "Jordan Goodwin's salary at the Suns is $5,864,198 for 2026-27, fully guaranteed. The deal is worth $19,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jordan-goodwin/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jordan-goodwin/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jordan-goodwin/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jordan-goodwin/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jordan Goodwin"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jordan-goodwin/#player",
+     "name": "Jordan Goodwin",
+     "url": "https://nbasalaries.com/players/jordan-goodwin/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630692.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630692/"
+     ],
+     "birthDate": "1998-10-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 5864198
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jordan Goodwin",
+ "wpId": 1432,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630692.png",
+ "nbaId": "1630692",
+ "team": {
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
+ },
+ "identity": [
+  "Guard",
+  "#23"
+ ],
+ "ticker": {
+  "rate": 0.18595249873161,
+  "base": 9166952,
+  "annual": 5864198,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jordan Goodwin Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$9,166,952",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $9,166,952 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jordan-goodwin",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jordan Goodwin’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$5.86M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#243 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.08%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Phoenix Suns"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$9.17M",
+    "change": {
+     "text": "+$5,864,198",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jordan Goodwin’s Salary Trajectory",
+ "graphIntro": "<p>See how Goodwin's pay has moved from <strong>$53k</strong> in 2021-22 to <strong>$5.86m</strong> this season. Two seasons are missing because he was paid by more than one club or on two-way contracts with no published figure.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$53,176",
+   "cap": "0.05%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$900,000",
+   "cap": "0.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 846824,
+    "cap": 0.6805277499614787,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$2,349,578",
+   "cap": "1.52%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$5,864,198",
+   "cap": "3.55%",
+   "payroll": "3.08%",
+   "delta": {
+    "salary": 3514620,
+    "cap": 2.035582747047508,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Phoenix Suns Salaries",
+  "cta": {
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
+  },
+  "players": [
+   "devin-booker",
+   "jalen-green",
+   "miles-bridges",
+   "dillon-brooks",
+   "mark-williams",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "koa-peat",
+   "ryan-dunn",
+   "jamaree-bouyea",
+   "oso-ighodaro"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jordan Goodwin’s Career Earnings",
+  "intro": "<p>Goodwin has signed eleven contracts in six seasons, five at Washington, two at Memphis, three with the Lakers and one at Phoenix.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2026 Free Agent",
+    "range": "$5,864,198 – $5,864,198",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$19,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$5,864,198",
+       "n": 5864198,
+       "ch": {
+        "text": "+$3,514,620",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.55%",
+       "n": 3.5548996429459,
+       "ch": {
+        "text": "+2.04 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "3.08%",
+       "n": 3.0770425670224,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2025-26",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2025 Rest-of-season",
+    "range": "$2,349,578 – $2,349,578",
+    "facts": [
+     [
+      "Signed",
+      "27 Mar 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,573,296"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$2,349,578",
+       "n": 2349578,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.52%",
+       "n": 1.5193168958984,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2024-25",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2023 Rest-of-season",
+    "range": "$900,000 – $900,000",
+    "facts": [
+     [
+      "Signed",
+      "24 Feb 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$4,920,240"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$900,000",
+       "n": 900000,
+       "ch": {
+        "text": "+$846,824",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "0.73%",
+       "n": 0.72783146658041,
+       "ch": {
+        "text": "+0.68 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2021 Ten-day",
+    "range": "$53,176 – $53,176",
+    "facts": [
+     [
+      "Signed",
+      "27 Dec 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Hardship"
+     ],
+     [
+      "Contract Base Value",
+      "$53,176"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$53,176",
+       "n": 53176,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.05%",
+       "n": 0.047303716618926,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jordan Goodwin’s Salary With the Suns?",
+  "html": "<p>Goodwin earns <strong>$5.86m</strong> in 2026-27, ninth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of a new four-year contract. It rises from <strong>$2.35m</strong> last season.</p><p>His published career earnings come to <strong>$9.17m</strong> across six seasons, because several were split across clubs or spent on two-way deals. The salary is <strong>3.08%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jordan Goodwin Beyond 2026?",
+  "html": "<p>Three more seasons follow this one. The 2028-29 season is a player option he can decline by July 7, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jordan Goodwin Earn Over Time?",
+  "intro": "<p>A <strong>$5.86m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$488,683"
+   },
+   {
+    "label": "Per Week",
+    "value": "$112,773"
+   },
+   {
+    "label": "Per Day",
+    "value": "$16,066"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$669"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$11"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Jordan Goodwin’s Contract With the Suns Include?",
+  "html": "<p>Goodwin signed a four-year contract worth <strong>$19m</strong> with Phoenix in 2026 under Early Bird rights, all of it guaranteed.</p><p>The 2028-29 season is a player option with a July 7, 2028 deadline. He would reach free agency in 2030 at 31.</p>"
+ },
+ "proportions": {
+  "heading": "Jordan Goodwin’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.5548996429459,
+    "value": "3.55%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.0770425670224,
+    "value": "3.08%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Goodwin's <strong>$5.86m</strong> takes up <strong>3.55%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.08%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$19,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Early Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$19,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jordan Goodwin",
+   "value": "#23",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "Saint Louis"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Phoenix Suns"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Jordan Goodwin’s Net Worth Today?",
+  "html": "<p>Goodwin’s net worth is estimated at around <strong>$3.67m</strong>, taken from his <strong>$9.17m</strong> in published career earnings. Two of his six seasons carry no published salary, so the real figure is higher.</p><p>He played four seasons at Saint Louis and went undrafted in 2021. <a href=\"/teams/washington-wizards/\">Washington</a> signed him that summer, at 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Suns Pay Jordan Goodwin $5.86m?",
+  "html": "<p>Goodwin is paid <strong>$5.86m</strong> because an undrafted player who survives eleven short contracts eventually earns a long one, and Early Bird rights let Phoenix pay above the minimum.</p><ul><li>He went undrafted in 2021 out of Saint Louis.</li><li>He has signed eleven contracts across five clubs.</li><li>Two were ten-day deals and three were two-way contracts.</li><li>His first NBA payment was <strong>$53k</strong> on a hardship contract.</li><li>The new deal is <strong>$19m</strong> over four years, fully guaranteed.</li></ul><p>He has gone from a <strong>$53k</strong> ten-day contract to <strong>$19m</strong> guaranteed.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

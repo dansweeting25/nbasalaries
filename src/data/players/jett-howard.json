@@ -1,0 +1,674 @@
+{
+ "slug": "jett-howard",
+ "meta": {
+  "title": "Jett Howard Salary 2026: Dallas Mavericks Contract in Full",
+  "description": "Jett Howard's 2026-27 salary at the Mavericks is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jett-howard/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jett Howard Salary 2026: Dallas Mavericks Contract in Full",
+   "og:description": "Jett Howard's 2026-27 salary at the Mavericks is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
+   "og:url": "https://nbasalaries.com/players/jett-howard/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:30:52+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641724.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641724.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jett-howard/",
+     "url": "https://nbasalaries.com/players/jett-howard/",
+     "name": "Jett Howard Salary 2026: Dallas Mavericks Contract in Full",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:21:12+00:00",
+     "dateModified": "2026-12-02T23:30:52+00:00",
+     "description": "Jett Howard's 2026-27 salary at the Mavericks is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jett-howard/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jett-howard/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jett-howard/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jett-howard/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jett Howard"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jett-howard/#player",
+     "name": "Jett Howard",
+     "url": "https://nbasalaries.com/players/jett-howard/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641724.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641724/"
+     ],
+     "birthDate": "2003-09-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jett Howard",
+ "wpId": 1240,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641724.png",
+ "nbaId": "1641724",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Guard",
+  "#9"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 16513722,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jett Howard Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$16,513,722",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $16,513,722 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jett-howard",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jett Howard’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$16.51M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jett Howard’s Salary Trajectory",
+ "graphIntro": "<p>See how Howard's pay has moved from <strong>$5.03m</strong> as a rookie in 2023-24 to a peak of <strong>$5.53m</strong> in 2025-26 and <strong>$679k</strong> this season. The fall is a club option being declined.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$5,026,800",
+   "cap": "3.70%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 11 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$5,278,320",
+   "cap": "3.75%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 251520,
+    "cap": 0.05885401452909944,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Orlando Magic",
+   "teamSlug": "orlando-magic",
+   "color": "#0077C0",
+   "salary": "$5,529,720",
+   "cap": "3.58%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 251400,
+    "cap": -0.17875517075641945,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.38%",
+   "delta": {
+    "salary": -4850838,
+    "cap": -3.164163759674173,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "kyrie-irving",
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jett Howard’s Career Earnings Since 2023",
+  "intro": "<p>Howard has signed two contracts in four seasons, the rookie deal at Orlando and a two-way at Dallas.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "20 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$4,850,838",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−3.16 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.38%",
+       "n": 0.38312801044086,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Orlando Magic",
+    "short": "ORL",
+    "tagline": "2023 Rookie",
+    "range": "$5,026,800 – $5,529,720",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$23,172,779"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$5,026,800",
+       "n": 5026800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.70%",
+       "n": 3.6956058255711,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$5,278,320",
+       "n": 5278320,
+       "ch": {
+        "text": "+$251,520",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "3.75%",
+       "n": 3.7544598401002,
+       "ch": {
+        "text": "+0.06 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "orlando-magic",
+      "short": "ORL",
+      "salary": {
+       "v": "$5,529,720",
+       "n": 5529720,
+       "ch": {
+        "text": "+$251,400",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.58%",
+       "n": 3.5757046693437,
+       "ch": {
+        "text": "−0.18 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jett Howard’s 2026-27 Salary?",
+  "html": "<p>Howard earns <strong>$679k</strong> in 2026-27 on a two-way contract, down from <strong>$5.53m</strong> at <a href=\"/teams/orlando-magic/\">Orlando</a> last season. He is level with Lawal on the <a href=\"/teams/dallas-mavericks/\">Dallas</a> salary list, just above Walter Clayton Jr., whose <strong>$675k</strong> is prorated from the day he signed.</p><p>His career earnings reach <strong>$16.51m</strong> across four seasons. The salary is not counted in the club’s <strong>$177.19m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jett Howard Beyond 2026?",
+  "html": "<p>The contract covers this season only, and half of it has been protected since opening night. He would be a free agent again in the summer of 2027 at 23, still young enough to earn a standard contract back.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jett Howard Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Jett Howard’s Contract Expire?",
+  "html": "<p>Howard signed a two-way contract with Dallas in 2026 covering this season, of which <strong>$91k</strong> was protected at signing, rising to half the value when he was still on the roster on the first day of the regular season.</p><p>Orlando declined the club option on his rookie contract on October 31, 2025, which is what put him here.</p>"
+ },
+ "proportions": {
+  "heading": "Jett Howard’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.38312801044086,
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Howard's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$339,441"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jett Howard",
+   "value": "#9",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Michigan"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 11"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jett Howard’s Estimated Net Worth?",
+  "html": "<p>Howard’s net worth is estimated at around <strong>$6.61m</strong>, taken from his <strong>$16.51m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Michigan, where his father coached, and Orlando took him 11th in 2023, three months before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$7M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jett Howard Paid a Two-Way Salary?",
+  "html": "<p>Howard is paid <strong>$679k</strong> because a lottery pick whose club declined his last option has no standing at all in the market, and the two-way rate is fixed for everyone.</p><ul><li>He was paid <strong>$5.53m</strong> last season, so this is an eighth of that.</li><li>Orlando declined a club option worth about <strong>$6.65m</strong> on October 31, 2025.</li><li>He went 11th in 2023, and the rookie contract paid him <strong>$15.83m</strong> of its <strong>$23.17m</strong> before the club stopped.</li><li>Only <strong>$91k</strong> was protected at signing, rising to half the contract on opening night.</li><li>His minutes at Orlando stayed low across three seasons.</li></ul><p>Orlando paid him <strong>$15.83m</strong> across three seasons and Dallas pays him <strong>$679k</strong> for this one.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

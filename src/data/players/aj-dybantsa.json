@@ -1,0 +1,506 @@
+{
+ "slug": "aj-dybantsa",
+ "meta": {
+  "title": "What Is AJ Dybantsa's Salary? Washington Wizards Pay 2026",
+  "description": "AJ Dybantsa's salary at the Wizards is $14,748,000 for 2026-27, due for free agency in 2030. The deal is worth $66,914,054 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/aj-dybantsa/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is AJ Dybantsa's Salary? Washington Wizards Pay 2026",
+   "og:description": "AJ Dybantsa's salary at the Wizards is $14,748,000 for 2026-27, due for free agency in 2030. The deal is worth $66,914,054 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/aj-dybantsa/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:38:27+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/aj-dybantsa/",
+     "url": "https://nbasalaries.com/players/aj-dybantsa/",
+     "name": "What Is AJ Dybantsa's Salary? Washington Wizards Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:22:50+00:00",
+     "dateModified": "2026-10-22T02:38:27+00:00",
+     "description": "AJ Dybantsa's salary at the Wizards is $14,748,000 for 2026-27, due for free agency in 2030. The deal is worth $66,914,054 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/aj-dybantsa/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/aj-dybantsa/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/aj-dybantsa/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/aj-dybantsa/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "AJ Dybantsa"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/aj-dybantsa/#player",
+     "name": "AJ Dybantsa",
+     "url": "https://nbasalaries.com/players/aj-dybantsa/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643407/"
+     ],
+     "birthDate": "2007-01-29",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 14748000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "AJ Dybantsa",
+ "wpId": 1542,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
+ "nbaId": "1643407",
+ "team": {
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
+ },
+ "identity": [
+  "Forward",
+  "#4"
+ ],
+ "ticker": {
+  "rate": 0.46765601217656,
+  "base": 14748000,
+  "annual": 14748000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, AJ Dybantsa Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$14,748,000",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $14,748,000 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/aj-dybantsa",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "AJ Dybantsa’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$14.75M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#126 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Washington Wizards"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$14.75M",
+    "change": {
+     "text": "+$14,748,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing AJ Dybantsa’s Salary Trajectory",
+ "graphIntro": "<p>This is Dybantsa's first NBA season, so there is one figure on the chart: the <strong>$14.75m</strong> his rookie contract pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$14,748,000",
+   "cap": "8.94%",
+   "payroll": "7.58%",
+   "draft": "2026 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Washington Wizards Salaries",
+  "cta": {
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
+  },
+  "players": [
+   "anthony-davis",
+   "trae-young",
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley",
+   "kyshawn-george",
+   "anthony-gill"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "AJ Dybantsa’s Career Earnings Since 2026",
+  "intro": "<p>Dybantsa has signed one contract, with Washington in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2026 Rookie",
+    "range": "$14,748,000 – $14,748,000",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$66,914,054"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "19",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$14,748,000",
+       "n": 14748000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.94%",
+       "n": 8.9402949788132,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "7.58%",
+       "n": 7.5839805124406,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is AJ Dybantsa’s Salary in 2026-27?",
+  "html": "<p>Dybantsa earns <strong>$14.75m</strong> in 2026-27, third at <a href=\"/teams/washington-wizards/\">Washington</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>7.58%</strong> of the club’s <strong>$194.46m</strong> payroll and <strong>8.94%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for AJ Dybantsa Beyond 2026?",
+  "html": "<p>Next season is guaranteed. The two after that are club options, with deadlines of October 31, 2027 and October 31, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does AJ Dybantsa Earn Over Time?",
+  "intro": "<p>A <strong>$14.75m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,229,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$283,615"
+   },
+   {
+    "label": "Per Day",
+    "value": "$40,405"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,684"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$28"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does AJ Dybantsa’s Contract Expire?",
+  "html": "<p>Dybantsa signed the rookie scale with Washington in 2026, four years and <strong>$66.91m</strong> of which <strong>$30.23m</strong> is guaranteed.</p><p>The last two seasons are club options, with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "AJ Dybantsa’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.9402949788132,
+    "value": "8.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.5839805124406,
+    "value": "7.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Dybantsa's <strong>$14.75m</strong> takes up <strong>8.94%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.58%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$66,914,054",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$30,233,760"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "AJ Dybantsa",
+   "value": "#4",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Brigham Young"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "Washington Wizards"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is AJ Dybantsa’s Estimated Net Worth?",
+  "html": "<p>Dybantsa’s net worth is estimated at around <strong>$5.9m</strong>, taken from the <strong>$14.75m</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He played at Brigham Young and Washington took him first overall in 2026, a year after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$6M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is AJ Dybantsa on a Rookie Contract?",
+  "html": "<p>Dybantsa is paid <strong>$14.75m</strong> because the rookie scale pays by pick number, and the first overall pick is the top of it.</p><ul><li>He went first overall in 2026, his first NBA contract.</li><li>The four years are worth <strong>$66.91m</strong> in total.</li><li><strong>$30.23m</strong> of that is guaranteed, the first two seasons.</li><li>The last two years are club options Washington decides on.</li><li>He earns more in his first season than any Washington player outside the top two.</li></ul><p>At 19 he is the youngest player on the Washington payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

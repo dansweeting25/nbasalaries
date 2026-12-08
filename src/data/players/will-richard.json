@@ -1,0 +1,554 @@
+{
+ "slug": "will-richard",
+ "meta": {
+  "title": "Will Richard Salary 2026 | Warriors Latest Figures",
+  "description": "What is Will Richard's salary? He earns $2,150,917 at the Golden State Warriors in 2026-27, running to free agency in 2029, on a $8,685,386 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/will-richard/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Will Richard Salary 2026 | Warriors Latest Figures",
+   "og:description": "What is Will Richard's salary? He earns $2,150,917 at the Golden State Warriors in 2026-27, running to free agency in 2029, on a $8,685,386 contract.",
+   "og:url": "https://nbasalaries.com/players/will-richard/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:44:52+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642954.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642954.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/will-richard/",
+     "url": "https://nbasalaries.com/players/will-richard/",
+     "name": "Will Richard Salary 2026 | Warriors Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:54:47+00:00",
+     "dateModified": "2026-10-21T23:44:52+00:00",
+     "description": "What is Will Richard's salary? He earns $2,150,917 at the Golden State Warriors in 2026-27, running to free agency in 2029, on a $8,685,386 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/will-richard/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/will-richard/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/will-richard/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/will-richard/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Will Richard"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/will-richard/#player",
+     "name": "Will Richard",
+     "url": "https://nbasalaries.com/players/will-richard/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642954.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642954/"
+     ],
+     "birthDate": "2002-12-24",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2150917
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Will Richard",
+ "wpId": 927,
+ "accent": "#1D428A",
+ "accentText": "#1D428A",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642954.png",
+ "nbaId": "1642954",
+ "team": {
+  "slug": "golden-state-warriors",
+  "name": "Golden State Warriors"
+ },
+ "identity": [
+  "Guard",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.068205130644343,
+  "base": 3423787,
+  "annual": 2150917,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Will Richard Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,423,787",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,423,787 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/will-richard",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Will Richard’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.15M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#418 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.97%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Golden State Warriors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.42M",
+    "change": {
+     "text": "+$2,150,917",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Will Richard’s Salary Trajectory",
+ "graphIntro": "<p>See how Richard's pay has moved from <strong>$1.27m</strong> as a rookie in 2025-26 to <strong>$2.15m</strong> this season. Second-round contracts rise steeply in percentage terms because the starting figure is so low.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$1,272,870",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2025 round 2, 56 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$2,150,917",
+   "cap": "1.30%",
+   "payroll": "0.97%",
+   "delta": {
+    "salary": 878047,
+    "cap": 0.4808133016894971,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Golden State Warriors Salaries",
+  "cta": {
+   "href": "/teams/golden-state-warriors/",
+   "text": "Golden State Warriors"
+  },
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "al-horford",
+   "yaxel-lendeborg",
+   "deanthony-melton",
+   "brandin-podziemski",
+   "gui-santos",
+   "georges-niang",
+   "gary-payton-ii"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Will Richard’s Career Earnings Since 2025",
+  "intro": "<p>Richard has signed one contract, the rookie deal Golden State gave him in September 2025.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2025 Rookie",
+    "range": "$1,272,870 – $2,150,917",
+    "facts": [
+     [
+      "Signed",
+      "29 Sep 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$8,685,386"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$1,272,870",
+       "n": 1272870,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308095210382,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$2,150,917",
+       "n": 2150917,
+       "ch": {
+        "text": "+$878,047",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.30%",
+       "n": 1.3038942537933,
+       "ch": {
+        "text": "+0.48 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.97%",
+       "n": 0.97397766345307,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Will Richard’s Salary With the Warriors?",
+  "html": "<p>Richard earns <strong>$2.15m</strong> in 2026-27, up from <strong>$1.27m</strong> as a rookie. He’s fifteenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and the lowest paid player on the roster with a guaranteed salary.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, which is the guaranteed portion of his contract. This year’s figure is <strong>0.97%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Will Richard Beyond 2026?",
+  "html": "<p>Richard is under contract to 2028-29 if Golden State picks up the club option, which falls due in June 2028 and becomes fully guaranteed the following January. He'll be 26 when the deal ends, and restricted free agency would follow.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Will Richard Earn Over Time?",
+  "intro": "<p>A <strong>$2.15m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$179,243"
+   },
+   {
+    "label": "Per Week",
+    "value": "$41,364"
+   },
+   {
+    "label": "Per Day",
+    "value": "$5,893"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$246"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Will Richard’s Contract at Golden State?",
+  "html": "<p>Richard signed his rookie contract on September 29, 2025, four years and <strong>$8.69m</strong> with <strong>$3.42m</strong> guaranteed, through the second-round exception.</p><p>The rookie scale only covers the first round, so second-round picks are signed through an exception and their terms vary. The final season is a club option that becomes fully guaranteed in January 2029 if Golden State keeps him that long.</p>"
+ },
+ "proportions": {
+  "heading": "Will Richard’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.3038942537933,
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.97397766345307,
+    "value": "0.97%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Richard's <strong>$2.15m</strong> takes up <strong>1.30%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.97%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$8,685,386",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "29 Sep 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$3,423,787"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Will Richard",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "Belmont; Florida"
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 56"
+    ],
+    [
+     "Team",
+     "Golden State Warriors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Will Richard Worth?",
+  "html": "<p>Richard’s net worth is estimated at around <strong>$1.4m</strong>, worked back from his <strong>$3.42m</strong> in career earnings. No outlet publishes a figure for a player in his second season.</p><p>He spent four college seasons across Belmont and Florida before the draft, so he arrived at 22 with a full college career behind him. A second-round contract at this level pays roughly what a good college player now earns through name and likeness deals, which is a recent change in how these careers start.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Warriors Pay Will Richard Rookie Money?",
+  "html": "<p>Richard is paid <strong>$2.15m</strong> because he was the 56th pick, and second-round money starts low and stays low until a club chooses otherwise.</p><ul><li>He went four picks from the end of the 2025 draft, which guarantees a player nothing at all.</li><li>He shoots from three and defends, which is the combination that gets a second-rounder onto a roster ahead of more talented players who do neither.</li><li>He played four college seasons across Belmont and Florida, so clubs had a long look before deciding what he was worth.</li><li>Golden State guaranteed <strong>$3.42m</strong> of the <strong>$8.69m</strong>, which is more security than most second-round picks get.</li><li>The last season is a club option, so the decision on his fourth year sits entirely with the club.</li></ul><p>Four years on a roster at this price is what a second-round pick is drafted to provide.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

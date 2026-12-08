@@ -1,0 +1,890 @@
+{
+ "slug": "coby-white",
+ "meta": {
+  "title": "Coby White Salary 2026 | Charlotte Contract and Pay",
+  "description": "Coby White takes a $26,811,593 salary from the Hornets this season, due for free agency in 2029. His current deal is worth $74,000,000 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/coby-white/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Coby White Salary 2026 | Charlotte Contract and Pay",
+   "og:description": "Coby White takes a $26,811,593 salary from the Hornets this season, due for free agency in 2029. His current deal is worth $74,000,000 over its full term.",
+   "og:url": "https://nbasalaries.com/players/coby-white/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:50:11+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/coby-white/",
+     "url": "https://nbasalaries.com/players/coby-white/",
+     "name": "Coby White Salary 2026 | Charlotte Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:13:58+00:00",
+     "dateModified": "2026-10-22T00:50:11+00:00",
+     "description": "Coby White takes a $26,811,593 salary from the Hornets this season, due for free agency in 2029. His current deal is worth $74,000,000 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/coby-white/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/coby-white/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/coby-white/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/coby-white/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Coby White"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team",
+     "name": "Charlotte Hornets",
+     "url": "https://nbasalaries.com/teams/charlotte-hornets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/coby-white/#player",
+     "name": "Coby White",
+     "url": "https://nbasalaries.com/players/coby-white/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629632/"
+     ],
+     "birthDate": "2000-02-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 26811593
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Coby White",
+ "wpId": 968,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629632.png",
+ "nbaId": "1629632",
+ "team": {
+  "slug": "charlotte-hornets",
+  "name": "Charlotte Hornets"
+ },
+ "identity": [
+  "Guard",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.85019003678336,
+  "base": 86943108,
+  "annual": 26811593,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Coby White Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$86,943,108",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $86,943,108 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/coby-white",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Coby White’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$26.81M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#71 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "16.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "16.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Charlotte Hornets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$86.94M",
+    "change": {
+     "text": "+$26,811,593",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Coby White’s Salary Trajectory",
+ "graphIntro": "<p>See how White's pay has moved from <strong>$5.31m</strong> as a rookie in 2019-20 to <strong>$26.81m</strong> this season. The step in 2023-24 came from his second contract and the step this year from his third.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$5,307,120",
+   "cap": "4.86%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 7 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$5,572,680",
+   "cap": "5.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 265560,
+    "cap": 0.24332050577240238,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$5,837,760",
+   "cap": "5.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 265080,
+    "cap": 0.08709752520558567,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$7,413,955",
+   "cap": "6.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1576195,
+    "cap": 0.8025876611211142,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$11,111,111",
+   "cap": "8.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3697156,
+    "cap": 2.1729957297862477,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$12,000,000",
+   "cap": "8.54%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 888889,
+    "cap": 0.36690591946819495,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$12,888,889",
+   "cap": "8.33%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 888889,
+    "cap": -0.20118597267213545,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$26,811,593",
+   "cap": "16.25%",
+   "payroll": "16.58%",
+   "delta": {
+    "salary": 13922704,
+    "cap": 7.918898823855544,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Charlotte Hornets Salaries",
+  "cta": {
+   "href": "/teams/charlotte-hornets/",
+   "text": "Charlotte Hornets"
+  },
+  "players": [
+   "naz-reid",
+   "grayson-allen",
+   "brandon-miller",
+   "dennis-schroder",
+   "grant-williams",
+   "royce-oneale",
+   "kon-knueppel",
+   "tidjane-salaun",
+   "hannes-steinbach",
+   "christian-anderson",
+   "liam-mcneeley",
+   "moussa-diabate"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Coby White’s Career Earnings Since 2019",
+  "intro": "<p>White has signed three contracts in eight seasons, two with Chicago and this one with Charlotte.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2026 Free Agent",
+    "range": "$26,811,593 – $26,811,593",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$74,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$26,811,593",
+       "n": 26811593,
+       "ch": {
+        "text": "+$13,922,704",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "16.25%",
+       "n": 16.253291990228,
+       "ch": {
+        "text": "+7.92 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "16.58%",
+       "n": 16.581905140031,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2023 Free Agent",
+    "range": "$11,111,111 – $12,888,889",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$36,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$11,111,111",
+       "n": 11111111,
+       "ch": {
+        "text": "+$3,697,156",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "8.17%",
+       "n": 8.1686732195764,
+       "ch": {
+        "text": "+2.17 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$12,000,000",
+       "n": 12000000,
+       "ch": {
+        "text": "+$888,889",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.54%",
+       "n": 8.5355791390446,
+       "ch": {
+        "text": "+0.37 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$12,888,889",
+       "n": 12888889,
+       "ch": {
+        "text": "+$888,889",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "8.33%",
+       "n": 8.3343931663724,
+       "ch": {
+        "text": "−0.20 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2019 Rookie",
+    "range": "$5,307,120 – $7,413,955",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$24,131,515"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "19",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$5,307,120",
+       "n": 5307120,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.86%",
+       "n": 4.862671797691,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$5,572,680",
+       "n": 5572680,
+       "ch": {
+        "text": "+$265,560",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "5.11%",
+       "n": 5.1059923034634,
+       "ch": {
+        "text": "+0.24 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$5,837,760",
+       "n": 5837760,
+       "ch": {
+        "text": "+$265,080",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "5.19%",
+       "n": 5.193089828669,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$7,413,955",
+       "n": 7413955,
+       "ch": {
+        "text": "+$1,576,195",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "6.00%",
+       "n": 5.9956774897901,
+       "ch": {
+        "text": "+0.80 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Coby White’s Salary With the Hornets?",
+  "html": "<p>White earns <strong>$26.81m</strong> in 2026-27, the largest salary on the <a href=\"/teams/charlotte-hornets/\">Charlotte</a> payroll. It more than doubles the <strong>$12.89m</strong> he was paid in his last season at <a href=\"/teams/chicago-bulls/\">Chicago</a>.</p><p>His career earnings now stand at <strong>$86.94m</strong> across eight seasons. This year’s figure is <strong>16.58%</strong> of Charlotte’s <strong>$161.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Coby White Beyond 2026?",
+  "html": "<p>White is under contract to the end of 2028-29 with nothing optional in it. He reaches unrestricted free agency in the summer of 2029 at 29, which is the last point a guard can expect a long deal at full value.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Coby White Earn Over Time?",
+  "intro": "<p>A <strong>$26.81m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,234,299"
+   },
+   {
+    "label": "Per Week",
+    "value": "$515,608"
+   },
+   {
+    "label": "Per Day",
+    "value": "$73,456"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,061"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$51"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Coby White’s Contract?",
+  "html": "<p>White signed with Charlotte on July 6, 2026, three years and <strong>$74m</strong> with every dollar guaranteed. Chicago held his Bird rights, which let the Hornets complete the move as a free agent signing.</p><p>There are no options in the deal, so the money is fixed through 2028-29 and he reaches unrestricted free agency in 2029 at 29. He becomes the highest paid player Charlotte has on its books, ahead of Naz Reid by <strong>$3.54m</strong>.</p>"
+ },
+ "proportions": {
+  "heading": "Coby White’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 16.253291990228,
+    "value": "16.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 16.581905140031,
+    "value": "16.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>White's <strong>$26.81m</strong> takes up <strong>16.25%</strong> of the <strong>$164.96m</strong> salary cap and <strong>16.58%</strong> of Charlotte's <strong>$161.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$74,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$74,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Coby White",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "North Carolina"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 7"
+    ],
+    [
+     "Team",
+     "Charlotte Hornets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Coby White’s Net Worth in 2026?",
+  "html": "<p>White’s net worth has been put at around <strong>$15m</strong> by published estimates. That figure sits well below his <strong>$86.94m</strong> in career earnings, which is normal once tax, agent fees and seven years of living costs are taken out.</p><p>He played one season at North Carolina before Chicago took him seventh in 2019. The new contract is worth more than his first two combined.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$15M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Hornets Pay Coby White $26.81m?",
+  "html": "<p>White is paid <strong>$26.81m</strong> because he became a starting guard who scores in volume, and Charlotte had to pay the going rate to get him.</p><ul><li>He averaged around 20 points a game across his last three seasons at Chicago, which is the production that moves a player from rookie money to this level.</li><li>Chicago held his Bird rights, so the Hornets were bidding against a club that could exceed the cap to keep him.</li><li>He shoots from distance in high numbers, and clubs pay for that more than for any other guard skill at the moment.</li><li>He turned 26 in February, so the three years cover what should be his best seasons.</li><li>Charlotte guaranteed all <strong>$74m</strong>, which means no year of it can be cancelled.</li></ul><p>His salary is larger than the combined pay of Charlotte’s four rookie scale players from the 2025 and 2026 drafts.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

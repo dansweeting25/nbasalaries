@@ -1,0 +1,506 @@
+{
+ "slug": "caleb-wilson",
+ "meta": {
+  "title": "Caleb Wilson Salary 2026 | Chicago Bulls Deal and Pay",
+  "description": "Caleb Wilson's salary for 2026-27 is $10,683,720 at the Bulls, due for free agency in 2030. The contract is worth $48,520,685 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/caleb-wilson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Caleb Wilson Salary 2026 | Chicago Bulls Deal and Pay",
+   "og:description": "Caleb Wilson's salary for 2026-27 is $10,683,720 at the Bulls, due for free agency in 2030. The contract is worth $48,520,685 across its full term.",
+   "og:url": "https://nbasalaries.com/players/caleb-wilson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:32:09+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/caleb-wilson/",
+     "url": "https://nbasalaries.com/players/caleb-wilson/",
+     "name": "Caleb Wilson Salary 2026 | Chicago Bulls Deal and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:28:49+00:00",
+     "dateModified": "2026-12-02T00:32:09+00:00",
+     "description": "Caleb Wilson's salary for 2026-27 is $10,683,720 at the Bulls, due for free agency in 2030. The contract is worth $48,520,685 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/caleb-wilson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/caleb-wilson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/caleb-wilson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/caleb-wilson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Caleb Wilson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/caleb-wilson/#player",
+     "name": "Caleb Wilson",
+     "url": "https://nbasalaries.com/players/caleb-wilson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643410/"
+     ],
+     "birthDate": "2006-07-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 10683720
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Caleb Wilson",
+ "wpId": 936,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643410.png",
+ "nbaId": "1643410",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Forward",
+  "#8"
+ ],
+ "ticker": {
+  "rate": 0.33877853881279,
+  "base": 10683720,
+  "annual": 10683720,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Caleb Wilson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$10,683,720",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $10,683,720 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/caleb-wilson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Caleb Wilson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$10.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#166 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "6.48%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "6.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$10.68M",
+    "change": {
+     "text": "+$10,683,720",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Caleb Wilson’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$10,683,720",
+   "cap": "6.48%",
+   "payroll": "6.49%",
+   "draft": "2026 round 1, 4 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Caleb Wilson’s Career Earnings Since 2026",
+  "intro": "<p>Wilson has signed one contract, the rookie deal Chicago gave him in July 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2026 Rookie",
+    "range": "$10,683,720 – $10,683,720",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$48,520,685"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "20",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$10,683,720",
+       "n": 10683720,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "6.48%",
+       "n": 6.4765126302581,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "6.49%",
+       "n": 6.4869876991249,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Caleb Wilson’s Salary at Chicago in 2026-27?",
+  "html": "<p>Wilson earns <strong>$10.68m</strong> in 2026-27, his first season in the league and the sixth highest salary on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll. He was the fourth pick in the draft, and that slot is the whole reason for the figure.</p><p>He turned 20 in July, which makes him the second youngest player on the roster after <a href=\"/players/noa-essengue/\">Noa Essengue</a>. The salary accounts for <strong>6.49%</strong> of Chicago’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Caleb Wilson Beyond 2026?",
+  "html": "<p>Wilson is under contract to 2029-30 if Chicago exercises both team options, and the first of those falls due in October 2027. He'll be 23 when the deal finishes, young enough that restricted free agency would come at the start of his prime rather than the end.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Caleb Wilson Earn Over Time?",
+  "intro": "<p>A <strong>$10.68m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$890,310"
+   },
+   {
+    "label": "Per Week",
+    "value": "$205,456"
+   },
+   {
+    "label": "Per Day",
+    "value": "$29,270"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,220"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$20"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Caleb Wilson’s Contract With the Bulls Include?",
+  "html": "<p>Wilson signed his rookie contract on July 3, 2026, four years and <strong>$48.52m</strong> with <strong>$21.90m</strong> guaranteed. The third and fourth seasons are team options.</p><p>First-round money is fixed by the rookie scale, so nothing here was negotiated except the standard 120% of the slot figure that almost every pick signs for. Chicago’s committed money runs to the end of next season.</p>"
+ },
+ "proportions": {
+  "heading": "Caleb Wilson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 6.4765126302581,
+    "value": "6.48%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 6.4869876991249,
+    "value": "6.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wilson's <strong>$10.68m</strong> takes up <strong>6.48%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.49%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$48,520,685",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$21,901,680"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Caleb Wilson",
+   "value": "#8",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "North Carolina"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 4"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Caleb Wilson’s Estimated Net Worth?",
+  "html": "<p>Wilson’s net worth is estimated at around <strong>$4.3m</strong>, based on the <strong>$10.68m</strong> he’s contracted to earn this season. Nobody publishes a figure for a player in his first professional season.</p><p>He spent one season at North Carolina before the draft. College players can now earn from name and likeness deals, so a high-profile freshman arrives with money behind him, though none of that appears in the NBA record.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Caleb Wilson Paid on the Rookie Scale?",
+  "html": "<p>Wilson is paid <strong>$10.68m</strong> because he went fourth in the 2026 draft, and the rookie scale sets everything from there.</p><ul><li>Picks in the top five are the highest paid rookies in the league, and the fourth slot pays roughly three quarters of what the first pick earns.</li><li>He’s a 6’10” forward who runs the floor and blocks shots, which is the profile clubs take early and develop slowly.</li><li>He played one college season at 19, so Chicago is paying for a projection rather than a record.</li><li>Two team options mean the club’s real commitment is <strong>$21.90m</strong> across two seasons, and it decides on the rest in October 2027.</li><li>Nothing he does over four years changes the salary, because the scale is fixed by slot.</li></ul><p>He earns more this season than <a href=\"/players/tre-jones/\">Tre Jones</a>, who has six years in the league.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

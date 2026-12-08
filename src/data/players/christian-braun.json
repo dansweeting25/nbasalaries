@@ -1,0 +1,722 @@
+{
+ "slug": "christian-braun",
+ "meta": {
+  "title": "What Is Christian Braun's Salary? Denver Nuggets Pay 2026",
+  "description": "Christian Braun's salary for 2026-27 is $21,551,726 at the Denver Nuggets, fully guaranteed. The contract is worth $125,000,000 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/christian-braun/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is Christian Braun's Salary? Denver Nuggets Pay 2026",
+   "og:description": "Christian Braun's salary for 2026-27 is $21,551,726 at the Denver Nuggets, fully guaranteed. The contract is worth $125,000,000 across its full term.",
+   "og:url": "https://nbasalaries.com/players/christian-braun/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631128.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631128.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/christian-braun/",
+     "url": "https://nbasalaries.com/players/christian-braun/",
+     "name": "What Is Christian Braun's Salary? Denver Nuggets Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:44:34+00:00",
+     "dateModified": "2026-09-21T20:34:31+00:00",
+     "description": "Christian Braun's salary for 2026-27 is $21,551,726 at the Denver Nuggets, fully guaranteed. The contract is worth $125,000,000 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/christian-braun/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/christian-braun/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/christian-braun/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/christian-braun/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Christian Braun"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/christian-braun/#player",
+     "name": "Christian Braun",
+     "url": "https://nbasalaries.com/players/christian-braun/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631128.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631128/"
+     ],
+     "birthDate": "2001-04-17",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 21551726
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Christian Braun",
+ "wpId": 994,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631128.png",
+ "nbaId": "1631128",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Guard",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 0.68340074835109,
+  "base": 35320883,
+  "annual": 21551726,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Christian Braun Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$35,320,883",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $35,320,883 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/christian-braun",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Christian Braun’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$21.55M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#85 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "13.06%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "9.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$35.32M",
+    "change": {
+     "text": "+$21,551,726",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Christian Braun’s Salary Trajectory",
+ "graphIntro": "<p>See how Braun's pay has moved from <strong>$2.81m</strong> as a rookie in 2022-23 to <strong>$21.55m</strong> this season. The whole of that increase arrived in one step, when the extension took effect.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,808,600",
+   "cap": "2.27%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 21 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,949,120",
+   "cap": "2.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 140520,
+    "cap": -0.10318359414868539,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$3,089,640",
+   "cap": "2.20%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 140520,
+    "cap": 0.029519758369910054,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$4,921,797",
+   "cap": "3.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1832157,
+    "cap": 0.9849454594585594,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$21,551,726",
+   "cap": "13.06%",
+   "payroll": "9.91%",
+   "delta": {
+    "salary": 16629929,
+    "cap": 9.882139130313918,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Christian Braun’s Career Earnings Since 2022",
+  "intro": "<p>Braun has signed two contracts in five seasons, both of them with Denver.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2030-31",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2025 Rookie Extension",
+    "range": "$21,551,726 – $21,551,726",
+    "facts": [
+     [
+      "Signed",
+      "20 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$125,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$21,551,726",
+       "n": 21551726,
+       "ch": {
+        "text": "+$16,629,929",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "13.06%",
+       "n": 13.064740150702,
+       "ch": {
+        "text": "+9.88 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "9.91%",
+       "n": 9.9106388565847,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2022 Rookie",
+    "range": "$2,808,600 – $4,921,797",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$13,769,157"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,808,600",
+       "n": 2808600,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.27%",
+       "n": 2.2713193967086,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,949,120",
+       "n": 2949120,
+       "ch": {
+        "text": "+$140,520",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "2.17%",
+       "n": 2.1681358025599,
+       "ch": {
+        "text": "−0.10 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$3,089,640",
+       "n": 3089640,
+       "ch": {
+        "text": "+$140,520",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "2.20%",
+       "n": 2.1976555609298,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$4,921,797",
+       "n": 4921797,
+       "ch": {
+        "text": "+$1,832,157",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.18%",
+       "n": 3.1826010203884,
+       "ch": {
+        "text": "+0.98 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Christian Braun’s 2026-27 Salary?",
+  "html": "<p>Braun earns <strong>$21.55m</strong> in 2026-27, fifth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the first year of his extension. It is more than four times the <strong>$4.92m</strong> he was paid last season.</p><p>His career earnings come to <strong>$35.32m</strong> across five seasons. This year’s salary is <strong>9.91%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Christian Braun Beyond 2026?",
+  "html": "<p>Four seasons remain after this one, worth about <strong>$103.45m</strong> and all fully guaranteed. He reaches unrestricted free agency in the summer of 2031 at 30, which is the point where a wing signs his last large contract.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Christian Braun Earn Over Time?",
+  "intro": "<p>A <strong>$21.55m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,795,977"
+   },
+   {
+    "label": "Per Week",
+    "value": "$414,456"
+   },
+   {
+    "label": "Per Day",
+    "value": "$59,046"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,460"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$41"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Christian Braun’s Contract?",
+  "html": "<p>Braun signed a rookie extension on October 20, 2025, five years and <strong>$125m</strong> with every dollar guaranteed and no options at either end.</p><p>It takes effect this season and runs to 2030-31, when he will be 30. The jump from <strong>$4.92m</strong> to <strong>$21.55m</strong> is the largest single increase on this payroll.</p>"
+ },
+ "proportions": {
+  "heading": "Christian Braun’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 13.064740150702,
+    "value": "13.06%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 9.9106388565847,
+    "value": "9.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Braun's <strong>$21.55m</strong> takes up <strong>13.06%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.91%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie Extension",
+   "value": "$125,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Oct 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2031"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2030-31"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$125,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Christian Braun",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Kansas"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 21"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Christian Braun’s Estimated Net Worth?",
+  "html": "<p>Braun’s net worth is estimated at around <strong>$14m</strong>, derived from his <strong>$35.32m</strong> in career earnings. A published estimate of <strong>$2m</strong> exists and predates the extension.</p><p>He played three seasons at Kansas and won a national championship there before Denver drafted him 21st in 2022. He won an NBA championship as a rookie a year later.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$14M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Christian Braun on a Rookie Extension?",
+  "html": "<p>Braun is paid <strong>$21.55m</strong> because he became a starter on a championship roster while still on rookie money, and Denver paid to keep him before the market could.</p><ul><li>He moved into the starting lineup in 2024-25 and his scoring roughly doubled.</li><li>A rookie extension has to be agreed by the October deadline in a player’s fourth season, so Denver committed before free agency.</li><li>He cuts and finishes off Jokić’s passing, which is worth more on this roster than on most others.</li><li>His outside shooting is the part of his game that has to hold up for the contract to look reasonable.</li><li>Nothing in the five years is optional, so Denver carries the whole commitment.</li></ul><p>He was drafted 21st, and only <a href=\"/players/nikola-jokic/\">Nikola Jokić</a> went later among Denver’s five highest paid players.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

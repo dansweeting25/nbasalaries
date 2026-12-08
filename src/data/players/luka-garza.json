@@ -1,0 +1,842 @@
+{
+ "slug": "luka-garza",
+ "meta": {
+  "title": "Luka Garza 2026 Salary and Boston Celtics Contract Details",
+  "description": "Luka Garza's 2026-27 salary at the Boston Celtics is $2,801,346, due for free agency in 2027. See the full contract, worth $5,262,809, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/luka-garza/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Luka Garza 2026 Salary and Boston Celtics Contract Details",
+   "og:description": "Luka Garza's 2026-27 salary at the Boston Celtics is $2,801,346, due for free agency in 2027. See the full contract, worth $5,262,809, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/luka-garza/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:03+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630568.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630568.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/luka-garza/",
+     "url": "https://nbasalaries.com/players/luka-garza/",
+     "name": "Luka Garza 2026 Salary and Boston Celtics Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:22:02+00:00",
+     "dateModified": "2026-09-21T20:35:03+00:00",
+     "description": "Luka Garza's 2026-27 salary at the Boston Celtics is $2,801,346, due for free agency in 2027. See the full contract, worth $5,262,809, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/luka-garza/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/luka-garza/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/luka-garza/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/luka-garza/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Luka Garza"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/luka-garza/#player",
+     "name": "Luka Garza",
+     "url": "https://nbasalaries.com/players/luka-garza/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630568.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630568/"
+     ],
+     "birthDate": "1998-12-27",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2801346
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Luka Garza",
+ "wpId": 896,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630568.png",
+ "nbaId": "1630568",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Center",
+  "#52"
+ ],
+ "ticker": {
+  "rate": 0.088830098934551,
+  "base": 8478356,
+  "annual": 2801346,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Luka Garza Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$8,478,356",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $8,478,356 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/luka-garza",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Luka Garza’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.80M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#362 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$8.48M",
+    "change": {
+     "text": "+$2,801,346",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Luka Garza’s Salary Trajectory",
+ "graphIntro": "<p>See how Garza's pay has moved from <strong>$925.26k</strong> as a rookie in 2021-22 to <strong>$2.80m</strong> this season. The dip to <strong>$127.68k</strong> in 2023-24 came from a rest-of-season deal signed in April.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$925,258",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2021 round 2, 52 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$0",
+   "cap": "0.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -925258,
+    "cap": -0.8230807550660949,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$127,683",
+   "cap": "0.09%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 127683,
+    "cap": 0.09387006418126613,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$2,162,606",
+   "cap": "1.54%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2034923,
+    "cap": 1.4443878241164547,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,461,463",
+   "cap": "1.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 298857,
+    "cap": 0.05340764675953835,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,801,346",
+   "cap": "1.70%",
+   "payroll": "1.41%",
+   "delta": {
+    "salary": 339883,
+    "cap": 0.10652130910590651,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "baylor-scheierman",
+   "neemias-queta"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Luka Garza’s Career Earnings Since 2021",
+  "intro": "<p>Garza has signed eight contracts in six seasons across Detroit, Minnesota and Boston.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2025 Free Agent",
+    "range": "$2,461,463 – $2,801,346",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$5,262,809"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,461,463",
+       "n": 2461463,
+       "ch": {
+        "text": "+$298,857",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.59%",
+       "n": 1.5916655350573,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,801,346",
+       "n": 2801346,
+       "ch": {
+        "text": "+$339,883",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.70%",
+       "n": 1.6981868441632,
+       "ch": {
+        "text": "+0.11 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.41%",
+       "n": 1.4096779806501,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2024 Free Agent",
+    "range": "$2,162,606 – $2,162,606",
+    "facts": [
+     [
+      "Signed",
+      "5 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$4,512,184"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$2,162,606",
+       "n": 2162606,
+       "ch": {
+        "text": "+$2,034,923",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.54%",
+       "n": 1.5382578882977,
+       "ch": {
+        "text": "+1.44 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2023-24",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2024 Rest-of-season",
+    "range": "$127,683 – $127,683",
+    "facts": [
+     [
+      "Signed",
+      "4 Apr 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$127,683"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$127,683",
+       "n": 127683,
+       "ch": {
+        "text": "+$127,683",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "0.09%",
+       "n": 0.093870064181266,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2022 Exhibit-10",
+    "range": "$0 – $0",
+    "facts": [
+     [
+      "Signed",
+      "22 Aug 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$1,637,966"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$0",
+       "n": 0,
+       "ch": {
+        "text": "−$925,258",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "0.00%",
+       "n": 0,
+       "ch": {
+        "text": "−0.82 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2021 Free Agent",
+    "range": "$925,258 – $925,258",
+    "facts": [
+     [
+      "Signed",
+      "24 Sep 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,488,776"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$925,258",
+       "n": 925258,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308075506609,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Luka Garza’s Salary at Boston?",
+  "html": "<p>Garza earns <strong>$2.80m</strong> in 2026-27, up from <strong>$2.46m</strong> last season. He’s eleventh on the <a href=\"/teams/boston-celtics/\">Boston</a> payroll and one of four centers in the squad.</p><p>His career earnings come to about <strong>$8.48m</strong> across six seasons, which is modest for a player in his sixth year and reflects how much of that time was spent on two-way deals. This season is <strong>1.41%</strong> of Boston’s <strong>$198.72m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Luka Garza Beyond 2026?",
+  "html": "<p>Garza's contract expires after this season and he becomes a free agent in the summer of 2027 at 28. Players in his position tend to sign a run of one and two-year minimum deals. The variable each summer is whether a club wants a scoring big man off its bench.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Luka Garza Earn Over Time?",
+  "intro": "<p>A <strong>$2.80m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$233,446"
+   },
+   {
+    "label": "Per Week",
+    "value": "$53,872"
+   },
+   {
+    "label": "Per Day",
+    "value": "$7,675"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$320"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Luka Garza’s Contract at Boston?",
+  "html": "<p>Garza signed with Boston as a free agent on July 7, 2025, two years and <strong>$5.26m</strong>, fully guaranteed at the veteran minimum.</p><p>It’s the eighth contract of his career and only the third that carried a full guarantee. The minimum is set by the league and rises with years of service, so the figure isn’t negotiated so much as looked up.</p>"
+ },
+ "proportions": {
+  "heading": "Luka Garza’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.6981868441632,
+    "value": "1.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.4096779806501,
+    "value": "1.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Garza's <strong>$2.80m</strong> takes up <strong>1.70%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.41%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$5,262,809",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$5,262,809"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Luka Garza",
+   "value": "#52",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Iowa"
+    ],
+    [
+     "Draft",
+     "2021 · Round 2 · No. 52"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Luka Garza’s Net Worth?",
+  "html": "<p>Garza’s net worth is estimated at around <strong>$3.4m</strong>, worked back from <strong>$8.48m</strong> in career earnings. No outlet publishes a figure for him.</p><p>His earnings have been unusually scattered. He made <strong>$925.26k</strong> as a rookie, then had a season with nothing published, then <strong>$127.68k</strong> in 2023-24 on a late rest-of-season deal. Only in the last three years has he earned above $2m, so there’s been very little time for any of it to accumulate.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Celtics Pay Luka Garza $2.8m?",
+  "html": "<p>Garza is paid the veteran minimum because he scores efficiently in a role most modern teams only use in short bursts.</p><ul><li>He was the college player of the year at Iowa and still went 52nd in the draft. His production was never in question, so the fall says a lot about what the league thought of his fit.</li><li>He scores around the basket at a high rate, and clubs will always find a use for that off the bench.</li><li>He’s a traditional center in an era that asks big men to switch onto guards, and that limits how many minutes he can play against good teams.</li><li>He’s signed eight contracts in six years, four of them two-ways, so he’s never built the service time that improves a negotiating position.</li><li>Boston needed a third center at low cost, and the minimum is what that role pays.</li></ul><p>He’s now on the third fully guaranteed contract of his career and the most stable position he’s had.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

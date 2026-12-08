@@ -1,0 +1,770 @@
+{
+ "slug": "jalen-johnson",
+ "meta": {
+  "title": "How Much Is Jalen Johnson Paid? Atlanta Salary 2026",
+  "description": "Jalen Johnson earns a $30,000,000 salary at the Atlanta Hawks in 2026-27, running to free agency in 2030. The full deal is worth $150,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jalen-johnson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Jalen Johnson Paid? Atlanta Salary 2026",
+   "og:description": "Jalen Johnson earns a $30,000,000 salary at the Atlanta Hawks in 2026-27, running to free agency in 2030. The full deal is worth $150,000,000.",
+   "og:url": "https://nbasalaries.com/players/jalen-johnson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:00:04+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630552.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630552.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jalen-johnson/",
+     "url": "https://nbasalaries.com/players/jalen-johnson/",
+     "name": "How Much Is Jalen Johnson Paid? Atlanta Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:54:43+00:00",
+     "dateModified": "2026-10-12T01:00:04+00:00",
+     "description": "Jalen Johnson earns a $30,000,000 salary at the Atlanta Hawks in 2026-27, running to free agency in 2030. The full deal is worth $150,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jalen-johnson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jalen-johnson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jalen-johnson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jalen-johnson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jalen Johnson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/atlanta-hawks/#team",
+     "name": "Atlanta Hawks",
+     "url": "https://nbasalaries.com/teams/atlanta-hawks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jalen-johnson/#player",
+     "name": "Jalen Johnson",
+     "url": "https://nbasalaries.com/players/jalen-johnson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630552.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630552/"
+     ],
+     "birthDate": "2001-12-18",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 30000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/atlanta-hawks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jalen Johnson",
+ "wpId": 1188,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630552.png",
+ "nbaId": "1630552",
+ "team": {
+  "slug": "atlanta-hawks",
+  "name": "Atlanta Hawks"
+ },
+ "identity": [
+  "Forward",
+  "#1"
+ ],
+ "ticker": {
+  "rate": 0.95129375951294,
+  "base": 72888465,
+  "annual": 30000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jalen Johnson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$72,888,465",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $72,888,465 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jalen-johnson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jalen Johnson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$30.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#63 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "18.19%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "15.50%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Atlanta Hawks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$72.89M",
+    "change": {
+     "text": "+$30,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jalen Johnson’s Salary Trajectory",
+ "graphIntro": "<p>See how Johnson's pay has moved from <strong>$2.66m</strong> as a rookie in 2021-22 to <strong>$30m</strong> in each of the last two seasons. The step between 2024-25 and 2025-26 is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$2,659,560",
+   "cap": "2.37%",
+   "payroll": "Not verified",
+   "draft": "2021 round 1, 20 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$2,792,640",
+   "cap": "2.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 133080,
+    "cap": -0.10744938462042519,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$2,925,360",
+   "cap": "2.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 132720,
+    "cap": -0.10774460712874756,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$4,510,905",
+   "cap": "3.21%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1585545,
+    "cap": 1.0579309731118478,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$30,000,000",
+   "cap": "19.40%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 25489095,
+    "cap": 16.190419524984147,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$30,000,000",
+   "cap": "18.19%",
+   "payroll": "15.50%",
+   "delta": {
+    "salary": 0,
+    "cap": -1.2129016911713713,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Atlanta Hawks Salaries",
+  "cta": {
+   "href": "/teams/atlanta-hawks/",
+   "text": "Atlanta Hawks"
+  },
+  "players": [
+   "dyson-daniels",
+   "cj-mccollum",
+   "luguentz-dort",
+   "onyeka-okongwu",
+   "nickeil-alexander-walker",
+   "jock-landale",
+   "corey-kispert",
+   "dorian-finney-smith",
+   "aaron-wiggins",
+   "kingston-flemings",
+   "zuby-ejiofor",
+   "asa-newell"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jalen Johnson’s Career Earnings Since 2021",
+  "intro": "<p>Johnson has signed two contracts in six seasons, both of them at Atlanta.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2029-30",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2024 Rookie Extension",
+    "range": "$30,000,000 – $30,000,000",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$150,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$30,000,000",
+       "n": 30000000,
+       "ch": {
+        "text": "+$25,489,095",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "19.40%",
+       "n": 19.399018409668,
+       "ch": {
+        "text": "+16.19 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$30,000,000",
+       "n": 30000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "18.19%",
+       "n": 18.186116718497,
+       "ch": {
+        "text": "−1.21 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "15.50%",
+       "n": 15.504562496597,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2021 Rookie",
+    "range": "$2,659,560 – $4,510,905",
+    "facts": [
+     [
+      "Signed",
+      "4 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$12,888,585"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "19",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$2,659,560",
+       "n": 2659560,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.37%",
+       "n": 2.3658619033217,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$2,792,640",
+       "n": 2792640,
+       "ch": {
+        "text": "+$133,080",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "2.26%",
+       "n": 2.2584125187012,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$2,925,360",
+       "n": 2925360,
+       "ch": {
+        "text": "+$132,720",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "2.15%",
+       "n": 2.1506679115725,
+       "ch": {
+        "text": "−0.11 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$4,510,905",
+       "n": 4510905,
+       "ch": {
+        "text": "+$1,585,545",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "3.21%",
+       "n": 3.2085988846843,
+       "ch": {
+        "text": "+1.06 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jalen Johnson Paid in 2026-27?",
+  "html": "<p>Johnson earns <strong>$30m</strong> in 2026-27, the largest salary at <a href=\"/teams/atlanta-hawks/\">Atlanta</a>. It is the same figure he was paid last season, the second year of a five-year extension.</p><p>His career earnings reach <strong>$72.89m</strong> across six seasons, all of them at Atlanta. The salary is <strong>15.50%</strong> of the club’s <strong>$193.49m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jalen Johnson Beyond 2026?",
+  "html": "<p>Three seasons remain after this one at <strong>$30m</strong> each, <strong>$90m</strong> in total and all of it guaranteed. He reaches unrestricted free agency in 2030 at 28.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jalen Johnson Earn Over Time?",
+  "intro": "<p>A <strong>$30m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,500,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$576,923"
+   },
+   {
+    "label": "Per Day",
+    "value": "$82,192"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$3,425"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$57"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Jalen Johnson’s Contract With the Hawks?",
+  "html": "<p>Johnson is in the second year of a five-year extension worth <strong>$150m</strong> that he signed with Atlanta in 2024 under Bird rights, fully guaranteed.</p><p>It pays a flat <strong>$30m</strong> every season with no options in it. He becomes an unrestricted free agent in 2030 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Jalen Johnson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 18.186116718497,
+    "value": "18.19%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 15.504562496597,
+    "value": "15.50%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Johnson's <strong>$30m</strong> takes up <strong>18.19%</strong> of the <strong>$164.96m</strong> salary cap and <strong>15.50%</strong> of the Hawks' <strong>$193.49m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Rookie Extension",
+   "value": "$150,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "21 Oct 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$150,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jalen Johnson",
+   "value": "#1",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2021 · Round 1 · No. 20"
+    ],
+    [
+     "Team",
+     "Atlanta Hawks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jalen Johnson’s Estimated Net Worth?",
+  "html": "<p>Johnson’s net worth is estimated at around <strong>$29.16m</strong>, taken from his <strong>$72.89m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Duke and Atlanta took him 20th in 2021 at 19. Atlanta is the only club he has played for.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$29M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jalen Johnson on a Rookie Extension?",
+  "html": "<p>Johnson is paid <strong>$30m</strong> because Atlanta decided before the market could that he was worth a maximum-length extension, and paid a flat rate to hold the number down in the later years.</p><ul><li>He was on <strong>$4.51m</strong> in the last year of his rookie contract and went to <strong>$30m</strong> the year after.</li><li>The extension runs five years, the longest a club can offer its own player on this kind of deal.</li><li>It is fully guaranteed with no club or player option anywhere in it.</li><li>He fills the box score across scoring, rebounding and passing, which is what the price reflects.</li><li>He went 20th in 2021, so the rookie contract before this paid him only <strong>$12.89m</strong> over four years.</li></ul><p>He has never played a professional game for anyone but Atlanta.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

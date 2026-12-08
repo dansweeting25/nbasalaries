@@ -1,0 +1,674 @@
+{
+ "slug": "cam-whitmore",
+ "meta": {
+  "title": "Cam Whitmore Salary 2026-27: Nuggets Two-Way Contract",
+  "description": "Cam Whitmore earns a $678,882 salary on a two-way contract with the Denver Nuggets in 2026-27. See his full contract history and career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/cam-whitmore/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cam Whitmore Salary 2026-27: Nuggets Two-Way Contract",
+   "og:description": "Cam Whitmore earns a $678,882 salary on a two-way contract with the Denver Nuggets in 2026-27. See his full contract history and career earnings.",
+   "og:url": "https://nbasalaries.com/players/cam-whitmore/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:19:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641715.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641715.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/cam-whitmore/",
+     "url": "https://nbasalaries.com/players/cam-whitmore/",
+     "name": "Cam Whitmore Salary 2026-27: Nuggets Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-11T23:29:25+00:00",
+     "dateModified": "2026-10-12T02:19:28+00:00",
+     "description": "Cam Whitmore earns a $678,882 salary on a two-way contract with the Denver Nuggets in 2026-27. See his full contract history and career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/cam-whitmore/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/cam-whitmore/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/cam-whitmore/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/cam-whitmore/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cam Whitmore"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/cam-whitmore/#player",
+     "name": "Cam Whitmore",
+     "url": "https://nbasalaries.com/players/cam-whitmore/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641715.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641715/"
+     ],
+     "birthDate": "2004-07-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Cam Whitmore",
+ "wpId": 2225,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641715.png",
+ "nbaId": "1641715",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#00"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 10815882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Cam Whitmore Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$10,815,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $10,815,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/cam-whitmore",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Cam Whitmore’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.31%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$10.82M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Cam Whitmore’s Salary Trajectory",
+ "graphIntro": "<p>See how Whitmore's pay has moved from <strong>$3.22m</strong> as a rookie in 2023-24 to <strong>$3.54m</strong> in 2025-26 and <strong>$679k</strong> on a two-way deal this season. The drop follows his release by Cleveland.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$3,218,160",
+   "cap": "2.37%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 20 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$3,329,080",
+   "cap": "2.37%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 110920,
+    "cap": 0.0020400262768482946,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$3,539,760",
+   "cap": "2.29%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 210680,
+    "cap": -0.07903983649060997,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.31%",
+   "delta": {
+    "salary": -2860878,
+    "cap": -1.8773880705240438,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "cameron-johnson",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Cam Whitmore’s Career Earnings Since 2023",
+  "intro": "<p>Whitmore has signed two contracts in four seasons, the rookie deal at Houston and this one.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "18 Sep 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$2,860,878",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−1.88 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.31%",
+       "n": 0.31218633385725,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2023 Rookie",
+    "range": "$3,218,160 – $3,539,760",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$15,595,310"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$3,218,160",
+       "n": 3218160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.37%",
+       "n": 2.3659287904074,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "20",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$3,329,080",
+       "n": 3329080,
+       "ch": {
+        "text": "+$110,920",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "2.37%",
+       "n": 2.3679688166842,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$3,539,760",
+       "n": 3539760,
+       "ch": {
+        "text": "+$210,680",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "2.29%",
+       "n": 2.2889289801936,
+       "ch": {
+        "text": "−0.08 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Cam Whitmore’s Salary in 2026-27?",
+  "html": "<p>Whitmore earns <strong>$679k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/denver-nuggets/\">Denver</a>. Cleveland, which waived him in August, still owes him the <strong>$5.46m</strong> he was due this season, spread over three years.</p><p>His career earnings come to <strong>$10.82m</strong> across four seasons. Two-way contracts sit outside the salary cap, so his salary is not counted in the Nuggets’ <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Cam Whitmore Beyond 2026?",
+  "html": "<p>The contract covers this season only. Denver can convert it to a standard deal at any point, and if it does not he returns to free agency in the summer of 2027 at 22. Cleveland's payments to him run through 2028-29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Cam Whitmore Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Cam Whitmore’s Contract With the Nuggets?",
+  "html": "<p>Whitmore signed a two-way contract with the Nuggets on September 18, 2026 worth <strong>$679k</strong>, of which <strong>$91k</strong> is protected.</p><p>Washington had traded him to Cleveland in the five-team Peyton Watson deal in August, and the Cavaliers waived and stretched him eight days later. Houston took him 20th in 2023 and traded him to Washington in July 2025.</p>"
+ },
+ "proportions": {
+  "heading": "Cam Whitmore’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.31218633385725,
+    "value": "0.31%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Whitmore's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Nuggets' <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "18 Sep 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Cam Whitmore",
+   "value": "#00",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Villanova"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 20"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Cam Whitmore’s Net Worth?",
+  "html": "<p>Whitmore’s net worth is estimated at around <strong>$4.33m</strong>, taken from his <strong>$10.82m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Villanova and Houston took him 20th in 2023 at 18. Denver is his fourth NBA club, counting Cleveland.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Cam Whitmore on a Two-Way Contract?",
+  "html": "<p>Whitmore is paid <strong>$679k</strong> because he joined Denver on a two-way contract after being waived, and the two-way rate is fixed by the collective agreement for everyone on one.</p><ul><li>He went 20th in 2023, so his rookie deal paid <strong>$15.6m</strong> over four years.</li><li>Washington exercised his 2026-27 option at <strong>$5.46m</strong>, which Cleveland still owes him after waiving him.</li><li>A blood clot in his shoulder limited him to 21 games for Washington in 2025-26.</li><li>He has averaged 10.5 points and 3.3 rebounds in 119 career games.</li><li>Only <strong>$91k</strong> of the two-way deal is protected.</li></ul><p>Counting what Cleveland owes him, he will be paid about <strong>$2.5m</strong> this season.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

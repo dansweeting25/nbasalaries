@@ -1,0 +1,578 @@
+{
+ "slug": "jordan-miller",
+ "meta": {
+  "title": "Jordan Miller Salary 2026 and LA Clippers Contract Explained",
+  "description": "See Jordan Miller's $5,300,000 salary at the LA Clippers for 2026-27, running to free agency in 2029, plus the $15,300,000 contract behind it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jordan-miller/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jordan Miller Salary 2026 and LA Clippers Contract Explained",
+   "og:description": "See Jordan Miller's $5,300,000 salary at the LA Clippers for 2026-27, running to free agency in 2029, plus the $15,300,000 contract behind it.",
+   "og:url": "https://nbasalaries.com/players/jordan-miller/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:14:58+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641757.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641757.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jordan-miller/",
+     "url": "https://nbasalaries.com/players/jordan-miller/",
+     "name": "Jordan Miller Salary 2026 and LA Clippers Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:44:38+00:00",
+     "dateModified": "2026-10-22T01:14:58+00:00",
+     "description": "See Jordan Miller's $5,300,000 salary at the LA Clippers for 2026-27, running to free agency in 2029, plus the $15,300,000 contract behind it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jordan-miller/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jordan-miller/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jordan-miller/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jordan-miller/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jordan Miller"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jordan-miller/#player",
+     "name": "Jordan Miller",
+     "url": "https://nbasalaries.com/players/jordan-miller/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641757.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641757/"
+     ],
+     "birthDate": "2000-01-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 5300000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jordan Miller",
+ "wpId": 1168,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641757.png",
+ "nbaId": "1641757",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Forward",
+  "#22"
+ ],
+ "ticker": {
+  "rate": 0.16806189751395,
+  "base": 6350000,
+  "annual": 5300000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jordan Miller Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$6,350,000",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $6,350,000 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jordan-miller",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jordan Miller’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$5.30M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#260 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.21%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.93%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$6.35M",
+    "change": {
+     "text": "+$5,300,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jordan Miller’s Salary Trajectory",
+ "graphIntro": "<p>See how Miller's pay has moved from <strong>$1.05m</strong> in 2024-25 to <strong>$5.3m</strong> this season. Two of his four seasons carry no published figure, because two-way and partial-season contracts often do not.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,050,000",
+   "cap": "0.75%",
+   "payroll": "Not verified",
+   "draft": "2023 round 2, 48 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$5,300,000",
+   "cap": "3.21%",
+   "payroll": "2.93%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "yanic-konan-niederhauser"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jordan Miller’s Career Earnings Since 2023",
+  "intro": "<p>Miller has signed five contracts in four seasons, every one of them with the Clippers.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Free Agent",
+    "range": "$5,300,000 – $5,300,000",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$15,300,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$5,300,000",
+       "n": 5300000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.21%",
+       "n": 3.2128806202678,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "2.93%",
+       "n": 2.929542253606,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2025 Rest-of-season",
+    "range": "$1,050,000 – $1,050,000",
+    "facts": [
+     [
+      "Signed",
+      "1 Mar 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$8,194,108"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,050,000",
+       "n": 1050000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.75%",
+       "n": 0.7468631746664,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jordan Miller’s Salary at the Clippers?",
+  "html": "<p>Miller earns <strong>$5.3m</strong> in 2026-27, twelfth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the first year of a new contract.</p><p>His published career earnings come to <strong>$6.35m</strong>, most of which arrives this season. The salary is <strong>2.93%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jordan Miller Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$10m</strong> between them and neither guaranteed. He reaches free agency in 2029 at 29 if the club keeps him that long.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jordan Miller Earn Over Time?",
+  "intro": "<p>A <strong>$5.3m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$441,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$101,923"
+   },
+   {
+    "label": "Per Day",
+    "value": "$14,521"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$605"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$10"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Jordan Miller’s Contract Worth?",
+  "html": "<p>Miller signed a three-year contract worth <strong>$15.3m</strong> with the Clippers on July 9, 2026 under Bird rights, of which <strong>$5.3m</strong> is guaranteed, with a 3% trade bonus.</p><p>Only this season is protected. He becomes an unrestricted free agent in 2029 at 29 if the contract runs its course.</p>"
+ },
+ "proportions": {
+  "heading": "Jordan Miller’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.2128806202678,
+    "value": "3.21%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.929542253606,
+    "value": "2.93%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Miller's <strong>$5.3m</strong> takes up <strong>3.21%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.93%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$15,300,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$5,300,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jordan Miller",
+   "value": "#22",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Miami"
+    ],
+    [
+     "Draft",
+     "2023 · Round 2 · No. 48"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Jordan Miller’s Net Worth Today?",
+  "html": "<p>Miller’s net worth is estimated at around <strong>$2.54m</strong>, taken from his published <strong>$6.35m</strong> in career earnings. Two of his four seasons carry no published salary figure at all.</p><p>He spent three years at George Mason and two at Miami, and the Clippers took him 48th in 2023. He has been on the club’s books ever since, on five separate contracts.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jordan Miller on $5.3m in 2026-27?",
+  "html": "<p>Miller is paid <strong>$5.3m</strong> because he worked his way off a two-way contract at the same club over three years, and this is what that earns.</p><ul><li>He went 48th in 2023, so nothing was guaranteed to him at any point early on.</li><li>His first three seasons were two-way and rest-of-season deals, two of which published no salary.</li><li>He is a 6’5″ wing who defends, on a roster that already pays Jones for the same job.</li><li>Only the first of the three seasons is guaranteed.</li><li>The contract carries a 3% trade bonus, which is small but unusual at this level.</li></ul><p>This is the fifth contract he has signed with the Clippers and the first worth more than <strong>$5m</strong>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

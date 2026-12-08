@@ -1,0 +1,1322 @@
+{
+ "slug": "kyrie-irving",
+ "meta": {
+  "title": "Kyrie Irving Salary 2026: $39.49M, Dallas Mavericks Pay",
+  "description": "Kyrie Irving's salary is $39,491,282 with the Mavericks in 2026-27, running to free agency in 2028, on a contract worth $118,473,846 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/kyrie-irving/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Kyrie Irving Salary 2026: $39.49M, Dallas Mavericks Pay",
+   "og:description": "Kyrie Irving's salary is $39,491,282 with the Mavericks in 2026-27, running to free agency in 2028, on a contract worth $118,473,846 in total.",
+   "og:url": "https://nbasalaries.com/players/kyrie-irving/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:56:35+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/202681.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/202681.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/kyrie-irving/",
+     "url": "https://nbasalaries.com/players/kyrie-irving/",
+     "name": "Kyrie Irving Salary 2026: $39.49M, Dallas Mavericks Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:13:43+00:00",
+     "dateModified": "2026-09-21T22:56:35+00:00",
+     "description": "Kyrie Irving's salary is $39,491,282 with the Mavericks in 2026-27, running to free agency in 2028, on a contract worth $118,473,846 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/kyrie-irving/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/kyrie-irving/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/kyrie-irving/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/kyrie-irving/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Kyrie Irving"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/kyrie-irving/#player",
+     "name": "Kyrie Irving",
+     "url": "https://nbasalaries.com/players/kyrie-irving/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/202681.png",
+     "sameAs": [
+      "https://www.nba.com/player/202681/"
+     ],
+     "birthDate": "1992-03-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 39491282
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Kyrie Irving",
+ "wpId": 1224,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/202681.png",
+ "nbaId": "202681",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Guard",
+  "#11"
+ ],
+ "ticker": {
+  "rate": 1.2522603373922,
+  "base": 387834135,
+  "annual": 39491282,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Kyrie Irving Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$387,834,135",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $387,834,135 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/kyrie-irving",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Kyrie Irving’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$39.49M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#45 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "23.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "22.29%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$387.83M",
+    "change": {
+     "text": "+$39,491,282",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Kyrie Irving’s Salary Trajectory",
+ "graphIntro": "<p>See how Irving's pay has moved from <strong>$5.14m</strong> as a rookie in 2011-12 to a peak of <strong>$41m</strong> in 2024-25 and <strong>$39.49m</strong> this season. The step at 2015-16 is the first Cleveland extension and the one at 2019-20 is the move to Brooklyn.</p>",
+ "graph": [
+  {
+   "season": "2011-12",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$5,144,280",
+   "cap": "8.86%",
+   "payroll": "Not verified",
+   "draft": "2011 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2012-13",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$5,530,080",
+   "cap": "9.53%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 385800,
+    "cap": 0.6646681827579073,
+    "payroll": null,
+    "previous": "2011-12"
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$5,607,240",
+   "cap": "9.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 77160,
+    "cap": 0.028393555398940507,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$7,070,730",
+   "cap": "11.21%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1463490,
+    "cap": 1.6560266409977231,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$14,746,000",
+   "cap": "21.07%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7675270,
+    "cap": 9.853901077119978,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$17,638,063",
+   "cap": "18.74%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2892063,
+    "cap": -2.3303191952667746,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$18,868,625",
+   "cap": "19.04%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1230562,
+    "cap": 0.30593477139943914,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$20,099,189",
+   "cap": "19.73%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1230564,
+    "cap": 0.6890974516635389,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$31,742,000",
+   "cap": "29.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11642811,
+    "cap": 9.353318334281337,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$33,460,350",
+   "cap": "30.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1718350,
+    "cap": 1.5744456661169117,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$34,916,200",
+   "cap": "31.06%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1455850,
+    "cap": 0.402174832656641,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$38,917,057",
+   "cap": "31.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4000857,
+    "cap": 0.4119212659937581,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$37,037,037",
+   "cap": "27.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1880020,
+    "cap": -4.243376435577641,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$41,000,000",
+   "cap": "29.16%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3962963,
+    "cap": 1.9343177480875013,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$36,566,002",
+   "cap": "23.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -4433998,
+    "cap": -5.518410526203191,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$39,491,282",
+   "cap": "23.94%",
+   "payroll": "22.29%",
+   "delta": {
+    "salary": 2925280,
+    "cap": 0.29495059497031306,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser",
+   "sergio-de-larrea"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Kyrie Irving’s Career Earnings Since 2011",
+  "intro": "<p>Irving has signed five contracts in sixteen seasons, at Cleveland, Brooklyn and Dallas.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2025 Free Agent",
+    "range": "$36,566,002 – $39,491,282",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$118,473,846"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "33",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$36,566,002",
+       "n": 36566002,
+       "ch": {
+        "text": "−$4,433,998",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "23.64%",
+       "n": 23.644818198866,
+       "ch": {
+        "text": "−5.52 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "34",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$39,491,282",
+       "n": 39491282,
+       "ch": {
+        "text": "+$2,925,280",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "23.94%",
+       "n": 23.939768793836,
+       "ch": {
+        "text": "+0.29 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "22.29%",
+       "n": 22.286960476812,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2023 Free Agent",
+    "range": "$37,037,037 – $41,000,000",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$120,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "31",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$37,037,037",
+       "n": 37037037,
+       "ch": {
+        "text": "−$1,880,020",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "27.23%",
+       "n": 27.228910976981,
+       "ch": {
+        "text": "−4.24 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "32",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$41,000,000",
+       "n": 41000000,
+       "ch": {
+        "text": "+$3,962,963",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "29.16%",
+       "n": 29.163228725069,
+       "ch": {
+        "text": "+1.93 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2019 Free Agent",
+    "range": "$31,742,000 – $38,917,057",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$136,490,600"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "27",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$31,742,000",
+       "n": 31742000,
+       "ch": {
+        "text": "+$11,642,811",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "29.08%",
+       "n": 29.083745647792,
+       "ch": {
+        "text": "+9.35 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "28",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$33,460,350",
+       "n": 33460350,
+       "ch": {
+        "text": "+$1,718,350",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "30.66%",
+       "n": 30.658191313909,
+       "ch": {
+        "text": "+1.57 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "29",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$34,916,200",
+       "n": 34916200,
+       "ch": {
+        "text": "+$1,455,850",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "31.06%",
+       "n": 31.060366146565,
+       "ch": {
+        "text": "+0.40 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "30",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$38,917,057",
+       "n": 38917057,
+       "ch": {
+        "text": "+$4,000,857",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "31.47%",
+       "n": 31.472287412559,
+       "ch": {
+        "text": "+0.41 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2019-20",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2015 Contract",
+    "range": "$14,746,000 – $20,099,189",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$94,343,126"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "23",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$14,746,000",
+       "n": 14746000,
+       "ch": {
+        "text": "+$7,675,270",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "21.07%",
+       "n": 21.065714285714,
+       "ch": {
+        "text": "+9.85 pp",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "24",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$17,638,063",
+       "n": 17638063,
+       "ch": {
+        "text": "+$2,892,063",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "18.74%",
+       "n": 18.735395090448,
+       "ch": {
+        "text": "−2.33 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "25",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$18,868,625",
+       "n": 18868625,
+       "ch": {
+        "text": "+$1,230,562",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "19.04%",
+       "n": 19.041329861847,
+       "ch": {
+        "text": "+0.31 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "26",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$20,099,189",
+       "n": 20099189,
+       "ch": {
+        "text": "+$1,230,564",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "19.73%",
+       "n": 19.73042731351,
+       "ch": {
+        "text": "+0.69 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2011-12 to 2014-15",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2011 Rookie",
+    "range": "$5,144,280 – $7,070,730",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$23,198,010"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2011-12",
+      "age": "19",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$5,144,280",
+       "n": 5144280,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.86%",
+       "n": 8.8627248294397,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2012-13",
+      "age": "20",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$5,530,080",
+       "n": 5530080,
+       "ch": {
+        "text": "+$385,800",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "cap": {
+       "v": "9.53%",
+       "n": 9.5273930121976,
+       "ch": {
+        "text": "+0.66 pp",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "21",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$5,607,240",
+       "n": 5607240,
+       "ch": {
+        "text": "+$77,160",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "9.56%",
+       "n": 9.5557865675966,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "22",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$7,070,730",
+       "n": 7070730,
+       "ch": {
+        "text": "+$1,463,490",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "11.21%",
+       "n": 11.211813208594,
+       "ch": {
+        "text": "+1.66 pp",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Kyrie Irving’s Salary at Dallas?",
+  "html": "<p>Irving earns <strong>$39.49m</strong> in 2026-27, the largest salary at <a href=\"/teams/dallas-mavericks/\">Dallas</a>. It rises from <strong>$36.57m</strong> last season.</p><p>His career earnings reach <strong>$387.83m</strong> across sixteen seasons. The salary is <strong>22.29%</strong> of the club’s <strong>$177.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Kyrie Irving Beyond 2026?",
+  "html": "<p>One season remains after this one, a player option worth about <strong>$42.41m</strong> with a deadline of June 29, 2027. He turns 35 the following March.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Kyrie Irving Earn Over Time?",
+  "intro": "<p>A <strong>$39.49m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$3,290,940"
+   },
+   {
+    "label": "Per Week",
+    "value": "$759,448"
+   },
+   {
+    "label": "Per Day",
+    "value": "$108,195"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$4,508"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$75"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Kyrie Irving’s Contract With the Mavericks Include?",
+  "html": "<p>Irving is in the second year of a three-year contract worth <strong>$118.47m</strong> that he signed with Dallas in 2025 under Bird rights, fully guaranteed, with a 15% trade bonus.</p><p>The last season is a player option with a deadline of June 29, 2027. He would become an unrestricted free agent in 2028 at 36.</p>"
+ },
+ "proportions": {
+  "heading": "Kyrie Irving’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 23.939768793836,
+    "value": "23.94%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 22.286960476812,
+    "value": "22.29%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Irving's <strong>$39.49m</strong> takes up <strong>23.94%</strong> of the <strong>$164.96m</strong> salary cap and <strong>22.29%</strong> of the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$118,473,846",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$118,473,846"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Kyrie Irving",
+   "value": "#11",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2011 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Kyrie Irving’s Net Worth Today?",
+  "html": "<p>Irving’s net worth is published at around <strong>$90m</strong> by Celebrity Net Worth. He has earned <strong>$387.83m</strong> in salary alone, so the published figure covers less than a quarter of what the league has paid him.</p><p>He was born in Melbourne and grew up in New Jersey. <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> took him first in 2011 after one season at Duke, four months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$90M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Mavericks Pay Kyrie Irving $39.49m?",
+  "html": "<p>Irving is paid <strong>$39.49m</strong> because he is one of the most efficient scorers the league has had, and Dallas has now paid him at that level across two separate contracts.</p><ul><li>He was the first pick in 2011 and won a championship with Cleveland five years later.</li><li><a href=\"/teams/brooklyn-nets/\">Brooklyn</a> paid him <strong>$136.49m</strong> over four years using cap space in 2019.</li><li>Dallas has given him two contracts worth <strong>$238.47m</strong> between them.</li><li>His pay has fallen in only two of his sixteen seasons.</li><li>The contract carries a 15% trade bonus, which is the most the rules allow.</li></ul><p>He has been paid more in career salary than the whole Dallas payroll for this season, twice over.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

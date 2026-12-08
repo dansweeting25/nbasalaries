@@ -1,0 +1,722 @@
+{
+ "slug": "tari-eason",
+ "meta": {
+  "title": "Tari Eason Salary 2026: What Houston Rockets Pay Him",
+  "description": "Tari Eason's salary for 2026-27 is $14,053,356 at the Rockets, with 2027-28 also under contract. The contract is worth $81,509,460 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/tari-eason/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Tari Eason Salary 2026: What Houston Rockets Pay Him",
+   "og:description": "Tari Eason's salary for 2026-27 is $14,053,356 at the Rockets, with 2027-28 also under contract. The contract is worth $81,509,460 across its full term.",
+   "og:url": "https://nbasalaries.com/players/tari-eason/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:51:06+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631106.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631106.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/tari-eason/",
+     "url": "https://nbasalaries.com/players/tari-eason/",
+     "name": "Tari Eason Salary 2026: What Houston Rockets Pay Him",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:17:18+00:00",
+     "dateModified": "2026-09-21T22:51:06+00:00",
+     "description": "Tari Eason's salary for 2026-27 is $14,053,356 at the Rockets, with 2027-28 also under contract. The contract is worth $81,509,460 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/tari-eason/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/tari-eason/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/tari-eason/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/tari-eason/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Tari Eason"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/tari-eason/#player",
+     "name": "Tari Eason",
+     "url": "https://nbasalaries.com/players/tari-eason/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631106.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631106/"
+     ],
+     "birthDate": "2001-05-10",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 14053356
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Tari Eason",
+ "wpId": 1090,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631106.png",
+ "nbaId": "1631106",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Forward",
+  "#17"
+ ],
+ "ticker": {
+  "rate": 0.44562899543379,
+  "base": 30310602,
+  "annual": 14053356,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Tari Eason Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$30,310,602",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $30,310,602 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/tari-eason",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Tari Eason’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$14.05M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#133 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.52%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$30.31M",
+    "change": {
+     "text": "+$14,053,356",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Tari Eason’s Salary Trajectory",
+ "graphIntro": "<p>See how Eason's pay has moved from <strong>$3.36m</strong> as a rookie in 2022-23 to <strong>$14.05m</strong> this season. The step this year is his second contract taking effect.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$3,359,160",
+   "cap": "2.72%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 17 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$3,527,160",
+   "cap": "2.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 168000,
+    "cap": -0.12345857094921309,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$3,695,160",
+   "cap": "2.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 168000,
+    "cap": 0.03526128937050732,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$5,675,766",
+   "cap": "3.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1980606,
+    "cap": 1.0417820864796812,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$14,053,356",
+   "cap": "8.52%",
+   "payroll": "7.01%",
+   "delta": {
+    "salary": 8377590,
+    "cap": 4.849056112654038,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "kevin-durant",
+   "alperen-sengun",
+   "fred-vanvleet",
+   "jabari-smith-jr",
+   "steven-adams",
+   "amen-thompson",
+   "reed-sheppard",
+   "clint-capela",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate",
+   "isaiah-crawford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Tari Eason’s Career Earnings Since 2022",
+  "intro": "<p>Eason has signed two contracts in five seasons, both of them with Houston.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2030-31",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2026 Free Agent",
+    "range": "$14,053,356 – $14,053,356",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$81,509,460"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$14,053,356",
+       "n": 14053356,
+       "ch": {
+        "text": "+$8,377,590",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "8.52%",
+       "n": 8.5191990834197,
+       "ch": {
+        "text": "+4.85 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.01%",
+       "n": 7.0121655170634,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2022 Rookie",
+    "range": "$3,359,160 – $5,675,766",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$16,257,246"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$3,359,160",
+       "n": 3359160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.72%",
+       "n": 2.7165581658647,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$3,527,160",
+       "n": 3527160,
+       "ch": {
+        "text": "+$168,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "2.59%",
+       "n": 2.5930995949155,
+       "ch": {
+        "text": "−0.12 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$3,695,160",
+       "n": 3695160,
+       "ch": {
+        "text": "+$168,000",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "2.63%",
+       "n": 2.628360884286,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$5,675,766",
+       "n": 5675766,
+       "ch": {
+        "text": "+$1,980,606",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.67%",
+       "n": 3.6701429707657,
+       "ch": {
+        "text": "+1.04 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Tari Eason Paid in 2026-27?",
+  "html": "<p>Eason earns <strong>$14.05m</strong> in 2026-27, fifth on the <a href=\"/teams/houston-rockets/\">Houston</a> payroll and the first year of his new contract. It is close to two and a half times the <strong>$5.68m</strong> he was paid last season.</p><p>His career earnings come to <strong>$30.31m</strong> across five seasons, all at Houston. The salary is <strong>7.01%</strong> of the club’s <strong>$200.41m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Tari Eason Beyond 2026?",
+  "html": "<p>Four seasons remain after this one, the last a player option with a deadline of June 29, 2030. He turns 26 in May, so the contract covers the years in which a defensive forward is usually at his most useful.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Tari Eason Earn Over Time?",
+  "intro": "<p>A <strong>$14.05m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,171,113"
+   },
+   {
+    "label": "Per Week",
+    "value": "$270,257"
+   },
+   {
+    "label": "Per Day",
+    "value": "$38,502"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,604"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$27"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Tari Eason’s Contract?",
+  "html": "<p>Eason signed a five-year contract worth <strong>$81.51m</strong> on July 9, 2026 under Bird rights, fully guaranteed, with a player option on the final season.</p><p>He reached restricted free agency when his rookie contract ended, and Houston re-signed him before another club could bid. He reaches the market again in 2031 at 30 if he declines the option.</p>"
+ },
+ "proportions": {
+  "heading": "Tari Eason’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.5191990834197,
+    "value": "8.52%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.0121655170634,
+    "value": "7.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Eason's <strong>$14.05m</strong> takes up <strong>8.52%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.01%</strong> of Houston's <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$81,509,460",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "9 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2031"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2030-31"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$81,509,460"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Tari Eason",
+   "value": "#17",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Louisiana State"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 17"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Tari Eason’s Net Worth?",
+  "html": "<p>Eason’s net worth is estimated at around <strong>$12.1m</strong>, derived from his <strong>$30.31m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three college seasons, one at Cincinnati and two at Louisiana State, and was 21 when Houston drafted him 17th in 2022.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$12M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Rockets Pay Tari Eason $14.05m?",
+  "html": "<p>Eason is paid <strong>$14.05m</strong> because he defends at a high level across several positions, and that is worth paying for even when the scoring is modest.</p><ul><li>He forces turnovers at one of the highest rates in the league for the minutes he plays.</li><li>He came off the bench for most of his rookie contract, which is why the figure is not higher.</li><li>He missed most of the 2023-24 season with a leg injury, and durability shapes what a club will offer.</li><li>Houston held his restricted rights, so it could match anything another club put in front of him.</li><li>The last season is a player option, which gives him a decision at 30.</li></ul><p>His new contract pays more in one season than his whole rookie deal did in four.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

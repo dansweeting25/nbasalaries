@@ -1,0 +1,554 @@
+{
+ "slug": "kasparas-jakucionis",
+ "meta": {
+  "title": "Kasparas Jakučionis Salary 2026 | Bucks Pay Explained",
+  "description": "What is Kasparas Jakučionis's salary? He earns $3,841,680 at the Milwaukee Bucks in 2026-27, due for free agency in 2029, on a $17,730,607 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/kasparas-jakucionis/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Kasparas Jakučionis Salary 2026 | Bucks Pay Explained",
+   "og:description": "What is Kasparas Jakučionis's salary? He earns $3,841,680 at the Milwaukee Bucks in 2026-27, due for free agency in 2029, on a $17,730,607 contract.",
+   "og:url": "https://nbasalaries.com/players/kasparas-jakucionis/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:05:36+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642857.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642857.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/kasparas-jakucionis/",
+     "url": "https://nbasalaries.com/players/kasparas-jakucionis/",
+     "name": "Kasparas Jakučionis Salary 2026 | Bucks Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:23:31+00:00",
+     "dateModified": "2026-12-01T23:05:36+00:00",
+     "description": "What is Kasparas Jakučionis's salary? He earns $3,841,680 at the Milwaukee Bucks in 2026-27, due for free agency in 2029, on a $17,730,607 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/kasparas-jakucionis/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/kasparas-jakucionis/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/kasparas-jakucionis/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/kasparas-jakucionis/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Kasparas Jakučionis"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team",
+     "name": "Milwaukee Bucks",
+     "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/kasparas-jakucionis/#player",
+     "name": "Kasparas Jakučionis",
+     "url": "https://nbasalaries.com/players/kasparas-jakucionis/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642857.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642857/"
+     ],
+     "birthDate": "2006-05-29",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3841680
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Kasparas Jakučionis",
+ "wpId": 1312,
+ "accent": "#00471B",
+ "accentText": "#00471B",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642857.png",
+ "nbaId": "1642857",
+ "team": {
+  "slug": "milwaukee-bucks",
+  "name": "Milwaukee Bucks"
+ },
+ "identity": [
+  "Guard",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.12181887366819,
+  "base": 7500480,
+  "annual": 3841680,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Kasparas Jakučionis Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$7,500,480",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $7,500,480 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/kasparas-jakucionis",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Kasparas Jakučionis’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.84M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#305 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Milwaukee Bucks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$7.50M",
+    "change": {
+     "text": "+$3,841,680",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Kasparas Jakučionis’s Salary Trajectory",
+ "graphIntro": "<p>See how Jakučionis's pay has moved from <strong>$3.66m</strong> as a rookie in 2025-26 to <strong>$3.84m</strong> this season. Every rise is written into the rookie scale.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$3,658,800",
+   "cap": "2.37%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 20 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Milwaukee Bucks",
+   "teamSlug": "milwaukee-bucks",
+   "color": "#00471B",
+   "salary": "$3,841,680",
+   "cap": "2.33%",
+   "payroll": "2.40%",
+   "delta": {
+    "salary": 182880,
+    "cap": -0.03706292273930201,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Milwaukee Bucks Salaries",
+  "cta": {
+   "href": "/teams/milwaukee-bucks/",
+   "text": "Milwaukee Bucks"
+  },
+  "players": [
+   "tyler-herro",
+   "myles-turner",
+   "kyle-kuzma",
+   "gary-trent-jr",
+   "caris-levert",
+   "aj-green",
+   "brayden-burries",
+   "jaime-jaquez-jr",
+   "ousmane-dieng",
+   "nate-ament",
+   "kelel-ware",
+   "ryan-rollins"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Kasparas Jakučionis’s Career Earnings Since 2025",
+  "intro": "<p>Jakučionis has signed one contract in two seasons, the rookie deal Miami gave him after the 2025 draft.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2025 Rookie",
+    "range": "$3,658,800 – $3,841,680",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$17,730,607"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "19",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$3,658,800",
+       "n": 3658800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.37%",
+       "n": 2.3659042852432,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "20",
+      "team": "milwaukee-bucks",
+      "short": "MIL",
+      "salary": {
+       "v": "$3,841,680",
+       "n": 3841680,
+       "ch": {
+        "text": "+$182,880",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.33%",
+       "n": 2.3288413625039,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.40%",
+       "n": 2.3951762792706,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Kasparas Jakučionis’s Salary in 2026-27?",
+  "html": "<p>Jakučionis earns <strong>$3.84m</strong> in 2026-27, thirteenth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the second year of his rookie contract. It rises from <strong>$3.66m</strong> at <a href=\"/teams/miami-heat/\">Miami</a> last season.</p><p>His career earnings come to <strong>$7.5m</strong> across two seasons. The salary is <strong>2.40%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Kasparas Jakučionis Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth about <strong>$10.23m</strong> between them. Milwaukee exercised the 2027-28 option before the November 2, 2026 deadline, and 2028-29 is still a club option. He would reach restricted free agency in 2029 at 23.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Kasparas Jakučionis Earn Over Time?",
+  "intro": "<p>A <strong>$3.84m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$320,140"
+   },
+   {
+    "label": "Per Week",
+    "value": "$73,878"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,525"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$439"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Kasparas Jakučionis’s Contract With the Bucks?",
+  "html": "<p>Jakučionis signed a four-year contract worth <strong>$17.73m</strong> with Miami in 2025 on the rookie scale, of which <strong>$7.5m</strong> was guaranteed at signing.</p><p>Milwaukee took the contract on this summer. The last two seasons were club options, and Milwaukee exercised the first, worth <strong>$4.02m</strong>, before the November 2, 2026 deadline. The second is due at the end of October 2027, and he reaches restricted free agency in 2029 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "Kasparas Jakučionis’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.3288413625039,
+    "value": "2.33%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.3951762792706,
+    "value": "2.40%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jakučionis's <strong>$3.84m</strong> takes up <strong>2.33%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.40%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$17,730,607",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$11,524,920"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Kasparas Jakučionis",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Illinois"
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 20"
+    ],
+    [
+     "Team",
+     "Milwaukee Bucks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Kasparas Jakučionis’s Estimated Net Worth?",
+  "html": "<p>Jakučionis’s net worth is estimated at around <strong>$3m</strong>, taken from his <strong>$7.5m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is Lithuanian and played one season at Illinois after turning professional in Spain as a teenager. Miami took him 20th in 2025, weeks after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Kasparas Jakučionis Paid on the Rookie Scale?",
+  "html": "<p>Jakučionis is paid <strong>$3.84m</strong> because the rookie scale prices the 20th pick in advance, and being traded in his second season changes nothing.</p><ul><li>He went 20th in 2025 and the whole four years are worth <strong>$17.73m</strong>.</li><li><strong>$11.52m</strong> of it is now guaranteed, the first three seasons.</li><li>He was 19 on draft night, having already played professionally in Spain.</li><li>He is 6’5″ and passes at a high rate, which is what the pick was for.</li><li>Milwaukee exercised the 2027-28 option before the November 2, 2026 deadline and still holds the decision on 2028-29.</li></ul><p>He is 20 and on the second club of his career.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

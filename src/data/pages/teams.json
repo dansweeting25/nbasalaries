@@ -1,0 +1,594 @@
+{
+ "name": "teams",
+ "meta": {
+  "title": "NBA Team Payrolls, Rosters & Salaries 2026–27 | NBA Salaries",
+  "description": "Compare all 30 NBA team payrolls for 2026–27. Explore roster salaries, salary-cap shares, contracts and team profiles by conference and division.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "website",
+   "og:title": "Teams Archive - NBA Salaries",
+   "og:url": "https://nbasalaries.com/teams/",
+   "og:site_name": "NBA Salaries",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "CollectionPage",
+     "@id": "https://nbasalaries.com/teams/",
+     "url": "https://nbasalaries.com/teams/",
+     "name": "Teams Archive - NBA Salaries",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/washington-wizards-logo.png",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/#list"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/washington-wizards-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/washington-wizards-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "ItemList",
+     "@id": "https://nbasalaries.com/teams/#list",
+     "name": "NBA team payrolls 2026-27",
+     "itemListOrder": "https://schema.org/ItemListOrderDescending",
+     "numberOfItems": 25,
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "url": "https://nbasalaries.com/teams/new-york-knicks/",
+       "name": "New York Knicks"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+       "name": "Golden State Warriors"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "url": "https://nbasalaries.com/teams/oklahoma-city-thunder/",
+       "name": "Oklahoma City Thunder"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "url": "https://nbasalaries.com/teams/denver-nuggets/",
+       "name": "Denver Nuggets"
+      },
+      {
+       "@type": "ListItem",
+       "position": 5,
+       "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+       "name": "Minnesota Timberwolves"
+      },
+      {
+       "@type": "ListItem",
+       "position": 6,
+       "url": "https://nbasalaries.com/teams/orlando-magic/",
+       "name": "Orlando Magic"
+      },
+      {
+       "@type": "ListItem",
+       "position": 7,
+       "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+       "name": "Philadelphia 76ers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 8,
+       "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+       "name": "Cleveland Cavaliers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 9,
+       "url": "https://nbasalaries.com/teams/miami-heat/",
+       "name": "Miami Heat"
+      },
+      {
+       "@type": "ListItem",
+       "position": 10,
+       "url": "https://nbasalaries.com/teams/indiana-pacers/",
+       "name": "Indiana Pacers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 11,
+       "url": "https://nbasalaries.com/teams/toronto-raptors/",
+       "name": "Toronto Raptors"
+      },
+      {
+       "@type": "ListItem",
+       "position": 12,
+       "url": "https://nbasalaries.com/teams/houston-rockets/",
+       "name": "Houston Rockets"
+      },
+      {
+       "@type": "ListItem",
+       "position": 13,
+       "url": "https://nbasalaries.com/teams/boston-celtics/",
+       "name": "Boston Celtics"
+      },
+      {
+       "@type": "ListItem",
+       "position": 14,
+       "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+       "name": "San Antonio Spurs"
+      },
+      {
+       "@type": "ListItem",
+       "position": 15,
+       "url": "https://nbasalaries.com/teams/los-angeles-lakers/",
+       "name": "Los Angeles Lakers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 16,
+       "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+       "name": "New Orleans Pelicans"
+      },
+      {
+       "@type": "ListItem",
+       "position": 17,
+       "url": "https://nbasalaries.com/teams/sacramento-kings/",
+       "name": "Sacramento Kings"
+      },
+      {
+       "@type": "ListItem",
+       "position": 18,
+       "url": "https://nbasalaries.com/teams/washington-wizards/",
+       "name": "Washington Wizards"
+      },
+      {
+       "@type": "ListItem",
+       "position": 19,
+       "url": "https://nbasalaries.com/teams/atlanta-hawks/",
+       "name": "Atlanta Hawks"
+      },
+      {
+       "@type": "ListItem",
+       "position": 20,
+       "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+       "name": "Portland Trail Blazers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 21,
+       "url": "https://nbasalaries.com/teams/detroit-pistons/",
+       "name": "Detroit Pistons"
+      },
+      {
+       "@type": "ListItem",
+       "position": 22,
+       "url": "https://nbasalaries.com/teams/phoenix-suns/",
+       "name": "Phoenix Suns"
+      },
+      {
+       "@type": "ListItem",
+       "position": 23,
+       "url": "https://nbasalaries.com/teams/utah-jazz/",
+       "name": "Utah Jazz"
+      },
+      {
+       "@type": "ListItem",
+       "position": 24,
+       "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+       "name": "LA Clippers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 25,
+       "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+       "name": "Dallas Mavericks"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "h1",
+   "text": "NBA Team Payrolls & Salaries, 2026–27"
+  },
+  {
+   "type": "html",
+   "html": "<p>Every NBA team payroll for the 2026–27 season, plus salary cap space, luxury-tax bills, dead money, and full roster breakdowns.</p>"
+  },
+  {
+   "type": "stats",
+   "items": [
+    [
+     "Teams",
+     "30"
+    ],
+    [
+     "Combined Payroll",
+     "$5.93B"
+    ],
+    [
+     "Average Payroll",
+     "$197.71M"
+    ],
+    [
+     "Median Payroll",
+     "$198.69M"
+    ]
+   ]
+  },
+  {
+   "type": "updated",
+   "label": "Last Updated:",
+   "date": "December 2, 2026",
+   "datetime": null
+  },
+  {
+   "type": "buttons",
+   "items": [
+    {
+     "type": "button",
+     "href": "#salary-directory",
+     "text": "2026–27 salaries"
+    },
+    {
+     "type": "button",
+     "href": "#browse-teams",
+     "text": "Browse teams"
+    },
+    {
+     "type": "button",
+     "href": "#cap-guide",
+     "text": "Cap & tax guide"
+    },
+    {
+     "type": "button",
+     "href": "#salary-faq",
+     "text": "FAQs"
+    }
+   ]
+  },
+  {
+   "type": "directory"
+  },
+  {
+   "type": "anchor",
+   "id": "how-much-nba-teams-spend"
+  },
+  {
+   "type": "h2",
+   "text": "How Much Do NBA Teams Spend?",
+   "id": "how-much-nba-teams-spend"
+  },
+  {
+   "type": "html",
+   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026–27, an average of <strong>$197.71M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "highest-nba-payrolls"
+  },
+  {
+   "type": "bars",
+   "title": "Top 5 Payrolls, 2026–27",
+   "items": [
+    {
+     "href": "/teams/new-york-knicks/",
+     "name": "New York Knicks",
+     "value": "$220.86M",
+     "bar": 100,
+     "sub": "Atlantic Division",
+     "color": "#006BB6"
+    },
+    {
+     "href": "/teams/golden-state-warriors/",
+     "name": "Golden State Warriors",
+     "value": "$220.84M",
+     "bar": 99.99,
+     "sub": "Pacific Division",
+     "color": "#1D428A"
+    },
+    {
+     "href": "/teams/orlando-magic/",
+     "name": "Orlando Magic",
+     "value": "$220.30M",
+     "bar": 99.74,
+     "sub": "Southeast Division",
+     "color": "#0077C0"
+    },
+    {
+     "href": "/teams/denver-nuggets/",
+     "name": "Denver Nuggets",
+     "value": "$218.13M",
+     "bar": 98.76,
+     "sub": "Northwest Division",
+     "color": "#0E2240"
+    },
+    {
+     "href": "/teams/oklahoma-city-thunder/",
+     "name": "Oklahoma City Thunder",
+     "value": "$217.65M",
+     "bar": 98.55,
+     "sub": "Northwest Division",
+     "color": "#007AC1"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "type": "h2",
+   "text": "Which NBA Teams Have the Highest Payrolls?",
+   "id": "highest-nba-payrolls"
+  },
+  {
+   "type": "html",
+   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026–27 at <strong>$220,861,653</strong>, ahead of Golden State Warriors, Orlando Magic, Denver Nuggets, and Oklahoma City Thunder.</p><p>Those five alone account for $1.10B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
+  },
+  {
+   "type": "anchor",
+   "id": "lowest-nba-payrolls"
+  },
+  {
+   "type": "h2",
+   "text": "Which NBA Teams Have the Lowest Payrolls?",
+   "id": "lowest-nba-payrolls"
+  },
+  {
+   "type": "html",
+   "html": "<p>The <strong>Brooklyn Nets</strong> run the smallest payroll in the league at <strong>$160,056,358</strong>, followed by Memphis Grizzlies, Chicago Bulls, Charlotte Hornets, and LA Clippers.</p><p>Low payrolls usually mean young rosters on rookie-scale contracts and cap space saved for future signings. The gap between the highest and lowest spending team is $60.81M.</p>"
+  },
+  {
+   "type": "bars",
+   "title": "Lowest 5 Payrolls, 2026–27",
+   "items": [
+    {
+     "href": "/teams/brooklyn-nets/",
+     "name": "Brooklyn Nets",
+     "value": "$160.06M",
+     "bar": 72.47,
+     "sub": "Atlantic Division",
+     "color": "#000000"
+    },
+    {
+     "href": "/teams/memphis-grizzlies/",
+     "name": "Memphis Grizzlies",
+     "value": "$161.79M",
+     "bar": 73.26,
+     "sub": "Southwest Division",
+     "color": "#5D76A9"
+    },
+    {
+     "href": "/teams/chicago-bulls/",
+     "name": "Chicago Bulls",
+     "value": "$165.77M",
+     "bar": 75.06,
+     "sub": "Central Division",
+     "color": "#CE1141"
+    },
+    {
+     "href": "/teams/charlotte-hornets/",
+     "name": "Charlotte Hornets",
+     "value": "$170.73M",
+     "bar": 77.3,
+     "sub": "Southeast Division",
+     "color": "#1D1160"
+    },
+    {
+     "href": "/teams/los-angeles-clippers/",
+     "name": "LA Clippers",
+     "value": "$183.07M",
+     "bar": 82.89,
+     "sub": "Pacific Division",
+     "color": "#C8102E"
+    }
+   ],
+   "note": "Bars are drawn against the highest payroll in the league."
+  },
+  {
+   "type": "anchor",
+   "id": "browse-teams"
+  },
+  {
+   "type": "h2",
+   "text": "Browse NBA Salaries by Team",
+   "id": "browse-teams"
+  },
+  {
+   "type": "html",
+   "html": "<p>Choose a franchise to explore its roster, payroll and player contracts. The six divisions make it easy to compare familiar rivals.</p>"
+  },
+  {
+   "type": "teamgroups",
+   "groups": [
+    {
+     "title": "Atlantic Division",
+     "teams": [
+      "boston-celtics",
+      "brooklyn-nets",
+      "new-york-knicks",
+      "philadelphia-76ers",
+      "toronto-raptors"
+     ]
+    },
+    {
+     "title": "Central Division",
+     "teams": [
+      "chicago-bulls",
+      "cleveland-cavaliers",
+      "detroit-pistons",
+      "indiana-pacers",
+      "milwaukee-bucks"
+     ]
+    },
+    {
+     "title": "Southeast Division",
+     "teams": [
+      "atlanta-hawks",
+      "charlotte-hornets",
+      "miami-heat",
+      "orlando-magic",
+      "washington-wizards"
+     ]
+    },
+    {
+     "title": "Northwest Division",
+     "teams": [
+      "denver-nuggets",
+      "minnesota-timberwolves",
+      "oklahoma-city-thunder",
+      "portland-trail-blazers",
+      "utah-jazz"
+     ]
+    },
+    {
+     "title": "Pacific Division",
+     "teams": [
+      "golden-state-warriors",
+      "los-angeles-clippers",
+      "los-angeles-lakers",
+      "phoenix-suns",
+      "sacramento-kings"
+     ]
+    },
+    {
+     "title": "Southwest Division",
+     "teams": [
+      "dallas-mavericks",
+      "houston-rockets",
+      "memphis-grizzlies",
+      "new-orleans-pelicans",
+      "san-antonio-spurs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "anchor",
+   "id": "salary-faq"
+  },
+  {
+   "type": "h2",
+   "text": "NBA Salary Questions",
+   "id": "salary-faq"
+  },
+  {
+   "type": "faqs",
+   "items": [
+    {
+     "type": "faq",
+     "q": "What Season Do These NBA Salaries Cover?",
+     "a": "<p>The directory covers 2026–27. Player profiles separate annual salaries from whole-contract values and historical earnings.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Why Can an NBA Team Spend Above the Salary Cap?",
+     "a": "<p>The NBA uses a soft cap. Teams can use permitted exceptions, including some mechanisms for retaining their own players, to exceed it. Tax and apron rules impose separate costs and restrictions.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Does the Highest Payroll Mean the Highest Luxury-Tax Bill?",
+     "a": "<p>No. Active roster payroll, tax salary and apron salary can differ. Repeater status and the amount above the tax threshold also affect the bill.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Are Future Salaries Guaranteed?",
+     "a": "<p>Not necessarily. Future schedules can include options and non-guaranteed salary. A scheduled payment and a fully guaranteed obligation are different things.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "Can I Browse the Data for Free?",
+     "a": "<p>Yes. Player and team profiles, salary tables and contract information are available without a paid subscription.</p>"
+    },
+    {
+     "type": "faq",
+     "q": "How Do I Report a Correction?",
+     "a": "<p>Use our contact form and include the player or team, the season, the detail to check and a supporting source if you have one.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1109 @@
+{
+ "slug": "devin-booker",
+ "meta": {
+  "title": "Devin Booker Salary 2026 | Phoenix Suns Contract and Pay",
+  "description": "Devin Booker's salary for 2026-27 is $57,078,728 at the Phoenix Suns, fully guaranteed. The contract is worth $220,441,984 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/devin-booker/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Devin Booker Salary 2026 | Phoenix Suns Contract and Pay",
+   "og:description": "Devin Booker's salary for 2026-27 is $57,078,728 at the Phoenix Suns, fully guaranteed. The contract is worth $220,441,984 across its full term.",
+   "og:url": "https://nbasalaries.com/players/devin-booker/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:58:09+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626164.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626164.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/devin-booker/",
+     "url": "https://nbasalaries.com/players/devin-booker/",
+     "name": "Devin Booker Salary 2026 | Phoenix Suns Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:23:48+00:00",
+     "dateModified": "2026-10-22T01:58:09+00:00",
+     "description": "Devin Booker's salary for 2026-27 is $57,078,728 at the Phoenix Suns, fully guaranteed. The contract is worth $220,441,984 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/devin-booker/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/devin-booker/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/devin-booker/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/devin-booker/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Devin Booker"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/devin-booker/#player",
+     "name": "Devin Booker",
+     "url": "https://nbasalaries.com/players/devin-booker/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626164.png",
+     "sameAs": [
+      "https://www.nba.com/player/1626164/"
+     ],
+     "birthDate": "1996-10-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 57078728
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Devin Booker",
+ "wpId": 1424,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626164.png",
+ "nbaId": "1626164",
+ "team": {
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
+ },
+ "identity": [
+  "Guard",
+  "#15"
+ ],
+ "ticker": {
+  "rate": 1.8099545915779,
+  "base": 327664957,
+  "annual": 57078728,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Devin Booker Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$327,664,957",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $327,664,957 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/devin-booker",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Devin Booker’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$57.08M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "34.60%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "29.95%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Phoenix Suns"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$327.66M",
+    "change": {
+     "text": "+$57,078,728",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Devin Booker’s Salary Trajectory",
+ "graphIntro": "<p>See how Booker's pay has moved from <strong>$2.13m</strong> as a rookie in 2015-16 to <strong>$57.08m</strong> this season. The jump in 2019-20 is his first extension starting, and the one in 2024-25 is the second.</p>",
+ "graph": [
+  {
+   "season": "2015-16",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$2,127,840",
+   "cap": "3.04%",
+   "payroll": "Not verified",
+   "draft": "2015 round 1, 13 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$2,223,600",
+   "cap": "2.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 95760,
+    "cap": -0.67783267582295,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$2,319,360",
+   "cap": "2.34%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 95760,
+    "cap": -0.021349609216644527,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$3,314,365",
+   "cap": "3.25%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 995005,
+    "cap": 0.9129668941243718,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$27,285,000",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 23970635,
+    "cap": 21.746443962343793,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$29,467,800",
+   "cap": "27.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2182800,
+    "cap": 2,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$31,650,600",
+   "cap": "28.16%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2182800,
+    "cap": 1.1553898980554003,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$33,833,400",
+   "cap": "27.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2182800,
+    "cap": -0.7942641853870889,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$36,016,200",
+   "cap": "26.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2182800,
+    "cap": -0.8827142909025554,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$49,205,800",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 13189600,
+    "cap": 8.521588578234244,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$53,142,264",
+   "cap": "34.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3936464,
+    "cap": -0.6364080777512697,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$57,078,728",
+   "cap": "34.60%",
+   "payroll": "29.95%",
+   "delta": {
+    "salary": 3936464,
+    "cap": 0.23775506279621794,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Phoenix Suns Salaries",
+  "cta": {
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
+  },
+  "players": [
+   "jalen-green",
+   "miles-bridges",
+   "dillon-brooks",
+   "mark-williams",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "jordan-goodwin",
+   "koa-peat",
+   "ryan-dunn",
+   "jamaree-bouyea",
+   "oso-ighodaro"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard",
+   "evan-mobley"
+  ]
+ },
+ "history": {
+  "heading": "Devin Booker’s Career Earnings Since 2015",
+  "intro": "<p>Booker has signed four contracts in twelve seasons, all of them with Phoenix. The fourth has yet to begin.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2022 Designated Veteran Extension",
+    "range": "$49,205,800 – $57,078,728",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$220,441,984"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "27",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$49,205,800",
+       "n": 49205800,
+       "ch": {
+        "text": "+$13,189,600",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+8.52 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "28",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$53,142,264",
+       "n": 53142264,
+       "ch": {
+        "text": "+$3,936,464",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "34.36%",
+       "n": 34.363591922249,
+       "ch": {
+        "text": "−0.64 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "29",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$57,078,728",
+       "n": 57078728,
+       "ch": {
+        "text": "+$3,936,464",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "34.60%",
+       "n": 34.601346985045,
+       "ch": {
+        "text": "+0.24 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "29.95%",
+       "n": 29.950161254359,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2023-24",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2018 Designated Rookie Extension",
+    "range": "$27,285,000 – $36,016,200",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$158,253,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "22",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$27,285,000",
+       "n": 27285000,
+       "ch": {
+        "text": "+$23,970,635",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+21.75 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "23",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$29,467,800",
+       "n": 29467800,
+       "ch": {
+        "text": "+$2,182,800",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "27.00%",
+       "n": 27,
+       "ch": {
+        "text": "+2.00 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "24",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$31,650,600",
+       "n": 31650600,
+       "ch": {
+        "text": "+$2,182,800",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "28.16%",
+       "n": 28.155389898055,
+       "ch": {
+        "text": "+1.16 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "25",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$33,833,400",
+       "n": 33833400,
+       "ch": {
+        "text": "+$2,182,800",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "27.36%",
+       "n": 27.361125712668,
+       "ch": {
+        "text": "−0.79 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "26",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$36,016,200",
+       "n": 36016200,
+       "ch": {
+        "text": "+$2,182,800",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "26.48%",
+       "n": 26.478411421766,
+       "ch": {
+        "text": "−0.88 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2018-19",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2015 Rookie",
+    "range": "$2,127,840 – $3,314,365",
+    "facts": [
+     [
+      "Signed",
+      "13 Jul 2015"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$9,985,165"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "18",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$2,127,840",
+       "n": 2127840,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.04%",
+       "n": 3.0397714285714,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "19",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$2,223,600",
+       "n": 2223600,
+       "ch": {
+        "text": "+$95,760",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "2.36%",
+       "n": 2.3619387527485,
+       "ch": {
+        "text": "−0.68 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "20",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$2,319,360",
+       "n": 2319360,
+       "ch": {
+        "text": "+$95,760",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "2.34%",
+       "n": 2.3405891435318,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "21",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$3,314,365",
+       "n": 3314365,
+       "ch": {
+        "text": "+$995,005",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "3.25%",
+       "n": 3.2535560376562,
+       "ch": {
+        "text": "+0.91 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Devin Booker’s Salary at Phoenix in 2026-27?",
+  "html": "<p>Booker earns <strong>$57.08m</strong> in 2026-27, the largest salary at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the third year of a four-year extension. It rises from <strong>$53.14m</strong> last season.</p><p>His career earnings come to <strong>$327.66m</strong> across twelve seasons, all at Phoenix. The salary is <strong>29.95%</strong> of the club’s <strong>$190.58m</strong> payroll, so close to a third of what Phoenix spends goes to one player.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Devin Booker Beyond 2026?",
+  "html": "<p>One more season follows this one, then a further extension worth <strong>$132.59m</strong> runs from 2028-29 to 2029-30. It carries a player option on the final season he can decline by June 29, 2029.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Devin Booker Earn Over Time?",
+  "intro": "<p>A <strong>$57.08m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,756,561"
+   },
+   {
+    "label": "Per Week",
+    "value": "$1,097,668"
+   },
+   {
+    "label": "Per Day",
+    "value": "$156,380"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$6,516"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$109"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Devin Booker’s Contract?",
+  "html": "<p>Booker signed a four-year extension worth <strong>$220.44m</strong> with Phoenix in 2022 under the designated veteran rules, all of it guaranteed, with a 10% trade bonus.</p><p>A further extension is already signed. It runs from 2028-29 to 2029-30 and is worth <strong>$132.59m</strong>, with a player option on the final season.</p>"
+ },
+ "proportions": {
+  "heading": "Devin Booker’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 34.601346985045,
+    "value": "34.60%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 29.950161254359,
+    "value": "29.95%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Booker's <strong>$57.08m</strong> takes up <strong>34.6%</strong> of the <strong>$164.96m</strong> salary cap and <strong>29.95%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Designated Veteran Extension2025 Maximum Veteran Extension",
+   "value": "$220,441,984$132,594,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$220,441,984"
+    ],
+    [
+     "Status",
+     "Agreed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2028"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2028-29 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$132,594,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Devin Booker",
+   "value": "#15",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2015 · Round 1 · No. 13"
+    ],
+    [
+     "Team",
+     "Phoenix Suns"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Devin Booker’s Net Worth?",
+  "html": "<p>Booker has a published net worth of around <strong>$150m</strong>, against <strong>$327.66m</strong> in career salary. He has significant endorsement income on top, which a figure like this is meant to include.</p><p>He played one season at Kentucky and Phoenix took him 13th in 2015, four months before he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$150M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Devin Booker Paid a Maximum Salary?",
+  "html": "<p>Booker is paid <strong>$57.08m</strong> because the designated veteran rules let a club pay one player 35% of the cap, and Phoenix has used them on him twice.</p><ul><li>He went 13th in 2015 and his rookie contract was worth <strong>$9.99m</strong>.</li><li>His first extension in 2018 was worth <strong>$158.25m</strong> at 25% of the cap.</li><li>The current one is worth <strong>$220.44m</strong> at 35%.</li><li>A third extension is already signed, worth <strong>$132.59m</strong>.</li><li>He has earned <strong>$327.66m</strong> without playing for another club.</li></ul><p>He has been paid by one club for twelve seasons.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

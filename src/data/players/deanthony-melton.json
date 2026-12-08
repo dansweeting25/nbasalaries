@@ -1,0 +1,986 @@
+{
+ "slug": "deanthony-melton",
+ "meta": {
+  "title": "De'Anthony Melton Salary 2026: Warriors Pay in 2026-27",
+  "description": "De'Anthony Melton's salary is $6,064,000 at the Golden State Warriors for 2026-27, on a Free Agent contract with a player option for 2027-28.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/deanthony-melton/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "De'Anthony Melton Salary 2026: Warriors Pay in 2026-27",
+   "og:description": "De'Anthony Melton's salary is $6,064,000 at the Golden State Warriors for 2026-27, on a Free Agent contract with a player option for 2027-28.",
+   "og:url": "https://nbasalaries.com/players/deanthony-melton/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:59+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629001.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629001.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/deanthony-melton/",
+     "url": "https://nbasalaries.com/players/deanthony-melton/",
+     "name": "De'Anthony Melton Salary 2026: Warriors Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:44:11+00:00",
+     "dateModified": "2026-09-21T20:34:59+00:00",
+     "description": "De'Anthony Melton's salary is $6,064,000 at the Golden State Warriors for 2026-27, on a Free Agent contract with a player option for 2027-28.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/deanthony-melton/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/deanthony-melton/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/deanthony-melton/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/deanthony-melton/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "De&#8217;Anthony Melton"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/deanthony-melton/#player",
+     "name": "De&#8217;Anthony Melton",
+     "url": "https://nbasalaries.com/players/deanthony-melton/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629001.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629001/"
+     ],
+     "birthDate": "1998-05-28",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 6064000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "De’Anthony Melton",
+ "wpId": 919,
+ "accent": "#1D428A",
+ "accentText": "#1D428A",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629001.png",
+ "nbaId": "1629001",
+ "team": {
+  "slug": "golden-state-warriors",
+  "name": "Golden State Warriors"
+ },
+ "identity": [
+  "Guard",
+  "#8"
+ ],
+ "ticker": {
+  "rate": 0.19228817858955,
+  "base": 58960461,
+  "annual": 6064000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, De’Anthony Melton Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$58,960,461",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $58,960,461 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/deanthony-melton",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "De’Anthony Melton’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$6.06M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#230 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "3.68%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.75%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#8 within Golden State Warriors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$58.96M",
+    "change": {
+     "text": "+$6,064,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing De’Anthony Melton’s Salary Trajectory",
+ "graphIntro": "<p>See how Melton's pay moved from <strong>$949k</strong> as a rookie in 2018-19 to <strong>$12.82m</strong> in 2024-25, then down to <strong>$3.08m</strong> last season and back to <strong>$6.06m</strong> now. The dip came from signing a minimum contract in October 2025.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$949,000",
+   "cap": "0.93%",
+   "payroll": "Not verified",
+   "draft": "2018 round 2, 46 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$1,416,852",
+   "cap": "1.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 467852,
+    "cap": 0.3666082025351891,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$9,571,712",
+   "cap": "8.77%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 8154860,
+    "cap": 7.471925966648342,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$8,805,976",
+   "cap": "7.83%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -765736,
+    "cap": -0.9366002630939612,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$8,250,000",
+   "cap": "6.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -555976,
+    "cap": -1.1617340713355215,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$8,000,000",
+   "cap": "5.88%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -250000,
+    "cap": -0.790343666744266,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$12,822,000",
+   "cap": "9.12%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4822000,
+    "cap": 3.2388215331596895,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$3,080,921",
+   "cap": "1.99%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -9741079,
+    "cap": -7.128038203477997,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Golden State Warriors",
+   "teamSlug": "golden-state-warriors",
+   "color": "#1D428A",
+   "salary": "$6,064,000",
+   "cap": "3.68%",
+   "payroll": "2.75%",
+   "delta": {
+    "salary": 2983079,
+    "cap": 1.6837922861077406,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Golden State Warriors Salaries",
+  "cta": {
+   "href": "/teams/golden-state-warriors/",
+   "text": "Golden State Warriors"
+  },
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "al-horford",
+   "yaxel-lendeborg",
+   "brandin-podziemski",
+   "gui-santos",
+   "gary-payton-ii",
+   "georges-niang",
+   "charles-bassey"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "De’Anthony Melton’s Career Earnings Since 2018",
+  "intro": "<p>Melton has signed five contracts with three franchises, Phoenix, Memphis and Golden State, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2026 Free Agent",
+    "range": "$6,064,000 – $6,064,000",
+    "facts": [
+     [
+      "Signed",
+      "31 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$12,431,200"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$6,064,000",
+       "n": 6064000,
+       "ch": {
+        "text": "+$2,983,079",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "3.68%",
+       "n": 3.6760203926989,
+       "ch": {
+        "text": "+1.68 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.75%",
+       "n": 2.745898866009,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2025 Free Agent",
+    "range": "$3,080,921 – $3,080,921",
+    "facts": [
+     [
+      "Signed",
+      "1 Oct 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$6,532,700"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "golden-state-warriors",
+      "short": "GSW",
+      "salary": {
+       "v": "$3,080,921",
+       "n": 3080921,
+       "ch": {
+        "text": "−$9,741,079",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.99%",
+       "n": 1.9922281065911,
+       "ch": {
+        "text": "−7.13 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "Golden State Warriors",
+    "short": "GSW",
+    "tagline": "2024 Free Agent",
+    "range": "$12,822,000 – $12,822,000",
+    "facts": [
+     [
+      "Signed",
+      "8 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$12,822,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$12,822,000",
+       "n": 12822000,
+       "ch": {
+        "text": "+$4,822,000",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "9.12%",
+       "n": 9.1202663100691,
+       "ch": {
+        "text": "+3.24 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2020 Free Agent",
+    "range": "$8,000,000 – $9,571,712",
+    "facts": [
+     [
+      "Signed",
+      "22 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$34,627,688"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$9,571,712",
+       "n": 9571712,
+       "ch": {
+        "text": "+$8,154,860",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "8.77%",
+       "n": 8.7701227780832,
+       "ch": {
+        "text": "+7.47 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$8,805,976",
+       "n": 8805976,
+       "ch": {
+        "text": "−$765,736",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "7.83%",
+       "n": 7.8335225149892,
+       "ch": {
+        "text": "−0.94 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$8,250,000",
+       "n": 8250000,
+       "ch": {
+        "text": "−$555,976",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "6.67%",
+       "n": 6.6717884436537,
+       "ch": {
+        "text": "−1.16 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "−$250,000",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "5.88%",
+       "n": 5.8814447769094,
+       "ch": {
+        "text": "−0.79 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2019-20",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2018 Rookie",
+    "range": "$949,000 – $1,416,852",
+    "facts": [
+     [
+      "Signed",
+      "21 Sep 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$2,365,852"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$949,000",
+       "n": 949000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.93%",
+       "n": 0.93158860889967,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$1,416,852",
+       "n": 1416852,
+       "ch": {
+        "text": "+$467,852",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "1.30%",
+       "n": 1.2981968114349,
+       "ch": {
+        "text": "+0.37 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is De’Anthony Melton’s 2026-27 Salary?",
+  "html": "<p>Melton earns <strong>$6.06m</strong> in 2026-27, nearly double the <strong>$3.08m</strong> he was on last season. He’s eighth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and sits just below <a href=\"/players/yaxel-lendeborg/\">Yaxel Lendeborg</a>, who is eight years younger and in his first NBA season.</p><p>His career earnings come to about <strong>$58.96m</strong> across nine seasons. This year’s salary is <strong>2.75%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for De’Anthony Melton Beyond 2026?",
+  "html": "<p>Melton holds a player option on 2027-28 with a deadline of June 29, 2027. He'll be 29 then, which is young enough that a good season would make declining it the obvious move. A quiet one, or another run of missed games, and the guaranteed year becomes worth keeping.</p>"
+ },
+ "time": {
+  "heading": "How Much Does De’Anthony Melton Earn Over Time?",
+  "intro": "<p>A <strong>$6.06m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$505,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$116,615"
+   },
+   {
+    "label": "Per Day",
+    "value": "$16,614"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$692"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$12"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is De’Anthony Melton’s Contract Worth at Golden State?",
+  "html": "<p>Melton signed with Golden State on July 31, 2026, two years and <strong>$12.43m</strong>, fully guaranteed, with a player option on the second season.</p><p>The club used the taxpayer mid-level exception, which is the smaller of the two mid-level tools and the only one available to a team above the tax apron. He’d declined a player option worth less than this a month earlier, so the timing worked out for him.</p>"
+ },
+ "proportions": {
+  "heading": "De’Anthony Melton’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 3.6760203926989,
+    "value": "3.68%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.745898866009,
+    "value": "2.75%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Melton's <strong>$6.06m</strong> takes up <strong>3.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.75%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$12,431,200",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "31 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$12,431,200"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "De’Anthony Melton",
+   "value": "#8",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "USC"
+    ],
+    [
+     "Draft",
+     "2018 · Round 2 · No. 46"
+    ],
+    [
+     "Team",
+     "Golden State Warriors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is De’Anthony Melton’s Net Worth in 2026?",
+  "html": "<p>Melton’s net worth is estimated at around <strong>$23.6m</strong>, worked back from his <strong>$58.96m</strong> in career earnings. No outlet publishes a figure for him.</p><p>His earnings arrived in an odd shape. He made under <strong>$1.50m</strong> in each of his first two seasons, then jumped to <strong>$9.57m</strong> in 2020-21 and held between <strong>$8m</strong> and <strong>$12.82m</strong> for five years, before dropping to <strong>$3.08m</strong> last season on a minimum deal.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$24M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is De’Anthony Melton on $6.06m in 2026-27?",
+  "html": "<p>Melton is paid at the mid-level because he does two specific things well and has an injury record that clubs price in.</p><ul><li>He creates steals at one of the highest rates of any guard in the league, and that turns into transition offense without anyone drawing up a play.</li><li>He shoots from three at volume, so he can share a floor with ball-dominant scorers.</li><li>He went 46th in 2018 and spent two seasons under <strong>$1.50m</strong>, so his price was anchored low for longer than his production deserved.</li><li>He’s missed significant time in several seasons, and a club paying above the minimum is taking that risk knowingly.</li><li>Golden State is above the tax apron, so the taxpayer mid-level was the largest tool it had, and that fixed the ceiling.</li></ul><p>The player option means he can test the market again in the summer of 2027 if this season goes well.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,794 @@
+{
+ "slug": "ayo-dosunmu",
+ "meta": {
+  "title": "Ayo Dosunmu Salary 2026 | Timberwolves Deal and Pay",
+  "description": "Ayo Dosunmu's salary is $19,310,345 with the Minnesota Timberwolves in 2026-27, fully guaranteed, on a contract worth $112,000,000 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/ayo-dosunmu/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Ayo Dosunmu Salary 2026 | Timberwolves Deal and Pay",
+   "og:description": "Ayo Dosunmu's salary is $19,310,345 with the Minnesota Timberwolves in 2026-27, fully guaranteed, on a contract worth $112,000,000 in total.",
+   "og:url": "https://nbasalaries.com/players/ayo-dosunmu/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:30:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630245.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630245.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/ayo-dosunmu/",
+     "url": "https://nbasalaries.com/players/ayo-dosunmu/",
+     "name": "Ayo Dosunmu Salary 2026 | Timberwolves Deal and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T23:28:00+00:00",
+     "dateModified": "2026-09-21T22:30:00+00:00",
+     "description": "Ayo Dosunmu's salary is $19,310,345 with the Minnesota Timberwolves in 2026-27, fully guaranteed, on a contract worth $112,000,000 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/ayo-dosunmu/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/ayo-dosunmu/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/ayo-dosunmu/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/ayo-dosunmu/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ayo Dosunmu"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team",
+     "name": "Minnesota Timberwolves",
+     "url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/ayo-dosunmu/#player",
+     "name": "Ayo Dosunmu",
+     "url": "https://nbasalaries.com/players/ayo-dosunmu/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630245.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630245/"
+     ],
+     "birthDate": "2000-01-17",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 19310345
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Ayo Dosunmu",
+ "wpId": 1323,
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630245.png",
+ "nbaId": "1630245",
+ "team": {
+  "slug": "minnesota-timberwolves",
+  "name": "Minnesota Timberwolves"
+ },
+ "identity": [
+  "Guard",
+  "#13"
+ ],
+ "ticker": {
+  "rate": 0.61232702308473,
+  "base": 42799121,
+  "annual": 19310345,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Ayo Dosunmu Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$42,799,121",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $42,799,121 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/ayo-dosunmu",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Ayo Dosunmu’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$19.31M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#100 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "11.71%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "9.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Minnesota Timberwolves"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$42.80M",
+    "change": {
+     "text": "+$19,310,345",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Ayo Dosunmu’s Salary Trajectory",
+ "graphIntro": "<p>See how Dosunmu's pay has moved from <strong>$925k</strong> as a rookie in 2021-22 to <strong>$19.31m</strong> this season. The step at 2023-24 is the Chicago contract and the one this year is the move to Minnesota.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$925,258",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2021 round 2, 38 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$1,563,518",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 638260,
+    "cap": 0.4413387993393073,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$6,481,482",
+   "cap": "4.77%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4917964,
+    "cap": 3.5006402525361735,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$7,000,000",
+   "cap": "4.98%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 518518,
+    "cap": 0.21402802416776456,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$7,518,518",
+   "cap": "4.86%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 518518,
+    "cap": -0.11735886126188078,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$19,310,345",
+   "cap": "11.71%",
+   "payroll": "9.05%",
+   "delta": {
+    "salary": 11791827,
+    "cap": 6.84427729830077,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Minnesota Timberwolves Salaries",
+  "cta": {
+   "href": "/teams/minnesota-timberwolves/",
+   "text": "Minnesota Timberwolves"
+  },
+  "players": [
+   "anthony-edwards",
+   "lamelo-ball",
+   "rudy-gobert",
+   "jaden-mcdaniels",
+   "donte-divincenzo",
+   "jonathan-kuminga",
+   "cody-williams",
+   "joan-beringer",
+   "trey-lyles",
+   "jaylen-clark",
+   "bones-hyland",
+   "terrence-shannon-jr"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Ayo Dosunmu’s Career Earnings Since 2021",
+  "intro": "<p>Dosunmu has signed three contracts in six seasons, two at Chicago and one at Minnesota.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2030-31",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2026 Free Agent",
+    "range": "$19,310,345 – $19,310,345",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$112,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$19,310,345",
+       "n": 19310345,
+       "ch": {
+        "text": "+$11,791,827",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "11.71%",
+       "n": 11.706006268148,
+       "ch": {
+        "text": "+6.84 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "9.05%",
+       "n": 9.0543096768782,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2023 Free Agent",
+    "range": "$6,481,482 – $7,518,518",
+    "facts": [
+     [
+      "Signed",
+      "21 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$21,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$6,481,482",
+       "n": 6481482,
+       "ch": {
+        "text": "+$4,917,964",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "4.77%",
+       "n": 4.7650598069416,
+       "ch": {
+        "text": "+3.50 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$7,000,000",
+       "n": 7000000,
+       "ch": {
+        "text": "+$518,518",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "4.98%",
+       "n": 4.9790878311093,
+       "ch": {
+        "text": "+0.21 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$7,518,518",
+       "n": 7518518,
+       "ch": {
+        "text": "+$518,518",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "4.86%",
+       "n": 4.8617289698475,
+       "ch": {
+        "text": "−0.12 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2022-23",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2021 Rookie",
+    "range": "$925,258 – $1,563,518",
+    "facts": [
+     [
+      "Signed",
+      "13 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,488,776"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$925,258",
+       "n": 925258,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308075506609,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$1,563,518",
+       "n": 1563518,
+       "ch": {
+        "text": "+$638,260",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644195544054,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Ayo Dosunmu’s Salary With the Timberwolves?",
+  "html": "<p>Dosunmu earns <strong>$19.31m</strong> in 2026-27, fifth at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> and the first year of a new contract. It rises from <strong>$7.52m</strong> last season.</p><p>His career earnings reach <strong>$42.8m</strong> across six seasons. The salary is <strong>9.05%</strong> of the club’s <strong>$213.27m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Ayo Dosunmu Beyond 2026?",
+  "html": "<p>Four seasons remain after this one, worth about <strong>$92.69m</strong> between them and all of it guaranteed. The last is a player option and he would reach free agency in 2031 at 31.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Ayo Dosunmu Earn Over Time?",
+  "intro": "<p>A <strong>$19.31m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,609,195"
+   },
+   {
+    "label": "Per Week",
+    "value": "$371,353"
+   },
+   {
+    "label": "Per Day",
+    "value": "$52,905"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,204"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$37"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Ayo Dosunmu’s Contract Expire?",
+  "html": "<p>Dosunmu signed a five-year contract worth <strong>$112m</strong> with Minnesota in 2026 under Bird rights, fully guaranteed.</p><p>The last season is a player option with a deadline of June 29, 2030. He would reach free agency in 2031 at 31.</p>"
+ },
+ "proportions": {
+  "heading": "Ayo Dosunmu’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 11.706006268148,
+    "value": "11.71%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 9.0543096768782,
+    "value": "9.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Dosunmu's <strong>$19.31m</strong> takes up <strong>11.71%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.05%</strong> of the Timberwolves' <strong>$213.27m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$112,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2031"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2030-31"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$112,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Ayo Dosunmu",
+   "value": "#13",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Illinois"
+    ],
+    [
+     "Draft",
+     "2021 · Round 2 · No. 38"
+    ],
+    [
+     "Team",
+     "Minnesota Timberwolves"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Ayo Dosunmu’s Net Worth?",
+  "html": "<p>Dosunmu’s net worth is estimated at around <strong>$17.12m</strong>, taken from his <strong>$42.8m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Illinois and <a href=\"/teams/chicago-bulls/\">Chicago</a> took him 38th in 2021, six months after he turned 21.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$17M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Ayo Dosunmu on $19.31m in 2026-27?",
+  "html": "<p>Dosunmu is paid <strong>$19.31m</strong> because a guard who defends and started for five seasons on almost nothing eventually gets paid properly, and Minnesota held his Bird rights.</p><ul><li>He went 38th in 2021 and his first contract was worth <strong>$2.49m</strong> across two years.</li><li>He met the starter criteria on it, which trebled his qualifying offer to <strong>$6.26m</strong>.</li><li>His pay has more than doubled this season, from <strong>$7.52m</strong> to <strong>$19.31m</strong>.</li><li>Five years is a long contract for a player who was a second-round pick.</li><li>He is 6’4″ and 201 pounds and defends at the point of attack.</li></ul><p>He has been paid <strong>$42.8m</strong> in six seasons and will be paid <strong>$112m</strong> in the next five.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

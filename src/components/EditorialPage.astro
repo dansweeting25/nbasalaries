@@ -1,0 +1,87 @@
+---
+// About, methodology, contact, policies and other information pages, rendered from their WordPress blocks.
+// Pages with anchors become numbered sections; policy pages (h2s only) get a sticky contents rail.
+import Base from '../layouts/Base.astro';
+import Faqs from './Faqs.astro';
+import ContactForm from './ContactForm.astro';
+import Bars from './Bars.astro';
+import { faqLd } from '../lib/schema';
+import { defs, slugify } from '../lib/format';
+
+interface Props { page: any; slug: string }
+const { page, slug } = Astro.props;
+const blocks: any[] = page.blocks;
+const h1i = blocks.findIndex((b) => b.type === 'h1');
+const kicker = blocks.slice(0, h1i).find((b) => b.type === 'html')?.html?.replace(/<\/?p>/g, '');
+const h1 = blocks[h1i]?.text;
+let i = h1i + 1;
+const lede = blocks[i]?.type === 'html' ? blocks[i++].html : '';
+const pills = blocks[i]?.type === 'buttons' ? blocks[i++].items : [];
+const rest = blocks.slice(i);
+const hasAnchors = rest.some((b) => b.type === 'anchor');
+
+type Sec = { id: string; title: string; blocks: any[] };
+const sections: Sec[] = [];
+for (const b of rest) {
+  if (b.type === 'anchor') { sections.push({ id: b.id, title: '', blocks: [] }); continue; }
+  if (b.type === 'h2' && (!hasAnchors || !sections.length || sections.at(-1)!.title)) sections.push({ id: b.id || slugify(b.text), title: '', blocks: [] });
+  const s = sections.at(-1) || (sections.push({ id: '', title: '', blocks: [] }), sections.at(-1)!);
+  if (b.type === 'h2') s.title = b.text; else s.blocks.push(b);
+}
+const faqs = blocks.filter((b) => b.type === 'faqs').flatMap((b) => b.items);
+const legal = !hasAnchors;
+---
+<Base meta={page.meta} ogImage={`/og/pages/${slug}.jpg`} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
+  <section class="ehero">
+    <div class="wrap">
+      <p class="eyebrow">{kicker || 'NBA Salaries'}</p>
+      <h1 class="h1" style="margin-top:16px">{h1}</h1>
+      {lede && <div class="lede" set:html={lede} />}
+      {pills.length > 0 && <nav class="pills" aria-label="On this page">{pills.map((p: any) => <a class="pill" href={p.href}>{p.text}</a>)}</nav>}
+    </div>
+  </section>
+  {legal ? (
+    <div class="sec sec-tight">
+      <div class="wrap with-side">
+        <article class="legal">
+          {sections.map((s) => (
+            <section id={s.id || undefined} class="eblock">
+              {s.title && <h2 class="h3d">{s.title}</h2>}
+              {s.blocks.map((b) => b.type === 'html' && <div class="prose" style="margin-top:16px" set:html={b.html} />)}
+            </section>
+          ))}
+        </article>
+        <aside class="side">
+          <nav class="side-card" aria-label="Contents"><p class="side-t">Contents</p><div class="toc">{sections.filter((s) => s.title).map((s) => <a href={`#${s.id}`}>{s.title}</a>)}</div></nav>
+        </aside>
+      </div>
+    </div>
+  ) : sections.map((s, n) => (
+    <section class="sec" id={s.id || undefined}>
+      <div class="wrap">
+        <div class="sec-hd rv">
+          <p class="eyebrow">{String(n + 1).padStart(2, '0')}</p>
+          {s.title && <h2 class="h2">{s.title}</h2>}
+        </div>
+        {s.blocks.map((b) =>
+          b.type === 'html' ? <div class="prose rv" style="margin-top:12px" set:html={defs(b.html)} />
+          : b.type === 'cards' ? (
+            <div class="ecards">{b.items.map((c: any) => (
+              <article class="ecard rv">
+                {c.eyebrow && <p class="eyebrow">{c.eyebrow}</p>}
+                <h3 class="h3">{c.href ? <a href={c.href}>{c.title}</a> : c.title}</h3>
+                <div set:html={c.html} />
+              </article>
+            ))}</div>
+          )
+          : b.type === 'faqs' ? <Faqs items={b.items} />
+          : b.type === 'buttons' ? <div class="btns" style="margin-top:28px">{b.items.map((x: any, k: number) => <a class:list={['btn', k > 0 && 'btn-ghost']} href={x.href}>{x.text} <span class="arr" aria-hidden="true">→</span></a>)}</div>
+          : b.type === 'form' ? <div style="margin-top:20px;max-width:760px"><ContactForm id={b.id} /></div>
+          : b.type === 'bars' ? <Bars title={b.title} items={b.items} note={b.note} />
+          : null
+        )}
+      </div>
+    </section>
+  ))}
+</Base>
+{legal && <script src="../scripts/toc.ts"></script>}

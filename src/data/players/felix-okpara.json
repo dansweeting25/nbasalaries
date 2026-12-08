@@ -1,0 +1,506 @@
+{
+ "slug": "felix-okpara",
+ "meta": {
+  "title": "Felix Okpara Salary 2026 | Wizards Contract and Pay",
+  "description": "Felix Okpara's salary is $678,882 with the Wizards in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/felix-okpara/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Felix Okpara Salary 2026 | Wizards Contract and Pay",
+   "og:description": "Felix Okpara's salary is $678,882 with the Wizards in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/felix-okpara/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T04:07:01+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/felix-okpara/",
+     "url": "https://nbasalaries.com/players/felix-okpara/",
+     "name": "Felix Okpara Salary 2026 | Wizards Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:28:02+00:00",
+     "dateModified": "2026-10-22T04:07:01+00:00",
+     "description": "Felix Okpara's salary is $678,882 with the Wizards in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/felix-okpara/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/felix-okpara/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/felix-okpara/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/felix-okpara/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Felix Okpara"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/felix-okpara/#player",
+     "name": "Felix Okpara",
+     "url": "https://nbasalaries.com/players/felix-okpara/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643590/"
+     ],
+     "birthDate": "2004-04-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Felix Okpara",
+ "wpId": 1555,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643590.png",
+ "nbaId": "1643590",
+ "team": {
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
+ },
+ "identity": [
+  "Center",
+  "#34"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Felix Okpara Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/felix-okpara",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Felix Okpara’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Washington Wizards"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Felix Okpara’s Salary Trajectory",
+ "graphIntro": "<p>This is Okpara's first NBA season, so there is one figure on the chart: the <strong>$679k</strong> the two-way rate pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.35%",
+   "draft": "2026 round 2, 46 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Washington Wizards Salaries",
+  "cta": {
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
+  },
+  "players": [
+   "anthony-davis",
+   "trae-young",
+   "aj-dybantsa",
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley",
+   "kyshawn-george"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Felix Okpara’s Career Earnings Since 2026",
+  "intro": "<p>Okpara has signed one contract, with Washington in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.35%",
+       "n": 0.34910685233569,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Felix Okpara’s Salary at Washington?",
+  "html": "<p>Okpara earns <strong>$679k</strong> in 2026-27 on a two-way contract, the same figure as <a href=\"/players/jamir-watkins/\">Jamir Watkins</a> and <a href=\"/players/reece-beekman/\">Reece Beekman</a>, the other two-way players at <a href=\"/teams/washington-wizards/\">Washington</a>. It is his first NBA season.</p><p>Two-way contracts sit outside the salary cap, so it is not counted in the club’s <strong>$194.46m</strong> payroll. The salary is <strong>0.41%</strong> of the cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Felix Okpara Beyond 2026?",
+  "html": "<p>The contract covers this season only. Protection starts at <strong>$91k</strong> and rises to half the total if he is still on the roster past an early-season date.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Felix Okpara Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Felix Okpara’s Contract Worth?",
+  "html": "<p>Okpara signed a two-way contract with Washington in 2026 worth <strong>$679k</strong>, with nothing guaranteed at signing.</p><p>Compensation protection starts at <strong>$91k</strong> and rises to half the contract if Washington has not waived him early in the season. A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27, and lets a player move between the NBA and its development league.</p>"
+ },
+ "proportions": {
+  "heading": "Felix Okpara’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.34910685233569,
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Okpara's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Felix Okpara",
+   "value": "#34",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Tennessee"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 46"
+    ],
+    [
+     "Team",
+     "Washington Wizards"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Felix Okpara’s Net Worth?",
+  "html": "<p>Okpara’s net worth is estimated at around <strong>$270k</strong>, taken from the <strong>$679k</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He is Nigerian and played at Tennessee. Washington took him 46th in 2026, two months after he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$270k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Felix Okpara on a Two-Way Contract?",
+  "html": "<p>Okpara is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and a second-round pick has no guaranteed scale to fall back on.</p><ul><li>He went 46th in 2026, in the middle of the second round.</li><li>The rate is <strong>$678,882</strong> for every two-way player this season.</li><li>Nothing is guaranteed at signing.</li><li>Protection starts at <strong>$91k</strong> and can rise to half the deal.</li><li>He is 6 foot 11, tall for a player on a two-way contract.</li></ul><p>He earns under an eighty-sixth of what <a href=\"/players/anthony-davis/\">Anthony Davis</a> does at the same club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,677 @@
+{
+ "slug": "brandon-miller",
+ "meta": {
+  "title": "Brandon Miller Salary and Pay 2026 | Charlotte Deal",
+  "description": "Brandon Miller's salary for 2026-27 is $15,104,626 at the Hornets, the last year of his rookie deal, before a five-year extension worth a reported $209m.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/brandon-miller/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Brandon Miller Salary and Pay 2026 | Charlotte Deal",
+   "og:description": "Brandon Miller's salary for 2026-27 is $15,104,626 at the Hornets, the last year of his rookie deal, before a five-year extension worth a reported $209m.",
+   "og:url": "https://nbasalaries.com/players/brandon-miller/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:32:50+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641706.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641706.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/brandon-miller/",
+     "url": "https://nbasalaries.com/players/brandon-miller/",
+     "name": "Brandon Miller Salary and Pay 2026 | Charlotte Deal",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:17:08+00:00",
+     "dateModified": "2026-12-02T00:32:50+00:00",
+     "description": "Brandon Miller's salary for 2026-27 is $15,104,626 at the Hornets, the last year of his rookie deal, before a five-year extension worth a reported $209m.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/brandon-miller/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/brandon-miller/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/brandon-miller/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/brandon-miller/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Brandon Miller"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team",
+     "name": "Charlotte Hornets",
+     "url": "https://nbasalaries.com/teams/charlotte-hornets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/brandon-miller/#player",
+     "name": "Brandon Miller",
+     "url": "https://nbasalaries.com/players/brandon-miller/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641706.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641706/"
+     ],
+     "birthDate": "2002-11-22",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 15104626
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Brandon Miller",
+ "wpId": 971,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641706.png",
+ "nbaId": "1641706",
+ "team": {
+  "slug": "charlotte-hornets",
+  "name": "Charlotte Hornets"
+ },
+ "identity": [
+  "Forward",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.47896454845256,
+  "base": 49378426,
+  "annual": 15104626,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Brandon Miller Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$49,378,426",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $49,378,426 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/brandon-miller",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Brandon Miller’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$15.10M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#118 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "9.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "9.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Charlotte Hornets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$49.38M",
+    "change": {
+     "text": "+$15,104,626",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Brandon Miller’s Salary Trajectory",
+ "graphIntro": "<p>See how Miller's pay has moved from <strong>$10.88m</strong> as a rookie in 2023-24 to <strong>$15.10m</strong> this season. Rookie scale contracts step up by a set amount each year, with the fourth season the largest.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$10,880,400",
+   "cap": "8.00%",
+   "payroll": "Not verified",
+   "draft": "2023 round 1, 2 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$11,424,600",
+   "cap": "8.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 544200,
+    "cap": 0.1272391504917021,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$11,968,800",
+   "cap": "7.74%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 544200,
+    "cap": -0.3868657346060633,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$15,104,626",
+   "cap": "9.16%",
+   "payroll": "9.34%",
+   "delta": {
+    "salary": 3135826,
+    "cap": 1.417050662786865,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Charlotte Hornets Salaries",
+  "cta": {
+   "href": "/teams/charlotte-hornets/",
+   "text": "Charlotte Hornets"
+  },
+  "players": [
+   "coby-white",
+   "naz-reid",
+   "grayson-allen",
+   "dennis-schroder",
+   "grant-williams",
+   "royce-oneale",
+   "kon-knueppel",
+   "tidjane-salaun",
+   "hannes-steinbach",
+   "christian-anderson",
+   "liam-mcneeley",
+   "moussa-diabate"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Brandon Miller’s Career Earnings Since 2023",
+  "intro": "<p>Miller has signed two contracts, both with Charlotte: the rookie deal in July 2023 and a five-year extension in October 2026.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2023 Rookie",
+    "range": "$10,880,400 – $15,104,626",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$49,378,426"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$10,880,400",
+       "n": 10880400,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.00%",
+       "n": 7.9990589688357,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$11,424,600",
+       "n": 11424600,
+       "ch": {
+        "text": "+$544,200",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.13%",
+       "n": 8.1262981193274,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$11,968,800",
+       "n": 11968800,
+       "ch": {
+        "text": "+$544,200",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "7.74%",
+       "n": 7.7394323847213,
+       "ch": {
+        "text": "−0.39 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$15,104,626",
+       "n": 15104626,
+       "ch": {
+        "text": "+$3,135,826",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "9.16%",
+       "n": 9.1564830475082,
+       "ch": {
+        "text": "+1.42 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "9.34%",
+       "n": 9.3416111272333,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Brandon Miller’s Salary at Charlotte in 2026-27?",
+  "html": "<p>Miller earns <strong>$15.10m</strong> in 2026-27, fourth on the <a href=\"/teams/charlotte-hornets/\">Charlotte</a> payroll and the final year of his rookie contract. It rises from <strong>$11.97m</strong> last season.</p><p>His career earnings come to <strong>$49.38m</strong> across four seasons, all of them at Charlotte. The salary is <strong>9.34%</strong> of the club’s <strong>$161.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Brandon Miller Beyond 2026?",
+  "html": "<p>This is the last season of the rookie deal. Charlotte agreed a five-year rookie scale extension with him on October 19, 2026, worth a reported <strong>$209m</strong>, which starts in 2027-28 and runs through 2031-32. The per-season split has not been reported. He turned 24 in November.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Brandon Miller Earn Over Time?",
+  "intro": "<p>A <strong>$15.10m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,258,719"
+   },
+   {
+    "label": "Per Week",
+    "value": "$290,474"
+   },
+   {
+    "label": "Per Day",
+    "value": "$41,383"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,724"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$29"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Brandon Miller’s Contract Worth?",
+  "html": "<p>Miller signed his rookie contract on July 1, 2023, four years and <strong>$49.38m</strong> with everything guaranteed. Charlotte exercised the club option on 2025-26 in October 2024 and the one on this season in October 2025.</p><p>Second overall in 2023 carries the second largest rookie scale figure in the draft, which is why a player still on his first contract sits fourth on this payroll. Charlotte then agreed a five-year rookie scale extension with him on October 19, 2026, worth a reported <strong>$209m</strong> from 2027-28 through 2031-32. The per-season figures have not been reported.</p>"
+ },
+ "proportions": {
+  "heading": "Brandon Miller’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 9.1564830475082,
+    "value": "9.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 9.3416111272333,
+    "value": "9.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Miller's <strong>$15.10m</strong> takes up <strong>9.16%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.34%</strong> of Charlotte's <strong>$161.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Rookie2026 Rookie Extension",
+   "value": "$49,378,426$209,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$49,378,426"
+    ],
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "19 Oct 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2032"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2031-32"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Brandon Miller",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Alabama"
+    ],
+    [
+     "Draft",
+     "2023 · Round 1 · No. 2"
+    ],
+    [
+     "Team",
+     "Charlotte Hornets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Brandon Miller’s Net Worth?",
+  "html": "<p>Miller’s net worth is estimated at around <strong>$20m</strong>, derived from his <strong>$49.38m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Alabama and was 20 when the money started. Charlotte drafted him second in 2023, so his first contract was set by the rookie scale and nothing he did could change it.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$20M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Hornets Pay Brandon Miller Rookie Money?",
+  "html": "<p>Miller is paid <strong>$15.10m</strong> because he went second in the 2023 draft, and the rookie scale sets what the second pick earns for four years.</p><ul><li>Draft position decided every figure in the contract before he played a game.</li><li>He is a 6’7″ wing who scores from all three levels, which is why he went ahead of the rest of his draft class apart from <a href=\"/players/victor-wembanyama/\">Victor Wembanyama</a>.</li><li>Charlotte exercised both club options at the first opportunity, in October 2024 and October 2025.</li><li>Charlotte signed him to a five-year extension worth a reported <strong>$209m</strong> in October 2026, and it starts next season.</li><li>The extension runs through 2031-32, so he is not due for free agency until 2032.</li></ul><p>He earns about 44% less than <a href=\"/players/coby-white/\">Coby White</a>, who was drafted seventh four years earlier.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

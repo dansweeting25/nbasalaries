@@ -1,0 +1,578 @@
+{
+ "slug": "leaky-black",
+ "meta": {
+  "title": "Leaky Black Salary 2026 | Kings Two-Way Contract Details",
+  "description": "Leaky Black's salary is $678,882 on a two-way contract with the Sacramento Kings in 2026-27, after an October 15 conversion from his camp deal.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/leaky-black/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Leaky Black Salary 2026 | Kings Two-Way Contract Details",
+   "og:description": "Leaky Black's salary is $678,882 on a two-way contract with the Sacramento Kings in 2026-27, after an October 15 conversion from his camp deal.",
+   "og:url": "https://nbasalaries.com/players/leaky-black/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:12:12+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641778.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641778.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/leaky-black/",
+     "url": "https://nbasalaries.com/players/leaky-black/",
+     "name": "Leaky Black Salary 2026 | Kings Two-Way Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-10-22T00:41:02+00:00",
+     "dateModified": "2026-12-02T00:12:12+00:00",
+     "description": "Leaky Black's salary is $678,882 on a two-way contract with the Sacramento Kings in 2026-27, after an October 15 conversion from his camp deal.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/leaky-black/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/leaky-black/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/leaky-black/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/leaky-black/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Leaky Black"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/leaky-black/#player",
+     "name": "Leaky Black",
+     "url": "https://nbasalaries.com/players/leaky-black/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641778.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641778/"
+     ],
+     "birthDate": "1999-06-14",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Leaky Black",
+ "wpId": 2273,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641778.png",
+ "nbaId": "1641778",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Forward",
+  "#19"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 1238664,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Leaky Black Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,238,664",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,238,664 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/leaky-black",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Leaky Black’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.24M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Leaky Black’s Salary Trajectory",
+ "graphIntro": "<p>Black's chart shows <strong>$560k</strong> for his two-way season at Charlotte in 2023-24 and <strong>$679k</strong> this season. His prorated pay at Washington in 2025-26 was not published.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$559,782",
+   "cap": "0.41%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.35%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Leaky Black’s Career Earnings",
+  "intro": "<p>Black has signed NBA contracts with Charlotte, Washington and Sacramento, including three separate deals with Washington.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "15 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.35%",
+       "n": 0.34851288090326,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2023 Two-way",
+    "range": "$559,782 – $559,782",
+    "facts": [
+     [
+      "Signed",
+      "19 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$559,782"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$559,782",
+       "n": 559782,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154086501349,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Leaky Black’s Salary at Sacramento in 2026-27?",
+  "html": "<p>Black earns <strong>$679k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/sacramento-kings/\">Sacramento</a>, the fixed league-wide rate. The club converted his camp deal on October 15, 2026.</p><p>Two-way contracts sit outside the salary cap, so it is not counted in the Kings’ <strong>$194.79m</strong> payroll. The salary is <strong>0.41%</strong> of the cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Leaky Black Beyond 2026?",
+  "html": "<p>The two-way deal covers this season, and its length beyond that was not reported. Sacramento can convert it to a standard contract at any point.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Leaky Black Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Leaky Black’s Contract?",
+  "html": "<p>Black signed an Exhibit 10 contract with Sacramento on September 25, 2026, and the club converted it to a two-way deal on October 15. Terms beyond the standard two-way salary were not reported.</p><p>A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27, and lets a player move between the NBA and its development league.</p>"
+ },
+ "proportions": {
+  "heading": "Leaky Black’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.34851288090326,
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Black's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "15 Oct 2026"
+    ],
+    [
+     "Starts",
+     "15 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Leaky Black",
+   "value": "#19",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "North Carolina"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Leaky Black’s Net Worth in 2026?",
+  "html": "<p>Black’s net worth is estimated at around <strong>$500k</strong>, taken from at least <strong>$1.24m</strong> in NBA earnings. His prorated pay from a 2026 two-way deal at <a href=\"/teams/washington-wizards/\">Washington</a> was not published, and no outlet publishes a figure for him.</p><p>He played five seasons at North Carolina, went undrafted in 2023, and signed a two-way deal with <a href=\"/teams/charlotte-hornets/\">Charlotte</a> at 24.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$500k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Leaky Black Paid a Two-Way Salary?",
+  "html": "<p>Black is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and Sacramento moved him onto a two-way deal after camp.</p><ul><li>He went undrafted in 2023 after five seasons at North Carolina.</li><li>He played 26 games for Charlotte on a two-way deal in 2023-24.</li><li>Washington waived him from camp deals in 2024 and 2025, then signed him to a two-way contract in February 2026.</li><li>He started nine of his 15 games for Washington.</li><li>The two-way rate is <strong>$678,882</strong> for every two-way player this season.</li></ul><p>A two-way deal lets Sacramento keep him without adding to its payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

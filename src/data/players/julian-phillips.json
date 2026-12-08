@@ -1,0 +1,674 @@
+{
+ "slug": "julian-phillips",
+ "meta": {
+  "title": "Julian Phillips Salary 2026 | Houston Rockets Pay Explained",
+  "description": "Julian Phillips's salary is $678,882 on a two-way contract with the Houston Rockets in 2026-27, converted from a training camp deal on October 19.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/julian-phillips/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Julian Phillips Salary 2026 | Houston Rockets Pay Explained",
+   "og:description": "Julian Phillips's salary is $678,882 on a two-way contract with the Houston Rockets in 2026-27, converted from a training camp deal on October 19.",
+   "og:url": "https://nbasalaries.com/players/julian-phillips/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T22:27:37+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641763.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641763.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/julian-phillips/",
+     "url": "https://nbasalaries.com/players/julian-phillips/",
+     "name": "Julian Phillips Salary 2026 | Houston Rockets Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:36:41+00:00",
+     "dateModified": "2026-10-21T22:27:37+00:00",
+     "description": "Julian Phillips's salary is $678,882 on a two-way contract with the Houston Rockets in 2026-27, converted from a training camp deal on October 19.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/julian-phillips/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/julian-phillips/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/julian-phillips/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/julian-phillips/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Julian Phillips"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/julian-phillips/#player",
+     "name": "Julian Phillips",
+     "url": "https://nbasalaries.com/players/julian-phillips/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641763.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641763/"
+     ],
+     "birthDate": "2003-11-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Julian Phillips",
+ "wpId": 1101,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641763.png",
+ "nbaId": "1641763",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Forward",
+  "#4"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 6392416,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Julian Phillips Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$6,392,416",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $6,392,416 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/julian-phillips",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Julian Phillips’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$6.39M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Julian Phillips’s Salary Trajectory",
+ "graphIntro": "<p>See how Phillips's pay has moved from <strong>$1.6m</strong> as a rookie in 2023-24 to <strong>$2.22m</strong> in 2025-26, then down to <strong>$679k</strong> this season on a two-way deal.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$1,600,000",
+   "cap": "1.18%",
+   "payroll": "Not verified",
+   "draft": "2023 round 2, 35 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$1,891,857",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 291857,
+    "cap": 0.1693856398893996,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$2,221,677",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 329820,
+    "cap": 0.09093717217327812,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "delta": {
+    "salary": -1542795,
+    "cap": -1.0250708577750092,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "kevin-durant",
+   "alperen-sengun",
+   "fred-vanvleet",
+   "jabari-smith-jr",
+   "tari-eason",
+   "steven-adams",
+   "amen-thompson",
+   "reed-sheppard",
+   "clint-capela",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Julian Phillips’s Career Earnings Since 2023",
+  "intro": "<p>Phillips has signed three contracts in four seasons: the rookie deal Chicago gave him in 2023, a training camp contract at Houston and the two-way deal it was converted to.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "19 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$1,542,795",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−1.03 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.33873993874168,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2023 Rookie",
+    "range": "$1,600,000 – $2,221,677",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$8,119,739"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$1,600,000",
+       "n": 1600000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.18%",
+       "n": 1.1762889553819,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "20",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$1,891,857",
+       "n": 1891857,
+       "ch": {
+        "text": "+$291,857",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3456745952713,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "21",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$2,221,677",
+       "n": 2221677,
+       "ch": {
+        "text": "+$329,820",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4366117674446,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Julian Phillips’s Salary at Houston in 2026-27?",
+  "html": "<p>Phillips earns <strong>$679k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/houston-rockets/\">Houston</a>, the fixed league-wide rate. The club converted his training camp contract on October 19, 2026. He was paid <strong>$2.22m</strong> at <a href=\"/teams/minnesota-timberwolves/\">Minnesota</a> last season.</p><p>His career earnings come to <strong>$6.39m</strong> across four seasons. Two-way contracts sit outside the salary cap, so it is not counted in the Rockets’ <strong>$200.41m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Julian Phillips Beyond 2026?",
+  "html": "<p>Houston can convert the two-way contract to a standard deal at any point this season. The length of the two-way deal was not reported.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Julian Phillips Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Julian Phillips’s Contract Worth?",
+  "html": "<p>Phillips signed a one-year training camp contract with Houston worth <strong>$2.54m</strong> at the veteran minimum on July 25, 2026, and the club converted it to a two-way contract on October 19, 2026. The two-way pays the standard rate of <strong>$678,882</strong>. Other terms were not reported.</p><p>Minnesota had declined the club option on this season on June 29, 2026, which is what put him on the market.</p>"
+ },
+ "proportions": {
+  "heading": "Julian Phillips’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.33873993874168,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Phillips's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Rockets' <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "19 Oct 2026"
+    ],
+    [
+     "Starts",
+     "19 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Julian Phillips",
+   "value": "#4",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Tennessee"
+    ],
+    [
+     "Draft",
+     "2023 · Round 2 · No. 35"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Julian Phillips’s Estimated Net Worth?",
+  "html": "<p>Phillips’s net worth is estimated at around <strong>$2.56m</strong>, taken from his <strong>$6.39m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Tennessee and was taken 35th in the 2023 draft, five picks into the second round. He was 19 on draft night and has been in the league ever since.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Julian Phillips Paid a Two-Way Salary?",
+  "html": "<p>Phillips is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and Houston moved him onto it from a training camp contract before the season.</p><ul><li>He went 35th in 2023, so his rookie contract was worth about a fifth of what a late lottery pick signs.</li><li>Minnesota declined the club option on this season in June.</li><li>His scoring has stayed under five points a game across three seasons.</li><li>He has played for three clubs in four years, which limits how much any one of them has invested in him.</li><li>Houston converted his training camp deal on October 19, 2026.</li></ul><p>He is the youngest player on the Houston roster who has already played three NBA seasons.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

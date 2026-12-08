@@ -1,0 +1,506 @@
+{
+ "slug": "morez-johnson",
+ "meta": {
+  "title": "Morez Johnson Salary and Pay 2026 | Mavericks Deal",
+  "description": "Morez Johnson's salary is $6,754,800 with the Mavericks in 2026-27, running to free agency in 2030, on a contract worth $30,745,156 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/morez-johnson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Morez Johnson Salary and Pay 2026 | Mavericks Deal",
+   "og:description": "Morez Johnson's salary is $6,754,800 with the Mavericks in 2026-27, running to free agency in 2030, on a contract worth $30,745,156 in total.",
+   "og:url": "https://nbasalaries.com/players/morez-johnson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:59:37+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/morez-johnson/",
+     "url": "https://nbasalaries.com/players/morez-johnson/",
+     "name": "Morez Johnson Salary and Pay 2026 | Mavericks Deal",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:18:26+00:00",
+     "dateModified": "2026-09-21T22:59:37+00:00",
+     "description": "Morez Johnson's salary is $6,754,800 with the Mavericks in 2026-27, running to free agency in 2030, on a contract worth $30,745,156 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/morez-johnson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/morez-johnson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/morez-johnson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/morez-johnson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Morez Johnson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/morez-johnson/#player",
+     "name": "Morez Johnson",
+     "url": "https://nbasalaries.com/players/morez-johnson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643516/"
+     ],
+     "birthDate": "2006-01-25",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 6754800
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Morez Johnson",
+ "wpId": 1234,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643516.png",
+ "nbaId": "1643516",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Center",
+  "#14"
+ ],
+ "ticker": {
+  "rate": 0.21419330289193,
+  "base": 6754800,
+  "annual": 6754800,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Morez Johnson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$6,754,800",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $6,754,800 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/morez-johnson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Morez Johnson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$6.75M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#220 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "3.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$6.75M",
+    "change": {
+     "text": "+$6,754,800",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Morez Johnson’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$6,754,800",
+   "cap": "4.09%",
+   "payroll": "3.81%",
+   "draft": "2026 round 1, 9 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "kyrie-irving",
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "marcus-sasser",
+   "sergio-de-larrea"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Morez Johnson’s Career Earnings Since 2026",
+  "intro": "<p>Johnson has signed one contract, the rookie deal Dallas gave him after the 2026 draft.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2026 Rookie",
+    "range": "$6,754,800 – $6,754,800",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$30,745,156"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "20",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$6,754,800",
+       "n": 6754800,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.09%",
+       "n": 4.0947860403368,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "3.81%",
+       "n": 3.8120808696149,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Morez Johnson’s Salary With the Mavericks?",
+  "html": "<p>Johnson earns <strong>$6.75m</strong> in 2026-27, eleventh at <a href=\"/teams/dallas-mavericks/\">Dallas</a> and the first salary of his career.</p><p>It is the whole of his career earnings so far. The salary is <strong>3.81%</strong> of the club’s <strong>$177.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Morez Johnson Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$23.99m</strong> in total with about <strong>$7.09m</strong> of it guaranteed. The last two are team options, and he would reach restricted free agency in 2030 at 24.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Morez Johnson Earn Over Time?",
+  "intro": "<p>A <strong>$6.75m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$562,900"
+   },
+   {
+    "label": "Per Week",
+    "value": "$129,900"
+   },
+   {
+    "label": "Per Day",
+    "value": "$18,506"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$771"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$13"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Morez Johnson’s Contract With the Mavericks?",
+  "html": "<p>Johnson signed a four-year contract worth <strong>$30.75m</strong> with Dallas in 2026 on the rookie scale, of which <strong>$13.85m</strong> is guaranteed.</p><p>That covers the first two seasons. The third and fourth are team options with deadlines at the end of October 2027 and October 2028, and he reaches restricted free agency in 2030 at 24.</p>"
+ },
+ "proportions": {
+  "heading": "Morez Johnson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.0947860403368,
+    "value": "4.09%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 3.8120808696149,
+    "value": "3.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Johnson's <strong>$6.75m</strong> takes up <strong>4.09%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.81%</strong> of the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$30,745,156",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$13,847,880"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Morez Johnson",
+   "value": "#14",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Michigan"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 9"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Morez Johnson’s Net Worth?",
+  "html": "<p>Johnson’s net worth is estimated at around <strong>$2.7m</strong>, taken from the <strong>$6.75m</strong> he is contracted to earn this season. He has not been paid an NBA salary before this year.</p><p>He played at Michigan and Dallas took him ninth in 2026, four months after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$3M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Mavericks Pay Morez Johnson Rookie Money?",
+  "html": "<p>Johnson is paid <strong>$6.75m</strong> because the rookie scale prices the ninth pick at exactly this figure, and no negotiation takes place at all.</p><ul><li>He went ninth in 2026, so the number was fixed before he signed.</li><li>The first two seasons are guaranteed and the last two are team options.</li><li>He is 6’9″ and 250 pounds, and was drafted for rebounding and defense around the rim.</li><li>Dallas already pays Gafford, Lively and Aldama to play the same part of the floor.</li><li>He had not played an NBA game before this season.</li></ul><p>He is the third player Dallas has drafted in the top twelve since 2023, and all three are on this roster.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

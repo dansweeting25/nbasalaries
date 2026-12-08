@@ -1,0 +1,986 @@
+{
+ "slug": "jayson-tatum",
+ "meta": {
+  "title": "Jayson Tatum Salary 2026: $58.46M, Boston Celtics Deal",
+  "description": "Jayson Tatum earns a $58,456,566 salary at the Boston Celtics in 2026-27, running to free agency in 2030. The full deal is worth $313,933,410.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jayson-tatum/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jayson Tatum Salary 2026: $58.46M, Boston Celtics Deal",
+   "og:description": "Jayson Tatum earns a $58,456,566 salary at the Boston Celtics in 2026-27, running to free agency in 2030. The full deal is worth $313,933,410.",
+   "og:url": "https://nbasalaries.com/players/jayson-tatum/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T00:02:39+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628369.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628369.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jayson-tatum/",
+     "url": "https://nbasalaries.com/players/jayson-tatum/",
+     "name": "Jayson Tatum Salary 2026: $58.46M, Boston Celtics Deal",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T20:14:23+00:00",
+     "dateModified": "2026-10-22T00:02:39+00:00",
+     "description": "Jayson Tatum earns a $58,456,566 salary at the Boston Celtics in 2026-27, running to free agency in 2030. The full deal is worth $313,933,410.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jayson-tatum/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jayson-tatum/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jayson-tatum/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jayson-tatum/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jayson Tatum"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jayson-tatum/#player",
+     "name": "Jayson Tatum",
+     "url": "https://nbasalaries.com/players/jayson-tatum/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628369.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628369/"
+     ],
+     "birthDate": "1998-03-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 58456566
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jayson Tatum",
+ "wpId": 876,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628369.png",
+ "nbaId": "1628369",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Forward",
+  "#0"
+ ],
+ "ticker": {
+  "rate": 1.8536455479452,
+  "base": 268560066,
+  "annual": 58456566,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jayson Tatum Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$268,560,066",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $268,560,066 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jayson-tatum",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jayson Tatum’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$58.46M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "35.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "29.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$268.56M",
+    "change": {
+     "text": "+$58,456,566",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jayson Tatum’s Salary Trajectory",
+ "graphIntro": "<p>See how Tatum's pay has climbed from <strong>$5.65m</strong> as a rookie in 2017-18 to <strong>$58.46m</strong> this season. The jump came in 2021-22, when his rookie extension kicked in and took him from <strong>$9.90m</strong> to <strong>$28.10m</strong>.</p>",
+ "graph": [
+  {
+   "season": "2017-18",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$5,645,400",
+   "cap": "5.70%",
+   "payroll": "Not verified",
+   "draft": "2017 round 1, 3 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$6,700,800",
+   "cap": "6.58%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1055400,
+    "cap": 0.8807873532366468,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$7,830,000",
+   "cap": "7.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1129200,
+    "cap": 0.5964117774581963,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$9,897,120",
+   "cap": "9.07%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2067120,
+    "cap": 1.8940076965365575,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$28,103,550",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 18206430,
+    "cap": 15.931765204119191,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$30,351,780",
+   "cap": "24.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2248230,
+    "cap": -0.4545105331948456,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$32,600,060",
+   "cap": "23.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2248280,
+    "cap": -0.578602368509074,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$34,848,340",
+   "cap": "24.79%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2248280,
+    "cap": 0.820632084452587,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$54,126,450",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19278110,
+    "cap": 10.212436338805588,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$58,456,566",
+   "cap": "35.44%",
+   "payroll": "29.42%",
+   "delta": {
+    "salary": 4330116,
+    "cap": 0.4365977412843023,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman",
+   "neemias-queta"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard",
+   "evan-mobley"
+  ]
+ },
+ "history": {
+  "heading": "Jayson Tatum’s Career Earnings Since 2017",
+  "intro": "<p>Tatum has signed three contracts with Boston, and each one has been roughly five times the size of the one before.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2029-30",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "Designated Veteran Extension",
+    "range": "$54.13M - $58.46M",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$313,933,410"
+     ]
+    ],
+    "context": "<p>The current contract was signed on July 6, 2024, five years and $313.93m, every dollar guaranteed. It's a designated veteran extension, a tier only available to players who meet specific award criteria, and it runs through 2029-30 with a player option on the last season. Boston used Bird rights again.</p>",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$54,126,450",
+       "n": 54126450,
+       "ch": {
+        "text": "+$19,278,110",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+10.21 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$58,456,566",
+       "n": 58456566,
+       "ch": {
+        "text": "+$4,330,116",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "35.44%",
+       "n": 35.436597741284,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "29.42%",
+       "n": 29.416192756845,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "Designated Rookie Extension",
+    "range": "$28.10M - $34.85M",
+    "facts": [
+     [
+      "Signed",
+      "25 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$163,000,300"
+     ]
+    ],
+    "context": "<p>The designated rookie extension came on November 25, 2020, five years and $163m through Boston's Bird rights. It took effect in 2021-22 and nearly tripled his pay overnight, from $9.90m to $28.10m. Boston committed to him at 22, before the championship, and the deal looked expensive at the time.</p>",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$28,103,550",
+       "n": 28103550,
+       "ch": {
+        "text": "+$18,206,430",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25.000044478446,
+       "ch": {
+        "text": "+15.93 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$30,351,780",
+       "n": 30351780,
+       "ch": {
+        "text": "+$2,248,230",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "24.55%",
+       "n": 24.545533945251,
+       "ch": {
+        "text": "−0.45 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$32,600,060",
+       "n": 32600060,
+       "ch": {
+        "text": "+$2,248,280",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "23.97%",
+       "n": 23.966931576742,
+       "ch": {
+        "text": "−0.58 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$34,848,340",
+       "n": 34848340,
+       "ch": {
+        "text": "+$2,248,280",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "24.79%",
+       "n": 24.787563661194,
+       "ch": {
+        "text": "+0.82 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2020-21",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "Rookie Scale",
+    "range": "$5.65M - $9.90M",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$30,073,320"
+     ]
+    ],
+    "context": "<p>Boston took Tatum third in the 2017 draft and signed him to the rookie scale that July, four years and $30.07m. He was 19 and the deal was fixed by his draft position, so there was nothing to negotiate. He started on $5.65m and was still under $10m in the final year, by which point he'd already made an All-Star team.</p>",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "19",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$5,645,400",
+       "n": 5645400,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.70%",
+       "n": 5.6970724470952,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$6,700,800",
+       "n": 6700800,
+       "ch": {
+        "text": "+$1,055,400",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "6.58%",
+       "n": 6.5778598003318,
+       "ch": {
+        "text": "+0.88 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$7,830,000",
+       "n": 7830000,
+       "ch": {
+        "text": "+$1,129,200",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "7.17%",
+       "n": 7.17427157779,
+       "ch": {
+        "text": "+0.60 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$9,897,120",
+       "n": 9897120,
+       "ch": {
+        "text": "+$2,067,120",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "9.07%",
+       "n": 9.0682792743266,
+       "ch": {
+        "text": "+1.89 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jayson Tatum’s Salary in 2026-27?",
+  "html": "<p>Tatum earns <strong>$58.46m</strong> in 2026-27, up from <strong>$54.13m</strong> last season. He’s the highest paid player on the <a href=\"/teams/boston-celtics/\">Boston</a> roster, though <a href=\"/players/paul-george/\">Paul George</a> is close behind him at <strong>$54.13m</strong>, and the two of them account for well over half of what the club spends on players.</p><p>The season takes his career earnings to roughly <strong>$268.56m</strong> across 10 years, all of them in Boston. His salary alone is <strong>29.42%</strong> of the <strong>$198.72m</strong> the Celtics have committed to their active roster.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jayson Tatum Beyond 2026?",
+  "html": "<p>Tatum is under contract through 2029-30, with a player option on that final year. He'll be 31 when it comes around, which is early enough to sign one more significant deal. Boston holds his Bird rights throughout, so nothing about the cap limits what the club can offer when the time comes.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jayson Tatum Earn Over Time?",
+  "intro": "<p>A <strong>$58.46m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,871,381"
+   },
+   {
+    "label": "Per Week",
+    "value": "$1,124,165"
+   },
+   {
+    "label": "Per Day",
+    "value": "$160,155"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$6,673"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$111"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Jayson Tatum’s Contract With the Celtics?",
+  "html": "<p>Tatum signed a five-year designated veteran extension on July 6, 2024, worth <strong>$313.93m</strong> and fully guaranteed. It runs from 2025-26 through 2029-30 and carries a player option on the final season.</p><p>Boston used his Bird rights, which is how a club goes past the cap to keep its own player. The designated veteran tag is reserved for players who hit specific award and selection criteria, and it lets a team pay more than a standard maximum allows.</p>"
+ },
+ "proportions": {
+  "heading": "Jayson Tatum’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 35.436597741284,
+    "value": "35.44%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 29.416192756845,
+    "value": "29.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Tatum's <strong>$58.46m</strong> takes up <strong>35.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>29.42%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Designated Veteran Extension",
+   "value": "$313,933,410",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$313,933,410"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jayson Tatum",
+   "value": "#0",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2017 · Round 1 · No. 3"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jayson Tatum’s Net Worth in 2026?",
+  "html": "<p>Celebrity Net Worth put Tatum’s net worth at around <strong>$120m</strong> in September 2026. Playing salary accounts for most of it so far, and his shoe deal and endorsement work have run alongside his contracts since early in his career.</p><p>Career earnings and net worth are different figures. The <strong>$268.56m</strong> he’s been paid is gross, so federal and Massachusetts taxes come off first, then agent fees and league escrow. He’s also only 28, and the largest contract of his career has four more seasons to run.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$120M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jayson Tatum Paid a Maximum Salary?",
+  "html": "<p>Tatum is paid at the top of Boston’s scale because the club decided years ago that he was the player it would build around.</p><ul><li>He qualified for the designated veteran tier, which very few players reach, and it allows a club to pay above a standard maximum.</li><li>He’s a forward who creates his own shot and defends across positions, so Boston can build a roster around him without working around a weakness.</li><li>He came into the league at 19 and has never played for another club, so his whole development happened in Boston and the club had first refusal at every stage.</li><li>He’s been the leading scorer on a championship team, which is the specific thing that unlocks the extension tier he’s on.</li><li>Signing him in 2024 locked the number in before the cap rose again, so what looked enormous then takes up less of the cap each year it runs.</li></ul><p>Boston committed $313.93m to one player and built the rest of the roster around what was left.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

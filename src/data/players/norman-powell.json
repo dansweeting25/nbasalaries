@@ -1,0 +1,1106 @@
+{
+ "slug": "norman-powell",
+ "meta": {
+  "title": "Norman Powell Salary 2026 | Chicago Bulls Contract",
+  "description": "Norman Powell's 2026-27 salary at the Bulls is $21,500,000, with a team option for 2027-28. See the full contract, worth $44,075,000, and its guarantees.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/norman-powell/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Norman Powell Salary 2026 | Chicago Bulls Contract",
+   "og:description": "Norman Powell's 2026-27 salary at the Bulls is $21,500,000, with a team option for 2027-28. See the full contract, worth $44,075,000, and its guarantees.",
+   "og:url": "https://nbasalaries.com/players/norman-powell/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:32:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626181.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626181.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/norman-powell/",
+     "url": "https://nbasalaries.com/players/norman-powell/",
+     "name": "Norman Powell Salary 2026 | Chicago Bulls Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:05:57+00:00",
+     "dateModified": "2026-10-12T01:32:28+00:00",
+     "description": "Norman Powell's 2026-27 salary at the Bulls is $21,500,000, with a team option for 2027-28. See the full contract, worth $44,075,000, and its guarantees.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/norman-powell/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/norman-powell/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/norman-powell/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/norman-powell/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Norman Powell"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/norman-powell/#player",
+     "name": "Norman Powell",
+     "url": "https://nbasalaries.com/players/norman-powell/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626181.png",
+     "sameAs": [
+      "https://www.nba.com/player/1626181/"
+     ],
+     "birthDate": "1993-05-25",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 21500000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Norman Powell",
+ "wpId": 935,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626181.png",
+ "nbaId": "1626181",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Guard",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.68176052765094,
+  "base": 144845746,
+  "annual": 21500000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Norman Powell Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$144,845,746",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $144,845,746 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/norman-powell",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Norman Powell’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$21.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#86 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "13.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "13.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$144.85M",
+    "change": {
+     "text": "+$21,500,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Norman Powell’s Salary Trajectory",
+ "graphIntro": "<p>See how Powell's pay has climbed from <strong>$650k</strong> as a rookie in 2015-16 to <strong>$21.50m</strong> this season. The first jump came in 2018-19, when his rookie extension took him from <strong>$1.47m</strong> to <strong>$9.37m</strong>.</p>",
+ "graph": [
+  {
+   "season": "2015-16",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$650,000",
+   "cap": "0.93%",
+   "payroll": "Not verified",
+   "draft": "2015 round 2, 46 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$874,636",
+   "cap": "0.93%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 224636,
+    "cap": 0.0004790584536290554,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,471,382",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 596746,
+    "cap": 0.5557990987176286,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$9,367,200",
+   "cap": "9.20%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7895818,
+    "cap": 7.710489526254093,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$10,116,576",
+   "cap": "9.27%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 749376,
+    "cap": 0.07401767744797105,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$10,865,952",
+   "cap": "9.96%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 749376,
+    "cap": 0.686619021440352,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$15,517,242",
+   "cap": "13.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4651290,
+    "cap": 3.8476803173551524,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$16,758,621",
+   "cap": "13.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1241379,
+    "cap": -0.25093201680116906,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$18,000,000",
+   "cap": "13.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1241379,
+    "cap": -0.3194733633928273,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$19,241,379",
+   "cap": "13.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1241379,
+    "cap": 0.45310868519128533,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$20,482,758",
+   "cap": "13.24%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1241379,
+    "cap": -0.4415127824780729,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$21,500,000",
+   "cap": "13.03%",
+   "payroll": "13.05%",
+   "delta": {
+    "salary": 1017242,
+    "cap": -0.2114630025032156,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Norman Powell’s Career Earnings Since 2015",
+  "intro": "<p>Powell has signed four contracts with three franchises, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2026 Free Agent",
+    "range": "$21,500,000 – $21,500,000",
+    "facts": [
+     [
+      "Signed",
+      "10 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$44,075,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "33",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$21,500,000",
+       "n": 21500000,
+       "ch": {
+        "text": "+$1,017,242",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "13.03%",
+       "n": 13.033383648256,
+       "ch": {
+        "text": "−0.21 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "13.05%",
+       "n": 13.054463757117,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2025-26",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2021 Free Agent",
+    "range": "$15,517,242 – $20,482,758",
+    "facts": [
+     [
+      "Signed",
+      "6 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$90,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "28",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$15,517,242",
+       "n": 15517242,
+       "ch": {
+        "text": "+$4,651,290",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "13.80%",
+       "n": 13.80365612824,
+       "ch": {
+        "text": "+3.85 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "29",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$16,758,621",
+       "n": 16758621,
+       "ch": {
+        "text": "+$1,241,379",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "13.55%",
+       "n": 13.552724111439,
+       "ch": {
+        "text": "−0.25 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "30",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$18,000,000",
+       "n": 18000000,
+       "ch": {
+        "text": "+$1,241,379",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "13.23%",
+       "n": 13.233250748046,
+       "ch": {
+        "text": "−0.32 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "31",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$19,241,379",
+       "n": 19241379,
+       "ch": {
+        "text": "+$1,241,379",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "13.69%",
+       "n": 13.686359433238,
+       "ch": {
+        "text": "+0.45 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "32",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$20,482,758",
+       "n": 20482758,
+       "ch": {
+        "text": "+$1,241,379",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "13.24%",
+       "n": 13.244846650759,
+       "ch": {
+        "text": "−0.44 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2017 Rookie Extension",
+    "range": "$9,367,200 – $10,865,952",
+    "facts": [
+     [
+      "Signed",
+      "8 Oct 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$41,965,056"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "25",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$9,367,200",
+       "n": 9367200,
+       "ch": {
+        "text": "+$7,895,818",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "9.20%",
+       "n": 9.1953391119968,
+       "ch": {
+        "text": "+7.71 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "26",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$10,116,576",
+       "n": 10116576,
+       "ch": {
+        "text": "+$749,376",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "9.27%",
+       "n": 9.2693567894447,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "27",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$10,865,952",
+       "n": 10865952,
+       "ch": {
+        "text": "+$749,376",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "9.96%",
+       "n": 9.9559758108851,
+       "ch": {
+        "text": "+0.69 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2017-18",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2015 Rookie",
+    "range": "$650,000 – $1,471,382",
+    "facts": [
+     [
+      "Signed",
+      "15 Jul 2015"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$2,539,382"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "22",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$650,000",
+       "n": 650000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.93%",
+       "n": 0.92857142857143,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "23",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$874,636",
+       "n": 874636,
+       "ch": {
+        "text": "+$224,636",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "0.93%",
+       "n": 0.92905048702506,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "24",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,471,382",
+       "n": 1471382,
+       "ch": {
+        "text": "+$596,746",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848495857427,
+       "ch": {
+        "text": "+0.56 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Norman Powell’s Salary at Chicago?",
+  "html": "<p>Powell earns <strong>$21.50m</strong> in 2026-27, up from <strong>$20.48m</strong> last season. He’s third on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll and, with <a href=\"/players/buddy-hield/\">Buddy Hield</a>, one of two players on it over 30.</p><p>He’s been paid about <strong>$144.85m</strong> across twelve seasons, which is more than anyone else on this roster has earned. His salary this year is <strong>13.05%</strong> of Chicago’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Norman Powell Beyond 2026?",
+  "html": "<p>Chicago holds a team option on 2027-28 with a deadline of June 29, 2027, so the club decides whether there's a thirteenth season here. He'll be 34 by then. Declining it would send him to free agency, where scoring wings his age sign one-year deals.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Norman Powell Earn Over Time?",
+  "intro": "<p>A <strong>$21.50m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,791,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$413,462"
+   },
+   {
+    "label": "Per Day",
+    "value": "$58,904"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,454"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$41"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Norman Powell’s Contract Worth at Chicago?",
+  "html": "<p>Powell signed with Chicago on July 10, 2026, two years and <strong>$44.08m</strong> with <strong>$21.50m</strong> guaranteed. The second season is a team option.</p><p>The club used cap space rather than an exception, which is unusual at this figure and means Chicago was under the cap when it signed him. Only the first year is protected, so the club decides in June 2027 whether to keep him.</p>"
+ },
+ "proportions": {
+  "heading": "Norman Powell’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 13.033383648256,
+    "value": "13.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 13.054463757117,
+    "value": "13.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Powell's <strong>$21.50m</strong> takes up <strong>13.03%</strong> of the <strong>$164.96m</strong> salary cap and <strong>13.05%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$44,075,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "10 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "cap-space"
+    ],
+    [
+     "Guaranteed",
+     "$21,500,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Norman Powell",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-3"
+    ],
+    [
+     "College",
+     "California-Los Angeles"
+    ],
+    [
+     "Draft",
+     "2015 · Round 2 · No. 46"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Norman Powell’s Net Worth?",
+  "html": "<p>Published estimates put Powell’s net worth at around <strong>$45m</strong>, most recently updated in February 2026. He’s earned above <strong>$15m</strong> in every season since 2021-22.</p><p>The gap to his <strong>$144.85m</strong> in career earnings is mostly tax. He’s been paid in Ontario, Oregon, California, Florida and now Illinois, and the rates vary widely enough that the state matters as much as the contract. His first three seasons paid under <strong>$1.50m</strong> each.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$45M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Bulls Pay Norman Powell $21.5m?",
+  "html": "<p>Powell is paid <strong>$21.50m</strong> because he scores efficiently at volume and has done it for five different clubs.</p><ul><li>He shoots from three at a high percentage on a lot of attempts, which is the scarcest scoring skill and the one that travels between systems.</li><li>He creates his own shot, so a club can play him with any combination of teammates without restructuring anything.</li><li>He’s 33, and the market discounts wings sharply past that age however well they are playing.</li><li>He went 46th in 2015 and spent three seasons on rookie money, so his earning curve started late and he made up the ground in his late twenties.</li><li>Only the first year is guaranteed and the second is a team option, so Chicago’s real commitment is <strong>$21.50m</strong>.</li></ul><p>A second-round pick has out-earned every other player on this roster.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

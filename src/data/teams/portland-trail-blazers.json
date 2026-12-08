@@ -1,0 +1,1851 @@
+{
+ "slug": "portland-trail-blazers",
+ "meta": {
+  "title": "Portland Trail Blazers Salaries and Roster 2026-27, $191.82M",
+  "description": "The Trail Blazers sit between the cap and the tax line in 2026-27, at $191,824,641. Browse all 17 Portland Trail Blazers salaries, led by Ja Morant.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/portland-trail-blazers/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Portland Trail Blazers Salaries and Roster 2026-27, $191.82M",
+   "og:description": "The Trail Blazers sit between the cap and the tax line in 2026-27, at $191,824,641. Browse all 17 Portland Trail Blazers salaries, led by Ja Morant.",
+   "og:url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:00:09+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/portland-trail-blazers-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "name": "Portland Trail Blazers Salaries and Roster 2026-27, $191.82M",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/portland-trail-blazers-logo.png",
+     "datePublished": "2026-09-14T04:53:44+00:00",
+     "dateModified": "2026-12-02T00:00:09+00:00",
+     "description": "The Trail Blazers sit between the cap and the tax line in 2026-27, at $191,824,641. Browse all 17 Portland Trail Blazers salaries, led by Ja Morant.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/portland-trail-blazers/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/portland-trail-blazers-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/portland-trail-blazers-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Portland Trail Blazers"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team",
+     "name": "Portland Trail Blazers",
+     "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612757/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612757/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/branden-carlson/#player",
+       "name": "Branden Carlson",
+       "url": "https://nbasalaries.com/players/branden-carlson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/chris-youngblood/#player",
+       "name": "Chris Youngblood",
+       "url": "https://nbasalaries.com/players/chris-youngblood/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/damian-lillard/#player",
+       "name": "Damian Lillard",
+       "url": "https://nbasalaries.com/players/damian-lillard/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/deni-avdija/#player",
+       "name": "Deni Avdija",
+       "url": "https://nbasalaries.com/players/deni-avdija/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/donovan-clingan/#player",
+       "name": "Donovan Clingan",
+       "url": "https://nbasalaries.com/players/donovan-clingan/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/ja-morant/#player",
+       "name": "Ja Morant",
+       "url": "https://nbasalaries.com/players/ja-morant/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jayson-kent/#player",
+       "name": "Jayson Kent",
+       "url": "https://nbasalaries.com/players/jayson-kent/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/john-tonje/#player",
+       "name": "John Tonje",
+       "url": "https://nbasalaries.com/players/john-tonje/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jrue-holiday/#player",
+       "name": "Jrue Holiday",
+       "url": "https://nbasalaries.com/players/jrue-holiday/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/micah-potter/#player",
+       "name": "Micah Potter",
+       "url": "https://nbasalaries.com/players/micah-potter/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/robert-williams-iii/#player",
+       "name": "Robert Williams III",
+       "url": "https://nbasalaries.com/players/robert-williams-iii/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/scoot-henderson/#player",
+       "name": "Scoot Henderson",
+       "url": "https://nbasalaries.com/players/scoot-henderson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/shaedon-sharpe/#player",
+       "name": "Shaedon Sharpe",
+       "url": "https://nbasalaries.com/players/shaedon-sharpe/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/sidy-cissoko/#player",
+       "name": "Sidy Cissoko",
+       "url": "https://nbasalaries.com/players/sidy-cissoko/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/toumani-camara/#player",
+       "name": "Toumani Camara",
+       "url": "https://nbasalaries.com/players/toumani-camara/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/vit-krejci/#player",
+       "name": "Vít Krejčí",
+       "url": "https://nbasalaries.com/players/vit-krejci/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/yang-hansen/#player",
+       "name": "Yang Hansen",
+       "url": "https://nbasalaries.com/players/yang-hansen/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 1150,
+ "accent": "#E03A3E",
+ "name": "Portland Trail Blazers",
+ "h1": "Portland Trail Blazers Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Western Conference · Northwest Division",
+ "nbaTeamId": "1610612757",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$191.82M",
+   "note": "#20 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$192.09M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "+$4.90M",
+    "dir": "up"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "116.45%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−4.60 pp",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "50.60%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "How Has the Trail Blazers’ Payroll Changed Over Time?",
+  "intro": "<p>Track Portland Trail Blazers payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 144235654,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 163895936,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 171538886,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 167086613,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 176848446,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 187189792,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 197927822,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 192092673,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/portland-trail-blazers/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "+$19.66M",
+     "dir": "up",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "+$3.19M",
+     "dir": "up",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$20.10M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "Portland Trail Blazers Salaries by Player in 2026-27",
+  "intro": "<p>Portland Trail Blazers have 14 standard contracts in this snapshot, with $191.82M in active cap charges. Ja Morant carries the largest cap hit at $42.17M.</p>",
+  "players": [
+   "ja-morant",
+   "jrue-holiday",
+   "shaedon-sharpe",
+   "toumani-camara",
+   "robert-williams-iii",
+   "scoot-henderson",
+   "damian-lillard",
+   "deni-avdija",
+   "donovan-clingan",
+   "yang-hansen",
+   "micah-potter",
+   "vit-krejci",
+   "sidy-cissoko",
+   "branden-carlson"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "chris-youngblood",
+     "name": "Chris Youngblood",
+     "pos": "SG",
+     "nba": "1642959",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "john-tonje",
+     "name": "John Tonje",
+     "pos": "G",
+     "nba": "1642910",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "jayson-kent",
+     "name": "Jayson Kent",
+     "pos": "SG",
+     "nba": "1643257",
+     "type": "Two-way",
+     "salary": "$678,882"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "How Does the Portland Trail Blazers’ Payroll Compare With Northwest Rivals?",
+  "intro": "<p>Explore the other Northwest Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "What Does the Portland Trail Blazers’ Payroll Look Like in 2026-27?",
+  "prose": "<p>Portland Trail Blazers salaries for 2026–27 add up to a cap payroll of <strong>$192.09 million</strong>, putting the club <strong>$27.13 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$0.27 million</strong> in dead cap on top of a standard roster of <strong>$191.82 million</strong>.</p><p>Ja Morant leads the roster on <strong>$42.17 million</strong>, with Jrue Holiday at <strong>$34.80 million</strong> and Shaedon Sharpe at <strong>$20.09 million</strong>, roughly <strong>50.6%</strong> of the roster total. Their tax salary is <strong>$8.34 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$16.92 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Portland Trail Blazers standard roster accounts for $191.82M. Add $0.27M in dead cap to reach $192.09M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$27.13M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 95.841236254416,
+    "status": "$8.34M below",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 91.903773891826,
+    "status": "$16.92M below",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 86.650791209188,
+    "status": "$29.59M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$0.00M",
+   "rate": "Standard tax rates",
+   "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Below tax"
+    ],
+    [
+     "2023–24",
+     "Below tax"
+    ],
+    [
+     "2024–25",
+     "Below tax"
+    ],
+    [
+     "2025–26",
+     "Below tax"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "",
+   "bands": []
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $13.90M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "How Have the Trail Blazers Spent Across Different Eras?",
+  "items": [
+   {
+    "title": "1970–77 · Expansion to Champions",
+    "html": "<p>Portland entered the NBA in 1970 and won the championship in 1977.</p>"
+   },
+   {
+    "title": "1990–92 · Return to the Finals",
+    "html": "<p>The Trail Blazers reached the NBA Finals in 1990 and again in 1992.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $144.24M to $187.19M. The current roster puts 50.60% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "Which Trail Blazers Contracts Expire Next?",
+  "prose": "<p>Which Trail Blazers contracts expire next is a short list: Scoot Henderson, Micah Potter, Sidy Cissoko and Branden Carlson come off the books after this season, and none of them is a large salary.</p><p>Morant and Holiday are both signed through 2027–28, at <strong>$197.23 million</strong> and <strong>$134.40 million</strong> in total value. Shaedon Sharpe and Toumani Camara run furthest, to <strong>2029–30</strong>.</p><p>For each player’s 2026–27 figure, see the full list of Portland Trail Blazers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "ja-morant",
+    "name": "Ja Morant",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$42.17M",
+      "badge": "",
+      "detail": [
+       "$42,166,510 scheduled cap charge.",
+       "Protected salary: $42,166,510"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$44.89M",
+      "badge": "",
+      "detail": [
+       "$44,886,930 scheduled cap charge.",
+       "Protected salary: $44,886,930"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jrue-holiday",
+    "name": "Jrue Holiday",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$34.80M",
+      "badge": "",
+      "detail": [
+       "$34,800,000 scheduled cap charge.",
+       "Protected salary: $34,800,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$37.20M",
+      "badge": "PO",
+      "detail": [
+       "$37,200,000 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $37,200,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "shaedon-sharpe",
+    "name": "Shaedon Sharpe",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$20.09M",
+      "badge": "",
+      "detail": [
+       "$20,089,287 scheduled cap charge.",
+       "Protected salary: $20,089,287"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$21.70M",
+      "badge": "",
+      "detail": [
+       "$21,696,429 scheduled cap charge.",
+       "Protected salary: $21,696,429"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$23.30M",
+      "badge": "",
+      "detail": [
+       "$23,303,571 scheduled cap charge.",
+       "Protected salary: $23,303,571"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$24.91M",
+      "badge": "",
+      "detail": [
+       "$24,910,713 scheduled cap charge.",
+       "Protected salary: $24,910,713"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "toumani-camara",
+    "name": "Toumani Camara",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$18.08M",
+      "badge": "",
+      "detail": [
+       "$18,080,358 scheduled cap charge.",
+       "Protected salary: $18,080,358"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$19.53M",
+      "badge": "",
+      "detail": [
+       "$19,526,786 scheduled cap charge.",
+       "Protected salary: $19,526,786"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$20.97M",
+      "badge": "",
+      "detail": [
+       "$20,973,214 scheduled cap charge.",
+       "Protected salary: $20,973,214"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$22.42M",
+      "badge": "",
+      "detail": [
+       "$22,419,642 scheduled cap charge.",
+       "Protected salary: $22,419,642"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "robert-williams-iii",
+    "name": "Robert Williams III",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$14.00M",
+      "badge": "",
+      "detail": [
+       "$14,000,000 scheduled cap charge.",
+       "Protected salary: $14,000,000"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$14.50M",
+      "badge": "",
+      "detail": [
+       "$14,500,000 scheduled cap charge.",
+       "Protected salary: $5,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$15.00M",
+      "badge": "",
+      "detail": [
+       "$15,000,000 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "scoot-henderson",
+    "name": "Scoot Henderson",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$13.59M",
+      "badge": "",
+      "detail": [
+       "$13,585,523 scheduled cap charge.",
+       "Protected salary: $13,585,523"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "damian-lillard",
+    "name": "Damian Lillard",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$13.40M",
+      "badge": "",
+      "detail": [
+       "$13,398,000 scheduled cap charge.",
+       "Protected salary: $13,398,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$14.10M",
+      "badge": "PO",
+      "detail": [
+       "$14,104,000 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $14,104,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "deni-avdija",
+    "name": "Deni Avdija",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$13.13M",
+      "badge": "",
+      "detail": [
+       "$13,125,000 scheduled cap charge.",
+       "Protected salary: $13,125,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$11.88M",
+      "badge": "",
+      "detail": [
+       "$11,875,000 scheduled cap charge.",
+       "Protected salary: $11,875,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "donovan-clingan",
+    "name": "Donovan Clingan",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.52M",
+      "badge": "",
+      "detail": [
+       "$7,519,920 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$9.55M",
+      "badge": "",
+      "detail": [
+       "$9,550,298 scheduled cap charge.",
+       "Protected salary: $9,550,298"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "yang-hansen",
+    "name": "Yang Hansen",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$4.64M",
+      "badge": "",
+      "detail": [
+       "$4,643,520 scheduled cap charge.",
+       "Protected salary: $4,643,520"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$4.86M",
+      "badge": "",
+      "detail": [
+       "$4,864,920 scheduled cap charge.",
+       "Protected salary: $4,864,920"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$7.46M",
+      "badge": "TO",
+      "detail": [
+       "$7,462,788 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "micah-potter",
+    "name": "Micah Potter",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.80M",
+      "badge": "",
+      "detail": [
+       "$2,801,346 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "vit-krejci",
+    "name": "Vit Krejci",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$2.67M",
+      "badge": "",
+      "detail": [
+       "$2,667,944 scheduled cap charge.",
+       "Protected salary: $250,000"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$3.01M",
+      "badge": "TO",
+      "detail": [
+       "$3,005,085 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "sidy-cissoko",
+    "name": "Sidy Cissoko",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.50M",
+      "badge": "",
+      "detail": [
+       "$2,497,812 scheduled cap charge.",
+       "Protected salary: $2,497,812"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "branden-carlson",
+    "name": "Branden Carlson",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $2,449,421"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$181.21M",
+    "rank": "#19 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$66.74M",
+    "rank": "#26 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$47.33M",
+    "rank": "#18 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "Portland Trail Blazers’ Payroll Against the Rest of the League",
+  "intro": "<p>Portland Trail Blazers rank #22 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "Portland Trail Blazers’ Payroll and Salary FAQs",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the Portland Trail Blazers?",
+    "a": "<p>Ja Morant has the largest current cap hit at $42,166,510. His listed cash salary is $42,166,510.</p>"
+   },
+   {
+    "q": "What Is the Portland Trail Blazers Payroll?",
+    "a": "<p>The active roster cap payroll is $191,824,641 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 116.28% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/portland-trail-blazers/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/news/retired-numbers-for-the-portland-trail-blazers\">www.nba.com</a></li><li><a href=\"https://www.nba.com/blazers/forwardcenter/team-celebrates-history-and-consistency-2021-22-city-edition-uniforms\">www.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/portland-trail-blazers/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/news/retired-numbers-for-the-portland-trail-blazers",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/blazers/forwardcenter/team-celebrates-history-and-consistency-2021-22-city-edition-uniforms",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

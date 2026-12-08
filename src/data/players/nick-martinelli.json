@@ -1,0 +1,506 @@
+{
+ "slug": "nick-martinelli",
+ "meta": {
+  "title": "Nick Martinelli Salary 2026: Clippers Pay in 2026-27",
+  "description": "Nick Martinelli's 2026-27 salary at the Clippers is $678,882, on a two-way deal that runs to 2027-28. See the deal, the guarantees and what he has earned so far.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/nick-martinelli/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Nick Martinelli Salary 2026: Clippers Pay in 2026-27",
+   "og:description": "Nick Martinelli's 2026-27 salary at the Clippers is $678,882, on a two-way deal that runs to 2027-28. See the deal, the guarantees and what he has earned so far.",
+   "og:url": "https://nbasalaries.com/players/nick-martinelli/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:17:50+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/nick-martinelli/",
+     "url": "https://nbasalaries.com/players/nick-martinelli/",
+     "name": "Nick Martinelli Salary 2026: Clippers Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T04:36:24+00:00",
+     "dateModified": "2026-10-22T01:17:50+00:00",
+     "description": "Nick Martinelli's 2026-27 salary at the Clippers is $678,882, on a two-way deal that runs to 2027-28. See the deal, the guarantees and what he has earned so far.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/nick-martinelli/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/nick-martinelli/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/nick-martinelli/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/nick-martinelli/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Nick Martinelli"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/nick-martinelli/#player",
+     "name": "Nick Martinelli",
+     "url": "https://nbasalaries.com/players/nick-martinelli/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643568/"
+     ],
+     "birthDate": "2004-04-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Nick Martinelli",
+ "wpId": 1128,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643568.png",
+ "nbaId": "1643568",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Forward",
+  "#12"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Nick Martinelli Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/nick-martinelli",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Nick Martinelli’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Nick Martinelli’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.38%",
+   "draft": "2026 round 2, 55 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "jayson-tatum",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Nick Martinelli’s Career Earnings Since 2026",
+  "intro": "<p>Martinelli has signed one contract, the two-way deal the Clippers gave him after the 2026 draft.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "5 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.38%",
+       "n": 0.3752478309835,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Nick Martinelli’s Salary in 2026-27?",
+  "html": "<p>Martinelli earns <strong>$679k</strong> in 2026-27 on a two-way contract, his first NBA salary.</p><p>It is the whole of his career earnings so far. The salary is not counted in the <a href=\"/teams/los-angeles-clippers/\">Clippers</a>‘ <strong>$180.92m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Nick Martinelli Beyond 2026?",
+  "html": "<p>The contract runs to the end of 2027-28 with only <strong>$91k</strong> protected. The Clippers can convert it to a standard deal at any point, and can end it at almost no cost.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Nick Martinelli Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Nick Martinelli’s Contract Worth?",
+  "html": "<p>Martinelli signed a two-way contract with the Clippers on July 5, 2026 covering this season and next, of which <strong>$91k</strong> is protected.</p><p>Two seasons is unusual on a deal of this kind and gives the club a second look at him without committing a roster place. Every two-way contract pays the same figure.</p>"
+ },
+ "proportions": {
+  "heading": "Nick Martinelli’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.3752478309835,
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Martinelli's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$0",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "5 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Nick Martinelli",
+   "value": "#12",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Northwestern"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 55"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Nick Martinelli’s Net Worth?",
+  "html": "<p>Martinelli’s net worth is estimated at around <strong>$272k</strong>, taken from the <strong>$679k</strong> he is contracted to earn this season. He has not been paid an NBA salary before this year.</p><p>He played four seasons at Northwestern and the Clippers took him 55th in the 2026 draft, five picks from the end. He was 22 on draft night.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$272k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Nick Martinelli Paid a Two-Way Salary?",
+  "html": "<p>Martinelli is paid <strong>$679k</strong> because a pick that late carries nothing at all, and the two-way rate is what the collective agreement sets for everyone on one.</p><ul><li>He went 55th in 2026, and picks in that range rarely sign a standard contract at all.</li><li>He is a 6’7″ forward at 220 pounds, which is the most common shape of two-way player.</li><li>Only <strong>$91k</strong> of the contract is protected.</li><li>The deal covers two seasons, so the club has longer than usual to decide about him.</li><li>He had not played an NBA game before this season.</li></ul><p>He is one of three players on two-way contracts at the Clippers this season, the most a club is allowed to carry.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

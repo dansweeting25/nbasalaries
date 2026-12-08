@@ -1,0 +1,1865 @@
+{
+ "slug": "chicago-bulls",
+ "meta": {
+  "title": "Chicago Bulls Salaries 2026-27, $164.69M Roster and Payroll",
+  "description": "Chicago Bulls salaries put the payroll just below the salary cap in 2026-27, at $164,694,624. See every contract, led by Josh Giddey on $25,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/chicago-bulls/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Chicago Bulls Salaries 2026-27, $164.69M Roster and Payroll",
+   "og:description": "Chicago Bulls salaries put the payroll just below the salary cap in 2026-27, at $164,694,624. See every contract, led by Josh Giddey on $25,000,000.",
+   "og:url": "https://nbasalaries.com/teams/chicago-bulls/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-11T23:16:47+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/chicago-bulls-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "name": "Chicago Bulls Salaries 2026-27, $164.69M Roster and Payroll",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/chicago-bulls-logo.png",
+     "datePublished": "2026-09-13T21:56:09+00:00",
+     "dateModified": "2026-10-11T23:16:47+00:00",
+     "description": "Chicago Bulls salaries put the payroll just below the salary cap in 2026-27, at $164,694,624. See every contract, led by Josh Giddey on $25,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/chicago-bulls/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/chicago-bulls-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/chicago-bulls-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Chicago Bulls"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612741/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/caleb-wilson/#player",
+       "name": "Caleb Wilson",
+       "url": "https://nbasalaries.com/players/caleb-wilson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/dailyn-swain/#player",
+       "name": "Dailyn Swain",
+       "url": "https://nbasalaries.com/players/dailyn-swain/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/isaac-okoro/#player",
+       "name": "Isaac Okoro",
+       "url": "https://nbasalaries.com/players/isaac-okoro/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jalen-smith/#player",
+       "name": "Jalen Smith",
+       "url": "https://nbasalaries.com/players/jalen-smith/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jaylin-sellers/#player",
+       "name": "Jaylin Sellers",
+       "url": "https://nbasalaries.com/players/jaylin-sellers/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/josh-giddey/#player",
+       "name": "Josh Giddey",
+       "url": "https://nbasalaries.com/players/josh-giddey/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/leonard-miller/#player",
+       "name": "Leonard Miller",
+       "url": "https://nbasalaries.com/players/leonard-miller/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/matas-buzelis/#player",
+       "name": "Matas Buzelis",
+       "url": "https://nbasalaries.com/players/matas-buzelis/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/nic-claxton/#player",
+       "name": "Nic Claxton",
+       "url": "https://nbasalaries.com/players/nic-claxton/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/noa-essengue/#player",
+       "name": "Noa Essengue",
+       "url": "https://nbasalaries.com/players/noa-essengue/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/norman-powell/#player",
+       "name": "Norman Powell",
+       "url": "https://nbasalaries.com/players/norman-powell/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/patrick-williams/#player",
+       "name": "Patrick Williams",
+       "url": "https://nbasalaries.com/players/patrick-williams/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/tobe-awaka/#player",
+       "name": "Tobe Awaka",
+       "url": "https://nbasalaries.com/players/tobe-awaka/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/tre-jones/#player",
+       "name": "Tre Jones",
+       "url": "https://nbasalaries.com/players/tre-jones/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/zach-collins/#player",
+       "name": "Zach Collins",
+       "url": "https://nbasalaries.com/players/zach-collins/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 930,
+ "accent": "#CE1141",
+ "name": "Chicago Bulls",
+ "h1": "Chicago Bulls Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Eastern Conference · Central Division",
+ "nbaTeamId": "1610612741",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$164.69M",
+   "note": "#26 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$165.77M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−$17.11M",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "100.49%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−17.77 pp",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "42.39%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "How Has the Bulls’ Payroll Changed Over Time?",
+  "intro": "<p>Track Chicago Bulls payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 149421485,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 164329263,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 166348969,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 165919354,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 168006873,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 182880723,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 187473271,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 165770083,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/chicago-bulls/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "+$14.91M",
+     "dir": "up",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "+$1.59M",
+     "dir": "up",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$16.96M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "Chicago Bulls Salaries by Player in 2026-27",
+  "intro": "<p>Chicago Bulls have 14 standard contracts in this snapshot, with $164.69M in active cap charges. Josh Giddey carries the largest cap hit at $25.00M.</p>",
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain",
+   "leonard-miller"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "jaylin-sellers",
+     "name": "Jaylin Sellers",
+     "pos": "G",
+     "nba": "1643637",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "tobe-awaka",
+     "name": "Tobe Awaka",
+     "pos": "PF",
+     "nba": "1643591",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "jordan-hawkins",
+     "name": "Jordan Hawkins",
+     "pos": "SG",
+     "nba": "1641722",
+     "type": "Two-way",
+     "salary": "$678,882"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "Which Central Team Spends the Most?",
+  "intro": "<p>Explore the other Central Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "Where Do the Bulls Sit Against the Salary Cap?",
+  "prose": "<p>Chicago Bulls salaries for 2026–27 add up to a cap payroll of <strong>$165.77 million</strong>, putting the club <strong>$809,083</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$1.08 million</strong> in dead cap on top of a standard roster of <strong>$164.69 million</strong>.</p><p>Josh Giddey tops the payroll at <strong>$25.00 million</strong>, ahead of Nic Claxton on <strong>$23.32 million</strong> and Norman Powell on <strong>$21.50 million</strong>, together about <strong>42.4%</strong> of the roster total. Their tax salary is <strong>$34.66 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$40.93 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Chicago Bulls standard roster accounts for $164.69M. Add $1.08M in dead cap to reach $165.77M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$0.81M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 82.708046280959,
+    "status": "$34.66M below",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 80.417769059637,
+    "status": "$40.93M below",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 75.821296789152,
+    "status": "$53.60M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$0.00M",
+   "rate": "Standard tax rates",
+   "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Below tax"
+    ],
+    [
+     "2023–24",
+     "Below tax"
+    ],
+    [
+     "2024–25",
+     "Below tax"
+    ],
+    [
+     "2025–26",
+     "Below tax"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "",
+   "bands": []
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $0.00M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "The Chicago Bulls’ Payroll Through the Eras",
+  "items": [
+   {
+    "title": "1966 · The Bulls Are Born",
+    "html": "<p>Chicago’s Bulls franchise began in 1966.</p>"
+   },
+   {
+    "title": "1991–98 · Six Championships",
+    "html": "<p>Chicago won NBA titles in 1991, 1992, 1993, 1996, 1997 and 1998.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $149.42M to $182.88M. The current roster puts 42.39% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "Bulls Contracts and Future Salaries",
+  "prose": "<p>Bulls contracts and future salaries center on Giddey, whose <strong>$100.00 million</strong> agreement runs to <strong>2028–29</strong>. Claxton and Powell are both signed through 2027–28, at <strong>$97.00 million</strong> and <strong>$44.08 million</strong> in total value, and Buddy Hield, acquired from Charlotte in September, is signed through 2027–28 with a player option.</p><p>Three deals expire after this season: Isaac Okoro, Jalen Smith and Leonard Miller. The furthest commitments belong to Caleb Wilson and Dailyn Swain, both on the books to 2029–30.</p><p>For each player’s 2026–27 figure, see the full list of Chicago Bulls salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "josh-giddey",
+    "name": "Josh Giddey",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$25.00M",
+      "badge": "",
+      "detail": [
+       "$25,000,000 scheduled cap charge.",
+       "Protected salary: $25,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$25.00M",
+      "badge": "",
+      "detail": [
+       "$25,000,000 scheduled cap charge.",
+       "Protected salary: $25,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$25.00M",
+      "badge": "",
+      "detail": [
+       "$25,000,000 scheduled cap charge.",
+       "Protected salary: $25,000,000"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "nic-claxton",
+    "name": "Nicolas Claxton",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$23.32M",
+      "badge": "",
+      "detail": [
+       "$23,320,738 scheduled cap charge.",
+       "Protected salary: $23,147,727"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$21.10M",
+      "badge": "",
+      "detail": [
+       "$21,099,720 scheduled cap charge.",
+       "Protected salary: $20,943,184"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "norman-powell",
+    "name": "Norman Powell",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$21.50M",
+      "badge": "",
+      "detail": [
+       "$21,500,000 scheduled cap charge.",
+       "Protected salary: $21,500,000"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$22.58M",
+      "badge": "TO",
+      "detail": [
+       "$22,575,000 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "patrick-williams",
+    "name": "Patrick Williams",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$18.00M",
+      "badge": "",
+      "detail": [
+       "$18,000,000 scheduled cap charge.",
+       "Protected salary: $18,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$18.00M",
+      "badge": "",
+      "detail": [
+       "$18,000,000 scheduled cap charge.",
+       "Protected salary: $18,000,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$18.00M",
+      "badge": "PO",
+      "detail": [
+       "$18,000,000 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $18,000,000"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "isaac-okoro",
+    "name": "Isaac Okoro",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$11.81M",
+      "badge": "",
+      "detail": [
+       "$11,814,814 scheduled cap charge.",
+       "Protected salary: $11,814,814"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "caleb-wilson",
+    "name": "Caleb Wilson",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$10.68M",
+      "badge": "",
+      "detail": [
+       "$10,683,720 scheduled cap charge.",
+       "Protected salary: $10,683,720"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$11.22M",
+      "badge": "",
+      "detail": [
+       "$11,217,960 scheduled cap charge.",
+       "Protected salary: $11,217,960"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$11.75M",
+      "badge": "TO",
+      "detail": [
+       "$11,752,320 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$14.87M",
+      "badge": "TO",
+      "detail": [
+       "$14,866,685 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jalen-smith",
+    "name": "Jalen Smith",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$9.43M",
+      "badge": "",
+      "detail": [
+       "$9,428,571 scheduled cap charge.",
+       "Protected salary: $9,428,571"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "zach-collins",
+    "name": "Zach Collins",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$8.50M",
+      "badge": "",
+      "detail": [
+       "$8,500,000 scheduled cap charge.",
+       "Protected salary: $8,500,000"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.50M",
+      "badge": "TO",
+      "detail": [
+       "$8,500,000 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "tre-jones",
+    "name": "Tre Jones",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$8.00M",
+      "badge": "",
+      "detail": [
+       "$8,000,000 scheduled cap charge.",
+       "Protected salary: $8,000,000"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.00M",
+      "badge": "TO",
+      "detail": [
+       "$8,000,000 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "matas-buzelis",
+    "name": "Matas Buzelis",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.72M",
+      "badge": "",
+      "detail": [
+       "$5,715,360 scheduled cap charge.",
+       "Protected salary: $5,715,360"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$7.58M",
+      "badge": "",
+      "detail": [
+       "$7,584,283 scheduled cap charge.",
+       "Protected salary: $7,584,283"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "noa-essengue",
+    "name": "Noa Essengue",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.70M",
+      "badge": "",
+      "detail": [
+       "$5,701,200 scheduled cap charge.",
+       "Protected salary: $5,701,200"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.97M",
+      "badge": "",
+      "detail": [
+       "$5,972,760 scheduled cap charge.",
+       "Protected salary: $5,972,760"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.23M",
+      "badge": "TO",
+      "detail": [
+       "$8,230,464 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "dailyn-swain",
+    "name": "Dailyn Swain",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$4.97M",
+      "badge": "",
+      "detail": [
+       "$4,965,480 scheduled cap charge.",
+       "Protected salary: $4,965,480"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.21M",
+      "badge": "",
+      "detail": [
+       "$5,213,760 scheduled cap charge.",
+       "Protected salary: $5,213,760"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$5.46M",
+      "badge": "TO",
+      "detail": [
+       "$5,461,920 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.37M",
+      "badge": "TO",
+      "detail": [
+       "$8,373,124 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "leonard-miller",
+    "name": "Leonard Miller",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.41M",
+      "badge": "",
+      "detail": [
+       "$2,406,205 scheduled cap charge.",
+       "Protected salary: $2,406,205"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "buddy-hield",
+    "name": "Buddy Hield",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$9.66M",
+      "badge": "",
+      "detail": [
+       "$9,658,536 scheduled cap charge.",
+       "Protected salary: $9,658,536"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$10.10M",
+      "badge": "PO",
+      "detail": [
+       "$10,097,560 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $3,136,364"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$143.26M",
+    "rank": "#22 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$68.44M",
+    "rank": "#25 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$23.24M",
+    "rank": "#25 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "How Does the Chicago Bulls’ Payroll Compare With the Rest of the NBA?",
+  "intro": "<p>Chicago Bulls rank #28 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "Bulls Payroll Questions Answered",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the Chicago Bulls?",
+    "a": "<p>Josh Giddey has the largest current cap hit at $25,000,000. His listed cash salary is $25,000,000.</p>"
+   },
+   {
+    "q": "What Is the Chicago Bulls Payroll?",
+    "a": "<p>The active roster cap payroll is $164,694,624 for 2026–27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 99.84% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/chicago-bulls/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/bulls/history/birth-bulls\">www.nba.com</a></li><li><a href=\"https://www.nba.com/news/chicago-bulls-nba-championships\">www.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://basketball.realgm.com/nba/teams/Chicago-Bulls/4/Transaction-History\">basketball.realgm.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/chicago-bulls/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/bulls/history/birth-bulls",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/news/chicago-bulls-nba-championships",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://basketball.realgm.com/nba/teams/Chicago-Bulls/4/Transaction-History",
+   "text": "basketball.realgm.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

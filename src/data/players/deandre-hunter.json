@@ -1,0 +1,866 @@
+{
+ "slug": "deandre-hunter",
+ "meta": {
+  "title": "What Is De'Andre Hunter's Salary? Sacramento Pay 2026",
+  "description": "De'Andre Hunter earns a $24,910,714 salary at the Sacramento Kings in 2026-27, before free agency in 2027. The full deal is worth $90,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/deandre-hunter/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is De'Andre Hunter's Salary? Sacramento Pay 2026",
+   "og:description": "De'Andre Hunter earns a $24,910,714 salary at the Sacramento Kings in 2026-27, before free agency in 2027. The full deal is worth $90,000,000.",
+   "og:url": "https://nbasalaries.com/players/deandre-hunter/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:08:44+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629631.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629631.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/deandre-hunter/",
+     "url": "https://nbasalaries.com/players/deandre-hunter/",
+     "name": "What Is De'Andre Hunter's Salary? Sacramento Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:45:26+00:00",
+     "dateModified": "2026-12-02T00:08:44+00:00",
+     "description": "De'Andre Hunter earns a $24,910,714 salary at the Sacramento Kings in 2026-27, before free agency in 2027. The full deal is worth $90,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/deandre-hunter/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/deandre-hunter/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/deandre-hunter/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/deandre-hunter/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "De&#8217;Andre Hunter"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/deandre-hunter/#player",
+     "name": "De&#8217;Andre Hunter",
+     "url": "https://nbasalaries.com/players/deandre-hunter/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629631.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629631/"
+     ],
+     "birthDate": "1997-12-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 24910714
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "De’Andre Hunter",
+ "wpId": 1466,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629631.png",
+ "nbaId": "1629631",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Forward",
+  "#15"
+ ],
+ "ticker": {
+  "rate": 0.78991355910705,
+  "base": 122101641,
+  "annual": 24910714,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, De’Andre Hunter Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$122,101,641",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $122,101,641 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/deandre-hunter",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "De’Andre Hunter’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$24.91M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#77 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "15.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "12.79%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#3 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$122.10M",
+    "change": {
+     "text": "+$24,910,714",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing De’Andre Hunter’s Salary Trajectory",
+ "graphIntro": "<p>See how Hunter's pay has moved from <strong>$7.07m</strong> as a rookie in 2019-20 to <strong>$24.91m</strong> this season. The jump in 2023-24 is the extension starting.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$7,068,360",
+   "cap": "6.48%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 4 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$7,422,000",
+   "cap": "6.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 353640,
+    "cap": 0.3240241891148994,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$7,775,400",
+   "cap": "6.92%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 353400,
+    "cap": 0.11631433885423892,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$9,835,881",
+   "cap": "7.95%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2060481,
+    "cap": 1.0375388516570814,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$20,089,286",
+   "cap": "14.77%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 10253405,
+    "cap": 6.814960284467133,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$21,696,429",
+   "cap": "15.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1607143,
+    "cap": 0.6633789532793166,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$23,303,571",
+   "cap": "15.07%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1607142,
+    "cap": -0.3637521356796203,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$24,910,714",
+   "cap": "15.10%",
+   "payroll": "12.79%",
+   "delta": {
+    "salary": 1607143,
+    "cap": 0.03209165016944837,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden",
+   "maxime-raynaud"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "De’Andre Hunter’s Career Earnings Since 2019",
+  "intro": "<p>Hunter has signed two contracts in eight seasons, both with Atlanta. Cleveland and then Sacramento have paid the second since.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2022 Rookie Extension",
+    "range": "$20,089,286 – $24,910,714",
+    "facts": [
+     [
+      "Signed",
+      "17 Oct 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$90,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$20,089,286",
+       "n": 20089286,
+       "ch": {
+        "text": "+$10,253,405",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "14.77%",
+       "n": 14.769253277068,
+       "ch": {
+        "text": "+6.81 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$21,696,429",
+       "n": 21696429,
+       "ch": {
+        "text": "+$1,607,143",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "15.43%",
+       "n": 15.432632230347,
+       "ch": {
+        "text": "+0.66 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$23,303,571",
+       "n": 23303571,
+       "ch": {
+        "text": "+$1,607,142",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "15.07%",
+       "n": 15.068880094667,
+       "ch": {
+        "text": "−0.36 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$24,910,714",
+       "n": 24910714,
+       "ch": {
+        "text": "+$1,607,143",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "15.10%",
+       "n": 15.100971744837,
+       "ch": {
+        "text": "+0.03 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "12.79%",
+       "n": 12.78823816436,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Atlanta Hawks",
+    "short": "ATL",
+    "tagline": "2019 Rookie",
+    "range": "$7,068,360 – $9,835,881",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$32,101,641"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$7,068,360",
+       "n": 7068360,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "6.48%",
+       "n": 6.4764156129742,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$7,422,000",
+       "n": 7422000,
+       "ch": {
+        "text": "+$353,640",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "6.80%",
+       "n": 6.8004398020891,
+       "ch": {
+        "text": "+0.32 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$7,775,400",
+       "n": 7775400,
+       "ch": {
+        "text": "+$353,400",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "6.92%",
+       "n": 6.9167541409433,
+       "ch": {
+        "text": "+0.12 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$9,835,881",
+       "n": 9835881,
+       "ch": {
+        "text": "+$2,060,481",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "7.95%",
+       "n": 7.9542929926004,
+       "ch": {
+        "text": "+1.04 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is De’Andre Hunter’s Salary in 2026-27?",
+  "html": "<p>Hunter earns <strong>$24.91m</strong> in 2026-27, third at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the last year of a four-year extension. It rises from <strong>$23.3m</strong> last season.</p><p>His career earnings come to <strong>$122.1m</strong> across eight seasons. The salary is <strong>12.79%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for De’Andre Hunter Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 29. All of the <strong>$90m</strong> was guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does De’Andre Hunter Earn Over Time?",
+  "intro": "<p>A <strong>$24.91m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,075,893"
+   },
+   {
+    "label": "Per Week",
+    "value": "$479,052"
+   },
+   {
+    "label": "Per Day",
+    "value": "$68,249"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,844"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$47"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does De’Andre Hunter’s Contract With the Kings Include?",
+  "html": "<p>Hunter signed a four-year extension worth <strong>$90m</strong> with <a href=\"/teams/atlanta-hawks/\">Atlanta</a> in 2022, all of it guaranteed. Sacramento is the second club to take it on.</p><p>It carries up to <strong>$5m</strong> in incentives, including a bonus tied to a Defensive Player of the Year award. He reaches free agency in 2027 at 29.</p>"
+ },
+ "proportions": {
+  "heading": "De’Andre Hunter’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 15.100971744837,
+    "value": "15.10%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 12.78823816436,
+    "value": "12.79%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Hunter's <strong>$24.91m</strong> takes up <strong>15.1%</strong> of the <strong>$164.96m</strong> salary cap and <strong>12.79%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2022 Rookie Extension",
+   "value": "$90,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "17 Oct 2022"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$90,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "De’Andre Hunter",
+   "value": "#15",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Virginia"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 4"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is De’Andre Hunter’s Net Worth Today?",
+  "html": "<p>Hunter’s net worth is estimated at around <strong>$48.84m</strong>, taken from his <strong>$122.1m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played two seasons at Virginia and went fourth in the 2019 draft, five months before he turned 22.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$49M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is De’Andre Hunter on a Rookie Extension?",
+  "html": "<p>Hunter is paid <strong>$24.91m</strong> because a fourth overall pick who reaches his rookie extension is paid on draft position, and a contract survives two trades unchanged.</p><ul><li>He went fourth in 2019 and his rookie contract was worth <strong>$32.1m</strong>.</li><li>Atlanta extended him in 2022 for <strong>$90m</strong> across four years.</li><li>Up to <strong>$5m</strong> in incentives sits on top of it.</li><li>One of those is worth <strong>$1m</strong> for a Defensive Player of the Year award.</li><li>He has been traded twice without the contract changing.</li></ul><p>He has been paid by three clubs on two contracts.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

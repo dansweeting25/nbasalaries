@@ -1,0 +1,10 @@
+---
+import { chip } from '../render/rows';
+interface Props { label: string; value: string; change?: any; note?: string; class?: string }
+const { label, value, change, note, class: cls } = Astro.props;
+---
+<div class:list={['stat', cls]}>
+  <span class="stat-l">{label}</span>
+  <span class="stat-v">{value}</span>
+  {(change || note) && <span class="stat-n"><Fragment set:html={chip(change)} />{note && <span>{note}</span>}</span>}
+</div>

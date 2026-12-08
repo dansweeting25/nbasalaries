@@ -1,0 +1,602 @@
+{
+ "slug": "jamison-battle",
+ "meta": {
+  "title": "Jamison Battle Salary 2026 | Toronto Pay Explained",
+  "description": "What is Jamison Battle's salary? He earns $2,296,271 at the Toronto Raptors in 2026-27, the final season of the deal, on a $5,251,648 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jamison-battle/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jamison Battle Salary 2026 | Toronto Pay Explained",
+   "og:description": "What is Jamison Battle's salary? He earns $2,296,271 at the Toronto Raptors in 2026-27, the final season of the deal, on a $5,251,648 contract.",
+   "og:url": "https://nbasalaries.com/players/jamison-battle/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T00:39:10+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642419.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642419.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jamison-battle/",
+     "url": "https://nbasalaries.com/players/jamison-battle/",
+     "name": "Jamison Battle Salary 2026 | Toronto Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:07:29+00:00",
+     "dateModified": "2026-10-12T00:39:10+00:00",
+     "description": "What is Jamison Battle's salary? He earns $2,296,271 at the Toronto Raptors in 2026-27, the final season of the deal, on a $5,251,648 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jamison-battle/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jamison-battle/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jamison-battle/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jamison-battle/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jamison Battle"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/toronto-raptors/#team",
+     "name": "Toronto Raptors",
+     "url": "https://nbasalaries.com/teams/toronto-raptors/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jamison-battle/#player",
+     "name": "Jamison Battle",
+     "url": "https://nbasalaries.com/players/jamison-battle/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642419.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642419/"
+     ],
+     "birthDate": "2001-05-10",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2296271
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/toronto-raptors/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jamison Battle",
+ "wpId": 1511,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642419.png",
+ "nbaId": "1642419",
+ "team": {
+  "slug": "toronto-raptors",
+  "name": "Toronto Raptors"
+ },
+ "identity": [
+  "Forward",
+  "#77"
+ ],
+ "ticker": {
+  "rate": 0.072814275748351,
+  "base": 5251648,
+  "annual": 2296271,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jamison Battle Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,251,648",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,251,648 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jamison-battle",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jamison Battle’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.30M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#404 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Toronto Raptors"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.25M",
+    "change": {
+     "text": "+$2,296,271",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jamison Battle’s Salary Trajectory",
+ "graphIntro": "<p>See how Battle's pay has moved from <strong>$1m</strong> in 2024-25 to <strong>$2.3m</strong> this season. The rise is the two-way contract being replaced by a standard one.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,000,000",
+   "cap": "0.71%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,955,377",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 955377,
+    "cap": 0.5531148857743615,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$2,296,271",
+   "cap": "1.39%",
+   "payroll": "1.14%",
+   "delta": {
+    "salary": 340894,
+    "cap": 0.12759526674859156,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Toronto Raptors Salaries",
+  "cta": {
+   "href": "/teams/toronto-raptors/",
+   "text": "Toronto Raptors"
+  },
+  "players": [
+   "kawhi-leonard",
+   "scottie-barnes",
+   "immanuel-quickley",
+   "rj-barrett",
+   "jakob-poeltl",
+   "collin-murray-boyles",
+   "allen-graves",
+   "kyle-anderson",
+   "jakobe-walter",
+   "trayce-jackson-davis",
+   "jamal-shead",
+   "alijah-martin"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jamison Battle’s Career Earnings",
+  "intro": "<p>Battle has signed three contracts in three seasons, all with Toronto.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2025 Rest-of-season",
+    "range": "$1,000,000 – $2,296,271",
+    "facts": [
+     [
+      "Signed",
+      "7 Feb 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$5,251,648"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,000,000",
+       "n": 1000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.71%",
+       "n": 0.71129826158705,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,955,377",
+       "n": 1955377,
+       "ch": {
+        "text": "+$955,377",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644131473614,
+       "ch": {
+        "text": "+0.55 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$2,296,271",
+       "n": 2296271,
+       "ch": {
+        "text": "+$340,894",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.39%",
+       "n": 1.39200841411,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.14%",
+       "n": 1.1413508085993,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jamison Battle’s Salary in 2026-27?",
+  "html": "<p>Battle earns <strong>$2.3m</strong> in 2026-27, level with <a href=\"/players/jamal-shead/\">Jamal Shead</a> at <a href=\"/teams/toronto-raptors/\">Toronto</a> and the last year of a contract signed mid-season. It rises from <strong>$1.96m</strong> last season.</p><p>His career earnings come to <strong>$5.25m</strong> across three seasons, all at Toronto. The salary is <strong>1.14%</strong> of the club’s <strong>$201.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jamison Battle Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 26. This season is now fully guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jamison Battle Earn Over Time?",
+  "intro": "<p>A <strong>$2.3m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$191,356"
+   },
+   {
+    "label": "Per Week",
+    "value": "$44,159"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,291"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$262"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Jamison Battle’s Contract?",
+  "html": "<p>Battle signed a contract worth <strong>$5.25m</strong> with Toronto in 2025 using the mid-level exception, of which <strong>$1.96m</strong> is guaranteed.</p><p>This season started non-guaranteed and locked in fully on June 30, 2026. He reaches free agency in 2027 at 26.</p>"
+ },
+ "proportions": {
+  "heading": "Jamison Battle’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.39200841411,
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.1413508085993,
+    "value": "1.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Battle's <strong>$2.3m</strong> takes up <strong>1.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.14%</strong> of the Raptors' <strong>$201.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rest-of-season",
+   "value": "$5,251,648",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Feb 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$1,955,377"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jamison Battle",
+   "value": "#77",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "George Washington; Minnesota; Ohio State"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Toronto Raptors"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jamison Battle’s Estimated Net Worth?",
+  "html": "<p>Battle’s net worth is estimated at around <strong>$2.1m</strong>, taken from his <strong>$5.25m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played at George Washington, then Minnesota, then Ohio State, and went undrafted in 2024. Toronto signed him that summer, at 23.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Did the Raptors Sign Jamison Battle for the Rest of the Season?",
+  "html": "<p>Battle is paid <strong>$2.3m</strong> because an undrafted player who converts off a two-way contract is paid through the mid-level exception, with most of it left unguaranteed.</p><ul><li>He went undrafted in 2024 after playing at three colleges.</li><li>Toronto signed him to a camp deal and then a two-way contract.</li><li>It converted him mid-season for <strong>$5.25m</strong> across three years.</li><li>Only <strong>$1.96m</strong> of that was guaranteed at signing.</li><li>This season locked in fully on June 30, 2026.</li></ul><p>He has never been paid by another club.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

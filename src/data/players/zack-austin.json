@@ -1,0 +1,506 @@
+{
+ "slug": "zack-austin",
+ "meta": {
+  "title": "Zack Austin Salary 2026-27: Cavaliers Two-Way Contract",
+  "description": "Zack Austin earns a prorated $565,735 salary on a two-way contract with the Cleveland Cavaliers in 2026-27, signed in November after a fast start in the G League.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/zack-austin/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Zack Austin Salary 2026-27: Cavaliers Two-Way Contract",
+   "og:description": "Zack Austin earns a prorated $565,735 salary on a two-way contract with the Cleveland Cavaliers in 2026-27, signed in November after a fast start in the G League.",
+   "og:url": "https://nbasalaries.com/players/zack-austin/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:30:19+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/zack-austin/",
+     "url": "https://nbasalaries.com/players/zack-austin/",
+     "name": "Zack Austin Salary 2026-27: Cavaliers Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-01T23:32:30+00:00",
+     "dateModified": "2026-12-02T23:30:19+00:00",
+     "description": "Zack Austin earns a prorated $565,735 salary on a two-way contract with the Cleveland Cavaliers in 2026-27, signed in November after a fast start in the G League.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/zack-austin/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/zack-austin/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/zack-austin/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/zack-austin/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Zack Austin"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team",
+     "name": "Cleveland Cavaliers",
+     "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/zack-austin/#player",
+     "name": "Zack Austin",
+     "url": "https://nbasalaries.com/players/zack-austin/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643113/"
+     ],
+     "birthDate": "2001-08-11",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 565735
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Zack Austin",
+ "wpId": 2300,
+ "accent": "#860038",
+ "accentText": "#860038",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643113.png",
+ "nbaId": "1643113",
+ "team": {
+  "slug": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers"
+ },
+ "identity": [
+  "Forward",
+  "#55"
+ ],
+ "ticker": {
+  "rate": 0.017939339167935,
+  "base": 565735,
+  "annual": 565735,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Zack Austin Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$565,735",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $565,735 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/zack-austin",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Zack Austin’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.57M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#526 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.27%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#17 within Cleveland Cavaliers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.57M",
+    "change": {
+     "text": "+$565,735",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Zack Austin’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$565,735",
+   "cap": "0.34%",
+   "payroll": "0.27%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Cleveland Cavaliers Salaries",
+  "cta": {
+   "href": "/teams/cleveland-cavaliers/",
+   "text": "Cleveland Cavaliers"
+  },
+  "players": [
+   "evan-mobley",
+   "donovan-mitchell",
+   "james-harden",
+   "jarrett-allen",
+   "peyton-watson",
+   "sam-merrill",
+   "jaylon-tyson",
+   "thomas-bryant",
+   "mario-hezonja",
+   "naeqwan-tomlin",
+   "craig-porter-jr",
+   "tyrese-proctor"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Zack Austin’s Career Earnings",
+  "intro": "<p>Austin has signed two contracts with Cleveland: a training camp deal in September 2026 and a two-way in November.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2026 Cavaliers Two-way",
+    "range": "$565,735 – $565,735",
+    "facts": [
+     [
+      "Signed",
+      "18 Nov 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$565,735"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$565,735",
+       "n": 565735,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.34%",
+       "n": 0.34295075805797,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.27%",
+       "n": 0.27366437769954,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Zack Austin’s Salary in 2026-27?",
+  "html": "<p>Austin earns <strong>$566k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a>, the two-way rate prorated from his November 18 signing.</p><p>It is his first NBA salary. Two-way contracts sit outside the salary cap, so his salary is not counted in the Cavaliers’ <strong>$206.73m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Zack Austin Beyond 2026?",
+  "html": "<p>The two-way contract covers this season. Cleveland can convert it to a standard deal at any point, and if it does not he becomes a restricted free agent in the summer of 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Zack Austin Earn Over Time?",
+  "intro": "<p>A <strong>$566k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$47,145"
+   },
+   {
+    "label": "Per Week",
+    "value": "$10,880"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,550"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$65"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Zack Austin’s Contract With the Cavaliers?",
+  "html": "<p>Austin signed a two-way contract with Cleveland on November 18, 2026 worth <strong>$566k</strong> for this season, the two-way rate prorated from the signing date. The length and protected amount were not disclosed.</p><p>The Cavaliers had him in training camp in September, waived him in October and brought him up from the G League Charge after a fast start there. They waived Riley Minix to open the spot.</p>"
+ },
+ "proportions": {
+  "heading": "Zack Austin’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.34295075805797,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.27366437769954,
+    "value": "0.27%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Austin's <strong>$566k</strong> takes up <strong>0.34%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Cavaliers' <strong>$206.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Cavaliers Two-way",
+   "value": "$565,735",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "18 Nov 2026"
+    ],
+    [
+     "Starts",
+     "18 Nov 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Zack Austin",
+   "value": "#55",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Pitt"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Cleveland Cavaliers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Zack Austin’s Net Worth in 2026?",
+  "html": "<p>Austin’s net worth is estimated at around <strong>$230k</strong>, taken from his <strong>$566k</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played college basketball at Pitt and went undrafted in 2025. Cleveland is his first NBA club.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$230k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Zack Austin on a Two-Way Contract?",
+  "html": "<p>Austin is paid <strong>$566k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He went undrafted out of Pitt in 2025.</li><li>He played the 2025-26 G League season with the Oklahoma City Blue.</li><li>Cleveland had him in camp in September 2026 and waived him in October.</li><li>He scored 27 points in each of two straight games for the Cleveland Charge in November.</li><li>The Cavaliers waived Riley Minix to sign him.</li></ul>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

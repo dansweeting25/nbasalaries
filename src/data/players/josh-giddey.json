@@ -1,0 +1,770 @@
+{
+ "slug": "josh-giddey",
+ "meta": {
+  "title": "Josh Giddey 2026 Salary and Chicago Contract Details",
+  "description": "Josh Giddey's salary is $25,000,000 with the Chicago Bulls in 2026-27, with 2027-28 also under contract, on a contract worth $100,000,000 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/josh-giddey/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Josh Giddey 2026 Salary and Chicago Contract Details",
+   "og:description": "Josh Giddey's salary is $25,000,000 with the Chicago Bulls in 2026-27, with 2027-28 also under contract, on a contract worth $100,000,000 in total.",
+   "og:url": "https://nbasalaries.com/players/josh-giddey/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:37:44+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630581.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630581.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/josh-giddey/",
+     "url": "https://nbasalaries.com/players/josh-giddey/",
+     "name": "Josh Giddey 2026 Salary and Chicago Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:01:30+00:00",
+     "dateModified": "2026-10-12T01:37:44+00:00",
+     "description": "Josh Giddey's salary is $25,000,000 with the Chicago Bulls in 2026-27, with 2027-28 also under contract, on a contract worth $100,000,000 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/josh-giddey/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/josh-giddey/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/josh-giddey/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/josh-giddey/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Josh Giddey"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/josh-giddey/#player",
+     "name": "Josh Giddey",
+     "url": "https://nbasalaries.com/players/josh-giddey/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630581.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630581/"
+     ],
+     "birthDate": "2002-10-10",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 25000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Josh Giddey",
+ "wpId": 931,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630581.png",
+ "nbaId": "1630581",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Guard",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.79274479959411,
+  "base": 77214807,
+  "annual": 25000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Josh Giddey Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$77,214,807",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $77,214,807 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/josh-giddey",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Josh Giddey’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$25.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#74 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "15.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "15.18%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$77.21M",
+    "change": {
+     "text": "+$25,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Josh Giddey’s Salary Trajectory",
+ "graphIntro": "<p>See how Giddey's pay has climbed from <strong>$5.99m</strong> as a rookie in 2021-22 to <strong>$25m</strong> this season. The whole move came at once in 2025-26, when his rookie contract ended and the new deal tripled his salary.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$5,988,000",
+   "cap": "5.33%",
+   "payroll": "Not verified",
+   "draft": "2021 round 1, 6 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$6,287,400",
+   "cap": "5.08%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 299400,
+    "cap": -0.24210803691346872,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$6,587,040",
+   "cap": "4.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 299640,
+    "cap": -0.24196662511900957,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$8,352,367",
+   "cap": "5.94%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1765327,
+    "cap": 1.098360126825332,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$25,000,000",
+   "cap": "16.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 16647633,
+    "cap": 10.224824547486694,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$25,000,000",
+   "cap": "15.16%",
+   "payroll": "15.18%",
+   "delta": {
+    "salary": 0,
+    "cap": -1.010751409309476,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Josh Giddey’s Career Earnings Since 2021",
+  "intro": "<p>Giddey has signed two contracts, and this section covers both.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2025 Free Agent",
+    "range": "$25,000,000 – $25,000,000",
+    "facts": [
+     [
+      "Signed",
+      "24 Sep 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$100,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$25,000,000",
+       "n": 25000000,
+       "ch": {
+        "text": "+$16,647,633",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "16.17%",
+       "n": 16.165848674724,
+       "ch": {
+        "text": "+10.22 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$25,000,000",
+       "n": 25000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "15.16%",
+       "n": 15.155097265414,
+       "ch": {
+        "text": "−1.01 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "15.18%",
+       "n": 15.179609019903,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2021 Rookie",
+    "range": "$5,988,000 – $8,352,367",
+    "facts": [
+     [
+      "Signed",
+      "7 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$27,214,807"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "18",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$5,988,000",
+       "n": 5988000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "5.33%",
+       "n": 5.3267386624442,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "19",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$6,287,400",
+       "n": 6287400,
+       "ch": {
+        "text": "+$299,400",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "5.08%",
+       "n": 5.0846306255307,
+       "ch": {
+        "text": "−0.24 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$6,587,040",
+       "n": 6587040,
+       "ch": {
+        "text": "+$299,640",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "4.84%",
+       "n": 4.8426640004117,
+       "ch": {
+        "text": "−0.24 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$8,352,367",
+       "n": 8352367,
+       "ch": {
+        "text": "+$1,765,327",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "5.94%",
+       "n": 5.941024127237,
+       "ch": {
+        "text": "+1.10 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Josh Giddey’s Salary at Chicago in 2026-27?",
+  "html": "<p>Giddey earns <strong>$25m</strong> in 2026-27, the same figure as last season and the highest on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll. His contract pays a flat <strong>$25m</strong> every year, so the number won’t move until 2029.</p><p>He’s been paid about <strong>$77.21m</strong> across six seasons, which is sixth on this roster behind <a href=\"/players/norman-powell/\">Norman Powell</a>, <a href=\"/players/buddy-hield/\">Buddy Hield</a>, <a href=\"/players/nic-claxton/\">Nic Claxton</a>, <a href=\"/players/patrick-williams/\">Patrick Williams</a> and <a href=\"/players/zach-collins/\">Zach Collins</a>. This year’s salary takes up <strong>15.18%</strong> of Chicago’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Josh Giddey Beyond 2026?",
+  "html": "<p>Giddey is under contract through 2028-29 with no option either way, so nothing is decided until the summer of 2029. He'll be 26 then, which is young enough to reach unrestricted free agency at his peak with a full market bidding. Chicago holds his Bird rights throughout.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Josh Giddey Earn Over Time?",
+  "intro": "<p>A <strong>$25m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$2,083,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$480,769"
+   },
+   {
+    "label": "Per Day",
+    "value": "$68,493"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,854"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$48"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Josh Giddey’s Contract Expire?",
+  "html": "<p>Giddey signed a four-year contract on September 24, 2025 worth <strong>$100m</strong>, fully guaranteed, with no option on either side.</p><p>Chicago used his Bird rights, which the club had acquired along with him in a trade the year before. Signing in late September, months after free agency opened, usually means a long negotiation where the two sides started some distance apart.</p>"
+ },
+ "proportions": {
+  "heading": "Josh Giddey’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 15.155097265414,
+    "value": "15.16%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 15.179609019903,
+    "value": "15.18%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Giddey's <strong>$25m</strong> takes up <strong>15.16%</strong> of the <strong>$164.96m</strong> salary cap and <strong>15.18%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$100,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "24 Sep 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$100,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Josh Giddey",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2021 · Round 1 · No. 6"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Josh Giddey’s Net Worth Today?",
+  "html": "<p>Celebrity Net Worth puts Giddey’s net worth at around <strong>$10m</strong>. That sits well below his <strong>$77.21m</strong> in career earnings, and the reason is timing rather than spending.</p><p>His first four seasons paid between <strong>$5.99m</strong> and <strong>$8.35m</strong> on the rookie scale, so the large money only started arriving in 2025-26. Tax takes close to half of gross pay before agent fees, and published estimates tend to lag a year or two behind a jump like his.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$10M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Bulls Pay Josh Giddey $25m?",
+  "html": "<p>Giddey is paid <strong>$25m</strong> a season because he produces at a level almost no player his age matches, and because Chicago had no realistic way to replace him.</p><ul><li>He records triple-doubles at a rate that only a handful of players in the league reach, which is the headline case for the money.</li><li>He’s 6’7″ and runs an offense from that height, so he can play alongside a second ball handler without either of them standing still.</li><li>His outside shooting has been the question throughout his career, and defenses still leave him open to test it.</li><li>He reached restricted free agency, which meant Chicago could match any offer, and that usually holds a price down rather than raising it.</li><li>Nobody put an offer sheet in front of him, so the negotiation ran into late September and both sides ended up near the middle.</li></ul><p>He’ll be 27 when the deal ends, which is early enough for one more large contract after it.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

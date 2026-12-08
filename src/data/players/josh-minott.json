@@ -1,0 +1,746 @@
+{
+ "slug": "josh-minott",
+ "meta": {
+  "title": "Josh Minott Salary 2026 and Brooklyn Contract Explained",
+  "description": "Josh Minott takes a $4,500,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $9,000,000 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/josh-minott/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Josh Minott Salary 2026 and Brooklyn Contract Explained",
+   "og:description": "Josh Minott takes a $4,500,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $9,000,000 over its full term.",
+   "og:url": "https://nbasalaries.com/players/josh-minott/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:49+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631169.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631169.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/josh-minott/",
+     "url": "https://nbasalaries.com/players/josh-minott/",
+     "name": "Josh Minott Salary 2026 and Brooklyn Contract Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:50:34+00:00",
+     "dateModified": "2026-09-21T20:34:49+00:00",
+     "description": "Josh Minott takes a $4,500,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $9,000,000 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/josh-minott/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/josh-minott/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/josh-minott/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/josh-minott/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Josh Minott"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/josh-minott/#player",
+     "name": "Josh Minott",
+     "url": "https://nbasalaries.com/players/josh-minott/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631169.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631169/"
+     ],
+     "birthDate": "2002-11-25",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4500000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Josh Minott",
+ "wpId": 956,
+ "accent": "#000000",
+ "accentText": "#000000",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631169.png",
+ "nbaId": "1631169",
+ "team": {
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
+ },
+ "identity": [
+  "Forward",
+  "#00"
+ ],
+ "ticker": {
+  "rate": 0.14269406392694,
+  "base": 11636214,
+  "annual": 4500000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Josh Minott Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$11,636,214",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $11,636,214 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/josh-minott",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Josh Minott’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#275 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.73%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Brooklyn Nets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$11.64M",
+    "change": {
+     "text": "+$4,500,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Josh Minott’s Salary Trajectory",
+ "graphIntro": "<p>See how Minott's pay has climbed from <strong>$1.02m</strong> as a rookie in 2022-23 to <strong>$4.50m</strong> this season. The rise was gradual for four years and then nearly doubled when his current contract started.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$1,017,781",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2022 round 2, 45 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$1,719,864",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 702083,
+    "cap": 0.4413294892658002,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Minnesota Timberwolves",
+   "teamSlug": "minnesota-timberwolves",
+   "color": "#0C2340",
+   "salary": "$2,019,699",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 299835,
+    "cap": 0.17219774515477693,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$2,378,870",
+   "cap": "1.54%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 359171,
+    "cap": 0.10164970984450061,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$4,500,000",
+   "cap": "2.73%",
+   "payroll": "2.81%",
+   "delta": {
+    "salary": 2121130,
+    "cap": 1.1896594103009634,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Brooklyn Nets Salaries",
+  "cta": {
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
+  },
+  "players": [
+   "michael-porter-jr",
+   "julius-randle",
+   "terance-mann",
+   "dayron-sharpe",
+   "moritz-wagner",
+   "keon-ellis",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "nolan-traore",
+   "drake-powell",
+   "ben-saraf"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Josh Minott’s Career Earnings Since 2022",
+  "intro": "<p>Minott has signed three contracts, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2026 Free Agent",
+    "range": "$4,500,000 – $4,500,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$9,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$4,500,000",
+       "n": 4500000,
+       "ch": {
+        "text": "+$2,121,130",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.73%",
+       "n": 2.7279175077746,
+       "ch": {
+        "text": "+1.19 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.81%",
+       "n": 2.8115096808588,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2025 Free Agent",
+    "range": "$2,378,870 – $2,378,870",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$4,963,409"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$2,378,870",
+       "n": 2378870,
+       "ch": {
+        "text": "+$359,171",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.54%",
+       "n": 1.5382580974736,
+       "ch": {
+        "text": "+0.10 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Minnesota Timberwolves",
+    "short": "MIN",
+    "tagline": "2022 Rookie",
+    "range": "$1,017,781 – $2,019,699",
+    "facts": [
+     [
+      "Signed",
+      "22 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$6,944,795"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "19",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$1,017,781",
+       "n": 1017781,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308115320852,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$1,719,864",
+       "n": 1719864,
+       "ch": {
+        "text": "+$702,083",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644106424743,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "minnesota-timberwolves",
+      "short": "MIN",
+      "salary": {
+       "v": "$2,019,699",
+       "n": 2019699,
+       "ch": {
+        "text": "+$299,835",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4366083876291,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Josh Minott’s Salary at Brooklyn in 2026-27?",
+  "html": "<p>Minott earns <strong>$4.50m</strong> in 2026-27, up from <strong>$2.38m</strong> last season. He’s tenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll, and this is the first season of his career paying above <strong>$2.50m</strong>.</p><p>He’s been paid about <strong>$11.64m</strong> across five seasons. The salary accounts for <strong>2.81%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Josh Minott Beyond 2026?",
+  "html": "<p>Brooklyn holds a team option on 2027-28 with a deadline of June 29, 2027, so the club decides whether he stays. He'll be 24 then, which is still early enough for a longer contract if he holds a rotation place this season.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Josh Minott Earn Over Time?",
+  "intro": "<p>A <strong>$4.50m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$375,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$86,538"
+   },
+   {
+    "label": "Per Day",
+    "value": "$12,329"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$514"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$9"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Josh Minott’s Contract Worth?",
+  "html": "<p>Minott signed with Brooklyn on July 6, 2026, two years and <strong>$9m</strong> with <strong>$4.50m</strong> guaranteed. The second season is a team option.</p><p>The club used cap space. It’s the third contract of his career and the first that guarantees him a full season up front, because the two before it were built around options that went unexercised until the last moment.</p>"
+ },
+ "proportions": {
+  "heading": "Josh Minott’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.7279175077746,
+    "value": "2.73%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.8115096808588,
+    "value": "2.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Minott's <strong>$4.50m</strong> takes up <strong>2.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.81%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$9,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "cap-space"
+    ],
+    [
+     "Guaranteed",
+     "$4,500,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Josh Minott",
+   "value": "#00",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Memphis"
+    ],
+    [
+     "Draft",
+     "2022 · Round 2 · No. 45"
+    ],
+    [
+     "Team",
+     "Brooklyn Nets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Josh Minott’s Net Worth Today?",
+  "html": "<p>Minott’s net worth is estimated at around <strong>$4.7m</strong>, worked back from his <strong>$11.64m</strong> in career earnings. No outlet publishes a figure for him.</p><p>His first four seasons paid between <strong>$1.02m</strong> and <strong>$2.38m</strong>, which is what a second-round pick earns before anyone has decided about him. Almost 40% of his career total is this season alone.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$5M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Josh Minott Paid $4.5m?",
+  "html": "<p>Minott is paid <strong>$4.50m</strong> because he’s an athletic wing who has spent four years at the back of rotations, and a club has finally paid slightly above the minimum for him.</p><ul><li>He defends and finishes above the rim at 6’8″, which is the combination that keeps a second-round wing employed.</li><li>He’s never shot well enough from outside to hold a rotation place, and that is what has kept the money low.</li><li>He went 45th in 2022, so his first contract came through an exception and guaranteed him less than half its value.</li><li>Two clubs declined options on him in consecutive summers and then guaranteed the money anyway, which is a market that can’t make up its mind.</li><li>Only half of the new deal is guaranteed, so Brooklyn’s commitment is one season.</li></ul><p>He’s 24 and still on the same kind of short contract he started on.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

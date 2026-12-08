@@ -1,0 +1,506 @@
+{
+ "slug": "christian-anderson",
+ "meta": {
+  "title": "Christian Anderson Salary 2026: Charlotte Deal Explained",
+  "description": "What is Christian Anderson's salary? He earns $4,257,480 at the Charlotte Hornets in 2026-27, with 2027-28 also under contract, on a $20,613,239 contract.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/christian-anderson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Christian Anderson Salary 2026: Charlotte Deal Explained",
+   "og:description": "What is Christian Anderson's salary? He earns $4,257,480 at the Charlotte Hornets in 2026-27, with 2027-28 also under contract, on a $20,613,239 contract.",
+   "og:url": "https://nbasalaries.com/players/christian-anderson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:32:24+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/christian-anderson/",
+     "url": "https://nbasalaries.com/players/christian-anderson/",
+     "name": "Christian Anderson Salary 2026: Charlotte Deal Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:29:11+00:00",
+     "dateModified": "2026-12-02T00:32:24+00:00",
+     "description": "What is Christian Anderson's salary? He earns $4,257,480 at the Charlotte Hornets in 2026-27, with 2027-28 also under contract, on a $20,613,239 contract.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/christian-anderson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/christian-anderson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/christian-anderson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/christian-anderson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Christian Anderson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team",
+     "name": "Charlotte Hornets",
+     "url": "https://nbasalaries.com/teams/charlotte-hornets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/christian-anderson/#player",
+     "name": "Christian Anderson",
+     "url": "https://nbasalaries.com/players/christian-anderson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643515/"
+     ],
+     "birthDate": "2006-04-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4257480
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/charlotte-hornets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Christian Anderson",
+ "wpId": 979,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643515.png",
+ "nbaId": "1643515",
+ "team": {
+  "slug": "charlotte-hornets",
+  "name": "Charlotte Hornets"
+ },
+ "identity": [
+  "Guard",
+  "#5"
+ ],
+ "ticker": {
+  "rate": 0.13500380517504,
+  "base": 4257480,
+  "annual": 4257480,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Christian Anderson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$4,257,480",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $4,257,480 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/christian-anderson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Christian Anderson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.26M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#280 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.63%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Charlotte Hornets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$4.26M",
+    "change": {
+     "text": "+$4,257,480",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Christian Anderson’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$4,257,480",
+   "cap": "2.58%",
+   "payroll": "2.63%",
+   "draft": "2026 round 1, 18 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Charlotte Hornets Salaries",
+  "cta": {
+   "href": "/teams/charlotte-hornets/",
+   "text": "Charlotte Hornets"
+  },
+  "players": [
+   "coby-white",
+   "naz-reid",
+   "grayson-allen",
+   "brandon-miller",
+   "dennis-schroder",
+   "grant-williams",
+   "royce-oneale",
+   "kon-knueppel",
+   "tidjane-salaun",
+   "hannes-steinbach",
+   "liam-mcneeley",
+   "moussa-diabate"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Christian Anderson’s Career Earnings Since 2026",
+  "intro": "<p>Anderson has signed one contract, the rookie deal Charlotte gave him in July 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2026 Rookie",
+    "range": "$4,257,480 – $4,257,480",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$20,613,239"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "20",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$4,257,480",
+       "n": 4257480,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.58%",
+       "n": 2.5809009402222,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "2.63%",
+       "n": 2.6330822452654,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Christian Anderson’s Salary With the Hornets?",
+  "html": "<p>Anderson earns <strong>$4.26m</strong> in 2026-27, his first season in the league and eleventh on the <a href=\"/teams/charlotte-hornets/\">Charlotte</a> payroll.</p><p>The figure comes from the eighteenth pick on the rookie scale. It is <strong>2.63%</strong> of Charlotte’s <strong>$161.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Christian Anderson Beyond 2026?",
+  "html": "<p>The first team option, on 2028-29, has a deadline of October 31, 2027. Exercising both takes him to restricted free agency in 2030 at 24. Between now and then the question is whether a guard of his size can defend at this level.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Christian Anderson Earn Over Time?",
+  "intro": "<p>A <strong>$4.26m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$354,790"
+   },
+   {
+    "label": "Per Week",
+    "value": "$81,875"
+   },
+   {
+    "label": "Per Day",
+    "value": "$11,664"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$486"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$8"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Christian Anderson’s Contract?",
+  "html": "<p>Anderson signed his rookie contract on July 6, 2026, four years and <strong>$20.61m</strong> with <strong>$8.73m</strong> guaranteed. The third and fourth seasons are team options.</p><p>Eighteenth overall pays about <strong>$970k</strong> a season less than fourteenth, and both figures come from the same scale. He becomes a restricted free agent in 2030 if the options are exercised.</p>"
+ },
+ "proportions": {
+  "heading": "Christian Anderson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.5809009402222,
+    "value": "2.58%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.6330822452654,
+    "value": "2.63%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Anderson's <strong>$4.26m</strong> takes up <strong>2.58%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.63%</strong> of Charlotte's <strong>$161.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$20,613,239",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$8,727,480"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Christian Anderson",
+   "value": "#5",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-0"
+    ],
+    [
+     "College",
+     "Texas Tech"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 18"
+    ],
+    [
+     "Team",
+     "Charlotte Hornets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Christian Anderson Worth?",
+  "html": "<p>Anderson’s net worth is estimated at around <strong>$1.7m</strong>, based on the <strong>$4.26m</strong> he is contracted to earn this season. No outlet publishes a figure for a player this early in his NBA career.</p><p>He played one season at Texas Tech and was 20 on draft night. College players can now earn from name and likeness deals, and none of that appears in the NBA record.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Christian Anderson on a Rookie Contract?",
+  "html": "<p>Anderson is paid <strong>$4.26m</strong> because he went eighteenth in 2026, and the rookie scale handles the rest.</p><ul><li>Draft position set every figure in the contract before he played a game.</li><li>He is a point guard who creates his own shot, which is the skill that gets a player into the middle of the first round.</li><li>He is listed at 6’0″ and 165 lbs, which is small for the position and is the reason he went eighteenth and no higher.</li><li>Two team options mean Charlotte has guaranteed <strong>$8.73m</strong> and can stop there.</li><li><a href=\"/players/coby-white/\">Coby White</a>, <a href=\"/players/dennis-schroder/\">Dennis Schröder</a> and <a href=\"/players/kon-knueppel/\">Kon Knueppel</a> are all ahead of him in the same backcourt.</li></ul><p>He is the second lowest paid of Charlotte’s six first-round rookie contracts, ahead of only <a href=\"/players/liam-mcneeley/\">Liam McNeeley</a>.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

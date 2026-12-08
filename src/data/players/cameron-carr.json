@@ -1,0 +1,506 @@
+{
+ "slug": "cameron-carr",
+ "meta": {
+  "title": "Cameron Carr Salary 2026 | Los Angeles Lakers Latest Figures",
+  "description": "Cameron Carr's salary is $3,315,360 at the Lakers in 2026-27, with 2027-28 also under contract. The $16,821,493 deal carries $6,796,440 guaranteed.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/cameron-carr/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cameron Carr Salary 2026 | Los Angeles Lakers Latest Figures",
+   "og:description": "Cameron Carr's salary is $3,315,360 at the Lakers in 2026-27, with 2027-28 also under contract. The $16,821,493 deal carries $6,796,440 guaranteed.",
+   "og:url": "https://nbasalaries.com/players/cameron-carr/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:26:26+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/cameron-carr/",
+     "url": "https://nbasalaries.com/players/cameron-carr/",
+     "name": "Cameron Carr Salary 2026 | Los Angeles Lakers Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:52:26+00:00",
+     "dateModified": "2026-10-22T01:26:26+00:00",
+     "description": "Cameron Carr's salary is $3,315,360 at the Lakers in 2026-27, with 2027-28 also under contract. The $16,821,493 deal carries $6,796,440 guaranteed.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/cameron-carr/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/cameron-carr/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/cameron-carr/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/cameron-carr/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cameron Carr"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-lakers/#team",
+     "name": "Los Angeles Lakers",
+     "url": "https://nbasalaries.com/teams/los-angeles-lakers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/cameron-carr/#player",
+     "name": "Cameron Carr",
+     "url": "https://nbasalaries.com/players/cameron-carr/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643418/"
+     ],
+     "birthDate": "2004-11-21",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3315360
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-lakers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Cameron Carr",
+ "wpId": 1181,
+ "accent": "#552583",
+ "accentText": "#552583",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643418.png",
+ "nbaId": "1643418",
+ "team": {
+  "slug": "los-angeles-lakers",
+  "name": "Los Angeles Lakers"
+ },
+ "identity": [
+  "Guard",
+  "#43"
+ ],
+ "ticker": {
+  "rate": 0.10512937595129,
+  "base": 3315360,
+  "annual": 3315360,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Cameron Carr Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,315,360",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,315,360 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/cameron-carr",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Cameron Carr’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.32M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#327 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.69%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 within Los Angeles Lakers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.32M",
+    "change": {
+     "text": "+$3,315,360",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Cameron Carr’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$3,315,360",
+   "cap": "2.01%",
+   "payroll": "1.69%",
+   "draft": "2026 round 1, 24 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Los Angeles Lakers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-lakers/",
+   "text": "Los Angeles Lakers"
+  },
+  "players": [
+   "luka-doncic",
+   "austin-reaves",
+   "walker-kessler",
+   "quentin-grimes",
+   "sandro-mamukelashvili",
+   "jarred-vanderbilt",
+   "collin-sexton",
+   "jake-laravia",
+   "jaden-hardy",
+   "kevon-looney",
+   "matisse-thybulle",
+   "ziaire-williams"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Cameron Carr’s Career Earnings Since 2026",
+  "intro": "<p>Carr has signed one contract, the rookie deal the Lakers gave him after the 2026 draft.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2026 Rookie",
+    "range": "$3,315,360 – $3,315,360",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$16,821,493"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$3,315,360",
+       "n": 3315360,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.01%",
+       "n": 2.0097841307946,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.69%",
+       "n": 1.6855227971259,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Cameron Carr’s Salary at the Lakers?",
+  "html": "<p>Carr earns <strong>$3.32m</strong> in 2026-27, eleventh on the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> payroll and the first season of his career.</p><p>It is the whole of his earnings so far. The salary is <strong>1.69%</strong> of the club’s <strong>$196.70m</strong> payroll and <strong>2.01%</strong> of the league salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Cameron Carr Beyond 2026?",
+  "html": "<p>Three seasons remain after this one, worth about <strong>$13.51m</strong> in total. The second is guaranteed and the last two are team options, with deadlines in October 2027 and October 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Cameron Carr Earn Over Time?",
+  "intro": "<p>A <strong>$3.32m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$276,280"
+   },
+   {
+    "label": "Per Week",
+    "value": "$63,757"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,083"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$378"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Cameron Carr’s Contract at the Lakers?",
+  "html": "<p>Carr signed a four-year contract worth <strong>$16.82m</strong> with the Lakers on July 2, 2026 on the rookie scale, of which <strong>$6.8m</strong> is guaranteed.</p><p>The third and fourth seasons are team options with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 25.</p>"
+ },
+ "proportions": {
+  "heading": "Cameron Carr’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.0097841307946,
+    "value": "2.01%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.6855227971259,
+    "value": "1.69%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Carr's <strong>$3.32m</strong> takes up <strong>2.01%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.69%</strong> of the Lakers' <strong>$196.70m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$16,821,493",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$6,796,440"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Cameron Carr",
+   "value": "#43",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Baylor"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 24"
+    ],
+    [
+     "Team",
+     "Los Angeles Lakers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Cameron Carr’s Net Worth Today?",
+  "html": "<p>Carr’s net worth is estimated at around <strong>$1.33m</strong>, taken from the <strong>$3.32m</strong> he is contracted to earn this season. He has not been paid an NBA salary before this year.</p><p>He played at Baylor and the Lakers took him 24th in the 2026 draft. He was 21 on draft night.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Cameron Carr Paid on the Rookie Scale?",
+  "html": "<p>Carr is paid <strong>$3.32m</strong> because the rookie scale fixes the figure for the 24th pick, and a player entering the league has no say in it.</p><ul><li>The 24th pick carries a set salary that rises each season, decided before he plays.</li><li>Only the first two seasons are guaranteed, worth <strong>$6.8m</strong> of the <strong>$16.82m</strong>.</li><li>He is 6’5″ and 175 pounds, which is light for a guard at this level.</li><li>Both later seasons are team options, which is standard on every rookie scale contract.</li><li>He joins a roster whose top three salaries take up almost <strong>$121m</strong>, so the minutes have to be earned.</li></ul><p>His four-year contract is worth about what Dončić earns in four months.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

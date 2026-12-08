@@ -1,0 +1,842 @@
+{
+ "slug": "tre-jones",
+ "meta": {
+  "title": "Tre Jones Salary 2026: Chicago Bulls Contract Guide",
+  "description": "Tre Jones's salary is $8,000,000 at the Chicago Bulls in 2026-27, running to free agency in 2028. The $24,000,000 deal carries $16,000,000 guaranteed.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/tre-jones/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Tre Jones Salary 2026: Chicago Bulls Contract Guide",
+   "og:description": "Tre Jones's salary is $8,000,000 at the Chicago Bulls in 2026-27, running to free agency in 2028. The $24,000,000 deal carries $16,000,000 guaranteed.",
+   "og:url": "https://nbasalaries.com/players/tre-jones/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:38:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630200.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630200.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/tre-jones/",
+     "url": "https://nbasalaries.com/players/tre-jones/",
+     "name": "Tre Jones Salary 2026: Chicago Bulls Contract Guide",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:31:01+00:00",
+     "dateModified": "2026-10-12T01:38:28+00:00",
+     "description": "Tre Jones's salary is $8,000,000 at the Chicago Bulls in 2026-27, running to free agency in 2028. The $24,000,000 deal carries $16,000,000 guaranteed.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/tre-jones/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/tre-jones/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/tre-jones/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/tre-jones/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Tre Jones"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/tre-jones/#player",
+     "name": "Tre Jones",
+     "url": "https://nbasalaries.com/players/tre-jones/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630200.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630200/"
+     ],
+     "birthDate": "2000-01-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 8000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Tre Jones",
+ "wpId": 939,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630200.png",
+ "nbaId": "1630200",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Guard",
+  "#30"
+ ],
+ "ticker": {
+  "rate": 0.25367833587012,
+  "base": 39198912,
+  "annual": 8000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Tre Jones Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$39,198,912",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $39,198,912 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/tre-jones",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Tre Jones’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$8.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#201 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.85%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "4.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$39.20M",
+    "change": {
+     "text": "+$8,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Tre Jones’s Salary Trajectory",
+ "graphIntro": "<p>See how Jones's pay moved from <strong>$898.31k</strong> as a rookie in 2020-21 to a peak of <strong>$9.90m</strong> in 2023-24, and has eased back to <strong>$8m</strong> since. The jump came when his second contract replaced second-round money.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$898,310",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2020 round 2, 41 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,517,981",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 619671,
+    "cap": 0.5272682638825186,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,782,621",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264640,
+    "cap": 0.09125979652650029,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$9,895,833",
+   "cap": "7.28%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 8113212,
+    "cap": 5.833615906336127,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$9,104,167",
+   "cap": "6.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -791666,
+    "cap": -0.7994462535790934,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$8,000,000",
+   "cap": "5.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1104167,
+    "cap": -1.3027065843865842,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$8,000,000",
+   "cap": "4.85%",
+   "payroll": "4.86%",
+   "delta": {
+    "salary": 0,
+    "cap": -0.3234404509790325,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "patrick-williams",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Tre Jones’s Career Earnings Since 2020",
+  "intro": "<p>Jones has signed three contracts, and this section takes them in order.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2025 Free Agent",
+    "range": "$8,000,000 – $8,000,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$24,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "25",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "−$1,104,167",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.17%",
+       "n": 5.1730715759116,
+       "ch": {
+        "text": "−1.30 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "26",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "4.85%",
+       "n": 4.8496311249326,
+       "ch": {
+        "text": "−0.32 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "4.86%",
+       "n": 4.8574748863691,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2023 Free Agent",
+    "range": "$9,104,167 – $9,895,833",
+    "facts": [
+     [
+      "Signed",
+      "18 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$19,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "23",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$9,895,833",
+       "n": 9895833,
+       "ch": {
+        "text": "+$8,113,212",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.28%",
+       "n": 7.2752244138773,
+       "ch": {
+        "text": "+5.83 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "24",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$9,104,167",
+       "n": 9104167,
+       "ch": {
+        "text": "−$791,666",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "6.48%",
+       "n": 6.4757781602982,
+       "ch": {
+        "text": "−0.80 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2022-23",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2020 Rookie",
+    "range": "$898,310 – $1,782,621",
+    "facts": [
+     [
+      "Signed",
+      "27 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$4,198,912"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "20",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$898,310",
+       "n": 898310,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308044713212,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "21",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$619,671",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3503487110146,
+       "ch": {
+        "text": "+0.53 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "22",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,782,621",
+       "n": 1782621,
+       "ch": {
+        "text": "+$264,640",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4416085075411,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Tre Jones’s Salary in 2026-27?",
+  "html": "<p>Jones earns <strong>$8m</strong> in 2026-27, the same figure as last season. He’s tenth on the <a href=\"/teams/chicago-bulls/\">Chicago</a> payroll.</p><p>He’s been paid about <strong>$39.20m</strong> across seven seasons. This year’s salary is <strong>4.86%</strong> of Chicago’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Tre Jones Beyond 2026?",
+  "html": "<p>Chicago holds a club option on 2027-28 with a deadline of June 29, 2027. He'll be 27 then, and backup point guards at that age tend to sign for close to what he's on now. Declining it would send him to unrestricted free agency.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Tre Jones Earn Over Time?",
+  "intro": "<p>An <strong>$8m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$666,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$153,846"
+   },
+   {
+    "label": "Per Day",
+    "value": "$21,918"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$913"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$15"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Tre Jones’s Contract With the Bulls?",
+  "html": "<p>Jones signed a three-year contract on July 6, 2025 worth <strong>$24m</strong> with <strong>$16m</strong> guaranteed. The third season is a club option.</p><p>Chicago used his Bird rights, which the club had picked up when it acquired him earlier that year. The guarantee covers this season and last, so from next summer the decision is entirely the club’s.</p>"
+ },
+ "proportions": {
+  "heading": "Tre Jones’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.8496311249326,
+    "value": "4.85%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 4.8574748863691,
+    "value": "4.86%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Jones's <strong>$8m</strong> takes up <strong>4.85%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.86%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$24,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$16,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Tre Jones",
+   "value": "#30",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-1"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2020 · Round 2 · No. 41"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Tre Jones’s Net Worth?",
+  "html": "<p>Jones’s net worth is estimated at around <strong>$15.7m</strong>, worked back from his <strong>$39.20m</strong> in career earnings. No outlet publishes a figure for him.</p><p>His first three seasons paid under <strong>$1.80m</strong> each, because he went 41st in the draft and second-round money starts near the bottom. His pay then jumped to <strong>$9.90m</strong> in 2023-24 and has drifted down since.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$16M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Tre Jones Paid $8m?",
+  "html": "<p>Jones is paid <strong>$8m</strong> because he runs an offense carefully and doesn’t score enough for anyone to pay him more.</p><ul><li>He has one of the best assist to turnover ratios in the league, which is exactly what a club wants from a backup point guard.</li><li>He doesn’t shoot from three at volume, and that ceiling is the reason he’s a backup rather than a starter.</li><li>He went 41st in 2020, so his first contract guaranteed him very little and his price was anchored low for three seasons.</li><li>His older brother reached the league before him, and family connections change nothing about what the market pays.</li><li>Only <strong>$16m</strong> of the <strong>$24m</strong> is guaranteed, so Chicago can move on in the summer of 2027 at no cost.</li></ul><p>He’ll be 27 when the club option comes round, which is still inside a point guard’s prime.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

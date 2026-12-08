@@ -1,0 +1,1919 @@
+{
+ "slug": "golden-state-warriors",
+ "meta": {
+  "title": "Golden State Warriors Salaries 2026-27, $220.8M Payroll",
+  "description": "See Golden State Warriors salaries for 2026-27, $220,838,432 in total. Every Pacific Division contract, led by Stephen Curry on $62,587,158.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/golden-state-warriors/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Golden State Warriors Salaries 2026-27, $220.8M Payroll",
+   "og:description": "See Golden State Warriors salaries for 2026-27, $220,838,432 in total. Every Pacific Division contract, led by Stephen Curry on $62,587,158.",
+   "og:url": "https://nbasalaries.com/teams/golden-state-warriors/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-11T23:17:13+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/golden-state-warriors-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "name": "Golden State Warriors Salaries 2026-27, $220.8M Payroll",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/golden-state-warriors-logo.png",
+     "datePublished": "2026-09-10T00:29:32+00:00",
+     "dateModified": "2026-10-11T23:17:13+00:00",
+     "description": "See Golden State Warriors salaries for 2026-27, $220,838,432 in total. Every Pacific Division contract, led by Stephen Curry on $62,587,158.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/golden-state-warriors/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/golden-state-warriors-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/golden-state-warriors-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Golden State Warriors"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
+     "name": "Golden State Warriors",
+     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612744/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612744/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/al-horford/#player",
+       "name": "Al Horford",
+       "url": "https://nbasalaries.com/players/al-horford/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/brandin-podziemski/#player",
+       "name": "Brandin Podziemski",
+       "url": "https://nbasalaries.com/players/brandin-podziemski/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/brandon-williams/#player",
+       "name": "Brandon Williams",
+       "url": "https://nbasalaries.com/players/brandon-williams/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/charles-bassey/#player",
+       "name": "Charles Bassey",
+       "url": "https://nbasalaries.com/players/charles-bassey/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/deanthony-melton/#player",
+       "name": "De&#8217;Anthony Melton",
+       "url": "https://nbasalaries.com/players/deanthony-melton/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/draymond-green/#player",
+       "name": "Draymond Green",
+       "url": "https://nbasalaries.com/players/draymond-green/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/gary-payton-ii/#player",
+       "name": "Gary Payton II",
+       "url": "https://nbasalaries.com/players/gary-payton-ii/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/georges-niang/#player",
+       "name": "Georges Niang",
+       "url": "https://nbasalaries.com/players/georges-niang/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/graham-ike/#player",
+       "name": "Graham Ike",
+       "url": "https://nbasalaries.com/players/graham-ike/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/gui-santos/#player",
+       "name": "Gui Santos",
+       "url": "https://nbasalaries.com/players/gui-santos/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jimmy-butler/#player",
+       "name": "Jimmy Butler III",
+       "url": "https://nbasalaries.com/players/jimmy-butler/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/kristaps-porzingis/#player",
+       "name": "Kristaps Porziņģis",
+       "url": "https://nbasalaries.com/players/kristaps-porzingis/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/lj-cryer/#player",
+       "name": "LJ Cryer",
+       "url": "https://nbasalaries.com/players/lj-cryer/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/malevy-leons/#player",
+       "name": "Malevy Leons",
+       "url": "https://nbasalaries.com/players/malevy-leons/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/moses-moody/#player",
+       "name": "Moses Moody",
+       "url": "https://nbasalaries.com/players/moses-moody/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/stephen-curry/#player",
+       "name": "Stephen Curry",
+       "url": "https://nbasalaries.com/players/stephen-curry/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/will-richard/#player",
+       "name": "Will Richard",
+       "url": "https://nbasalaries.com/players/will-richard/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/yaxel-lendeborg/#player",
+       "name": "Yaxel Lendeborg",
+       "url": "https://nbasalaries.com/players/yaxel-lendeborg/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 304,
+ "accent": "#1D428A",
+ "name": "Golden State Warriors",
+ "h1": "Golden State Warriors Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Western Conference · Pacific Division",
+ "nbaTeamId": "1610612744",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$220.84M",
+   "note": "#2 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$220.84M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "+$15.72M",
+    "dir": "up"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "133.87%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "+1.24 pp",
+    "dir": "up"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "66.61%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "How Has the Warriors’ Payroll Changed Over Time?",
+  "intro": "<p>Track Golden State Warriors payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 189502439,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 206814776,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 224774193,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 176780887,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 197430823,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 205114503,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 231926451,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 220838432,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/golden-state-warriors/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "+$17.31M",
+     "dir": "up",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "−$30.03M",
+     "dir": "down",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$28.33M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "Golden State Warriors Salaries by Player in 2026-27",
+  "intro": "<p>Golden State Warriors have 15 standard contracts in this snapshot, with $220.84M in active cap charges. Stephen Curry carries the largest cap hit at $62.59M.</p>",
+  "players": [
+   "stephen-curry",
+   "jimmy-butler",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
+   "al-horford",
+   "yaxel-lendeborg",
+   "deanthony-melton",
+   "brandin-podziemski",
+   "gui-santos",
+   "gary-payton-ii",
+   "georges-niang",
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "malevy-leons",
+     "name": "Malevy Leons",
+     "pos": "PF",
+     "nba": "1642502",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "lj-cryer",
+     "name": "L.J. Cryer",
+     "pos": "PG",
+     "nba": "1643018",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "graham-ike",
+     "name": "Graham Ike",
+     "pos": "F",
+     "nba": "1643633",
+     "type": "Two-way",
+     "salary": "$678,882"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "Which Pacific Team Spends the Most?",
+  "intro": "<p>Explore the other Pacific Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "What Does the Golden State Warriors’ Payroll Look Like in 2026-27?",
+  "prose": "<p>Golden State Warriors salaries across 15 standard contracts add up to <strong>$220.84 million</strong> in projected cap payroll for 2026–27. Curry leads at <strong>$62.59 million</strong>, followed by Butler at <strong>$56.83 million</strong> and Green at <strong>$27.68 million</strong>. Together they take roughly <strong>66.6%</strong> of that total.</p><p>That leaves around a third of the payroll for the other twelve standard contracts. Porzingis is the next-largest commitment at <strong>$20 million</strong>, while Moody’s salary reaches <strong>$12.5 million</strong>. The Warriors are concentrating most of their spending on the veterans around Curry, with smaller deals filling out the rotation.</p>",
+  "intro": "<p>The Golden State Warriors standard roster accounts for $220.84M. Add $0.00M in dead cap to reach $220.84M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$55.88M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 100,
+    "status": "$20.41M above",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 100,
+    "status": "$12.32M above",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 99.843216080402,
+    "status": "$0.35M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$86.23M",
+   "rate": "Repeater rates",
+   "text": "<p>Based on $220,838,432 in tax salary, $20,410,432 above the tax line. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Taxpayer"
+    ],
+    [
+     "2023–24",
+     "Taxpayer"
+    ],
+    [
+     "2024–25",
+     "Taxpayer"
+    ],
+    [
+     "2025–26",
+     "Taxpayer"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "How the Tax Estimate Is Calculated",
+   "bands": [
+    [
+     "$0.00M–$6.06M above tax",
+     "$3.00 per $1",
+     "$18,192,000"
+    ],
+    [
+     "$6.06M–$12.13M above tax",
+     "$3.25 per $1",
+     "$19,708,000"
+    ],
+    [
+     "$12.13M–$18.19M above tax",
+     "$5.50 per $1",
+     "$33,352,000"
+    ],
+    [
+     "$18.19M–$20.41M above tax",
+     "$6.75 per $1",
+     "$14,974,416"
+    ]
+   ]
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $33.50M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "Which Eras Cost the Warriors the Most?",
+  "items": [
+   {
+    "title": "1946 · Philadelphia Origins",
+    "html": "<p>The Warriors began in Philadelphia in 1946.</p>"
+   },
+   {
+    "title": "2015–22 · Four Titles in Eight Seasons",
+    "html": "<p>Golden State won championships in 2015, 2017, 2018 and 2022.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $176.78M to $206.81M. The current roster puts 66.61% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "Which Warriors Contracts Expire Next?",
+  "prose": "<p>Butler and Green are both under contract through 2026–27, so Golden State faces big decisions next summer. Curry signed a two-year extension worth about <strong>$116 million</strong> in September that runs through 2028–29, with a player option in the final year, and Brandin Podziemski’s five-year, <strong>$110.00 million</strong> extension, agreed in October, runs to 2031–32. Porzingis, Horford and Melton hold player options for 2027–28.</p><p>Scheduled cap payroll for 2027–28 stands at <strong>$135.55 million</strong>, including options and non-guaranteed amounts, with Curry’s <strong>$55.70 million</strong> the largest piece. That gives the next round of signings a major role in shaping the Warriors’ future spending.</p><p>For each player’s 2026–27 figure, see the full list of Golden State Warriors salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "stephen-curry",
+    "name": "Stephen Curry",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$62.59M",
+      "badge": "",
+      "detail": [
+       "$62,587,158 scheduled cap charge.",
+       "Protected salary: $62,587,158"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$55.70M",
+      "badge": "",
+      "detail": [
+       "$55,700,000 scheduled cap charge.",
+       "Protected salary: $55,700,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$60.16M",
+      "badge": "PO",
+      "detail": [
+       "$60,156,000 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jimmy-butler",
+    "name": "Jimmy Butler",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$56.83M",
+      "badge": "",
+      "detail": [
+       "$56,832,773 scheduled cap charge.",
+       "Protected salary: $56,832,773"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "draymond-green",
+    "name": "Draymond Green",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$27.68M",
+      "badge": "",
+      "detail": [
+       "$27,678,571 scheduled cap charge.",
+       "Protected salary: $27,678,571"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "kristaps-porzingis",
+    "name": "Kristaps Porzingis",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$20.00M",
+      "badge": "",
+      "detail": [
+       "$20,000,000 scheduled cap charge.",
+       "Protected salary: $20,000,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$20.00M",
+      "badge": "PO",
+      "detail": [
+       "$20,000,000 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $3,000,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "moses-moody",
+    "name": "Moses Moody",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$12.50M",
+      "badge": "",
+      "detail": [
+       "$12,500,000 scheduled cap charge.",
+       "Protected salary: $12,500,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$13.43M",
+      "badge": "",
+      "detail": [
+       "$13,425,925 scheduled cap charge.",
+       "Protected salary: $13,425,925"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "al-horford",
+    "name": "Al Horford",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$6.82M",
+      "badge": "",
+      "detail": [
+       "$6,822,000 scheduled cap charge.",
+       "Protected salary: $6,822,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$7.16M",
+      "badge": "PO",
+      "detail": [
+       "$7,163,100 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $7,163,100"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "yaxel-lendeborg",
+    "name": "Yaxel Lendeborg",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$6.10M",
+      "badge": "",
+      "detail": [
+       "$6,096,240 scheduled cap charge.",
+       "Protected salary: $6,096,240"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$6.40M",
+      "badge": "",
+      "detail": [
+       "$6,401,280 scheduled cap charge.",
+       "Protected salary: $6,401,280"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$6.71M",
+      "badge": "TO",
+      "detail": [
+       "$6,706,200 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$8.90M",
+      "badge": "TO",
+      "detail": [
+       "$8,899,128 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "deanthony-melton",
+    "name": "De'Anthony Melton",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$6.06M",
+      "badge": "",
+      "detail": [
+       "$6,064,000 scheduled cap charge.",
+       "Protected salary: $6,064,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$6.37M",
+      "badge": "PO",
+      "detail": [
+       "$6,367,200 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $6,367,200"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "brandin-podziemski",
+    "name": "Brandin Podziemski",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.68M",
+      "badge": "",
+      "detail": [
+       "$5,679,459 scheduled cap charge.",
+       "Protected salary: $5,679,459"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$18.97M",
+      "badge": "EST",
+      "detail": [
+       "$18,965,517 scheduled cap charge.",
+       "Protected salary: $18,965,517"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$20.48M",
+      "badge": "EST",
+      "detail": [
+       "$20,482,759 scheduled cap charge.",
+       "Protected salary: $20,482,759"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$22.00M",
+      "badge": "EST",
+      "detail": [
+       "$22,000,000 scheduled cap charge.",
+       "Protected salary: $22,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$23.52M",
+      "badge": "EST",
+      "detail": [
+       "$23,517,241 scheduled cap charge.",
+       "Protected salary: $23,517,241"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$25.03M",
+      "badge": "NGEST",
+      "detail": [
+       "$25,034,483 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     }
+    ]
+   },
+   {
+    "slug": "gui-santos",
+    "name": "Gui Santos",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$4.63M",
+      "badge": "",
+      "detail": [
+       "$4,629,630 scheduled cap charge.",
+       "Protected salary: $4,629,630"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$5.00M",
+      "badge": "",
+      "detail": [
+       "$5,000,000 scheduled cap charge.",
+       "Protected salary: $5,000,000"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$5.37M",
+      "badge": "PO",
+      "detail": [
+       "$5,370,370 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $5,370,370"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "brandon-williams",
+    "name": "Brandon Williams",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "charles-bassey",
+    "name": "Charles Bassey",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $1,400,000"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "gary-payton-ii",
+    "name": "Gary Payton II",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $3,876,529"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "georges-niang",
+    "name": "Georges Niang",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$2.45M",
+      "badge": "",
+      "detail": [
+       "$2,449,421 scheduled cap charge.",
+       "Protected salary: $1,838,009"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "will-richard",
+    "name": "Will Richard",
+    "pos": "G",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.15M",
+      "badge": "",
+      "detail": [
+       "$2,150,917 scheduled cap charge.",
+       "Protected salary: $2,150,917"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$2.53M",
+      "badge": "NG",
+      "detail": [
+       "$2,525,901 scheduled cap charge.",
+       "Protected salary: $0"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$2.74M",
+      "badge": "TO + NG",
+      "detail": [
+       "$2,735,698 scheduled cap charge.",
+       "Protected salary: $0"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$135.55M",
+    "rank": "#25 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$95.45M",
+    "rank": "#18 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$30.90M",
+    "rank": "#23 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "How Does the Golden State Warriors’ Payroll Compare With the Rest of the NBA?",
+  "intro": "<p>Golden State Warriors rank #2 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "Golden State Warriors’ Payroll and Salary FAQs",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the Golden State Warriors?",
+    "a": "<p>Stephen Curry has the largest current cap hit at $62,587,158. His listed cash salary is $62,587,158.</p>"
+   },
+   {
+    "q": "What Is the Golden State Warriors Payroll?",
+    "a": "<p>The active roster cap payroll is $220,838,432 for 2026–27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 133.87% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/golden-state-warriors/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/news/what-were-the-original-nba-teams\">www.nba.com</a></li><li><a href=\"https://cdn-uat.nba.com/news/most-championships-nba-history\">cdn-uat.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/golden-state-warriors/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/news/what-were-the-original-nba-teams",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://cdn-uat.nba.com/news/most-championships-nba-history",
+   "text": "cdn-uat.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

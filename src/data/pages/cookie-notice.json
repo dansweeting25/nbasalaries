@@ -1,0 +1,179 @@
+{
+ "name": "cookie-notice",
+ "meta": {
+  "title": "Cookie Notice | NBA Salaries",
+  "description": "Every cookie nbasalaries.com sets, what it does and how long it lasts, plus the third parties your browser contacts and how to control all of it.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/cookie-notice/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cookie Notice | NBA Salaries",
+   "og:description": "Every cookie nbasalaries.com sets, what it does and how long it lasts, plus the third parties your browser contacts and how to control all of it.",
+   "og:url": "https://nbasalaries.com/cookie-notice/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T10:52:39+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+   "twitter:label1": "Est. reading time",
+   "twitter:data1": "3 minutes"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/cookie-notice/",
+     "url": "https://nbasalaries.com/cookie-notice/",
+     "name": "Cookie Notice | NBA Salaries",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-21T08:43:57+00:00",
+     "dateModified": "2026-09-21T10:52:39+00:00",
+     "description": "Every cookie nbasalaries.com sets, what it does and how long it lasts, plus the third parties your browser contacts and how to control all of it.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/cookie-notice/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/cookie-notice/"
+       ]
+      }
+     ]
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/cookie-notice/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Cookie Notice"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "type": "html",
+   "html": "<p>Last updated 21 September 2026</p>"
+  },
+  {
+   "type": "h1",
+   "text": "Cookie Notice"
+  },
+  {
+   "type": "html",
+   "html": "<p>This notice lists every cookie nbasalaries.com sets, what each one is for and how long it lasts, along with the other domains your browser contacts. It sits alongside our Privacy Policy.</p>"
+  },
+  {
+   "type": "h2",
+   "text": "What a Cookie Is",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>A cookie is a small text file a website asks your browser to store, so the site can recognise that browser on a later request. Some cookies are essential for a site to work. Others measure how a site is used, or support advertising. Under UK and EU rules a site may set strictly necessary cookies without asking, but needs your consent for anything else.</p><p>This site sets four cookies in total. None of them are advertising cookies, and none are set by a third party.</p>"
+  },
+  {
+   "type": "h2",
+   "text": "Cookies We Set",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>PHPSESSID</p><p>Keeps your browsing session together as you move between pages. Set by the web server.</p><p>Strictly necessary · Expires when you close your browser</p><p>breakdance_last_session_id</p><p>Identifies the current visit so the page builder does not count it twice.</p><p>Functional · Expires at the end of the session</p><p>breakdance_session_count</p><p>Counts how many separate visits your browser has made to the site.</p><p>Analytics · Expires after up to 1 year</p><p>breakdance_view_count</p><p>Counts how many pages your browser has viewed on the site.</p><p>Analytics · Expires after up to 1 year</p><p>The three beginning breakdance_ are set by Breakdance, the page builder this site is built with. They hold counts and a visit identifier, nothing else. They do not carry your name, your email address or anything you typed, they are not read by any third party, and they are not used to build a profile of you.</p>"
+  },
+  {
+   "type": "h2",
+   "text": "What We Do Not Set",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>There is no advertising on this site, so there are no advertising cookies. We run no third party analytics product such as Google Analytics, so there is no analytics identifier shared with anyone. We use no social media pixels, no heatmap or session recording tools, and no fingerprinting.</p><p>Because there is no behavioural tracking, a Do Not Track or Global Privacy Control signal has nothing here to switch off.</p>"
+  },
+  {
+   "type": "h2",
+   "text": "Third Parties Your Browser Contacts",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>Some files are served from other domains. Requesting a file from another domain reveals your IP address to it, whether or not a cookie is involved. None of these set a cookie on this site.</p><p>Cloudflare sits in front of the site to speed it up and protect it from abuse.</p><p>Google Fonts supplies the typefaces. Google receives the request.</p><p>unpkg supplies an open source animation library used for page effects.</p><p>cdn.nba.com supplies official team logos and player headshots.</p>"
+  },
+  {
+   "type": "h2",
+   "text": "Controlling Cookies",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>Every major browser lets you view, delete and block cookies by site, under a settings section usually called Privacy or Site Settings. Blocking the strictly necessary cookie may stop parts of the site working; blocking the three counters changes nothing you can see. Most browsers also offer a private mode that discards cookies when you close the window.</p><p>Everything published on this site is readable with cookies blocked entirely.</p>"
+  },
+  {
+   "type": "h2",
+   "text": "Changes",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>This notice describes the site as it is today. We update it whenever the cookies on the site change, and change the date at the top.</p><p>Questions can go through the <a href=\"/contact/\">contact form</a>, and the wider picture is in our <a href=\"/privacy-policy/\">Privacy Policy</a>.</p>"
+  }
+ ]
+}

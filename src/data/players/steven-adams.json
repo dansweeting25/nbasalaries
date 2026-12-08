@@ -1,0 +1,1226 @@
+{
+ "slug": "steven-adams",
+ "meta": {
+  "title": "Steven Adams 2026 Salary and Rockets Contract Details",
+  "description": "Steven Adams's salary is $13,000,000 with the Rockets in 2026-27, with 2027-28 also under contract, on a contract worth $39,000,000 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/steven-adams/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Steven Adams 2026 Salary and Rockets Contract Details",
+   "og:description": "Steven Adams's salary is $13,000,000 with the Rockets in 2026-27, with 2027-28 also under contract, on a contract worth $39,000,000 in total.",
+   "og:url": "https://nbasalaries.com/players/steven-adams/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:52:25+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203500.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203500.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/steven-adams/",
+     "url": "https://nbasalaries.com/players/steven-adams/",
+     "name": "Steven Adams 2026 Salary and Rockets Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:27:29+00:00",
+     "dateModified": "2026-09-21T22:52:25+00:00",
+     "description": "Steven Adams's salary is $13,000,000 with the Rockets in 2026-27, with 2027-28 also under contract, on a contract worth $39,000,000 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/steven-adams/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/steven-adams/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/steven-adams/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/steven-adams/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Steven Adams"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/houston-rockets/#team",
+     "name": "Houston Rockets",
+     "url": "https://nbasalaries.com/teams/houston-rockets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/steven-adams/#player",
+     "name": "Steven Adams",
+     "url": "https://nbasalaries.com/players/steven-adams/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203500.png",
+     "sameAs": [
+      "https://www.nba.com/player/203500/"
+     ],
+     "birthDate": "1993-07-20",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 13000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/houston-rockets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Steven Adams",
+ "wpId": 1093,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203500.png",
+ "nbaId": "203500",
+ "team": {
+  "slug": "houston-rockets",
+  "name": "Houston Rockets"
+ },
+ "identity": [
+  "Center",
+  "#12"
+ ],
+ "ticker": {
+  "rate": 0.41222729578894,
+  "base": 199090437,
+  "annual": 13000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Steven Adams Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$199,090,437",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $199,090,437 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/steven-adams",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Steven Adams’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$13.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#144 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "7.88%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "6.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 within Houston Rockets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$199.09M",
+    "change": {
+     "text": "+$13,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Steven Adams’s Salary Trajectory",
+ "graphIntro": "<p>See how Adams's pay has moved from <strong>$2.09m</strong> as a rookie in 2013-14 to a peak of <strong>$29.59m</strong> in 2020-21 and <strong>$13m</strong> this season. The jump at 2017-18 is the rookie extension landing.</p>",
+ "graph": [
+  {
+   "season": "2013-14",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$2,090,880",
+   "cap": "3.56%",
+   "payroll": "Not verified",
+   "draft": "2013 round 1, 12 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$2,184,960",
+   "cap": "3.46%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 94080,
+    "cap": -0.09863503496718984,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$2,279,040",
+   "cap": "3.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 94080,
+    "cap": -0.2088444439410586,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$3,140,517",
+   "cap": "3.34%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 861477,
+    "cap": 0.08012927567636474,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$22,471,910",
+   "cap": "22.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19331393,
+    "cap": 19.34169508960243,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$24,157,304",
+   "cap": "23.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1685394,
+    "cap": 1.0364919070205012,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$25,842,697",
+   "cap": "23.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1685393,
+    "cap": -0.03560410182362972,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$29,592,695",
+   "cap": "27.11%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3749998,
+    "cap": 3.4359519882719454,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$17,073,171",
+   "cap": "15.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -12519524,
+    "cap": -11.926673386881372,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$17,926,829",
+   "cap": "14.50%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 853658,
+    "cap": -0.6903063757641821,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Memphis Grizzlies",
+   "teamSlug": "memphis-grizzlies",
+   "color": "#5D76A9",
+   "salary": "$12,600,000",
+   "cap": "9.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -5326829,
+    "cap": -5.234180301041105,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$12,600,000",
+   "cap": "8.96%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -0.30091742763556795,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$14,130,434",
+   "cap": "9.14%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1530434,
+    "cap": 0.17486021409003172,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Houston Rockets",
+   "teamSlug": "houston-rockets",
+   "color": "#CE1141",
+   "salary": "$13,000,000",
+   "cap": "7.88%",
+   "payroll": "6.49%",
+   "delta": {
+    "salary": -1130434,
+    "cap": -1.256567732071435,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Houston Rockets Salaries",
+  "cta": {
+   "href": "/teams/houston-rockets/",
+   "text": "Houston Rockets"
+  },
+  "players": [
+   "kevin-durant",
+   "alperen-sengun",
+   "fred-vanvleet",
+   "jabari-smith-jr",
+   "tari-eason",
+   "amen-thompson",
+   "reed-sheppard",
+   "clint-capela",
+   "marcus-smart",
+   "bogdan-bogdanovic",
+   "jaesean-tate",
+   "isaiah-crawford"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Steven Adams’s Career Earnings Since 2013",
+  "intro": "<p>Adams has signed five contracts in fourteen seasons, at Oklahoma City, New Orleans, Memphis and Houston.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Houston Rockets",
+    "short": "HOU",
+    "tagline": "2025 Veteran Extension",
+    "range": "$13,000,000 – $14,130,434",
+    "facts": [
+     [
+      "Signed",
+      "14 Jun 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$39,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "32",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$14,130,434",
+       "n": 14130434,
+       "ch": {
+        "text": "+$1,530,434",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "9.14%",
+       "n": 9.1372183100868,
+       "ch": {
+        "text": "+0.17 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "33",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$13,000,000",
+       "n": 13000000,
+       "ch": {
+        "text": "−$1,130,434",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "7.88%",
+       "n": 7.8806505780154,
+       "ch": {
+        "text": "−1.26 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "6.49%",
+       "n": 6.4865752864885,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Memphis Grizzlies",
+    "short": "MEM",
+    "tagline": "2022 Veteran Extension",
+    "range": "$12,600,000 – $12,600,000",
+    "facts": [
+     [
+      "Signed",
+      "1 Oct 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$25,200,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "30",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$12,600,000",
+       "n": 12600000,
+       "ch": {
+        "text": "−$5,326,829",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "9.26%",
+       "n": 9.2632755236324,
+       "ch": {
+        "text": "−5.23 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "31",
+      "team": "houston-rockets",
+      "short": "HOU",
+      "salary": {
+       "v": "$12,600,000",
+       "n": 12600000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "8.96%",
+       "n": 8.9623580959968,
+       "ch": {
+        "text": "−0.30 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2022-23",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2020 Extend-and-trade",
+    "range": "$17,073,171 – $17,926,829",
+    "facts": [
+     [
+      "Signed",
+      "24 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "extend-and-trade"
+     ],
+     [
+      "Contract Base Value",
+      "$35,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "28",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$17,073,171",
+       "n": 17073171,
+       "ch": {
+        "text": "−$12,519,524",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "15.19%",
+       "n": 15.187762200438,
+       "ch": {
+        "text": "−11.93 pp",
+        "dir": "down",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "29",
+      "team": "memphis-grizzlies",
+      "short": "MEM",
+      "salary": {
+       "v": "$17,926,829",
+       "n": 17926829,
+       "ch": {
+        "text": "+$853,658",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "14.50%",
+       "n": 14.497455824673,
+       "ch": {
+        "text": "−0.69 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2020-21",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2016 Rookie Extension",
+    "range": "$22,471,910 – $29,592,695",
+    "facts": [
+     [
+      "Signed",
+      "31 Oct 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$100,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "24",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$22,471,910",
+       "n": 22471910,
+       "ch": {
+        "text": "+$19,331,393",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "22.68%",
+       "n": 22.67759579385,
+       "ch": {
+        "text": "+19.34 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "25",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$24,157,304",
+       "n": 24157304,
+       "ch": {
+        "text": "+$1,685,394",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "23.71%",
+       "n": 23.714087700871,
+       "ch": {
+        "text": "+1.04 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "26",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$25,842,697",
+       "n": 25842697,
+       "ch": {
+        "text": "+$1,685,393",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "23.68%",
+       "n": 23.678483599047,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "27",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$29,592,695",
+       "n": 29592695,
+       "ch": {
+        "text": "+$3,749,998",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "27.11%",
+       "n": 27.114435587319,
+       "ch": {
+        "text": "+3.44 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2013-14 to 2016-17",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2013 Rookie",
+    "range": "$2,090,880 – $3,140,517",
+    "facts": [
+     [
+      "Signed",
+      "12 Jul 2013"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$9,695,397"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2013-14",
+      "age": "20",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$2,090,880",
+       "n": 2090880,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.56%",
+       "n": 3.5632509074797,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "21",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$2,184,960",
+       "n": 2184960,
+       "ch": {
+        "text": "+$94,080",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "3.46%",
+       "n": 3.4646158725125,
+       "ch": {
+        "text": "−0.10 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "22",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$2,279,040",
+       "n": 2279040,
+       "ch": {
+        "text": "+$94,080",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "3.26%",
+       "n": 3.2557714285714,
+       "ch": {
+        "text": "−0.21 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "23",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$3,140,517",
+       "n": 3140517,
+       "ch": {
+        "text": "+$861,477",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "3.34%",
+       "n": 3.3359007042478,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Are the Rockets Paying Steven Adams in 2026-27?",
+  "html": "<p>Adams earns <strong>$13m</strong> in 2026-27, sixth on the <a href=\"/teams/houston-rockets/\">Houston</a> payroll. It falls from <strong>$14.13m</strong> last season, the second year of a three-year extension that pays less each time.</p><p>His career earnings reach <strong>$199.09m</strong> across fourteen seasons. This year’s salary is <strong>6.49%</strong> of Houston’s <strong>$200.41m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Steven Adams Beyond 2026?",
+  "html": "<p>One season remains after this one, worth <strong>$11.87m</strong> and fully guaranteed. He reaches unrestricted free agency in the summer of 2028 at 34, by which point he will have played fifteen seasons.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Steven Adams Earn Over Time?",
+  "intro": "<p>A <strong>$13m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,083,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$250,000"
+   },
+   {
+    "label": "Per Day",
+    "value": "$35,616"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,484"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$25"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Steven Adams’s Contract With the Rockets?",
+  "html": "<p>Adams signed a three-year extension worth <strong>$39m</strong> with Houston on June 14, 2025, fully guaranteed under Bird rights and with no options at either end.</p><p>The money declines across the three seasons, from <strong>$14.13m</strong> to <strong>$13m</strong> to <strong>$11.87m</strong>. He becomes an unrestricted free agent in 2028 at 34.</p>"
+ },
+ "proportions": {
+  "heading": "Steven Adams’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 7.8806505780154,
+    "value": "7.88%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 6.4865752864885,
+    "value": "6.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Adams's <strong>$13m</strong> takes up <strong>7.88%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.49%</strong> of Houston's <strong>$200.41m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Veteran Extension",
+   "value": "$39,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "14 Jun 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$39,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Steven Adams",
+   "value": "#12",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Pitt"
+    ],
+    [
+     "Draft",
+     "2013 · Round 1 · No. 12"
+    ],
+    [
+     "Team",
+     "Houston Rockets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Steven Adams’s Net Worth?",
+  "html": "<p>Celebrity Net Worth puts Adams at around <strong>$20m</strong>, a figure that sits awkwardly beside <strong>$199.09m</strong> in career earnings. Nothing published has been updated since the years when his salary was above <strong>$25m</strong>.</p><p>He grew up in Rotorua, New Zealand, the youngest of eighteen children, and played one season at Pitt before <a href=\"/teams/oklahoma-city-thunder/\">Oklahoma City</a> drafted him 12th in 2013. His sister Valerie is a two-time world champion shot putter.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$20M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Steven Adams Paid $13m on His Extension?",
+  "html": "<p>Adams is paid <strong>$13m</strong> because he is one of the best offensive rebounders alive and because Houston wanted a second center behind Sengun who could play alongside him.</p><ul><li>He has led the league in offensive rebounds per game more than once and does it without scoring much.</li><li>He sets screens that the coaching staff can build an offense around, which is worth more than his box score suggests.</li><li>He was paid <strong>$25.84m</strong> at Oklahoma City in 2019-20, so this figure is roughly half of what he once earned.</li><li>He missed the whole of 2023-24 with a knee injury, and clubs price the seasons after that carefully.</li><li>He turned 33 in July, an age at which a center who does not shoot is usually on short contracts.</li></ul><p>He has played for five franchises and been traded in the middle of three separate contracts.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,0 +1,226 @@
+---
+// Player salary page. Content and order follow the WordPress page; the charts, counters and calculator are new.
+import Base from '../../layouts/Base.astro';
+import Stat from '../../components/Stat.astro';
+import SalaryChart from '../../components/SalaryChart.astro';
+import Carousel from '../../components/Carousel.astro';
+import PlayerCard from '../../components/PlayerCard.astro';
+import Sources from '../../components/Sources.astro';
+import '../../styles/profile.css';
+import { players, leagueBySlug, teamBySlug } from '../../lib/data';
+import { chip } from '../../render/rows';
+import { short } from '../../lib/format';
+import { SITE } from '../../lib/site';
+
+export function getStaticPaths() {
+  return Object.keys(players).map((slug) => ({ params: { slug } }));
+}
+const p = players[Astro.params.slug!];
+const lp = leagueBySlug[p.slug] || {};
+const team = teamBySlug[p.team.slug];
+const first = p.name.split(' ')[0];
+const last = p.name.split(' ').slice(1).join(' ') || p.name;
+const number = p.identity.find((i: string) => /^#\d/.test(i));
+const idents = [...p.identity.filter((i: string) => i !== '#' && i !== number), lp.age && `Age ${lp.age}`, number && `No. ${number.slice(1)}`].filter(Boolean);
+const salaryStat = p.metrics.stats[0];
+const img640 = p.nbaId ? `/img/p/${p.nbaId}-640.avif` : '/img/player.svg';
+const img360 = p.nbaId ? `/img/p/${p.nbaId}-360.avif` : null;
+const vs = lp.salary != null ? { name: p.name, salary: lp.salary } : null;
+const pageUrl = `/players/${p.slug}/`;
+const plain = (s: string) => s.replace(/’/g, "'");
+const nav = [
+  ['glance', 'At a glance'], ['trajectory', 'Trajectory'], ['career', 'Career'], ['salary', 'Salary'],
+  ['over-time', 'Over time'], ['contract', 'Contract'], ['net-worth', 'Net worth'], ['why', 'Why'], ['teammates', 'Teammates'],
+];
+const cards = p.cards || [];
+const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
+---
+<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent} preload={[{ href: img640, as: 'image', type: p.nbaId ? 'image/avif' : 'image/svg+xml' }]}>
+  <section class="phero">
+    <div class="wrap phero-grid">
+      <div class="phero-copy">
+        <ol class="crumbs" aria-label="Breadcrumb">
+          <li><a href="/">Players</a></li>
+          {team && <li><a href={`/teams/${team.slug}/`}>{team.name}</a></li>}
+          <li aria-current="page">{p.name}</li>
+        </ol>
+        {team && <a class="team-chip" href={`/teams/${team.slug}/`}><img src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="30" height="30" />{team.name}</a>}
+        <h1 class="h1"><span class="first">{first}</span> {last}</h1>
+        <div class="idents">{idents.map((i) => <span class="ident">{i}</span>)}</div>
+        <div class="phero-pay">
+          <span class="stat-l">{SITE.season} salary</span>
+          <span class="stat-v">{lp.salary != null ? '$' + lp.salary.toLocaleString('en-US') : salaryStat?.value}</span>
+          <span class="stat-n"><Fragment set:html={chip(lp.changeChip)} /><span>{salaryStat?.note}</span>{lp.through && <span>· Contract through {lp.through}{lp.option ? ` (${lp.option})` : ''}</span>}</span>
+        </div>
+      </div>
+      <div class="phero-shot">
+        {number && <span class="phero-num" aria-hidden="true">{number.slice(1)}</span>}
+        {team && <img class="phero-logo" src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="560" height="560" />}
+        <img src={img640} srcset={img360 ? `${img360} 360w, ${img640} 640w` : undefined} sizes="(min-width: 900px) 620px, 100vw" width="640" height="468" alt={`${p.name} headshot`} fetchpriority="high" />
+      </div>
+    </div>
+  </section>
+  <nav class="subnav" aria-label="On this page"><div class="wrap subnav-in">{nav.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</div></nav>
+
+  <section class="sec" id="glance">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{p.metrics.heading}</h2></div>
+      <div class="stats rv">{p.metrics.stats.map((s: any) => <Stat label={s.label} value={s.value} change={s.change} note={s.note} />)}</div>
+      <div class="ticker rv" style="margin-top:14px" data-live data-rate={p.ticker.rate}>
+        <div><span class="stat-l">{p.ticker.labels[0]}</span><output class="arrival" data-arrival>$0.00</output><small class="faint">At {short(p.ticker.annual)} a year, {first} earns ${p.ticker.rate.toFixed(2)} every second.</small></div>
+        <div><span class="stat-l">{p.ticker.labels[1]}</span><output data-career data-base={p.ticker.base} data-annual={p.ticker.annual} data-start={p.ticker.start} data-end={p.ticker.end}>{p.ticker.career}</output><small class="faint">Scheduled base pay to date, accruing through the season.</small></div>
+      </div>
+      <div style="margin-top:12px"><Sources note={p.ticker.note} items={p.ticker.sources} /></div>
+    </div>
+  </section>
+
+  <section class="sec" id="trajectory">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{p.graphHeading}</h2>{p.graphIntro && <div class="prose" set:html={p.graphIntro} />}</div>
+      <SalaryChart points={p.graph} title={p.graphTitle} name={p.name} />
+    </div>
+  </section>
+
+  {p.teamCarousel?.players?.length > 0 && (
+    <Carousel id="teammates" heading={p.teamCarousel.heading} cta={p.teamCarousel.cta}>
+      {p.teamCarousel.players.map((s: string) => <PlayerCard slug={s} vs={vs} current={s === p.slug} />)}
+    </Carousel>
+  )}
+
+  <section class="sec" id="career">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{p.history.heading}</h2>{p.history.intro && <div class="prose" set:html={p.history.intro} />}</div>
+      <div class="stints">
+        {p.history.stints.map((s: any, i: number) => {
+          const t = teamBySlug[s.rows?.[0]?.team];
+          return (
+            <details class="acc stint rv" open={i === 0 ? true : undefined} style={t ? `--team:${t.accent}` : undefined}>
+              <summary>
+                <span class="stint-l">
+                  <span class="stint-y">{s.years}{s.status ? ` · ${s.status}` : ''}</span>
+                  <span class="stint-t">{t && <img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="28" height="28" loading="lazy" />}{s.team}</span>
+                  {s.tagline && <span class="stint-tag">{s.tagline}</span>}
+                </span>
+                <span class="stint-r">{s.range}</span>
+              </summary>
+              <div class="acc-b">
+                {s.facts?.length > 0 && <div class="facts">{s.facts.map(([k, v]: [string, string]) => <span class="fact"><b>{k}</b>{v}</span>)}</div>}
+                {s.context && <div class="prose" style="margin-bottom:16px" set:html={s.context} />}
+                {s.rows?.length > 0 && (
+                  <div class="tbl-x"><table class="mini">
+                    <thead><tr><th scope="col">Season</th><th scope="col">Age</th><th scope="col">Team</th><th scope="col">Salary</th><th scope="col">% of cap</th><th scope="col">% of payroll</th></tr></thead>
+                    <tbody>{s.rows.map((r: any) => { const rt = teamBySlug[r.team]; return (
+                      <tr><th scope="row">{r.season}</th><td>{r.age}</td><td><span class="tm">{rt && <img src={`/img/t/${rt.nbaTeamId}.svg`} alt="" width="20" height="20" loading="lazy" />}{r.short}</span></td>
+                        <td>{r.salary.v}<Fragment set:html={chip(r.salary.ch)} /></td><td>{r.cap.v}<Fragment set:html={chip(r.cap.ch)} /></td><td>{r.payroll.v}<Fragment set:html={chip(r.payroll.ch)} /></td></tr>
+                    ); })}</tbody>
+                  </table></div>
+                )}
+              </div>
+            </details>
+          );
+        })}
+      </div>
+      {p.history.sources && <div class="note-box" style="margin-top:12px" set:html={p.history.sources} />}
+    </div>
+  </section>
+
+  <section class="sec" id="salary">
+    <div class="wrap split" style="align-items:start">
+      <div class="rv">
+        <h2 class="h2">{p.salary.heading}</h2>
+        <div class="prose" style="margin-top:20px" set:html={p.salary.html} />
+        {p.salary.sources && <div class="note-box" style="margin-top:12px" set:html={p.salary.sources} />}
+        {has(p.whatsNext) && <><h3 class="h3d" style="margin-top:40px">{p.whatsNext.heading}</h3><div class="prose" style="margin-top:16px" set:html={p.whatsNext.html} /></>}
+      </div>
+      {cards.length > 0 && (
+        <div class="card rv deal-card" data-tabs>
+          <div class="tabs" role="tablist" aria-label="Contract details">
+            {cards.map((c: any, i: number) => <button type="button" role="tab" id={`tab-${i}`} aria-controls={`panel-${i}`} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>{c.label}</button>)}
+          </div>
+          {cards.map((c: any, i: number) => (
+            <div class:list={['deal', i === 0 && 'on']} role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} data-tabpanel>
+              <p class="deal-t">{c.title}</p>
+              <p class="stat-v">{c.value}</p>
+              <dl>{c.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="sec" id="over-time">
+    <div class="wrap">
+      <div class="sec-hd rv"><h2 class="h2">{p.time.heading}</h2>{p.time.intro && <div class="prose" set:html={p.time.intro} />}</div>
+      <div class="time rv">{p.time.stats.map((s: any) => <Stat label={s.label} value={s.value} />)}</div>
+      {p.ticker.annual > 0 && (
+        <form class="calc rv" style="margin-top:18px" data-calc data-annual={p.ticker.annual} data-name={plain(first)} onsubmit="return false">
+          <label for="calc-in">How long would it take {first} to earn your salary?</label>
+          <div class="calc-row">
+            <div class="calc-in"><span aria-hidden="true">$</span><input id="calc-in" inputmode="numeric" autocomplete="off" placeholder="Your yearly salary, e.g. 60,000" /></div>
+          </div>
+          <p class="calc-out" aria-live="polite">Type a yearly salary to compare it with {first}’s {short(p.ticker.annual)}.</p>
+        </form>
+      )}
+    </div>
+  </section>
+
+  <section class="sec" id="contract">
+    <div class="wrap split" style="align-items:start">
+      <div class="rv">
+        <h2 class="h2">{p.contract.heading}</h2>
+        <div class="prose" style="margin-top:20px" set:html={p.contract.html} />
+      </div>
+      {p.proportions?.donuts?.length > 0 && (
+        <div class="rv">
+          <h3 class="h3d">{p.proportions.heading}</h3>
+          <div class="donuts" style="margin-top:18px">
+            {p.proportions.donuts.map((d: any) => (
+              <figure class="donut">
+                <div class="ring-w"><div class="ring pre" style={`--p:${Math.min(100, d.share).toFixed(2)}`} data-ring></div><div class="ring-v"><b>{d.value}</b><Fragment set:html={chip(d.change)} /></div></div>
+                <figcaption>{d.label}</figcaption>
+              </figure>
+            ))}
+          </div>
+          {p.proportions.copy && <div class="prose small" style="margin-top:16px" set:html={p.proportions.copy} />}
+          {p.proportions.sources && <div class="note-box" style="margin-top:12px" set:html={p.proportions.sources} />}
+        </div>
+      )}
+    </div>
+  </section>
+
+  {p.leagueCarousel?.players?.length > 0 && (
+    <Carousel id="top-earners" heading={p.leagueCarousel.heading} cta={p.leagueCarousel.cta}>
+      {p.leagueCarousel.players.map((s: string) => <PlayerCard slug={s} vs={vs} current={s === p.slug} />)}
+    </Carousel>
+  )}
+
+  <section class="sec" id="net-worth">
+    <div class="wrap worth">
+      {p.worth.stat && <div class="card glow rv"><Stat label={p.worth.stat.label} value={p.worth.stat.value} note={p.worth.stat.note} /></div>}
+      <div class="rv">
+        <h2 class="h2">{p.worth.heading}</h2>
+        <div class="prose" style="margin-top:20px" set:html={p.worth.html} />
+        {p.worth.sources && <div class="note-box" style="margin-top:12px" set:html={p.worth.sources} />}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="why">
+    <div class="wrap-narrow rv">
+      <h2 class="h2">{p.why.heading}</h2>
+      <div class="prose" style="margin-top:20px" set:html={p.why.html} />
+      {p.why.sources && <div class="note-box" style="margin-top:12px" set:html={p.why.sources} />}
+    </div>
+  </section>
+
+  <section class="sec sec-tight" id="methodology">
+    <div class="wrap-narrow">
+      <h2 class="h3d">{p.methodology.heading}</h2>
+      <details class="acc" style="margin-top:16px"><summary>{p.methodology.summary}</summary><div class="acc-b prose small" set:html={p.methodology.html} /></details>
+      <p class="small faint" style="margin-top:16px"><a href="/methodology/">Research methodology</a> · <a href="/contact/">Report a correction</a></p>
+    </div>
+  </section>
+</Base>
+<script src="../../scripts/live.ts"></script>
+<script src="../../scripts/profile.ts"></script>

@@ -1,0 +1,1850 @@
+{
+ "slug": "lebron-james",
+ "meta": {
+  "title": "LeBron James 2026 Salary and 76ers Contract Details",
+  "description": "LeBron James takes a $3,876,529 salary from the Philadelphia 76ers this season, fully guaranteed. His current deal is worth $7,946,884 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/lebron-james/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "LeBron James 2026 Salary and 76ers Contract Details",
+   "og:description": "LeBron James takes a $3,876,529 salary from the Philadelphia 76ers this season, fully guaranteed. His current deal is worth $7,946,884 over its full term.",
+   "og:url": "https://nbasalaries.com/players/lebron-james/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:32:01+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/lebron-james/",
+     "url": "https://nbasalaries.com/players/lebron-james/",
+     "name": "LeBron James 2026 Salary and 76ers Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:13:28+00:00",
+     "dateModified": "2026-09-21T20:32:01+00:00",
+     "description": "LeBron James takes a $3,876,529 salary from the Philadelphia 76ers this season, fully guaranteed. His current deal is worth $7,946,884 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/lebron-james/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/lebron-james/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/lebron-james/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/lebron-james/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "LeBron James"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team",
+     "name": "Philadelphia 76ers",
+     "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/lebron-james/#player",
+     "name": "LeBron James",
+     "url": "https://nbasalaries.com/players/lebron-james/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+     "sameAs": [
+      "https://www.nba.com/player/2544/"
+     ],
+     "birthDate": "1984-12-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3876529
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "LeBron James",
+ "wpId": 1410,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+ "nbaId": "2544",
+ "team": {
+  "slug": "philadelphia-76ers",
+  "name": "Philadelphia 76ers"
+ },
+ "identity": [
+  "Forward",
+  "#23"
+ ],
+ "ticker": {
+  "rate": 0.12292392820903,
+  "base": 587826455,
+  "annual": 3876529,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, LeBron James Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$587,826,455",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $587,826,455 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/lebron-james",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "LeBron James’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.88M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#289 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.87%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Philadelphia 76ers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$587.83M",
+    "change": {
+     "text": "+$3,876,529",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing LeBron James’s Salary Trajectory",
+ "graphIntro": "<p>See how James's pay has moved from <strong>$4.02m</strong> as a rookie in 2003-04 to a peak of <strong>$52.63m</strong> and down to <strong>$3.88m</strong> this season. Twenty-four seasons of earnings sit on this chart.</p>",
+ "graph": [
+  {
+   "season": "2003-04",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$4,018,920",
+   "cap": "9.17%",
+   "payroll": "Not verified",
+   "draft": "2003 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2004-05",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$4,320,360",
+   "cap": "9.85%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 301440,
+    "cap": 0.6808521236433442,
+    "payroll": null,
+    "previous": "2003-04"
+   }
+  },
+  {
+   "season": "2005-06",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$4,621,800",
+   "cap": "9.34%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 301440,
+    "cap": -0.5111269522210939,
+    "payroll": null,
+    "previous": "2004-05"
+   }
+  },
+  {
+   "season": "2006-07",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$5,828,090",
+   "cap": "10.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1206290,
+    "cap": 1.6314880051099117,
+    "payroll": null,
+    "previous": "2005-06"
+   }
+  },
+  {
+   "season": "2007-08",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$13,041,250",
+   "cap": "23.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7213160,
+    "cap": 12.474378896877791,
+    "payroll": null,
+    "previous": "2006-07"
+   }
+  },
+  {
+   "season": "2008-09",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$14,410,581",
+   "cap": "24.56%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1369331,
+    "cap": 1.1150723989976115,
+    "payroll": null,
+    "previous": "2007-08"
+   }
+  },
+  {
+   "season": "2009-10",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$15,779,912",
+   "cap": "27.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1369331,
+    "cap": 2.7902920419063406,
+    "payroll": null,
+    "previous": "2008-09"
+   }
+  },
+  {
+   "season": "2010-11",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$14,500,000",
+   "cap": "24.98%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1279912,
+    "cap": -2.367152180375445,
+    "payroll": null,
+    "previous": "2009-10"
+   }
+  },
+  {
+   "season": "2011-12",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$16,022,500",
+   "cap": "27.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1522500,
+    "cap": 2.6230101302460227,
+    "payroll": null,
+    "previous": "2010-11"
+   }
+  },
+  {
+   "season": "2012-13",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$17,545,000",
+   "cap": "30.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1522500,
+    "cap": 2.6230101302460156,
+    "payroll": null,
+    "previous": "2011-12"
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$19,067,500",
+   "cap": "32.49%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1522500,
+    "cap": 2.267520085700408,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$20,644,400",
+   "cap": "32.74%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1576900,
+    "cap": 0.24052535866002955,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$22,971,000",
+   "cap": "32.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2326600,
+    "cap": 0.08059972137590421,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$30,963,450",
+   "cap": "32.89%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 7992450,
+    "cap": 0.07409164781236655,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$33,285,709",
+   "cap": "33.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2322259,
+    "cap": 0.7005677558358627,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$35,654,150",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2368441,
+    "cap": 1.409626310637485,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$37,436,858",
+   "cap": "34.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1782708,
+    "cap": -0.6983159245006405,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$39,219,566",
+   "cap": "35.94%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1782708,
+    "cap": 1.633413963716329,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$41,180,544",
+   "cap": "36.63%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1960978,
+    "cap": 0.6978338020140527,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$44,474,988",
+   "cap": "35.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3294444,
+    "cap": -0.6659365721342709,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$47,607,350",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3132362,
+    "cap": -0.9669952690954702,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$48,728,845",
+   "cap": "34.66%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1121495,
+    "cap": -0.3392572623552468,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$52,627,153",
+   "cap": "34.03%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3898308,
+    "cap": -0.6302390744634394,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$3,876,529",
+   "cap": "2.35%",
+   "payroll": "1.87%",
+   "delta": {
+    "salary": -48750624,
+    "cap": -31.680536701293352,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Philadelphia 76ers Salaries",
+  "cta": {
+   "href": "/teams/philadelphia-76ers/",
+   "text": "Philadelphia 76ers"
+  },
+  "players": [
+   "joel-embiid",
+   "jaylen-brown",
+   "tyrese-maxey",
+   "vj-edgecombe",
+   "dean-wade",
+   "anfernee-simons",
+   "kentavious-caldwell-pope",
+   "labaron-philon",
+   "dominick-barlow",
+   "ariel-hukporti",
+   "jabari-walker",
+   "justin-edwards"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "LeBron James’s Career Earnings Since 2003",
+  "intro": "<p>James has signed eleven contracts in twenty-four seasons, six with Cleveland, four with the Lakers and one with Philadelphia. He was paid by Miami in between on a Cleveland sign-and-trade.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2026 Free Agent",
+    "range": "$3,876,529 – $3,876,529",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$7,946,884"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "41",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$3,876,529",
+       "n": 3876529,
+       "ch": {
+        "text": "−$48,750,624",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.35%",
+       "n": 2.349966961888,
+       "ch": {
+        "text": "−31.68 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.87%",
+       "n": 1.8710338385414,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2025-26",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2024 Maximum",
+    "range": "$48,728,845 – $52,627,153",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$101,355,998"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "39",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$48,728,845",
+       "n": 48728845,
+       "ch": {
+        "text": "+$1,121,495",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "34.66%",
+       "n": 34.660742737645,
+       "ch": {
+        "text": "−0.34 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "40",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$52,627,153",
+       "n": 52627153,
+       "ch": {
+        "text": "+$3,898,308",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "34.03%",
+       "n": 34.030503663181,
+       "ch": {
+        "text": "−0.63 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2023 Maximum Veteran Extension",
+    "range": "$47,607,350 – $47,607,350",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$99,023,288"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "38",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$47,607,350",
+       "n": 47607350,
+       "ch": {
+        "text": "+$3,132,362",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "−0.97 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2021-22 to 2022-23",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2021 Maximum Veteran Extension",
+    "range": "$41,180,544 – $44,474,988",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$85,655,532"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "36",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$41,180,544",
+       "n": 41180544,
+       "ch": {
+        "text": "+$1,960,978",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "36.63%",
+       "n": 36.63293184123,
+       "ch": {
+        "text": "+0.70 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "37",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$44,474,988",
+       "n": 44474988,
+       "ch": {
+        "text": "+$3,294,444",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "35.97%",
+       "n": 35.966995269095,
+       "ch": {
+        "text": "−0.67 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2018 Maximum",
+    "range": "$35,654,150 – $39,219,566",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$153,312,846"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "33",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$35,654,150",
+       "n": 35654150,
+       "ch": {
+        "text": "+$2,368,441",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+1.41 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "34",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$37,436,858",
+       "n": 37436858,
+       "ch": {
+        "text": "+$1,782,708",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "34.30%",
+       "n": 34.301684075499,
+       "ch": {
+        "text": "−0.70 pp",
+        "dir": "down",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "35",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$39,219,566",
+       "n": 39219566,
+       "ch": {
+        "text": "+$1,782,708",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "35.94%",
+       "n": 35.935098039216,
+       "ch": {
+        "text": "+1.63 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2017-18",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2016 Maximum",
+    "range": "$30,963,450 – $33,285,709",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$99,857,127"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "31",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$30,963,450",
+       "n": 30963450,
+       "ch": {
+        "text": "+$7,992,450",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "32.89%",
+       "n": 32.889805933527,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "32",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$33,285,709",
+       "n": 33285709,
+       "ch": {
+        "text": "+$2,322,259",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "33.59%",
+       "n": 33.590373689363,
+       "ch": {
+        "text": "+0.70 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2015-16 to 2016-17",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2015 Maximum",
+    "range": "$22,971,000 – $22,971,000",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$46,974,673"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2015-16",
+      "age": "30",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$22,971,000",
+       "n": 22971000,
+       "ch": {
+        "text": "+$2,326,600",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "32.82%",
+       "n": 32.815714285714,
+       "ch": {
+        "text": "+0.08 pp",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2014-15",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2014 Maximum",
+    "range": "$20,644,400 – $20,644,400",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$42,217,798"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2014-15",
+      "age": "29",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$20,644,400",
+       "n": 20644400,
+       "ch": {
+        "text": "+$1,576,900",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "32.74%",
+       "n": 32.735114564338,
+       "ch": {
+        "text": "+0.24 pp",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2010-11 to 2013-14",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2010 Sign-and-trade",
+    "range": "$14,500,000 – $19,067,500",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$109,837,500"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2010-11",
+      "age": "25",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$14,500,000",
+       "n": 14500000,
+       "ch": {
+        "text": "−$1,279,912",
+        "dir": "down",
+        "title": "vs 2009-10"
+       }
+      },
+      "cap": {
+       "v": "24.98%",
+       "n": 24.981048859486,
+       "ch": {
+        "text": "−2.37 pp",
+        "dir": "down",
+        "title": "vs 2009-10"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2011-12",
+      "age": "26",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$16,022,500",
+       "n": 16022500,
+       "ch": {
+        "text": "+$1,522,500",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "cap": {
+       "v": "27.60%",
+       "n": 27.604058989732,
+       "ch": {
+        "text": "+2.62 pp",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2012-13",
+      "age": "27",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$17,545,000",
+       "n": 17545000,
+       "ch": {
+        "text": "+$1,522,500",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "cap": {
+       "v": "30.23%",
+       "n": 30.227069119978,
+       "ch": {
+        "text": "+2.62 pp",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "28",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$19,067,500",
+       "n": 19067500,
+       "ch": {
+        "text": "+$1,522,500",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "32.49%",
+       "n": 32.494589205678,
+       "ch": {
+        "text": "+2.27 pp",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2007-08 to 2010-11",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2007 Extension",
+    "range": "$13,041,250 – $15,779,912",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$60,380,987"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2007-08",
+      "age": "22",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$13,041,250",
+       "n": 13041250,
+       "ch": {
+        "text": "+$7,213,160",
+        "dir": "up",
+        "title": "vs 2006-07"
+       }
+      },
+      "cap": {
+       "v": "23.44%",
+       "n": 23.442836598957,
+       "ch": {
+        "text": "+12.47 pp",
+        "dir": "up",
+        "title": "vs 2006-07"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2008-09",
+      "age": "23",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$14,410,581",
+       "n": 14410581,
+       "ch": {
+        "text": "+$1,369,331",
+        "dir": "up",
+        "title": "vs 2007-08"
+       }
+      },
+      "cap": {
+       "v": "24.56%",
+       "n": 24.557908997955,
+       "ch": {
+        "text": "+1.12 pp",
+        "dir": "up",
+        "title": "vs 2007-08"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2009-10",
+      "age": "24",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$15,779,912",
+       "n": 15779912,
+       "ch": {
+        "text": "+$1,369,331",
+        "dir": "up",
+        "title": "vs 2008-09"
+       }
+      },
+      "cap": {
+       "v": "27.35%",
+       "n": 27.348201039861,
+       "ch": {
+        "text": "+2.79 pp",
+        "dir": "up",
+        "title": "vs 2008-09"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2003-04 to 2006-07",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2003 Rookie",
+    "range": "$4,018,920 – $5,828,090",
+    "facts": [
+     [
+      "Signed",
+      ""
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$18,788,540"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2003-04",
+      "age": "18",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$4,018,920",
+       "n": 4018920,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "9.17%",
+       "n": 9.1672445255474,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2004-05",
+      "age": "19",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$4,320,360",
+       "n": 4320360,
+       "ch": {
+        "text": "+$301,440",
+        "dir": "up",
+        "title": "vs 2003-04"
+       }
+      },
+      "cap": {
+       "v": "9.85%",
+       "n": 9.8480966491908,
+       "ch": {
+        "text": "+0.68 pp",
+        "dir": "up",
+        "title": "vs 2003-04"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2005-06",
+      "age": "20",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$4,621,800",
+       "n": 4621800,
+       "ch": {
+        "text": "+$301,440",
+        "dir": "up",
+        "title": "vs 2004-05"
+       }
+      },
+      "cap": {
+       "v": "9.34%",
+       "n": 9.3369696969697,
+       "ch": {
+        "text": "−0.51 pp",
+        "dir": "down",
+        "title": "vs 2004-05"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2006-07",
+      "age": "21",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$5,828,090",
+       "n": 5828090,
+       "ch": {
+        "text": "+$1,206,290",
+        "dir": "up",
+        "title": "vs 2005-06"
+       }
+      },
+      "cap": {
+       "v": "10.97%",
+       "n": 10.96845770208,
+       "ch": {
+        "text": "+1.63 pp",
+        "dir": "up",
+        "title": "vs 2005-06"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is LeBron James’s Salary in 2026-27?",
+  "html": "<p>LeBron James’s salary for 2026-27 is <strong>$3.88m</strong>, the veteran minimum and seventh-highest at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a>. It falls from <strong>$52.63m</strong> last season.</p><p>His career earnings come to <strong>$587.83m</strong> across twenty-four seasons, more than any other player on this site. The salary is <strong>1.87%</strong> of the club’s <strong>$207.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for LeBron James Beyond 2026?",
+  "html": "<p>One more season follows this one, a player option on 2027-28 he can decline by June 29, 2027. He would be 42 by then.</p>"
+ },
+ "time": {
+  "heading": "How Much Does LeBron James Earn Over Time?",
+  "intro": "<p>A <strong>$3.88m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$323,044"
+   },
+   {
+    "label": "Per Week",
+    "value": "$74,549"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,621"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$443"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is LeBron James’s Contract With the 76ers?",
+  "html": "<p>LeBron James’s contract is a two-year deal with Philadelphia worth <strong>$7.95m</strong>, signed in 2026 at the veteran minimum, all of it guaranteed, with a 15% trade bonus.</p><p>The second season is a player option with a June 29, 2027 deadline. It is the first contract of his career signed at the minimum.</p>"
+ },
+ "proportions": {
+  "heading": "LeBron James’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.349966961888,
+    "value": "2.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.8710338385414,
+    "value": "1.87%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>James's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.87%</strong> of the 76ers' <strong>$207.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$7,946,884",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     ""
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$7,946,884"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "LeBron James",
+   "value": "#23",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2003 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "Philadelphia 76ers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is LeBron James’s Net Worth?",
+  "html": "<p>LeBron James’s net worth is a published estimate of around <strong>$850m</strong>, well above the <strong>$587.83m</strong> he has earned in salary. Endorsements, media and investments account for the difference, and salary is the smaller half of his income.</p><p>He never played college basketball. <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> took him first overall in 2003, six months before he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$850M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is LeBron James Paid the Veteran Minimum?",
+  "html": "<p>LeBron James is paid <strong>$3.88m</strong> because he is 41 and signed for the veteran minimum, which reflects what the club had room to offer.</p><ul><li>He has signed eleven contracts across twenty-four seasons.</li><li>Ten of them were rookie, maximum or extension deals.</li><li>The <a href=\"/teams/los-angeles-lakers/\">Lakers</a> paid him <strong>$101.36m</strong> across his last two seasons there.</li><li>This contract is worth <strong>$7.95m</strong> across two.</li><li>His published net worth is more than his entire career salary.</li></ul><p>His salary this season is under a thirteenth of last season’s.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

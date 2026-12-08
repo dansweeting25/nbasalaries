@@ -1,0 +1,818 @@
+{
+ "slug": "patrick-williams",
+ "meta": {
+  "title": "Patrick Williams Salary 2026: Bulls Pay in 2026-27",
+  "description": "How much is Patrick Williams's salary? $18,000,000 at the Chicago Bulls for 2026-27, due for free agency in 2029, on a deal worth $90,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/patrick-williams/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Patrick Williams Salary 2026: Bulls Pay in 2026-27",
+   "og:description": "How much is Patrick Williams's salary? $18,000,000 at the Chicago Bulls for 2026-27, due for free agency in 2029, on a deal worth $90,000,000.",
+   "og:url": "https://nbasalaries.com/players/patrick-williams/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:33:57+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630172.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630172.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/patrick-williams/",
+     "url": "https://nbasalaries.com/players/patrick-williams/",
+     "name": "Patrick Williams Salary 2026: Bulls Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T22:04:26+00:00",
+     "dateModified": "2026-10-12T01:33:57+00:00",
+     "description": "How much is Patrick Williams's salary? $18,000,000 at the Chicago Bulls for 2026-27, due for free agency in 2029, on a deal worth $90,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/patrick-williams/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/patrick-williams/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/patrick-williams/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/patrick-williams/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Patrick Williams"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/chicago-bulls/#team",
+     "name": "Chicago Bulls",
+     "url": "https://nbasalaries.com/teams/chicago-bulls/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/patrick-williams/#player",
+     "name": "Patrick Williams",
+     "url": "https://nbasalaries.com/players/patrick-williams/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630172.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630172/"
+     ],
+     "birthDate": "2001-08-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 18000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/chicago-bulls/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Patrick Williams",
+ "wpId": 933,
+ "accent": "#CE1141",
+ "accentText": "#CE1141",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630172.png",
+ "nbaId": "1630172",
+ "team": {
+  "slug": "chicago-bulls",
+  "name": "Chicago Bulls"
+ },
+ "identity": [
+  "Forward",
+  "#44"
+ ],
+ "ticker": {
+  "rate": 0.57077625570776,
+  "base": 86101641,
+  "annual": 18000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Patrick Williams Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$86,101,641",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $86,101,641 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/patrick-williams",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Patrick Williams’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$18.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#104 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "10.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "10.93%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Chicago Bulls"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$86.10M",
+    "change": {
+     "text": "+$18,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Patrick Williams’s Salary Trajectory",
+ "graphIntro": "<p>See how Williams's pay has moved from <strong>$7.07m</strong> as a rookie in 2020-21 to a flat <strong>$18m</strong> since 2024-25. The line is unusual because his current contract pays the same figure in every season rather than rising.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$7,068,360",
+   "cap": "6.48%",
+   "payroll": "Not verified",
+   "draft": "2020 round 1, 4 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$7,422,000",
+   "cap": "6.60%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 353640,
+    "cap": 0.12596487344212282,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$7,775,400",
+   "cap": "6.29%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 353400,
+    "cap": -0.31440183613930284,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$9,835,881",
+   "cap": "7.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2060481,
+    "cap": 0.9431702164421294,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$18,000,000",
+   "cap": "12.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 8164119,
+    "cap": 5.572219841847765,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$18,000,000",
+   "cap": "11.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 0,
+    "cap": -1.1639576627657942,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Chicago Bulls",
+   "teamSlug": "chicago-bulls",
+   "color": "#CE1141",
+   "salary": "$18,000,000",
+   "cap": "10.91%",
+   "payroll": "10.93%",
+   "delta": {
+    "salary": 0,
+    "cap": -0.727741014702822,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Chicago Bulls Salaries",
+  "cta": {
+   "href": "/teams/chicago-bulls/",
+   "text": "Chicago Bulls"
+  },
+  "players": [
+   "josh-giddey",
+   "nic-claxton",
+   "norman-powell",
+   "isaac-okoro",
+   "caleb-wilson",
+   "buddy-hield",
+   "jalen-smith",
+   "zach-collins",
+   "tre-jones",
+   "matas-buzelis",
+   "noa-essengue",
+   "dailyn-swain"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Patrick Williams’s Career Earnings Since 2020",
+  "intro": "<p>Williams has signed two contracts, both with Chicago.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2028-29",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2024 Free Agent",
+    "range": "$18,000,000 – $18,000,000",
+    "facts": [
+     [
+      "Signed",
+      "29 Jun 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$90,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "23",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$18,000,000",
+       "n": 18000000,
+       "ch": {
+        "text": "+$8,164,119",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "12.80%",
+       "n": 12.803368708567,
+       "ch": {
+        "text": "+5.57 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "24",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$18,000,000",
+       "n": 18000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "11.64%",
+       "n": 11.639411045801,
+       "ch": {
+        "text": "−1.16 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$18,000,000",
+       "n": 18000000,
+       "ch": {
+        "text": "$0",
+        "dir": "none",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "10.91%",
+       "n": 10.911670031098,
+       "ch": {
+        "text": "−0.73 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "10.93%",
+       "n": 10.92931849433,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Chicago Bulls",
+    "short": "CHI",
+    "tagline": "2020 Rookie",
+    "range": "$7,068,360 – $9,835,881",
+    "facts": [
+     [
+      "Signed",
+      "21 Nov 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$32,101,641"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "19",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$7,068,360",
+       "n": 7068360,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "6.48%",
+       "n": 6.4764156129742,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "20",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$7,422,000",
+       "n": 7422000,
+       "ch": {
+        "text": "+$353,640",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "6.60%",
+       "n": 6.6023804864163,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "21",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$7,775,400",
+       "n": 7775400,
+       "ch": {
+        "text": "+$353,400",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "6.29%",
+       "n": 6.287978650277,
+       "ch": {
+        "text": "−0.31 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "22",
+      "team": "chicago-bulls",
+      "short": "CHI",
+      "salary": {
+       "v": "$9,835,881",
+       "n": 9835881,
+       "ch": {
+        "text": "+$2,060,481",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "7.23%",
+       "n": 7.2311488667191,
+       "ch": {
+        "text": "+0.94 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Patrick Williams’s Salary With the Bulls?",
+  "html": "<p>Williams earns <strong>$18m</strong> in 2026-27, the same as each of the two seasons before it. His contract pays a flat figure for all five years, so nothing changes until it ends.</p><p>He’s been paid about <strong>$86.10m</strong> across seven seasons, all of them in <a href=\"/teams/chicago-bulls/\">Chicago</a>. The salary accounts for <strong>10.93%</strong> of the club’s <strong>$164.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Patrick Williams Beyond 2026?",
+  "html": "<p>Williams holds a player option on 2028-29 with a deadline of June 29, 2028. He'll be 26 then, which is young enough that declining it and signing a longer deal would make sense if he's playing well. Chicago keeps his Bird rights either way.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Patrick Williams Earn Over Time?",
+  "intro": "<p>An <strong>$18m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,500,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$346,154"
+   },
+   {
+    "label": "Per Day",
+    "value": "$49,315"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,055"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$34"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Patrick Williams’s Contract Expire?",
+  "html": "<p>Williams signed a five-year contract on June 29, 2024 worth <strong>$90m</strong>, fully guaranteed, with a player option on the final season.</p><p>Chicago used his Bird rights, having held him on its own books since drafting him. Agreeing it on June 29 means it was done before free agency opened, so no other club ever made him an offer.</p>"
+ },
+ "proportions": {
+  "heading": "Patrick Williams’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 10.911670031098,
+    "value": "10.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 10.92931849433,
+    "value": "10.93%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Williams's <strong>$18m</strong> takes up <strong>10.91%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.93%</strong> of Chicago's <strong>$164.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$90,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "29 Jun 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$90,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Patrick Williams",
+   "value": "#44",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Florida State"
+    ],
+    [
+     "Draft",
+     "2020 · Round 1 · No. 4"
+    ],
+    [
+     "Team",
+     "Chicago Bulls"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Patrick Williams’s Net Worth Today?",
+  "html": "<p>Williams’s net worth is estimated at around <strong>$34.4m</strong>, worked back from his <strong>$86.10m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He was the fourth pick in 2020, so his rookie contract paid between <strong>$7.07m</strong> and <strong>$9.84m</strong> a season, which is a high starting point. He’s been earning since he was 19, so his total has had longer to build than his age suggests.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$34M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Patrick Williams on $18m in 2026-27?",
+  "html": "<p>Williams is paid <strong>$18m</strong> because Chicago drafted him fourth overall and committed to him before the market could set a price.</p><ul><li>He defends multiple positions at 6’6″ with the strength to hold bigger forwards, which is the trait the club drafted him for.</li><li>He’s never averaged the scoring a fourth pick is expected to reach, and that gap is the whole argument about this contract.</li><li>He was 19 on draft night, the youngest player in his class, so Chicago has been paying for what he might become rather than what he had done.</li><li>The club signed him on June 29, before free agency opened, which meant no outside offer ever tested the number.</li><li>Injuries have cost him significant time in several seasons, and the five-year term spreads that risk rather than removing it.</li></ul><p>He’ll be 27 when the player option comes round, which is the age most forwards are paid the most.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

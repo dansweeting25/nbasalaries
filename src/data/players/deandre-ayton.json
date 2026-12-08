@@ -1,0 +1,890 @@
+{
+ "slug": "deandre-ayton",
+ "meta": {
+  "title": "Deandre Ayton Salary and Pay 2026 | Washington Deal",
+  "description": "Deandre Ayton's salary at the Washington Wizards is $8,104,000 for 2026-27, fully guaranteed. The deal is worth $16,208,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/deandre-ayton/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Deandre Ayton Salary and Pay 2026 | Washington Deal",
+   "og:description": "Deandre Ayton's salary at the Washington Wizards is $8,104,000 for 2026-27, fully guaranteed. The deal is worth $16,208,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/deandre-ayton/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:40:58+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629028.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629028.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/deandre-ayton/",
+     "url": "https://nbasalaries.com/players/deandre-ayton/",
+     "name": "Deandre Ayton Salary and Pay 2026 | Washington Deal",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T01:22:54+00:00",
+     "dateModified": "2026-10-22T02:40:58+00:00",
+     "description": "Deandre Ayton's salary at the Washington Wizards is $8,104,000 for 2026-27, fully guaranteed. The deal is worth $16,208,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/deandre-ayton/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/deandre-ayton/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/deandre-ayton/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/deandre-ayton/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Deandre Ayton"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/deandre-ayton/#player",
+     "name": "Deandre Ayton",
+     "url": "https://nbasalaries.com/players/deandre-ayton/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629028.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629028/"
+     ],
+     "birthDate": "1998-07-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 8104000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Deandre Ayton",
+ "wpId": 1546,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629028.png",
+ "nbaId": "1629028",
+ "team": {
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
+ },
+ "identity": [
+  "Center",
+  "#8"
+ ],
+ "ticker": {
+  "rate": 0.25697615423643,
+  "base": 145861544,
+  "annual": 8104000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Deandre Ayton Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$145,861,544",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $145,861,544 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/deandre-ayton",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Deandre Ayton’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$8.10M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#198 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "4.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "4.17%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Washington Wizards"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$145.86M",
+    "change": {
+     "text": "+$8,104,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Deandre Ayton’s Salary Trajectory",
+ "graphIntro": "<p>See how Ayton's pay has moved from <strong>$8.17m</strong> as a rookie in 2018-19 to a peak of <strong>$34.01m</strong> and <strong>$8.1m</strong> this season. The 2025-26 season is missing because he was paid by two clubs and no single figure was published.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$8,165,160",
+   "cap": "8.02%",
+   "payroll": "Not verified",
+   "draft": "2018 round 1, 1 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$9,562,920",
+   "cap": "8.76%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1397760,
+    "cap": 0.7467140183505201,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$10,018,200",
+   "cap": "9.18%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 455280,
+    "cap": 0.41715228147333683,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$12,632,950",
+   "cap": "11.24%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2614750,
+    "cap": 2.058660272242518,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$30,913,750",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 18280800,
+    "cap": 13.762120376465564,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$32,459,438",
+   "cap": "23.86%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1545688,
+    "cap": -1.1364509891854944,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$34,005,126",
+   "cap": "24.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1545688,
+    "cap": 0.3242379980340431,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$8,104,000",
+   "cap": "4.91%",
+   "payroll": "4.17%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Washington Wizards Salaries",
+  "cta": {
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
+  },
+  "players": [
+   "anthony-davis",
+   "trae-young",
+   "aj-dybantsa",
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley",
+   "kyshawn-george",
+   "anthony-gill"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Deandre Ayton’s Career Earnings Since 2018",
+  "intro": "<p>Ayton has signed three contracts in nine seasons, two at Phoenix and one with the Lakers. Washington now pays the last one. He was also paid by Portland.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2025 Free Agent",
+    "range": "$8,104,000 – $8,104,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$16,208,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$8,104,000",
+       "n": 8104000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.91%",
+       "n": 4.9126763295567,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "4.17%",
+       "n": 4.1673839214008,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2022 Maximum",
+    "range": "$30,913,750 – $34,005,126",
+    "facts": [
+     [
+      "Signed",
+      "18 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$132,929,128"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$30,913,750",
+       "n": 30913750,
+       "ch": {
+        "text": "+$18,280,800",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+13.76 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$32,459,438",
+       "n": 32459438,
+       "ch": {
+        "text": "+$1,545,688",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "23.86%",
+       "n": 23.863549010815,
+       "ch": {
+        "text": "−1.14 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$34,005,126",
+       "n": 34005126,
+       "ch": {
+        "text": "+$1,545,688",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "24.19%",
+       "n": 24.187787008849,
+       "ch": {
+        "text": "+0.32 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2021-22",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2018 Rookie",
+    "range": "$8,165,160 – $12,632,950",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$40,379,230"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "20",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$8,165,160",
+       "n": 8165160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "8.02%",
+       "n": 8.0153530514681,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$9,562,920",
+       "n": 9562920,
+       "ch": {
+        "text": "+$1,397,760",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "8.76%",
+       "n": 8.7620670698186,
+       "ch": {
+        "text": "+0.75 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$10,018,200",
+       "n": 10018200,
+       "ch": {
+        "text": "+$455,280",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "9.18%",
+       "n": 9.1792193512919,
+       "ch": {
+        "text": "+0.42 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$12,632,950",
+       "n": 12632950,
+       "ch": {
+        "text": "+$2,614,750",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "11.24%",
+       "n": 11.237879623534,
+       "ch": {
+        "text": "+2.06 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Deandre Ayton’s 2026-27 Salary?",
+  "html": "<p>Ayton earns <strong>$8.1m</strong> in 2026-27, seventh at <a href=\"/teams/washington-wizards/\">Washington</a> on a contract signed with the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> and now paid here.</p><p>His career earnings come to <strong>$145.86m</strong> across nine seasons. The salary is <strong>4.17%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Deandre Ayton Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 28. He exercised the player option on it on June 29, 2026.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Deandre Ayton Earn Over Time?",
+  "intro": "<p>A <strong>$8.1m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$675,333"
+   },
+   {
+    "label": "Per Week",
+    "value": "$155,846"
+   },
+   {
+    "label": "Per Day",
+    "value": "$22,203"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$925"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$15"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Deandre Ayton’s Contract Worth at Washington?",
+  "html": "<p>Ayton is on a two-year contract worth <strong>$16.21m</strong> signed with the Lakers in 2025 using the mid-level exception, all of it guaranteed.</p><p>He exercised the player option on this season on June 29, 2026. Washington now pays it, and he reaches free agency in 2027 at 28.</p>"
+ },
+ "proportions": {
+  "heading": "Deandre Ayton’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 4.9126763295567,
+    "value": "4.91%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 4.1673839214008,
+    "value": "4.17%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Ayton's <strong>$8.1m</strong> takes up <strong>4.91%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.17%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Free Agent",
+   "value": "$16,208,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$16,208,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Deandre Ayton",
+   "value": "#8",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Arizona"
+    ],
+    [
+     "Draft",
+     "2018 · Round 1 · No. 1"
+    ],
+    [
+     "Team",
+     "Washington Wizards"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Deandre Ayton’s Net Worth?",
+  "html": "<p>Ayton has a published net worth of around <strong>$35m</strong>, against <strong>$145.86m</strong> in career salary. Most of that came on one maximum contract signed in 2022.</p><p>He is from the Bahamas and played one season at Arizona. <a href=\"/teams/phoenix-suns/\">Phoenix</a> took him first overall in 2018, a month before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$35M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Wizards Pay Deandre Ayton $8.1m?",
+  "html": "<p>Ayton is paid <strong>$8.1m</strong> because a maximum contract ended and what replaced it was the mid-level exception, which is a steep fall for a first overall pick.</p><ul><li>He went first overall in 2018 and his rookie contract was worth <strong>$40.38m</strong>.</li><li>He signed an offer sheet from <a href=\"/teams/indiana-pacers/\">Indiana</a> in 2022 that Phoenix matched.</li><li>That contract was worth <strong>$132.93m</strong> across four seasons.</li><li>He earned <strong>$34.01m</strong> in 2024-25 and this contract pays <strong>$8.1m</strong>.</li><li>At 7 foot he is one of three Washington players at that height.</li></ul><p>He is the second first overall pick on the Washington payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

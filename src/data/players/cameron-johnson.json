@@ -1,0 +1,866 @@
+{
+ "slug": "cameron-johnson",
+ "meta": {
+  "title": "Cameron Johnson Salary 2026: Denver Pay in 2026-27",
+  "description": "Cameron Johnson's salary is $22,500,000 at the Denver Nuggets in 2026-27, before free agency in 2027. The $94,500,000 deal carries $90,000,000 guaranteed.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/cameron-johnson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cameron Johnson Salary 2026: Denver Pay in 2026-27",
+   "og:description": "Cameron Johnson's salary is $22,500,000 at the Denver Nuggets in 2026-27, before free agency in 2027. The $94,500,000 deal carries $90,000,000 guaranteed.",
+   "og:url": "https://nbasalaries.com/players/cameron-johnson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:34+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629661.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629661.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/cameron-johnson/",
+     "url": "https://nbasalaries.com/players/cameron-johnson/",
+     "name": "Cameron Johnson Salary 2026: Denver Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T23:43:54+00:00",
+     "dateModified": "2026-09-21T20:34:34+00:00",
+     "description": "Cameron Johnson's salary is $22,500,000 at the Denver Nuggets in 2026-27, before free agency in 2027. The $94,500,000 deal carries $90,000,000 guaranteed.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/cameron-johnson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/cameron-johnson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/cameron-johnson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/cameron-johnson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cameron Johnson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/cameron-johnson/#player",
+     "name": "Cameron Johnson",
+     "url": "https://nbasalaries.com/players/cameron-johnson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629661.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629661/"
+     ],
+     "birthDate": "1996-03-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 22500000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Cameron Johnson",
+ "wpId": 993,
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629661.png",
+ "nbaId": "1629661",
+ "team": {
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
+ },
+ "identity": [
+  "Forward",
+  "#23"
+ ],
+ "ticker": {
+  "rate": 0.7134703196347,
+  "base": 110329912,
+  "annual": 22500000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Cameron Johnson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$110,329,912",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $110,329,912 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/cameron-johnson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Cameron Johnson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$22.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#84 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "13.64%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "10.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Denver Nuggets"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$110.33M",
+    "change": {
+     "text": "+$22,500,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Cameron Johnson’s Salary Trajectory",
+ "graphIntro": "<p>See how Johnson's pay has moved from <strong>$4.03m</strong> as a rookie in 2019-20 to <strong>$22.50m</strong> this season. The step came in 2023-24, when his rookie contract ended and Brooklyn paid him as a starter.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$4,033,440",
+   "cap": "3.70%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 11 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$4,235,160",
+   "cap": "3.88%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 201720,
+    "cap": 0.18482682792743255,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$4,437,000",
+   "cap": "3.95%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 201840,
+    "cap": 0.06653349313036117,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$5,887,899",
+   "cap": "4.76%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1450899,
+    "cap": 0.8145362404020071,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$25,679,348",
+   "cap": "18.88%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19791449,
+    "cap": 14.117404880299675,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$22,500,000",
+   "cap": "16.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -3179348,
+    "cap": -2.8747475104214146,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$21,057,065",
+   "cap": "13.62%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1442935,
+    "cap": -2.3879978327557403,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$22,500,000",
+   "cap": "13.64%",
+   "payroll": "10.35%",
+   "delta": {
+    "salary": 1442935,
+    "cap": 0.0233744859199696,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Denver Nuggets Salaries",
+  "cta": {
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
+  },
+  "players": [
+   "nikola-jokic",
+   "jamal-murray",
+   "aaron-gordon",
+   "christian-braun",
+   "zeke-nnaji",
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "demar-derozan",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "trevon-brazile"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Cameron Johnson’s Career Earnings Since 2019",
+  "intro": "<p>Johnson has signed two contracts in eight seasons, one at Phoenix and one at Brooklyn. Denver holds the current one.</p>",
+  "stints": [
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2023 Free Agent",
+    "range": "$21,057,065 – $25,679,348",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$94,500,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "27",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$25,679,348",
+       "n": 25679348,
+       "ch": {
+        "text": "+$19,791,449",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "18.88%",
+       "n": 18.87895839613,
+       "ch": {
+        "text": "+14.12 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "28",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$22,500,000",
+       "n": 22500000,
+       "ch": {
+        "text": "−$3,179,348",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "16.00%",
+       "n": 16.004210885709,
+       "ch": {
+        "text": "−2.87 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "29",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$21,057,065",
+       "n": 21057065,
+       "ch": {
+        "text": "−$1,442,935",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "13.62%",
+       "n": 13.616213052953,
+       "ch": {
+        "text": "−2.39 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "30",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$22,500,000",
+       "n": 22500000,
+       "ch": {
+        "text": "+$1,442,935",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "13.64%",
+       "n": 13.639587538873,
+       "ch": {
+        "text": "+0.02 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "10.35%",
+       "n": 10.346706072319,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2019 Rookie",
+    "range": "$4,033,440 – $5,887,899",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$18,593,499"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "23",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$4,033,440",
+       "n": 4033440,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.70%",
+       "n": 3.6956569543705,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "24",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$4,235,160",
+       "n": 4235160,
+       "ch": {
+        "text": "+$201,720",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "3.88%",
+       "n": 3.880483782298,
+       "ch": {
+        "text": "+0.18 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "25",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$4,437,000",
+       "n": 4437000,
+       "ch": {
+        "text": "+$201,840",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "3.95%",
+       "n": 3.9470172754283,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "26",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$5,887,899",
+       "n": 5887899,
+       "ch": {
+        "text": "+$1,450,899",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "4.76%",
+       "n": 4.7615535158303,
+       "ch": {
+        "text": "+0.81 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Cameron Johnson’s Salary With the Nuggets?",
+  "html": "<p>Johnson earns <strong>$22.50m</strong> in 2026-27, fourth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the last year of his contract. It rises from <strong>$21.06m</strong> last season.</p><p>His career earnings come to <strong>$110.33m</strong> across eight seasons. The salary is <strong>10.35%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Cameron Johnson Beyond 2026?",
+  "html": "<p>The contract expires at the end of this season and he becomes an unrestricted free agent in the summer of 2027 at 31. An expiring salary of this size is also the kind clubs move at the trade deadline.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Cameron Johnson Earn Over Time?",
+  "intro": "<p>A <strong>$22.50m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,875,000"
+   },
+   {
+    "label": "Per Week",
+    "value": "$432,692"
+   },
+   {
+    "label": "Per Day",
+    "value": "$61,644"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$2,568"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$43"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Cameron Johnson’s Contract With the Nuggets Include?",
+  "html": "<p>Johnson signed a four-year contract worth <strong>$94.5m</strong> on July 6, 2023 with <strong>$90m</strong> guaranteed. <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> signed it under Bird rights and Denver took it on.</p><p>It expires at the end of this season, which makes it useful to a club as a trade piece as well as a salary. He becomes an unrestricted free agent in the summer of 2027 at 31.</p>"
+ },
+ "proportions": {
+  "heading": "Cameron Johnson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 13.639587538873,
+    "value": "13.64%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 10.346706072319,
+    "value": "10.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Johnson's <strong>$22.50m</strong> takes up <strong>13.64%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.35%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2023 Free Agent",
+   "value": "$94,500,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2023"
+    ],
+    [
+     "Starts",
+     "1 Jul 2023"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2023-24 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$90,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Cameron Johnson",
+   "value": "#23",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "North Carolina"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 11"
+    ],
+    [
+     "Team",
+     "Denver Nuggets"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Cameron Johnson’s Net Worth?",
+  "html": "<p>Johnson’s net worth is estimated at around <strong>$44m</strong>, derived from his <strong>$110.33m</strong> in career earnings. A published estimate of <strong>$5m</strong> exists and reads as a stale one against that total.</p><p>He played five college seasons, three at Pittsburgh and two at North Carolina, and was 23 when <a href=\"/teams/phoenix-suns/\">Phoenix</a> drafted him eleventh in 2019.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$44M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Nuggets Pay Cameron Johnson $22.5m?",
+  "html": "<p>Johnson is paid <strong>$22.50m</strong> because he is a 6’8″ wing who shoots from distance at a high rate, which is the most consistently priced skill in the league.</p><ul><li>He has shot around 40% from three across most of his career on high volume.</li><li>Size at that accuracy is rare, because most players who shoot like this are guards.</li><li>Brooklyn paid him as a starter in 2023, and the figure has moved with him through two trades.</li><li>He has missed long stretches with injury, which is why the number sits here instead of higher.</li><li>This is an expiring contract, so the money comes off Denver’s books next summer whatever happens.</li></ul><p>Denver’s top four salaries account for <strong>$163.62m</strong> between them.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

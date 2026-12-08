@@ -1,0 +1,1082 @@
+{
+ "slug": "thomas-bryant",
+ "meta": {
+  "title": "Thomas Bryant Salary 2026 | Cavaliers Pay and Contract",
+  "description": "Thomas Bryant is paid a salary of $3,524,115 by the Cavaliers in 2026-27, due for free agency in 2027, as part of a contract worth $3,524,948.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/thomas-bryant/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Thomas Bryant Salary 2026 | Cavaliers Pay and Contract",
+   "og:description": "Thomas Bryant is paid a salary of $3,524,115 by the Cavaliers in 2026-27, due for free agency in 2027, as part of a contract worth $3,524,948.",
+   "og:url": "https://nbasalaries.com/players/thomas-bryant/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:33:40+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628418.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628418.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/thomas-bryant/",
+     "url": "https://nbasalaries.com/players/thomas-bryant/",
+     "name": "Thomas Bryant Salary 2026 | Cavaliers Pay and Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:08:47+00:00",
+     "dateModified": "2026-09-21T20:33:40+00:00",
+     "description": "Thomas Bryant is paid a salary of $3,524,115 by the Cavaliers in 2026-27, due for free agency in 2027, as part of a contract worth $3,524,948.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/thomas-bryant/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/thomas-bryant/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/thomas-bryant/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/thomas-bryant/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Thomas Bryant"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team",
+     "name": "Cleveland Cavaliers",
+     "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/thomas-bryant/#player",
+     "name": "Thomas Bryant",
+     "url": "https://nbasalaries.com/players/thomas-bryant/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628418.png",
+     "sameAs": [
+      "https://www.nba.com/player/1628418/"
+     ],
+     "birthDate": "1997-07-31",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3524115
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/cleveland-cavaliers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Thomas Bryant",
+ "wpId": 1214,
+ "accent": "#860038",
+ "accentText": "#860038",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628418.png",
+ "nbaId": "1628418",
+ "team": {
+  "slug": "cleveland-cavaliers",
+  "name": "Cleveland Cavaliers"
+ },
+ "identity": [
+  "Center",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.11174895357686,
+  "base": 39466088,
+  "annual": 3524115,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Thomas Bryant Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$39,466,088",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $39,466,088 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/thomas-bryant",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Thomas Bryant’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.52M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#313 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#8 within Cleveland Cavaliers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$39.47M",
+    "change": {
+     "text": "+$3,524,115",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Thomas Bryant’s Salary Trajectory",
+ "graphIntro": "<p>See how Bryant's pay has moved from <strong>$816k</strong> as a rookie in 2017-18 to a peak of <strong>$8.67m</strong> in 2021-22 and <strong>$3.52m</strong> this season. The three years above <strong>$8m</strong> are the Washington contract, and everything since has been at the minimum.</p>",
+ "graph": [
+  {
+   "season": "2017-18",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$815,615",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2017 round 2, 42 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$1,378,242",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 562627,
+    "cap": 0.5298749274052678,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$8,000,000",
+   "cap": "7.33%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6621758,
+    "cap": 5.977079551588364,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$8,333,333",
+   "cap": "7.64%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 333333,
+    "cap": 0.30541781198460694,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$8,666,667",
+   "cap": "7.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 333334,
+    "cap": 0.07414492937290618,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$1,836,090",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -6830577,
+    "cap": -6.224748584052213,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$2,528,233",
+   "cap": "1.86%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 692143,
+    "cap": 0.3738588716118283,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,087,519",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -440714,
+    "cap": -0.37385921085257867,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$2,296,274",
+   "cap": "1.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 208755,
+    "cap": 8.425816777624107e-8,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Cleveland Cavaliers",
+   "teamSlug": "cleveland-cavaliers",
+   "color": "#860038",
+   "salary": "$3,524,115",
+   "cap": "2.14%",
+   "payroll": "1.70%",
+   "delta": {
+    "salary": 1227841,
+    "cap": 0.6514835039921114,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Cleveland Cavaliers Salaries",
+  "cta": {
+   "href": "/teams/cleveland-cavaliers/",
+   "text": "Cleveland Cavaliers"
+  },
+  "players": [
+   "evan-mobley",
+   "donovan-mitchell",
+   "james-harden",
+   "jarrett-allen",
+   "peyton-watson",
+   "sam-merrill",
+   "jaylon-tyson",
+   "mario-hezonja",
+   "naeqwan-tomlin",
+   "craig-porter-jr",
+   "tyrese-proctor",
+   "meleek-thomas"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Thomas Bryant’s Career Earnings Since 2017",
+  "intro": "<p>Bryant has signed seven contracts in ten seasons, at the Lakers, Washington, Miami and Cleveland.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2026 Free Agent",
+    "range": "$3,524,115 – $3,524,115",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,524,948"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "29",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$3,524,115",
+       "n": 3524115,
+       "ch": {
+        "text": "+$1,227,841",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.14%",
+       "n": 2.1363322239802,
+       "ch": {
+        "text": "+0.65 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.70%",
+       "n": 1.7047287836471,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Cleveland Cavaliers",
+    "short": "CLE",
+    "tagline": "2025 Free Agent",
+    "range": "$2,296,274 – $2,296,274",
+    "facts": [
+     [
+      "Signed",
+      "25 Sep 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,287,409"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "28",
+      "team": "cleveland-cavaliers",
+      "short": "CLE",
+      "salary": {
+       "v": "$2,296,274",
+       "n": 2296274,
+       "ch": {
+        "text": "+$208,755",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848487199881,
+       "ch": {
+        "text": "0.00 pp",
+        "dir": "none",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2024 Free Agent",
+    "range": "$2,087,519 – $2,087,519",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,800,834"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "27",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,087,519",
+       "n": 2087519,
+       "ch": {
+        "text": "−$440,714",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848486357299,
+       "ch": {
+        "text": "−0.37 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2023-24 to 2024-25",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2023 Free Agent",
+    "range": "$2,528,233 – $2,528,233",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$5,373,575"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "26",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$2,528,233",
+       "n": 2528233,
+       "ch": {
+        "text": "+$692,143",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.86%",
+       "n": 1.8587078465825,
+       "ch": {
+        "text": "+0.37 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2022 Free Agent",
+    "range": "$1,836,090 – $1,836,090",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,133,278"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "25",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$1,836,090",
+       "n": 1836090,
+       "ch": {
+        "text": "−$6,830,577",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848489749707,
+       "ch": {
+        "text": "−6.22 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2021-22",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2019 Free Agent",
+    "range": "$8,000,000 – $8,666,667",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Early Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$25,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "22",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "+$6,621,758",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "7.33%",
+       "n": 7.3300348176654,
+       "ch": {
+        "text": "+5.98 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "23",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$8,333,333",
+       "n": 8333333,
+       "ch": {
+        "text": "+$333,333",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "7.64%",
+       "n": 7.63545262965,
+       "ch": {
+        "text": "+0.31 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "24",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$8,666,667",
+       "n": 8666667,
+       "ch": {
+        "text": "+$333,334",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "7.71%",
+       "n": 7.7095975590229,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2018-19",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2017 Rookie",
+    "range": "$815,615 – $1,378,242",
+    "facts": [
+     [
+      "Signed",
+      "30 Jul 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,193,857"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "20",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$815,615",
+       "n": 815615,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308033867175,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "21",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$1,378,242",
+       "n": 1378242,
+       "ch": {
+        "text": "+$562,627",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.352955266077,
+       "ch": {
+        "text": "+0.53 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Thomas Bryant’s Salary in 2026-27?",
+  "html": "<p>Bryant earns <strong>$3.52m</strong> in 2026-27, eighth at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> on a one-year contract. He was paid <strong>$2.3m</strong> at the same club last season.</p><p>His career earnings reach <strong>$39.47m</strong> across ten seasons. The salary is <strong>1.70%</strong> of the club’s <strong>$206.73m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Thomas Bryant Beyond 2026?",
+  "html": "<p>The contract covers this season only. He becomes an unrestricted free agent in the summer of 2027 at 30, having not signed for more than two years at a time since 2019.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Thomas Bryant Earn Over Time?",
+  "intro": "<p>A <strong>$3.52m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$293,676"
+   },
+   {
+    "label": "Per Week",
+    "value": "$67,771"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,655"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$402"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Thomas Bryant’s Contract With the Cavaliers?",
+  "html": "<p>Bryant signed a one-year contract worth <strong>$3.52m</strong> with Cleveland in 2026 at the veteran minimum, fully guaranteed.</p><p>It is the seventh contract of his career and the sixth at the minimum. He becomes an unrestricted free agent again in 2027 at 30.</p>"
+ },
+ "proportions": {
+  "heading": "Thomas Bryant’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.1363322239802,
+    "value": "2.14%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.7047287836471,
+    "value": "1.70%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Bryant's <strong>$3.52m</strong> takes up <strong>2.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.70%</strong> of the Cavaliers' <strong>$206.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,524,948",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$3,524,948"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Thomas Bryant",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-9"
+    ],
+    [
+     "College",
+     "Indiana"
+    ],
+    [
+     "Draft",
+     "2017 · Round 2 · No. 42"
+    ],
+    [
+     "Team",
+     "Cleveland Cavaliers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Thomas Bryant Worth?",
+  "html": "<p>Bryant’s net worth is estimated at around <strong>$15.79m</strong>, taken from his <strong>$39.47m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played two seasons at Indiana and went 42nd in 2017, starting his career with the <a href=\"/teams/los-angeles-lakers/\">Lakers</a>. He has been paid by six clubs in all.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$16M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Thomas Bryant Paid $3.52m?",
+  "html": "<p>Bryant is paid <strong>$3.52m</strong> because the veteran minimum rises with years of service, and ten seasons of it is what he is being paid for here.</p><ul><li><a href=\"/teams/washington-wizards/\">Washington</a> gave him <strong>$25m</strong> over three years in 2019 under Early Bird rights, and he has signed at the minimum every time since.</li><li>A knee injury in January 2021 ended that season for him after ten games.</li><li>He went 42nd in 2017, twelve picks into the second round.</li><li>He is 6’9″, short enough at center that clubs use him in short spells.</li><li>Six of his seven contracts have been for one or two seasons.</li></ul><p>The three Washington seasons account for <strong>$25m</strong> of his <strong>$39.47m</strong> career total.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

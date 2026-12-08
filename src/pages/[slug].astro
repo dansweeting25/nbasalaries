@@ -1,0 +1,19 @@
+---
+// Single-segment pages: information pages and articles (articles live at the root, as on WordPress).
+import EditorialPage from '../components/EditorialPage.astro';
+import ArticlePage from '../components/ArticlePage.astro';
+import { pages, articles } from '../lib/data';
+import { INFO_PAGES as INFO } from '../lib/site';
+
+export function getStaticPaths() {
+  return [
+    ...INFO.filter((s) => pages[s]).map((slug) => ({ params: { slug }, props: { kind: 'page' } })),
+    ...Object.keys(articles).map((slug) => ({ params: { slug }, props: { kind: 'article' } })),
+  ];
+}
+const { slug } = Astro.params as { slug: string };
+const { kind } = Astro.props as { kind: 'page' | 'article' };
+---
+{kind === 'article'
+  ? <ArticlePage a={articles[slug]} meta={pages[slug]?.meta || articles[slug].meta} />
+  : <EditorialPage page={pages[slug]} slug={slug} />}

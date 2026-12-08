@@ -1,0 +1,1939 @@
+{
+ "slug": "dallas-mavericks",
+ "meta": {
+  "title": "Dallas Mavericks Salaries 2026-27, $177.19M Roster Breakdown",
+  "description": "The Dallas Mavericks sit between the cap and the tax line at $177,194,562 in 2026-27. See all 18 Dallas Mavericks salaries, led by Kyrie Irving.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/teams/dallas-mavericks/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Dallas Mavericks Salaries 2026-27, $177.19M Roster Breakdown",
+   "og:description": "The Dallas Mavericks sit between the cap and the tax line at $177,194,562 in 2026-27. See all 18 Dallas Mavericks salaries, led by Kyrie Irving.",
+   "og:url": "https://nbasalaries.com/teams/dallas-mavericks/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:19:16+00:00",
+   "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/dallas-mavericks-logo.png",
+   "og:image:width": "500",
+   "og:image:height": "500",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "name": "Dallas Mavericks Salaries 2026-27, $177.19M Roster Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "primaryImageOfPage": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#primaryimage"
+     },
+     "image": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#primaryimage"
+     },
+     "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/dallas-mavericks-logo.png",
+     "datePublished": "2026-09-14T04:53:35+00:00",
+     "dateModified": "2026-12-02T23:19:16+00:00",
+     "description": "The Dallas Mavericks sit between the cap and the tax line at $177,194,562 in 2026-27. See all 18 Dallas Mavericks salaries, led by Kyrie Irving.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/teams/dallas-mavericks/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "inLanguage": "en-US",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#primaryimage",
+     "url": "https://nbasalaries.com/wp-content/uploads/2026/07/dallas-mavericks-logo.png",
+     "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/dallas-mavericks-logo.png",
+     "width": 500,
+     "height": 500
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Teams",
+       "item": "https://nbasalaries.com/teams/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Dallas Mavericks"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball",
+     "memberOf": {
+      "@type": "SportsOrganization",
+      "name": "National Basketball Association",
+      "url": "https://www.nba.com/"
+     },
+     "logo": "https://cdn.nba.com/logos/nba/1610612742/primary/L/logo.svg",
+     "sameAs": [
+      "https://www.nba.com/team/1610612742/"
+     ],
+     "athlete": [
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/caleb-martin/#player",
+       "name": "Caleb Martin",
+       "url": "https://nbasalaries.com/players/caleb-martin/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/cooper-flagg/#player",
+       "name": "Cooper Flagg",
+       "url": "https://nbasalaries.com/players/cooper-flagg/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/daniel-gafford/#player",
+       "name": "Daniel Gafford",
+       "url": "https://nbasalaries.com/players/daniel-gafford/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/dereck-lively-ii/#player",
+       "name": "Dereck Lively II",
+       "url": "https://nbasalaries.com/players/dereck-lively-ii/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jett-howard/#player",
+       "name": "Jett Howard",
+       "url": "https://nbasalaries.com/players/jett-howard/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/kyrie-irving/#player",
+       "name": "Kyrie Irving",
+       "url": "https://nbasalaries.com/players/kyrie-irving/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/marcus-sasser/#player",
+       "name": "Marcus Sasser",
+       "url": "https://nbasalaries.com/players/marcus-sasser/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/max-christie/#player",
+       "name": "Max Christie",
+       "url": "https://nbasalaries.com/players/max-christie/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/morez-johnson/#player",
+       "name": "Morez Johnson",
+       "url": "https://nbasalaries.com/players/morez-johnson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/moussa-cisse/#player",
+       "name": "Moussa Cisse",
+       "url": "https://nbasalaries.com/players/moussa-cisse/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/naji-marshall/#player",
+       "name": "Naji Marshall",
+       "url": "https://nbasalaries.com/players/naji-marshall/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/pj-washington/#player",
+       "name": "P.J. Washington",
+       "url": "https://nbasalaries.com/players/pj-washington/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/santi-aldama/#player",
+       "name": "Santi Aldama",
+       "url": "https://nbasalaries.com/players/santi-aldama/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/sergio-de-larrea/#player",
+       "name": "Sergio de Larrea",
+       "url": "https://nbasalaries.com/players/sergio-de-larrea/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/tarik-biberovic/#player",
+       "name": "Tarik Biberovic",
+       "url": "https://nbasalaries.com/players/tarik-biberovic/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/tobi-lawal/#player",
+       "name": "Tobi Lawal",
+       "url": "https://nbasalaries.com/players/tobi-lawal/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/zaccharie-risacher/#player",
+       "name": "Zaccharie Risacher",
+       "url": "https://nbasalaries.com/players/zaccharie-risacher/"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "wpId": 1138,
+ "accent": "#00538C",
+ "name": "Dallas Mavericks",
+ "h1": "Dallas Mavericks Salaries",
+ "tagline": "2026–27 roster, contracts and future commitments",
+ "group": "Western Conference · Southwest Division",
+ "nbaTeamId": "1610612742",
+ "stats": [
+  {
+   "label": "Active cap payroll",
+   "value": "$177.19M",
+   "note": "#25 of 30 NBA teams"
+  },
+  {
+   "label": "Cap payroll incl. dead cap",
+   "value": "$189.07M",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "+$6.29M",
+    "dir": "up"
+   }
+  },
+  {
+   "label": "Share of salary cap",
+   "value": "114.61%",
+   "note": "vs. 2025–26",
+   "change": {
+    "text": "−3.58 pp",
+    "dir": "down"
+   }
+  },
+  {
+   "label": "Top-three salary share",
+   "value": "43.21%",
+   "note": "Of active roster cap payroll"
+  }
+ ],
+ "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "history": {
+  "heading": "How Much Have the Mavericks Spent Each Season?",
+  "intro": "<p>Track Dallas Mavericks payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "tabs": [
+   "Payroll in Dollars",
+   "% of Salary Cap"
+  ],
+  "seasons": [
+   {
+    "season": "2022-23",
+    "payroll": 173241988,
+    "cap": 123655000,
+    "tax": 150267000,
+    "cash": 0,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2023"
+   },
+   {
+    "season": "2023-24",
+    "payroll": 163631110,
+    "cap": 136021000,
+    "tax": 165294000,
+    "cash": 174321021,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2024"
+   },
+   {
+    "season": "2024-25",
+    "payroll": 175406491,
+    "cap": 140588000,
+    "tax": 170814000,
+    "cash": 188147472,
+    "source": "https://www.salaryswish.com/past-team-payrolls/2025"
+   },
+   {
+    "season": "2025-26",
+    "payroll": 182777619,
+    "cap": 154647000,
+    "tax": 187895000,
+    "cash": 198334536,
+    "source": "https://www.salaryswish.com/past-team-payrolls"
+   },
+   {
+    "season": "2026-27",
+    "payroll": 189066095,
+    "cap": 164961000,
+    "tax": 200428000,
+    "cash": null,
+    "source": "https://www.spotrac.com/nba/dallas-mavericks/yearly",
+    "basis": "Current active plus dead cap; offseason snapshot"
+   }
+  ],
+  "changes": [
+   [
+    "2022-23",
+    "First Season Shown"
+   ],
+   [
+    "2023-24",
+    {
+     "text": "−$9.61M",
+     "dir": "down",
+     "title": "vs 2022-23"
+    }
+   ],
+   [
+    "2024-25",
+    {
+     "text": "+$11.78M",
+     "dir": "up",
+     "title": "vs 2023-24"
+    }
+   ],
+   [
+    "2025-26",
+    {
+     "text": "+$7.37M",
+     "dir": "up",
+     "title": "vs 2024-25"
+    }
+   ],
+   [
+    "2026-27",
+    {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   ]
+  ],
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+ },
+ "roster": {
+  "heading": "Dallas Mavericks Salaries by Player in 2026-27",
+  "intro": "<p>Dallas Mavericks have 15 standard contracts in this snapshot, with $177.19M in active cap charges. Kyrie Irving carries the largest cap hit at $39.49M.</p>",
+  "players": [
+   "kyrie-irving",
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "naji-marshall",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser",
+   "sergio-de-larrea",
+   "tarik-biberovic",
+   "moussa-cisse"
+  ],
+  "extra": {
+   "summary": "Two-Way and Other Roster Contracts 3 Players",
+   "summaryParts": [
+    "3 Players"
+   ],
+   "note": "",
+   "players": [
+    {
+     "slug": "tobi-lawal",
+     "name": "Tobi Lawal",
+     "pos": "F",
+     "nba": "1643588",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "jett-howard",
+     "name": "Jett Howard",
+     "pos": "SG",
+     "nba": "1641724",
+     "type": "Two-way",
+     "salary": "$678,882"
+    },
+    {
+     "slug": "walter-clayton-jr",
+     "name": "Walter Clayton Jr.",
+     "pos": "PG",
+     "nba": "1642383",
+     "type": "Two-way",
+     "salary": "$674,980"
+    }
+   ]
+  },
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+ },
+ "division": {
+  "heading": "Compare the Mavericks’ Payroll With Their Southwest Rivals",
+  "intro": "<p>Explore the other Southwest Division teams and compare the contracts behind their payrolls.</p>",
+  "teams": [
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "cap": {
+  "heading": "Where Do the Mavericks Sit Against the Salary Cap?",
+  "prose": "<p>Dallas Mavericks salaries add up to a cap payroll of <strong>$189.07 million</strong> for 2026–27, <strong>$24.11 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$11.87 million</strong> in dead cap on top of a standard roster of <strong>$177.19 million</strong>.</p><p>Kyrie Irving tops the payroll at <strong>$39.49 million</strong>, ahead of P.J. Washington on <strong>$19.81 million</strong> and Daniel Gafford on <strong>$17.26 million</strong>, together about <strong>43.2%</strong> of the roster total. Their tax salary is <strong>$11.10 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$18.34 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Dallas Mavericks standard roster accounts for $177.19M. Add $11.87M in dead cap to reach $189.07M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "thresholds": [
+   {
+    "label": "Salary Cap",
+    "value": "$164.96M",
+    "fill": 100,
+    "status": "$24.11M above",
+    "basis": "Using cap payroll before holds"
+   },
+   {
+    "label": "Luxury-Tax Line",
+    "value": "$200.43M",
+    "fill": 94.46304907498,
+    "status": "$11.10M below",
+    "basis": "Using tax salary"
+   },
+   {
+    "label": "First Apron",
+    "value": "$209.02M",
+    "fill": 91.225502954333,
+    "status": "$18.34M below",
+    "basis": "Using apron salary"
+   },
+   {
+    "label": "Second Apron",
+    "value": "$221.69M",
+    "fill": 86.011288489124,
+    "status": "$31.01M below",
+    "basis": "Using apron salary"
+   }
+  ],
+  "tax": {
+   "heading": "Estimated Luxury-Tax Bill",
+   "bill": "$0.00M",
+   "rate": "Standard tax rates",
+   "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
+   "history": [
+    [
+     "2022–23",
+     "Taxpayer"
+    ],
+    [
+     "2023–24",
+     "Below tax"
+    ],
+    [
+     "2024–25",
+     "Taxpayer"
+    ],
+    [
+     "2025–26",
+     "Below tax"
+    ]
+   ],
+   "note": "<p>Three or more taxpayer seasons in the previous four trigger repeater rates. Status reviewed 2026-09-16.</p>",
+   "bandsTitle": "",
+   "bands": []
+  },
+  "after": "<h3>What Does Going Over the Tax Line Mean?</h3><p>The luxury tax is an additional team expense. It rises in bands as tax salary moves above the threshold; teams with a recent history of paying tax can face higher repeater rates. The final bill depends on the season-end calculation.</p><h3>Why the Aprons Matter</h3><p>Aprons affect how a team can build its roster, including certain exceptions and trades. Being below an apron does not automatically create cap space, and a payroll figure alone does not establish whether a hard cap has been triggered.</p><p>Cap holds: $24.12M. Threshold comparisons describe the recorded salary totals; they do not establish available signing room.</p>"
+ },
+ "eras": {
+  "heading": "Dallas Mavericks’ History and Payroll Eras",
+  "items": [
+   {
+    "title": "1980 · Dallas Joins the NBA",
+    "html": "<p>The Mavericks were established as an expansion franchise in 1980.</p>"
+   },
+   {
+    "title": "2011 · Nowitzki’s Championship",
+    "html": "<p>Dirk Nowitzki led Dallas to its first NBA championship in 2011.</p>"
+   }
+  ],
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $163.63M to $182.78M. The current roster puts 43.21% of active cap payroll into its three largest contracts.</p>"
+ },
+ "contracts": {
+  "heading": "Mavericks Contracts and Future Salaries",
+  "prose": "<p>Mavericks contracts and future salaries run further than most. Washington’s veteran extension is worth <strong>$88.76 million</strong> and lasts to <strong>2029–30</strong>, and Naji Marshall’s <strong>$51.86 million</strong> extension, agreed in August, starts next season and runs to the same year. Gafford is signed through 2028–29 at <strong>$54.38 million</strong>.</p><p>Irving’s <strong>$118.47 million</strong> agreement ends in 2027–28. Two deals expire after this season, the rookie contracts of Dereck Lively II and Marcus Sasser.</p><p>For each player’s 2026–27 figure, see the full list of Dallas Mavericks salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
+  "legend": [
+   [
+    "g",
+    "Guaranteed"
+   ],
+   [
+    "po",
+    "Player Option"
+   ],
+   [
+    "to",
+    "Team Option"
+   ],
+   [
+    "ng",
+    "Not Fully Guaranteed"
+   ]
+  ],
+  "seasons": [
+   "2026–27",
+   "2027–28",
+   "2028–29",
+   "2029–30",
+   "2030–31",
+   "2031–32"
+  ],
+  "rows": [
+   {
+    "slug": "kyrie-irving",
+    "name": "Kyrie Irving",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$39.49M",
+      "badge": "",
+      "detail": [
+       "$39,491,282 scheduled cap charge.",
+       "Protected salary: $39,491,282"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$42.42M",
+      "badge": "PO",
+      "detail": [
+       "$42,416,562 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $42,416,562"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "pj-washington",
+    "name": "PJ Washington",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$19.81M",
+      "badge": "",
+      "detail": [
+       "$19,813,044 scheduled cap charge.",
+       "Protected salary: $19,813,044"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$21.40M",
+      "badge": "",
+      "detail": [
+       "$21,398,087 scheduled cap charge.",
+       "Protected salary: $21,398,087"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$22.98M",
+      "badge": "",
+      "detail": [
+       "$22,983,132 scheduled cap charge.",
+       "Protected salary: $22,983,131"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$24.57M",
+      "badge": "",
+      "detail": [
+       "$24,568,176 scheduled cap charge.",
+       "Protected salary: $24,568,174"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "daniel-gafford",
+    "name": "Daniel Gafford",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$17.26M",
+      "badge": "",
+      "detail": [
+       "$17,263,584 scheduled cap charge.",
+       "Protected salary: $17,263,584"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$18.13M",
+      "badge": "",
+      "detail": [
+       "$18,126,763 scheduled cap charge.",
+       "Protected salary: $18,126,763"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$18.99M",
+      "badge": "",
+      "detail": [
+       "$18,989,942 scheduled cap charge.",
+       "Protected salary: $18,989,942"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "santi-aldama",
+    "name": "Santi Aldama",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$17.01M",
+      "badge": "",
+      "detail": [
+       "$17,007,043 scheduled cap charge.",
+       "Protected salary: $17,007,043"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$17.01M",
+      "badge": "TO",
+      "detail": [
+       "$17,007,043 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "cooper-flagg",
+    "name": "Cooper Flagg",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$14.52M",
+      "badge": "",
+      "detail": [
+       "$14,517,480 scheduled cap charge.",
+       "Protected salary: $14,517,480"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$15.21M",
+      "badge": "",
+      "detail": [
+       "$15,208,680 scheduled cap charge.",
+       "Protected salary: $15,208,680"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$19.18M",
+      "badge": "TO",
+      "detail": [
+       "$19,178,146 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "zaccharie-risacher",
+    "name": "Zaccharie Risacher",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$13.83M",
+      "badge": "",
+      "detail": [
+       "$13,826,040 scheduled cap charge.",
+       "Protected salary: $13,826,040"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$17.43M",
+      "badge": "",
+      "detail": [
+       "$17,434,637 scheduled cap charge.",
+       "Protected salary: $17,434,637"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "caleb-martin",
+    "name": "Caleb Martin",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$10.00M",
+      "badge": "",
+      "detail": [
+       "$10,001,494 scheduled cap charge.",
+       "Protected salary: $8,963,901"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$9.37M",
+      "badge": "PO",
+      "detail": [
+       "$9,371,351 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $9,371,351"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "naji-marshall",
+    "name": "Naji Marshall",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$9.43M",
+      "badge": "",
+      "detail": [
+       "$9,428,571 scheduled cap charge.",
+       "Protected salary: $9,428,571"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$18.20M",
+      "badge": "",
+      "detail": [
+       "$18,195,600 scheduled cap charge.",
+       "Protected salary: $18,195,600"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$17.32M",
+      "badge": "",
+      "detail": [
+       "$17,323,584 scheduled cap charge.",
+       "Protected salary: $17,323,584"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$16.68M",
+      "badge": "",
+      "detail": [
+       "$16,680,816 scheduled cap charge.",
+       "Protected salary: $16,680,816"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "max-christie",
+    "name": "Max Christie",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$8.29M",
+      "badge": "",
+      "detail": [
+       "$8,285,714 scheduled cap charge.",
+       "Protected salary: $8,285,714"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$8.86M",
+      "badge": "PO",
+      "detail": [
+       "$8,857,143 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $8,857,143"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "dereck-lively-ii",
+    "name": "Dereck Lively II",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.24M",
+      "badge": "",
+      "detail": [
+       "$7,239,131 scheduled cap charge.",
+       "Protected salary: $7,239,131"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "morez-johnson",
+    "name": "Morez Johnson Jr.",
+    "pos": "C",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$6.75M",
+      "badge": "",
+      "detail": [
+       "$6,754,800 scheduled cap charge.",
+       "Protected salary: $6,754,800"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$7.09M",
+      "badge": "",
+      "detail": [
+       "$7,093,080 scheduled cap charge.",
+       "Protected salary: $7,093,080"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$7.43M",
+      "badge": "TO",
+      "detail": [
+       "$7,430,640 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$9.47M",
+      "badge": "TO",
+      "detail": [
+       "$9,466,636 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "marcus-sasser",
+    "name": "Marcus Sasser",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$5.20M",
+      "badge": "",
+      "detail": [
+       "$5,198,983 scheduled cap charge.",
+       "Protected salary: $5,198,983"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "sergio-de-larrea",
+    "name": "Sergio de Larrea",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$3.18M",
+      "badge": "",
+      "detail": [
+       "$3,182,280 scheduled cap charge.",
+       "Protected salary: $3,182,280"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$3.34M",
+      "badge": "",
+      "detail": [
+       "$3,341,280 scheduled cap charge.",
+       "Protected salary: $3,341,280"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$3.50M",
+      "badge": "TO",
+      "detail": [
+       "$3,500,880 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$6.31M",
+      "badge": "TO",
+      "detail": [
+       "$6,305,086 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "tarik-biberovic",
+    "name": "Tarik Biberovic",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$3.00M",
+      "badge": "",
+      "detail": [
+       "$3,000,000 scheduled cap charge.",
+       "Protected salary: $3,000,000"
+      ]
+     },
+     {
+      "kind": "to",
+      "value": "$3.00M",
+      "badge": "TO",
+      "detail": [
+       "$3,000,000 scheduled cap charge.",
+       "Team option.",
+       "Protected salary: Not confirmed"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "moussa-cisse",
+    "name": "Moussa Cisse",
+    "pos": "F",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$2.19M",
+      "badge": "",
+      "detail": [
+       "$2,185,116 scheduled cap charge.",
+       "Protected salary: $2,185,116"
+      ]
+     },
+     {
+      "kind": "ng",
+      "value": "$2.57M",
+      "badge": "",
+      "detail": [
+       "$2,571,895 scheduled cap charge.",
+       "Protected salary: $0"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
+ },
+ "future": {
+  "heading": "Dollars Scheduled: Future Payroll Rankings",
+  "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
+  "seasons": [
+   {
+    "season": "2027–28",
+    "value": "$184.02M",
+    "rank": "#18 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$232.70M"
+     ],
+     [
+      "new-york-knicks",
+      "$221.29M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$221.23M"
+     ],
+     [
+      "boston-celtics",
+      "$219.68M"
+     ],
+     [
+      "indiana-pacers",
+      "$211.51M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.80M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$204.41M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$201.75M"
+     ],
+     [
+      "houston-rockets",
+      "$200.84M"
+     ],
+     [
+      "orlando-magic",
+      "$196.10M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$194.22M"
+     ],
+     [
+      "toronto-raptors",
+      "$190.72M"
+     ],
+     [
+      "miami-heat",
+      "$190.27M"
+     ],
+     [
+      "denver-nuggets",
+      "$189.98M"
+     ],
+     [
+      "washington-wizards",
+      "$189.86M"
+     ],
+     [
+      "utah-jazz",
+      "$189.12M"
+     ],
+     [
+      "detroit-pistons",
+      "$188.43M"
+     ],
+     [
+      "dallas-mavericks",
+      "$184.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$181.21M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$180.35M"
+     ],
+     [
+      "phoenix-suns",
+      "$176.21M"
+     ],
+     [
+      "chicago-bulls",
+      "$143.26M"
+     ],
+     [
+      "atlanta-hawks",
+      "$138.77M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$137.16M"
+     ],
+     [
+      "golden-state-warriors",
+      "$135.55M"
+     ],
+     [
+      "charlotte-hornets",
+      "$125.25M"
+     ],
+     [
+      "sacramento-kings",
+      "$123.54M"
+     ],
+     [
+      "brooklyn-nets",
+      "$118.83M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$108.25M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$90.82M"
+     ]
+    ]
+   },
+   {
+    "season": "2028–29",
+    "value": "$89.41M",
+    "rank": "#21 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$235.85M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$230.66M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$208.57M"
+     ],
+     [
+      "orlando-magic",
+      "$197.11M"
+     ],
+     [
+      "toronto-raptors",
+      "$192.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$188.72M"
+     ],
+     [
+      "boston-celtics",
+      "$183.22M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$170.36M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$167.65M"
+     ],
+     [
+      "utah-jazz",
+      "$162.54M"
+     ],
+     [
+      "detroit-pistons",
+      "$158.76M"
+     ],
+     [
+      "new-york-knicks",
+      "$144.73M"
+     ],
+     [
+      "phoenix-suns",
+      "$144.18M"
+     ],
+     [
+      "atlanta-hawks",
+      "$126.07M"
+     ],
+     [
+      "houston-rockets",
+      "$123.30M"
+     ],
+     [
+      "denver-nuggets",
+      "$122.32M"
+     ],
+     [
+      "miami-heat",
+      "$106.98M"
+     ],
+     [
+      "golden-state-warriors",
+      "$95.45M"
+     ],
+     [
+      "washington-wizards",
+      "$94.46M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$90.64M"
+     ],
+     [
+      "dallas-mavericks",
+      "$89.41M"
+     ],
+     [
+      "indiana-pacers",
+      "$88.44M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$84.93M"
+     ],
+     [
+      "charlotte-hornets",
+      "$84.58M"
+     ],
+     [
+      "chicago-bulls",
+      "$68.44M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$66.74M"
+     ],
+     [
+      "brooklyn-nets",
+      "$46.41M"
+     ],
+     [
+      "sacramento-kings",
+      "$45.50M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$36.88M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$26.67M"
+     ]
+    ]
+   },
+   {
+    "season": "2029–30",
+    "value": "$57.02M",
+    "rank": "#15 of 30",
+    "list": [
+     [
+      "oklahoma-city-thunder",
+      "$189.36M"
+     ],
+     [
+      "cleveland-cavaliers",
+      "$161.27M"
+     ],
+     [
+      "detroit-pistons",
+      "$140.78M"
+     ],
+     [
+      "houston-rockets",
+      "$129.79M"
+     ],
+     [
+      "orlando-magic",
+      "$128.87M"
+     ],
+     [
+      "san-antonio-spurs",
+      "$124.55M"
+     ],
+     [
+      "boston-celtics",
+      "$124.08M"
+     ],
+     [
+      "phoenix-suns",
+      "$123.66M"
+     ],
+     [
+      "los-angeles-lakers",
+      "$121.84M"
+     ],
+     [
+      "utah-jazz",
+      "$102.82M"
+     ],
+     [
+      "toronto-raptors",
+      "$96.14M"
+     ],
+     [
+      "washington-wizards",
+      "$78.85M"
+     ],
+     [
+      "atlanta-hawks",
+      "$74.65M"
+     ],
+     [
+      "minnesota-timberwolves",
+      "$66.86M"
+     ],
+     [
+      "dallas-mavericks",
+      "$57.02M"
+     ],
+     [
+      "new-york-knicks",
+      "$51.12M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$49.02M"
+     ],
+     [
+      "portland-trail-blazers",
+      "$47.33M"
+     ],
+     [
+      "sacramento-kings",
+      "$46.99M"
+     ],
+     [
+      "charlotte-hornets",
+      "$44.17M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$41.09M"
+     ],
+     [
+      "miami-heat",
+      "$31.74M"
+     ],
+     [
+      "golden-state-warriors",
+      "$30.90M"
+     ],
+     [
+      "denver-nuggets",
+      "$29.64M"
+     ],
+     [
+      "chicago-bulls",
+      "$23.24M"
+     ],
+     [
+      "memphis-grizzlies",
+      "$23.04M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$19.42M"
+     ],
+     [
+      "brooklyn-nets",
+      "$18.15M"
+     ],
+     [
+      "philadelphia-76ers",
+      "$16.86M"
+     ],
+     [
+      "indiana-pacers",
+      "$0.00M"
+     ]
+    ]
+   }
+  ]
+ },
+ "peers": {
+  "heading": "Where Does the Mavericks’ Payroll Rank in the NBA?",
+  "intro": "<p>Dallas Mavericks rank #23 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "rows": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "bar": 100,
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "bar": 99.99,
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "bar": 99.74,
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "bar": 98.76,
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "bar": 98.55,
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "bar": 97.49,
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$213.78M",
+    "bar": 96.79,
+    "change": {
+     "text": "+$26.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "cleveland-cavaliers",
+    "value": "$208.97M",
+    "bar": 94.62,
+    "change": {
+     "text": "−$3.17M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "philadelphia-76ers",
+    "value": "$207.19M",
+    "bar": 93.81,
+    "change": {
+     "text": "+$13.68M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "miami-heat",
+    "value": "$206.62M",
+    "bar": 93.55,
+    "change": {
+     "text": "+$20.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$206.30M",
+    "bar": 93.41,
+    "change": {
+     "text": "+$19.39M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "toronto-raptors",
+    "value": "$201.19M",
+    "bar": 91.09,
+    "change": {
+     "text": "+$14.22M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-lakers",
+    "value": "$200.90M",
+    "bar": 90.96,
+    "change": {
+     "text": "+$5.57M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "houston-rockets",
+    "value": "$200.41M",
+    "bar": 90.74,
+    "change": {
+     "text": "+$5.64M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "boston-celtics",
+    "value": "$198.72M",
+    "bar": 89.98,
+    "change": {
+     "text": "+$10.84M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "atlanta-hawks",
+    "value": "$198.65M",
+    "bar": 89.94,
+    "change": {
+     "text": "+$14.03M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "san-antonio-spurs",
+    "value": "$198.28M",
+    "bar": 89.78,
+    "change": {
+     "text": "+$15.32M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "sacramento-kings",
+    "value": "$198.13M",
+    "bar": 89.71,
+    "change": {
+     "text": "+$10.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "new-orleans-pelicans",
+    "value": "$196.67M",
+    "bar": 89.05,
+    "change": {
+     "text": "+$9.07M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "detroit-pistons",
+    "value": "$194.50M",
+    "bar": 88.06,
+    "change": {
+     "text": "+$8.52M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "washington-wizards",
+    "value": "$194.46M",
+    "bar": 88.05,
+    "change": {
+     "text": "+$7.76M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "portland-trail-blazers",
+    "value": "$192.09M",
+    "bar": 86.97,
+    "change": {
+     "text": "+$4.90M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "dallas-mavericks",
+    "value": "$189.07M",
+    "bar": 85.6,
+    "change": {
+     "text": "+$6.29M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "milwaukee-bucks",
+    "value": "$187.41M",
+    "bar": 84.85,
+    "change": {
+     "text": "+$5.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "utah-jazz",
+    "value": "$183.58M",
+    "bar": 83.12,
+    "change": {
+     "text": "+$10.46M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$183.07M",
+    "bar": 82.89,
+    "change": {
+     "text": "−$7.05M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "charlotte-hornets",
+    "value": "$170.73M",
+    "bar": 77.3,
+    "change": {
+     "text": "−$13.07M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "chicago-bulls",
+    "value": "$165.77M",
+    "bar": 75.06,
+    "change": {
+     "text": "−$17.11M",
+     "dir": "down",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "memphis-grizzlies",
+    "value": "$161.79M",
+    "bar": 73.26,
+    "change": {
+     "text": "+$3.15M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$160.06M",
+    "bar": 72.47,
+    "change": {
+     "text": "+$9.30M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "topTeams": {
+  "heading": "Explore the Highest-Payroll NBA Teams",
+  "teams": [
+   {
+    "slug": "new-york-knicks",
+    "value": "$220.86M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$13.41M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$220.84M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$15.72M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "orlando-magic",
+    "value": "$220.30M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$218.13M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.91M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "oklahoma-city-thunder",
+    "value": "$217.65M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$30.92M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   },
+   {
+    "slug": "minnesota-timberwolves",
+    "value": "$215.33M",
+    "label": "2026–27 Cap Payroll",
+    "change": {
+     "text": "+$21.28M",
+     "dir": "up",
+     "title": "vs 2025–26"
+    }
+   }
+  ]
+ },
+ "faq": {
+  "heading": "Common Questions About Mavericks Salaries",
+  "items": [
+   {
+    "q": "Who Is the Highest-Paid Player on the Dallas Mavericks?",
+    "a": "<p>Kyrie Irving has the largest current cap hit at $39,491,282. His listed cash salary is $39,491,282.</p>"
+   },
+   {
+    "q": "What Is the Dallas Mavericks Payroll?",
+    "a": "<p>The active roster cap payroll is $177,194,562 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+   },
+   {
+    "q": "How Much of the Salary Cap Does the Roster Use?",
+    "a": "<p>Standard-roster cap charges equal 107.42% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+   },
+   {
+    "q": "Are Future Contract Totals Fully Guaranteed?",
+    "a": "<p>No. Scheduled years can include player options, team options and conditional protection. The contract table identifies options where confirmed.</p>"
+   },
+   {
+    "q": "Why Are Salary and Cap Hit Different?",
+    "a": "<p>Incentives, contract rules and minimum-salary adjustments can make a player’s cash pay differ from the amount charged to the team’s salary cap.</p>"
+   },
+   {
+    "q": "Data References",
+    "a": "<ul><li><a href=\"https://www.spotrac.com/nba/dallas-mavericks/yearly\">www.spotrac.com</a></li><li><a href=\"https://www.nba.com/news/nba-salary-cap-2026-27-season\">www.nba.com</a></li><li><a href=\"https://www.nba.com/mavs/news/mavs-honor-co-founder-norm-sonju-the-visionary-who-brought-the-mavs-to-dallas\">www.nba.com</a></li><li><a href=\"https://www.nba.com/news/dallas-mavericks-nba-championship\">www.nba.com</a></li><li><a href=\"https://jjnba.com/repeater/\">Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0</a></li><li><a href=\"https://www.salaryswish.com/luxury-tax/2026\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/players/moussa-cisse\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2023\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2024\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls/2025\">www.salaryswish.com</a></li><li><a href=\"https://www.salaryswish.com/past-team-payrolls\">www.salaryswish.com</a></li></ul>"
+   }
+  ]
+ },
+ "footnote": "<p><a href=\"/methodology/\">Research methodology</a> · <a href=\"/contact/\">Report a correction</a></p>",
+ "references": [
+  {
+   "href": "https://www.spotrac.com/nba/dallas-mavericks/yearly",
+   "text": "www.spotrac.com"
+  },
+  {
+   "href": "https://www.nba.com/news/nba-salary-cap-2026-27-season",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/mavs/news/mavs-honor-co-founder-norm-sonju-the-visionary-who-brought-the-mavs-to-dallas",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://www.nba.com/news/dallas-mavericks-nba-championship",
+   "text": "www.nba.com"
+  },
+  {
+   "href": "https://jjnba.com/repeater/",
+   "text": "Taxpayer history: JJNBA / Jeremiah Thomas · CC BY 4.0"
+  },
+  {
+   "href": "https://www.salaryswish.com/luxury-tax/2026",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/players/moussa-cisse",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2023",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2024",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls/2025",
+   "text": "www.salaryswish.com"
+  },
+  {
+   "href": "https://www.salaryswish.com/past-team-payrolls",
+   "text": "www.salaryswish.com"
+  }
+ ]
+}

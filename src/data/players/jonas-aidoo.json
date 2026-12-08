@@ -1,0 +1,506 @@
+{
+ "slug": "jonas-aidoo",
+ "meta": {
+  "title": "Jonas Aidoo Salary 2026-27: Jazz Two-Way Contract",
+  "description": "Jonas Aidoo earns a prorated $569,637 salary on a two-way contract with the Utah Jazz in 2026-27, signed in November a month after Utah waived him from camp.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jonas-aidoo/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jonas Aidoo Salary 2026-27: Jazz Two-Way Contract",
+   "og:description": "Jonas Aidoo earns a prorated $569,637 salary on a two-way contract with the Utah Jazz in 2026-27, signed in November a month after Utah waived him from camp.",
+   "og:url": "https://nbasalaries.com/players/jonas-aidoo/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:30:03+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jonas-aidoo/",
+     "url": "https://nbasalaries.com/players/jonas-aidoo/",
+     "name": "Jonas Aidoo Salary 2026-27: Jazz Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-01T23:31:28+00:00",
+     "dateModified": "2026-12-02T23:30:03+00:00",
+     "description": "Jonas Aidoo earns a prorated $569,637 salary on a two-way contract with the Utah Jazz in 2026-27, signed in November a month after Utah waived him from camp.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jonas-aidoo/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jonas-aidoo/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jonas-aidoo/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jonas-aidoo/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jonas Aidoo"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/utah-jazz/#team",
+     "name": "Utah Jazz",
+     "url": "https://nbasalaries.com/teams/utah-jazz/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jonas-aidoo/#player",
+     "name": "Jonas Aidoo",
+     "url": "https://nbasalaries.com/players/jonas-aidoo/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643265/"
+     ],
+     "birthDate": "2002-12-10",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 569637
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/utah-jazz/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jonas Aidoo",
+ "wpId": 2296,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643265.png",
+ "nbaId": "1643265",
+ "team": {
+  "slug": "utah-jazz",
+  "name": "Utah Jazz"
+ },
+ "identity": [
+  "Center",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.018063070776256,
+  "base": 569637,
+  "annual": 569637,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jonas Aidoo Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$569,637",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $569,637 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jonas-aidoo",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jonas Aidoo’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.57M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#525 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.31%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#18 within Utah Jazz"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.57M",
+    "change": {
+     "text": "+$569,637",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jonas Aidoo’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$569,637",
+   "cap": "0.35%",
+   "payroll": "0.31%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Utah Jazz Salaries",
+  "cta": {
+   "href": "/teams/utah-jazz/",
+   "text": "Utah Jazz"
+  },
+  "players": [
+   "jaren-jackson-jr",
+   "lauri-markkanen",
+   "josh-green",
+   "darryn-peterson",
+   "jusuf-nurkic",
+   "ace-bailey",
+   "keyonte-george",
+   "josh-okogie",
+   "jaxson-hayes",
+   "brice-sensabaugh",
+   "svi-mykhailiuk",
+   "mo-bamba"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jonas Aidoo’s Career Earnings",
+  "intro": "<p>Aidoo has signed two contracts with Utah: a training camp deal in July 2026 and a two-way in November.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2026 Jazz Two-way",
+    "range": "$569,637 – $569,637",
+    "facts": [
+     [
+      "Signed",
+      "17 Nov 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$569,637"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$569,637",
+       "n": 569637,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.35%",
+       "n": 0.34531616563915,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.31%",
+       "n": 0.31180356954786,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Jonas Aidoo’s Salary in 2026-27?",
+  "html": "<p>Aidoo earns <strong>$570k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/utah-jazz/\">Utah</a>, the two-way rate prorated from his November 17 signing. It is his first NBA salary.</p><p>His career earnings come to <strong>$570k</strong>. Two-way contracts sit outside the salary cap, so his salary is not counted in the Jazz’s <strong>$182.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jonas Aidoo Beyond 2026?",
+  "html": "<p>The two-way contract covers this season. Utah can convert it to a standard deal at any point, and if it does not he becomes a restricted free agent in the summer of 2027.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jonas Aidoo Earn Over Time?",
+  "intro": "<p>A <strong>$570k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$47,470"
+   },
+   {
+    "label": "Per Week",
+    "value": "$10,955"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,561"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$65"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Jonas Aidoo’s Contract With the Jazz?",
+  "html": "<p>Aidoo signed a two-way contract with Utah on November 17, 2026 worth <strong>$570k</strong> for this season, the two-way rate prorated from the signing date. The length and protected amount were not disclosed.</p><p>The Jazz had signed him for training camp in July and waived him on October 17. They waived Trey Alexander to open the two-way spot this time.</p>"
+ },
+ "proportions": {
+  "heading": "Jonas Aidoo’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.34531616563915,
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.31180356954786,
+    "value": "0.31%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Aidoo's <strong>$570k</strong> takes up <strong>0.35%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Jazz's <strong>$182.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Jazz Two-way",
+   "value": "$569,637",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "17 Nov 2026"
+    ],
+    [
+     "Starts",
+     "17 Nov 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jonas Aidoo",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-11"
+    ],
+    [
+     "College",
+     "Arkansas"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Utah Jazz"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jonas Aidoo’s Net Worth in 2026?",
+  "html": "<p>Aidoo’s net worth is estimated at around <strong>$230k</strong>, taken from his <strong>$570k</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Tennessee, where he made the All-SEC second team in 2023-24, and finished at Arkansas. Utah is the first NBA club to pay him a salary.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$230k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Jonas Aidoo on a Two-Way Contract?",
+  "html": "<p>Aidoo is paid <strong>$570k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He went undrafted in 2025 after three seasons at Tennessee and one at Arkansas.</li><li>He won a G League title with the Greensboro Swarm in 2025-26.</li><li>Utah had him in camp and waived him on October 17, 2026.</li><li>The Jazz waived two-way guard Trey Alexander to bring him back in November.</li><li>He is 6’11” and plays center.</li></ul>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

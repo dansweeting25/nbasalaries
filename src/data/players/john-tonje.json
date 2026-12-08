@@ -1,0 +1,506 @@
+{
+ "slug": "john-tonje",
+ "meta": {
+  "title": "John Tonje Salary 2026 | Trail Blazers Pay Explained",
+  "description": "John Tonje's salary is $678,882 with the Trail Blazers in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/john-tonje/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "John Tonje Salary 2026 | Trail Blazers Pay Explained",
+   "og:description": "John Tonje's salary is $678,882 with the Trail Blazers in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+   "og:url": "https://nbasalaries.com/players/john-tonje/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:35:32+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642910.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642910.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/john-tonje/",
+     "url": "https://nbasalaries.com/players/john-tonje/",
+     "name": "John Tonje Salary 2026 | Trail Blazers Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:42:59+00:00",
+     "dateModified": "2026-12-02T00:35:32+00:00",
+     "description": "John Tonje's salary is $678,882 with the Trail Blazers in 2026-27, on a two-way contract. See the contract, its guarantees and his career earnings.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/john-tonje/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/john-tonje/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/john-tonje/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/john-tonje/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "John Tonje"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team",
+     "name": "Portland Trail Blazers",
+     "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/john-tonje/#player",
+     "name": "John Tonje",
+     "url": "https://nbasalaries.com/players/john-tonje/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642910.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642910/"
+     ],
+     "birthDate": "2001-04-23",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "John Tonje",
+ "wpId": 1461,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642910.png",
+ "nbaId": "1642910",
+ "team": {
+  "slug": "portland-trail-blazers",
+  "name": "Portland Trail Blazers"
+ },
+ "identity": [
+  "Guard",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, John Tonje Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/john-tonje",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "John Tonje’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Portland Trail Blazers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing John Tonje’s Salary Trajectory",
+ "graphIntro": "<p>Tonje's chart starts at <strong>$679k</strong> this season. His first year, 2025-26, was split between Utah and Boston with no single published figure.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.35%",
+   "draft": "2025 round 2, 53 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Portland Trail Blazers Salaries",
+  "cta": {
+   "href": "/teams/portland-trail-blazers/",
+   "text": "Portland Trail Blazers"
+  },
+  "players": [
+   "ja-morant",
+   "jrue-holiday",
+   "shaedon-sharpe",
+   "toumani-camara",
+   "robert-williams-iii",
+   "scoot-henderson",
+   "damian-lillard",
+   "deni-avdija",
+   "donovan-clingan",
+   "yang-hansen",
+   "micah-potter",
+   "vit-krejci"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "John Tonje’s Career Earnings Since 2025",
+  "intro": "<p>Tonje has signed four contracts in two seasons, one at Utah, two at Boston and one at Portland.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2026 Two-way (July 24)",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "24 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.35%",
+       "n": 0.35390760877274,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is John Tonje’s Salary in 2026-27?",
+  "html": "<p>Tonje earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with two teammates at the bottom of the <a href=\"/teams/portland-trail-blazers/\">Portland</a> salary list.</p><p>It is the first full published figure of his career. The salary is not counted in the club’s <strong>$191.82m</strong> payroll and sits outside the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for John Tonje Beyond 2026?",
+  "html": "<p>The contract covers this season and next. Only <strong>$91k</strong> of this season is guaranteed, and the following season carries none.</p>"
+ },
+ "time": {
+  "heading": "How Much Does John Tonje Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is John Tonje’s Contract With the Trail Blazers?",
+  "html": "<p>Tonje signed a two-way contract with Portland in 2026 covering two seasons, of which <strong>$91k</strong> is guaranteed.</p><p>A two-way contract pays a fixed league-wide rate, <strong>$678,882</strong> in 2026-27, and lets a player move between the NBA and its development league. The second season carries no compensation protection at all.</p>"
+ },
+ "proportions": {
+  "heading": "John Tonje’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.35390760877274,
+    "value": "0.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Tonje's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way (July 24)",
+   "value": "$0",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "24 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "John Tonje",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Colorado State; Missouri; Wisconsin"
+    ],
+    [
+     "Draft",
+     "2025 · Round 2 · No. 53"
+    ],
+    [
+     "Team",
+     "Portland Trail Blazers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is John Tonje’s Estimated Net Worth?",
+  "html": "<p>Tonje’s net worth is estimated at around <strong>$270k</strong>, taken from the <strong>$679k</strong> recorded against his name. His first season carries no published total, so the real figure is higher.</p><p>He played at Colorado State, then Missouri, then Wisconsin, and <a href=\"/teams/utah-jazz/\">Utah</a> took him 53rd in 2025, two months after he turned 24.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$270k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is John Tonje on a Two-Way Contract?",
+  "html": "<p>Tonje is paid <strong>$679k</strong> because the two-way rate is fixed league-wide, and a late second-round pick has no route to anything above it.</p><ul><li>He went 53rd in 2025, near the end of the draft.</li><li>He signed four contracts across his first two seasons.</li><li>One was a ten-day deal at <a href=\"/teams/boston-celtics/\">Boston</a> worth <strong>$73k</strong>.</li><li>The rate is <strong>$678,882</strong> for every two-way player this season.</li><li>Only <strong>$91k</strong> of it is guaranteed.</li></ul><p>He played at three colleges before reaching the NBA at 24.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

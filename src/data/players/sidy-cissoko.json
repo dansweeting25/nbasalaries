@@ -1,0 +1,578 @@
+{
+ "slug": "sidy-cissoko",
+ "meta": {
+  "title": "Sidy Cissoko Salary 2026 | Trail Blazers Latest Figures",
+  "description": "Sidy Cissoko takes a $2,497,812 salary from the Trail Blazers this season, fully guaranteed. His current deal is worth $3,184,055 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/sidy-cissoko/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Sidy Cissoko Salary 2026 | Trail Blazers Latest Figures",
+   "og:description": "Sidy Cissoko takes a $2,497,812 salary from the Trail Blazers this season, fully guaranteed. His current deal is worth $3,184,055 over its full term.",
+   "og:url": "https://nbasalaries.com/players/sidy-cissoko/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:47:49+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631321.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631321.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/sidy-cissoko/",
+     "url": "https://nbasalaries.com/players/sidy-cissoko/",
+     "name": "Sidy Cissoko Salary 2026 | Trail Blazers Latest Figures",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:40:51+00:00",
+     "dateModified": "2026-10-21T23:47:49+00:00",
+     "description": "Sidy Cissoko takes a $2,497,812 salary from the Trail Blazers this season, fully guaranteed. His current deal is worth $3,184,055 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/sidy-cissoko/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/sidy-cissoko/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/sidy-cissoko/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/sidy-cissoko/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sidy Cissoko"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team",
+     "name": "Portland Trail Blazers",
+     "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/sidy-cissoko/#player",
+     "name": "Sidy Cissoko",
+     "url": "https://nbasalaries.com/players/sidy-cissoko/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631321.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631321/"
+     ],
+     "birthDate": "2004-04-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2497812
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Sidy Cissoko",
+ "wpId": 1459,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631321.png",
+ "nbaId": "1631321",
+ "team": {
+  "slug": "portland-trail-blazers",
+  "name": "Portland Trail Blazers"
+ },
+ "identity": [
+  "Guard",
+  "#91"
+ ],
+ "ticker": {
+  "rate": 0.079205098934551,
+  "base": 3617375,
+  "annual": 2497812,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Sidy Cissoko Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,617,375",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,617,375 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/sidy-cissoko",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Sidy Cissoko’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.50M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#384 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.51%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#13 within Portland Trail Blazers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.62M",
+    "change": {
+     "text": "+$2,497,812",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Sidy Cissoko’s Salary Trajectory",
+ "graphIntro": "<p>See how Cissoko's pay has moved from <strong>$1.12m</strong> as a rookie in 2023-24 to <strong>$2.5m</strong> this season. Two seasons are missing because he was paid by more than one club or on a two-way contract with no published figure.</p>",
+ "graph": [
+  {
+   "season": "2023-24",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,119,563",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2023 round 2, 44 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$2,497,812",
+   "cap": "1.51%",
+   "payroll": "1.30%",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Portland Trail Blazers Salaries",
+  "cta": {
+   "href": "/teams/portland-trail-blazers/",
+   "text": "Portland Trail Blazers"
+  },
+  "players": [
+   "ja-morant",
+   "jrue-holiday",
+   "shaedon-sharpe",
+   "toumani-camara",
+   "robert-williams-iii",
+   "scoot-henderson",
+   "damian-lillard",
+   "deni-avdija",
+   "donovan-clingan",
+   "yang-hansen",
+   "micah-potter",
+   "vit-krejci"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Sidy Cissoko’s Career Earnings Since 2023",
+  "intro": "<p>Cissoko has signed three contracts in four seasons, one at San Antonio and two at Portland.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2026-27",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2026 Rest-of-season",
+    "range": "$2,497,812 – $2,497,812",
+    "facts": [
+     [
+      "Signed",
+      "20 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,184,055"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$2,497,812",
+       "n": 2497812,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.51%",
+       "n": 1.5141833524288,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.30%",
+       "n": 1.302133024714,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2023 Rookie",
+    "range": "$1,119,563 – $1,119,563",
+    "facts": [
+     [
+      "Signed",
+      "27 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$5,233,097"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "19",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,119,563",
+       "n": 1119563,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308099484638,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Sidy Cissoko’s Salary at Portland in 2026-27?",
+  "html": "<p>Cissoko earns <strong>$2.5m</strong> in 2026-27, thirteenth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the second year of a contract signed mid-season.</p><p>His published career earnings come to <strong>$3.62m</strong> across four seasons, because two carry no published figure. The salary is <strong>1.30%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Sidy Cissoko Beyond 2026?",
+  "html": "<p>The contract ends after this season and he reaches free agency in 2027 at 23. All of it is now guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Sidy Cissoko Earn Over Time?",
+  "intro": "<p>A <strong>$2.5m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$208,151"
+   },
+   {
+    "label": "Per Week",
+    "value": "$48,035"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,843"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$285"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Sidy Cissoko’s Contract Expire?",
+  "html": "<p>Cissoko signed a contract worth <strong>$3.18m</strong> with Portland in 2026 at the veteran minimum, all of it guaranteed.</p><p>This season started non-guaranteed and locked in fully on July 15, 2026. He reaches free agency in 2027 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "Sidy Cissoko’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.5141833524288,
+    "value": "1.51%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.302133024714,
+    "value": "1.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Cissoko's <strong>$2.5m</strong> takes up <strong>1.51%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.30%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rest-of-season",
+   "value": "$3,184,055",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Feb 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$3,184,055"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Sidy Cissoko",
+   "value": "#91",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2023 · Round 2 · No. 44"
+    ],
+    [
+     "Team",
+     "Portland Trail Blazers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Sidy Cissoko’s Net Worth?",
+  "html": "<p>Cissoko’s net worth is estimated at around <strong>$1.45m</strong>, taken from his <strong>$3.62m</strong> in published career earnings. Two of his four seasons carry no published salary, so the real figure is higher.</p><p>He is French and never played college basketball. <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> took him 44th in 2023, two months after he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Sidy Cissoko on a Rest-of-Season Contract?",
+  "html": "<p>Cissoko is paid <strong>$2.5m</strong> because a second-round pick whose first contract was partly written off against an international buyout ends up on the minimum.</p><ul><li>He went 44th in 2023 and his first contract was worth <strong>$5.23m</strong>.</li><li>Two of its seasons carried reductions of <strong>$263,958</strong> towards a buyout of his European contract.</li><li>He spent 2024-25 and part of 2025-26 on a two-way contract.</li><li>The current deal is <strong>$3.18m</strong>, fully guaranteed since July 2026.</li><li>He is 22 and on his third club.</li></ul><p>He arrived at 19 from the French league.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

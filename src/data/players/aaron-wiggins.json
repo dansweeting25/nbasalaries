@@ -1,0 +1,770 @@
+{
+ "slug": "aaron-wiggins",
+ "meta": {
+  "title": "Aaron Wiggins Salary 2026 | Atlanta Contract and Pay",
+  "description": "How much is Aaron Wiggins's salary? $8,831,776 at the Atlanta Hawks for 2026-27, with 2027-28 also under contract, on a deal worth $45,000,000.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/aaron-wiggins/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Aaron Wiggins Salary 2026 | Atlanta Contract and Pay",
+   "og:description": "How much is Aaron Wiggins's salary? $8,831,776 at the Atlanta Hawks for 2026-27, with 2027-28 also under contract, on a deal worth $45,000,000.",
+   "og:url": "https://nbasalaries.com/players/aaron-wiggins/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T01:06:41+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630598.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630598.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/aaron-wiggins/",
+     "url": "https://nbasalaries.com/players/aaron-wiggins/",
+     "name": "Aaron Wiggins Salary 2026 | Atlanta Contract and Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:01:29+00:00",
+     "dateModified": "2026-10-12T01:06:41+00:00",
+     "description": "How much is Aaron Wiggins's salary? $8,831,776 at the Atlanta Hawks for 2026-27, with 2027-28 also under contract, on a deal worth $45,000,000.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/aaron-wiggins/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/aaron-wiggins/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/aaron-wiggins/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/aaron-wiggins/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Aaron Wiggins"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/atlanta-hawks/#team",
+     "name": "Atlanta Hawks",
+     "url": "https://nbasalaries.com/teams/atlanta-hawks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/aaron-wiggins/#player",
+     "name": "Aaron Wiggins",
+     "url": "https://nbasalaries.com/players/aaron-wiggins/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630598.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630598/"
+     ],
+     "birthDate": "1999-01-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 8831776
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/atlanta-hawks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Aaron Wiggins",
+ "wpId": 1197,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630598.png",
+ "nbaId": "1630598",
+ "team": {
+  "slug": "atlanta-hawks",
+  "name": "Atlanta Hawks"
+ },
+ "identity": [
+  "Guard",
+  "#2"
+ ],
+ "ticker": {
+  "rate": 0.2800537798072,
+  "base": 33848210,
+  "annual": 8831776,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Aaron Wiggins Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$33,848,210",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $33,848,210 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/aaron-wiggins",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Aaron Wiggins’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$8.83M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#191 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "4.56%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Atlanta Hawks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$33.85M",
+    "change": {
+     "text": "+$8,831,776",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Aaron Wiggins’s Salary Trajectory",
+ "graphIntro": "<p>See how Wiggins's pay has moved from <strong>$1m</strong> as a rookie in 2021-22 to a peak of <strong>$10.51m</strong> in 2024-25 and <strong>$8.83m</strong> this season. The step at 2024-25 is the five-year contract starting, and it pays less every year after that.</p>",
+ "graph": [
+  {
+   "season": "2021-22",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$1,000,000",
+   "cap": "0.89%",
+   "payroll": "Not verified",
+   "draft": "2021 round 2, 55 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$1,563,518",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 563518,
+    "cap": 0.3748506395015647,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$1,836,096",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 272578,
+    "cap": 0.08544259923263886,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$10,514,017",
+   "cap": "7.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 8677921,
+    "cap": 6.128739860758635,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$10,102,803",
+   "cap": "6.53%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -411214,
+    "cap": -0.9457866348548807,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Atlanta Hawks",
+   "teamSlug": "atlanta-hawks",
+   "color": "#E03A3E",
+   "salary": "$8,831,776",
+   "cap": "5.35%",
+   "payroll": "4.56%",
+   "delta": {
+    "salary": -1271027,
+    "cap": -1.1789584072877473,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Atlanta Hawks Salaries",
+  "cta": {
+   "href": "/teams/atlanta-hawks/",
+   "text": "Atlanta Hawks"
+  },
+  "players": [
+   "jalen-johnson",
+   "dyson-daniels",
+   "cj-mccollum",
+   "luguentz-dort",
+   "onyeka-okongwu",
+   "nickeil-alexander-walker",
+   "jock-landale",
+   "corey-kispert",
+   "dorian-finney-smith",
+   "kingston-flemings",
+   "zuby-ejiofor",
+   "asa-newell"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Aaron Wiggins’s Career Earnings Since 2021",
+  "intro": "<p>Wiggins has signed three contracts in six seasons, all of them at Oklahoma City.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2028-29",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2024 Free Agent",
+    "range": "$8,831,776 – $10,514,017",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$45,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "25",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$10,514,017",
+       "n": 10514017,
+       "ch": {
+        "text": "+$8,677,921",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "7.48%",
+       "n": 7.4786020143967,
+       "ch": {
+        "text": "+6.13 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "26",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$10,102,803",
+       "n": 10102803,
+       "ch": {
+        "text": "−$411,214",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "6.53%",
+       "n": 6.5328153795418,
+       "ch": {
+        "text": "−0.95 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "27",
+      "team": "atlanta-hawks",
+      "short": "ATL",
+      "salary": {
+       "v": "$8,831,776",
+       "n": 8831776,
+       "ch": {
+        "text": "−$1,271,027",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.35%",
+       "n": 5.353856972254,
+       "ch": {
+        "text": "−1.18 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "4.56%",
+       "n": 4.5644274315981,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2024-25",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2022 Rest-of-season",
+    "range": "$1,000,000 – $1,836,096",
+    "facts": [
+     [
+      "Signed",
+      "12 Feb 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$6,388,212"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "22",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$1,000,000",
+       "n": 1000000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.89%",
+       "n": 0.88956891490384,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "23",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$1,563,518",
+       "n": 1563518,
+       "ch": {
+        "text": "+$563,518",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644195544054,
+       "ch": {
+        "text": "+0.37 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "24",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$1,836,096",
+       "n": 1836096,
+       "ch": {
+        "text": "+$272,578",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.349862153638,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Aaron Wiggins’s Salary With the Hawks?",
+  "html": "<p>Wiggins earns <strong>$8.83m</strong> in 2026-27, tenth at <a href=\"/teams/atlanta-hawks/\">Atlanta</a> and the third year of his contract. It falls from <strong>$10.1m</strong> last season.</p><p>His career earnings reach <strong>$33.85m</strong> across six seasons. The salary is <strong>4.56%</strong> of the club’s <strong>$193.49m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Aaron Wiggins Beyond 2026?",
+  "html": "<p>Two seasons remain after this one, worth <strong>$15.98m</strong> between them, and the second is a club option. If Atlanta exercises it he reaches unrestricted free agency in 2029 at 30, and if it declines it, in 2028 at 29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Aaron Wiggins Earn Over Time?",
+  "intro": "<p>A <strong>$8.83m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$735,981"
+   },
+   {
+    "label": "Per Week",
+    "value": "$169,842"
+   },
+   {
+    "label": "Per Day",
+    "value": "$24,197"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,008"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$17"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Aaron Wiggins’s Contract Worth?",
+  "html": "<p>Wiggins is in the third year of a five-year contract worth <strong>$45m</strong> that he signed with <a href=\"/teams/oklahoma-city-thunder/\">Oklahoma City</a> in 2024 under Bird rights, with <strong>$1.64m</strong> of incentives on top. The last season is a club option, so <strong>$37.01m</strong> of it is guaranteed.</p><p>Atlanta took the contract on this summer. He becomes an unrestricted free agent in 2029 at 30, or in 2028 at 29 if Atlanta declines the option.</p>"
+ },
+ "proportions": {
+  "heading": "Aaron Wiggins’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.353856972254,
+    "value": "5.35%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 4.5644274315981,
+    "value": "4.56%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wiggins's <strong>$8.83m</strong> takes up <strong>5.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.56%</strong> of the Hawks' <strong>$193.49m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$45,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$37,009,345"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Aaron Wiggins",
+   "value": "#2",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Maryland"
+    ],
+    [
+     "Draft",
+     "2021 · Round 2 · No. 55"
+    ],
+    [
+     "Team",
+     "Atlanta Hawks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Aaron Wiggins’s Net Worth?",
+  "html": "<p>Wiggins’s net worth is estimated at around <strong>$13.54m</strong>, taken from his <strong>$33.85m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Maryland and Oklahoma City took him 55th in 2021, five picks from the end of the draft. He won the championship there in 2025.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$14M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Hawks Pay Aaron Wiggins $8.83m?",
+  "html": "<p>Wiggins is paid <strong>$8.83m</strong> because a 55th pick who turns into a rotation player is the cheapest thing a club can own, and Oklahoma City locked five years of it in early.</p><ul><li>He went 55th in 2021 and started on a two-way contract that published no salary.</li><li>His first three seasons paid him <strong>$4.4m</strong> in total.</li><li>Oklahoma City gave him <strong>$45m</strong> over five years in 2024, and his pay went from <strong>$1.84m</strong> to <strong>$10.51m</strong>.</li><li>The contract pays less each season, which is how a club spreads the cost of a long deal.</li><li>He won a championship in 2025 and has never started most of a season.</li></ul><p>Oklahoma City declined a club option on him in June 2024 and signed him to a contract worth seven times as much that summer.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

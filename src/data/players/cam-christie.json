@@ -1,0 +1,626 @@
+{
+ "slug": "cam-christie",
+ "meta": {
+  "title": "Cam Christie 2026 Salary and LA Clippers Contract Details",
+  "description": "Cam Christie's salary for 2026-27 is $678,882 on a two-way contract with the Clippers, who waived him and re-signed him to the deal in October 2026.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/cam-christie/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Cam Christie 2026 Salary and LA Clippers Contract Details",
+   "og:description": "Cam Christie's salary for 2026-27 is $678,882 on a two-way contract with the Clippers, who waived him and re-signed him to the deal in October 2026.",
+   "og:url": "https://nbasalaries.com/players/cam-christie/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T22:22:37+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642353.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642353.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/cam-christie/",
+     "url": "https://nbasalaries.com/players/cam-christie/",
+     "name": "Cam Christie 2026 Salary and LA Clippers Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T04:42:02+00:00",
+     "dateModified": "2026-10-21T22:22:37+00:00",
+     "description": "Cam Christie's salary for 2026-27 is $678,882 on a two-way contract with the Clippers, who waived him and re-signed him to the deal in October 2026.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/cam-christie/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/cam-christie/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/cam-christie/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/cam-christie/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cam Christie"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/cam-christie/#player",
+     "name": "Cam Christie",
+     "url": "https://nbasalaries.com/players/cam-christie/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642353.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642353/"
+     ],
+     "birthDate": "2005-07-24",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Cam Christie",
+ "wpId": 1134,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642353.png",
+ "nbaId": "1642353",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Guard",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 3791412,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Cam Christie Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,791,412",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,791,412 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/cam-christie",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Cam Christie’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.79M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Cam Christie’s Salary Trajectory",
+ "graphIntro": "<p>See how Christie's pay has moved from <strong>$1.16m</strong> as a rookie in 2024-25 to <strong>$679k</strong> this season on a two-way deal. His second-round contract rose in small steps until the Clippers ended it before this season's salary was guaranteed.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,157,153",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2024 round 2, 46 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$1,955,377",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 798224,
+    "cap": 0.44133223007117195,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.38%",
+   "delta": {
+    "salary": -1276495,
+    "cap": -0.8528722376918519,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "rui-hachimura",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Cam Christie’s Career Earnings Since 2024",
+  "intro": "<p>Christie has signed two contracts in three seasons, both with the Clippers: the deal that followed the 2024 draft and a two-way contract in October 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "17 Oct 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "−$1,276,495",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "−0.85 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.38%",
+       "n": 0.3752478309835,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2024-25 to 2025-26 (waived October 14, 2026)",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2024 Rookie",
+    "range": "$1,157,153 – $1,955,377",
+    "facts": [
+     [
+      "Signed",
+      "5 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$7,895,796"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "19",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,157,153",
+       "n": 1157153,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308091729024,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "20",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$1,955,377",
+       "n": 1955377,
+       "ch": {
+        "text": "+$798,224",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644131473614,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Cam Christie’s Salary in 2026-27?",
+  "html": "<p>Christie earns <strong>$679k</strong> in 2026-27 on a two-way contract with the <a href=\"/teams/los-angeles-clippers/\">Clippers</a>, the fixed league-wide rate. The club waived him from his rookie contract on October 14, 2026, before this season’s <strong>$2.3m</strong> became guaranteed, and re-signed him on a two-way deal on October 17.</p><p>His career earnings come to <strong>$3.79m</strong> across three seasons, all with the Clippers. Two-way contracts sit outside the salary cap, so it is not counted in the Clippers’ <strong>$180.92m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Cam Christie Beyond 2026?",
+  "html": "<p>The Clippers can convert the two-way contract to a standard deal at any point this season. The length of the two-way deal was not reported.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Cam Christie Earn Over Time?",
+  "intro": "<p>A <strong>$679k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Cam Christie’s Contract Worth?",
+  "html": "<p>Christie signed a two-way contract with the Clippers on October 17, 2026, at the two-way rate of <strong>$678,882</strong>. It allows him up to 50 games with the NBA club.</p><p>It replaced the four-year contract worth <strong>$7.9m</strong> he signed on July 5, 2024 under the second-round exception. Only the first two seasons, <strong>$3.11m</strong>, were guaranteed, and the Clippers waived him on October 14, 2026, before this season’s salary became guaranteed.</p>"
+ },
+ "proportions": {
+  "heading": "Cam Christie’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.3752478309835,
+    "value": "0.38%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Christie's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "17 Oct 2026"
+    ],
+    [
+     "Starts",
+     "17 Oct 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Cam Christie",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-5"
+    ],
+    [
+     "College",
+     "Minnesota"
+    ],
+    [
+     "Draft",
+     "2024 · Round 2 · No. 46"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Cam Christie’s Net Worth in 2026?",
+  "html": "<p>Christie’s net worth is estimated at around <strong>$1.52m</strong>, taken from his <strong>$3.79m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played one season at Minnesota and the Clippers took him 46th in 2024, a month before he turned 19. His older brother Max was drafted two years earlier and plays in the same league.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Cam Christie Paid a Two-Way Salary?",
+  "html": "<p>Christie is paid <strong>$679k</strong> because the Clippers moved him from a non-guaranteed second-round contract to the fixed two-way rate before the season.</p><ul><li>He went 46th in 2024, so his rookie deal was worth less than <strong>$8m</strong> over four years.</li><li>He was 18 on draft night, which is as young as a player can enter the league.</li><li>Only the first two seasons of that deal were guaranteed.</li><li>The Clippers waived him on October 14, 2026 and re-signed him three days later.</li><li>The two-way rate is <strong>$678,882</strong> for every two-way player this season.</li></ul><p>He turned 21 in July and has already played two NBA seasons.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

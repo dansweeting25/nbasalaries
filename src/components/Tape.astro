@@ -1,0 +1,17 @@
+---
+// Ticker tape of the top earners; the list is doubled so the marquee loops seamlessly.
+import { playerRows } from '../lib/data';
+import { short } from '../lib/format';
+const top = playerRows.slice(0, 24);
+---
+<div class="tape" role="region" aria-label="Highest NBA salaries, 2026–27">
+  <div class="tape-in">
+    {[0, 1].map((copy) => (
+      <ul aria-hidden={copy === 1 ? 'true' : undefined}>
+        {top.map((p) => (
+          <li><a href={`/players/${p.slug}/`} tabindex={copy === 1 ? -1 : undefined}><span class="r">#{p.rank}</span><img src={`/img/p/${p.nba}-t.avif`} alt="" width="24" height="24" loading="lazy" decoding="async" />{p.name}<b>{short(p.salary || 0)}</b></a></li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</div>

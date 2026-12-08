@@ -1,0 +1,602 @@
+{
+ "slug": "bronny-james",
+ "meta": {
+  "title": "Bronny James Salary 2026: Full Lakers Contract Breakdown",
+  "description": "Bronny James's salary is $2,296,271 at the Lakers in 2026-27, due for free agency in 2028. The $7,895,796 deal carries $4,371,403 guaranteed.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/bronny-james/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Bronny James Salary 2026: Full Lakers Contract Breakdown",
+   "og:description": "Bronny James's salary is $2,296,271 at the Lakers in 2026-27, due for free agency in 2028. The $7,895,796 deal carries $4,371,403 guaranteed.",
+   "og:url": "https://nbasalaries.com/players/bronny-james/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:28:24+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642355.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642355.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/bronny-james/",
+     "url": "https://nbasalaries.com/players/bronny-james/",
+     "name": "Bronny James Salary 2026: Full Lakers Contract Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:54:38+00:00",
+     "dateModified": "2026-10-22T01:28:24+00:00",
+     "description": "Bronny James's salary is $2,296,271 at the Lakers in 2026-27, due for free agency in 2028. The $7,895,796 deal carries $4,371,403 guaranteed.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/bronny-james/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/bronny-james/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/bronny-james/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/bronny-james/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Bronny James"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-lakers/#team",
+     "name": "Los Angeles Lakers",
+     "url": "https://nbasalaries.com/teams/los-angeles-lakers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/bronny-james/#player",
+     "name": "Bronny James",
+     "url": "https://nbasalaries.com/players/bronny-james/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642355.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642355/"
+     ],
+     "birthDate": "2004-10-06",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2296271
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-lakers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Bronny James",
+ "wpId": 1183,
+ "accent": "#552583",
+ "accentText": "#552583",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642355.png",
+ "nbaId": "1642355",
+ "team": {
+  "slug": "los-angeles-lakers",
+  "name": "Los Angeles Lakers"
+ },
+ "identity": [
+  "Guard",
+  "#9"
+ ],
+ "ticker": {
+  "rate": 0.072814275748351,
+  "base": 5408801,
+  "annual": 2296271,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Bronny James Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,408,801",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,408,801 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/bronny-james",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Bronny James’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.30M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#404 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.17%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#14 within Los Angeles Lakers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.41M",
+    "change": {
+     "text": "+$2,296,271",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Bronny James’s Salary Trajectory",
+ "graphIntro": "<p>See how James's pay has moved from <strong>$1.16m</strong> as a rookie in 2024-25 to <strong>$2.3m</strong> this season. Second-round contracts start low and rise in fixed steps.</p>",
+ "graph": [
+  {
+   "season": "2024-25",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$1,157,153",
+   "cap": "0.82%",
+   "payroll": "Not verified",
+   "draft": "2024 round 2, 55 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$1,955,377",
+   "cap": "1.26%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 798224,
+    "cap": 0.44133223007117195,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$2,296,271",
+   "cap": "1.39%",
+   "payroll": "1.17%",
+   "delta": {
+    "salary": 340894,
+    "cap": 0.12759526674859156,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Los Angeles Lakers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-lakers/",
+   "text": "Los Angeles Lakers"
+  },
+  "players": [
+   "luka-doncic",
+   "austin-reaves",
+   "walker-kessler",
+   "quentin-grimes",
+   "sandro-mamukelashvili",
+   "jarred-vanderbilt",
+   "collin-sexton",
+   "jaden-hardy",
+   "jake-laravia",
+   "kevon-looney",
+   "cameron-carr",
+   "matisse-thybulle"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Bronny James’s Career Earnings Since 2024",
+  "intro": "<p>James has signed one contract in three seasons, the deal the Lakers gave him after the 2024 draft.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2024 Rookie",
+    "range": "$1,157,153 – $2,296,271",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "second-round-exception"
+     ],
+     [
+      "Contract Base Value",
+      "$7,895,796"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "19",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$1,157,153",
+       "n": 1157153,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.82%",
+       "n": 0.82308091729024,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "20",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$1,955,377",
+       "n": 1955377,
+       "ch": {
+        "text": "+$798,224",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.26%",
+       "n": 1.2644131473614,
+       "ch": {
+        "text": "+0.44 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$2,296,271",
+       "n": 2296271,
+       "ch": {
+        "text": "+$340,894",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.39%",
+       "n": 1.39200841411,
+       "ch": {
+        "text": "+0.13 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.17%",
+       "n": 1.1674198635681,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Bronny James’s 2026-27 Salary?",
+  "html": "<p>James earns <strong>$2.3m</strong> in 2026-27, fourteenth on the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> payroll and the third year of his rookie contract. It rises from <strong>$1.96m</strong> last season.</p><p>His career earnings come to <strong>$5.41m</strong> across three seasons, all with the Lakers. The salary is <strong>1.17%</strong> of the club’s <strong>$196.70m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Bronny James Beyond 2026?",
+  "html": "<p>One season remains after this one, a club option worth about <strong>$2.49m</strong> with a deadline of June 29, 2027. He would reach restricted free agency in 2028 at 23.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Bronny James Earn Over Time?",
+  "intro": "<p>A <strong>$2.3m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$191,356"
+   },
+   {
+    "label": "Per Week",
+    "value": "$44,159"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,291"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$262"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$4"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Bronny James’s Contract With the Lakers Include?",
+  "html": "<p>James signed a four-year contract worth <strong>$7.9m</strong> with the Lakers on July 3, 2024 under the second-round exception, of which <strong>$4.37m</strong> is guaranteed.</p><p>This season became fully guaranteed on June 29, 2026. The last year is a club option with a deadline of June 29, 2027, and he reaches free agency in 2028 at 23.</p>"
+ },
+ "proportions": {
+  "heading": "Bronny James’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.39200841411,
+    "value": "1.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.1674198635681,
+    "value": "1.17%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>James's <strong>$2.3m</strong> takes up <strong>1.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.17%</strong> of the Lakers' <strong>$196.70m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Rookie",
+   "value": "$7,895,796",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "second-round-exception"
+    ],
+    [
+     "Guaranteed",
+     "$4,371,403"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Bronny James",
+   "value": "#9",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-2"
+    ],
+    [
+     "College",
+     "USC"
+    ],
+    [
+     "Draft",
+     "2024 · Round 2 · No. 55"
+    ],
+    [
+     "Team",
+     "Los Angeles Lakers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Bronny James’s Net Worth?",
+  "html": "<p>James’s net worth is published at around <strong>$5m</strong> by Celebrity Net Worth, close to the <strong>$5.41m</strong> he has earned in salary across three seasons.</p><p>He played one season at USC and the Lakers took him 55th in 2024, three months before he turned 20. He signed endorsement agreements while he was in college, so the published figure is likely to be conservative.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$5M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Lakers Pay Bronny James Rookie Money?",
+  "html": "<p>James is paid <strong>$2.3m</strong> because the 55th pick has no pay scale behind it, and the second-round exception sets a low number the club can walk away from.</p><ul><li>He went 55th in 2024, five picks from the end of the draft.</li><li>The whole four years are worth <strong>$7.9m</strong>, and <strong>$4.37m</strong> of that is guaranteed.</li><li>He missed the start of his only college season after a health scare in the summer of 2023.</li><li>He averaged under five points a game at USC, which is why he went so late.</li><li>Most of his professional minutes so far have come in the development league.</li></ul><p>He is the first player to appear in an NBA game alongside his father.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

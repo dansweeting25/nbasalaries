@@ -1,0 +1,1154 @@
+{
+ "slug": "joel-embiid",
+ "meta": {
+  "title": "Joel Embiid Salary 2026: $57.99M, Philadelphia 76ers Pay",
+  "description": "Joel Embiid is paid a salary of $57,985,752 by the Philadelphia 76ers in 2026-27, running to free agency in 2029, as part of a contract worth $187,873,836.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/joel-embiid/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Joel Embiid Salary 2026: $57.99M, Philadelphia 76ers Pay",
+   "og:description": "Joel Embiid is paid a salary of $57,985,752 by the Philadelphia 76ers in 2026-27, running to free agency in 2029, as part of a contract worth $187,873,836.",
+   "og:url": "https://nbasalaries.com/players/joel-embiid/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:32:08+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203954.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203954.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/joel-embiid/",
+     "url": "https://nbasalaries.com/players/joel-embiid/",
+     "name": "Joel Embiid Salary 2026: $57.99M, Philadelphia 76ers Pay",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:10:53+00:00",
+     "dateModified": "2026-09-21T20:32:08+00:00",
+     "description": "Joel Embiid is paid a salary of $57,985,752 by the Philadelphia 76ers in 2026-27, running to free agency in 2029, as part of a contract worth $187,873,836.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/joel-embiid/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/joel-embiid/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/joel-embiid/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/joel-embiid/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Joel Embiid"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team",
+     "name": "Philadelphia 76ers",
+     "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/joel-embiid/#player",
+     "name": "Joel Embiid",
+     "url": "https://nbasalaries.com/players/joel-embiid/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203954.png",
+     "sameAs": [
+      "https://www.nba.com/player/203954/"
+     ],
+     "birthDate": "1994-03-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 57985752
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/philadelphia-76ers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Joel Embiid",
+ "wpId": 1404,
+ "accent": "#006BB6",
+ "accentText": "#006BB6",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203954.png",
+ "nbaId": "203954",
+ "team": {
+  "slug": "philadelphia-76ers",
+  "name": "Philadelphia 76ers"
+ },
+ "identity": [
+  "Center",
+  "#21"
+ ],
+ "ticker": {
+  "rate": 1.8387161339422,
+  "base": 379924642,
+  "annual": 57985752,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Joel Embiid Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$379,924,642",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $379,924,642 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/joel-embiid",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Joel Embiid’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$57.99M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#6 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "35.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "27.99%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Philadelphia 76ers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$379.92M",
+    "change": {
+     "text": "+$57,985,752",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Joel Embiid’s Salary Trajectory",
+ "graphIntro": "<p>See how Embiid's pay has moved from <strong>$4.43m</strong> as a rookie in 2014-15 to <strong>$57.99m</strong> this season. The jump in 2018-19 is his first extension starting, and the one in 2023-24 is the second.</p>",
+ "graph": [
+  {
+   "season": "2014-15",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$4,427,640",
+   "cap": "7.02%",
+   "payroll": "Not verified",
+   "draft": "2014 round 1, 3 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$4,626,960",
+   "cap": "6.61%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 199320,
+    "cap": -0.41081350534029504,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$4,826,160",
+   "cap": "5.13%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 199200,
+    "cap": -1.4835287849335588,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$6,100,266",
+   "cap": "6.16%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1274106,
+    "cap": 1.0296877715132657,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$25,467,250",
+   "cap": "25.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 19366984,
+    "cap": 18.843898156277437,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$27,504,630",
+   "cap": "25.20%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2037380,
+    "cap": 0.20123694337548415,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$29,542,010",
+   "cap": "27.07%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2037380,
+    "cap": 1.8667582921018884,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$31,579,390",
+   "cap": "28.09%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2037380,
+    "cap": 1.0240484601477284,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$33,616,770",
+   "cap": "27.19%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2037380,
+    "cap": -0.906107016962693,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$47,607,350",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 13990580,
+    "cap": 7.814063321337592,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$51,415,938",
+   "cap": "36.57%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3808588,
+    "cap": 1.572067317267475,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$55,224,526",
+   "cap": "35.71%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3808588,
+    "cap": -0.8620140992936385,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$57,985,752",
+   "cap": "35.15%",
+   "payroll": "27.99%",
+   "delta": {
+    "salary": 2761226,
+    "cap": -0.5588647552462831,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Philadelphia 76ers Salaries",
+  "cta": {
+   "href": "/teams/philadelphia-76ers/",
+   "text": "Philadelphia 76ers"
+  },
+  "players": [
+   "jaylen-brown",
+   "tyrese-maxey",
+   "vj-edgecombe",
+   "dean-wade",
+   "anfernee-simons",
+   "lebron-james",
+   "kentavious-caldwell-pope",
+   "labaron-philon",
+   "dominick-barlow",
+   "ariel-hukporti",
+   "jabari-walker",
+   "justin-edwards"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard",
+   "evan-mobley"
+  ]
+ },
+ "history": {
+  "heading": "Joel Embiid’s Career Earnings Since 2014",
+  "intro": "<p>Embiid has signed four contracts in thirteen seasons, all of them with Philadelphia.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2024 Maximum Veteran Extension",
+    "range": "$57,985,752 – $57,985,752",
+    "facts": [
+     [
+      "Signed",
+      "20 Sep 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$187,873,836"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "32",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$57,985,752",
+       "n": 57985752,
+       "ch": {
+        "text": "+$2,761,226",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "35.15%",
+       "n": 35.151188462728,
+       "ch": {
+        "text": "−0.56 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "27.99%",
+       "n": 27.987228818685,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2026-27",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2021 Designated Veteran Extension",
+    "range": "$47,607,350 – $55,224,526",
+    "facts": [
+     [
+      "Signed",
+      "17 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$213,280,928"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "29",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$47,607,350",
+       "n": 47607350,
+       "ch": {
+        "text": "+$13,990,580",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+7.81 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "30",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$51,415,938",
+       "n": 51415938,
+       "ch": {
+        "text": "+$3,808,588",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "36.57%",
+       "n": 36.572067317267,
+       "ch": {
+        "text": "+1.57 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "31",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$55,224,526",
+       "n": 55224526,
+       "ch": {
+        "text": "+$3,808,588",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "35.71%",
+       "n": 35.710053217974,
+       "ch": {
+        "text": "−0.86 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2022-23",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2017 Designated Rookie Extension",
+    "range": "$25,467,250 – $33,616,770",
+    "facts": [
+     [
+      "Signed",
+      "10 Oct 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$147,710,050"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "24",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$25,467,250",
+       "n": 25467250,
+       "ch": {
+        "text": "+$19,366,984",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "25.00%",
+       "n": 25,
+       "ch": {
+        "text": "+18.84 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "25",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$27,504,630",
+       "n": 27504630,
+       "ch": {
+        "text": "+$2,037,380",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "25.20%",
+       "n": 25.201236943375,
+       "ch": {
+        "text": "+0.20 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "26",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$29,542,010",
+       "n": 29542010,
+       "ch": {
+        "text": "+$2,037,380",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "27.07%",
+       "n": 27.067995235477,
+       "ch": {
+        "text": "+1.87 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "27",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$31,579,390",
+       "n": 31579390,
+       "ch": {
+        "text": "+$2,037,380",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "28.09%",
+       "n": 28.092043695625,
+       "ch": {
+        "text": "+1.02 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "28",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$33,616,770",
+       "n": 33616770,
+       "ch": {
+        "text": "+$2,037,380",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "27.19%",
+       "n": 27.185936678662,
+       "ch": {
+        "text": "−0.91 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2014-15 to 2017-18",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2014 Rookie",
+    "range": "$4,427,640 – $6,100,266",
+    "facts": [
+     [
+      "Signed",
+      "26 Aug 2014"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$19,981,026"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2014-15",
+      "age": "20",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$4,427,640",
+       "n": 4427640,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "7.02%",
+       "n": 7.0207563624832,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "21",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$4,626,960",
+       "n": 4626960,
+       "ch": {
+        "text": "+$199,320",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "6.61%",
+       "n": 6.6099428571429,
+       "ch": {
+        "text": "−0.41 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "22",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$4,826,160",
+       "n": 4826160,
+       "ch": {
+        "text": "+$199,200",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "5.13%",
+       "n": 5.1264140722093,
+       "ch": {
+        "text": "−1.48 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "23",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$6,100,266",
+       "n": 6100266,
+       "ch": {
+        "text": "+$1,274,106",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "6.16%",
+       "n": 6.1561018437226,
+       "ch": {
+        "text": "+1.03 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Joel Embiid Paid in 2026-27?",
+  "html": "<p>Embiid earns <strong>$57.99m</strong> in 2026-27, the largest salary at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> and the first year of a three-year extension. It rises from <strong>$55.22m</strong> last season.</p><p>His career earnings come to <strong>$379.92m</strong> across thirteen seasons, all at Philadelphia. The salary is <strong>27.99%</strong> of the club’s <strong>$207.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Joel Embiid Beyond 2026?",
+  "html": "<p>One more season follows this one, then a player option on 2028-29 he can decline by June 29, 2028. Declining it would put him in free agency at 34.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Joel Embiid Earn Over Time?",
+  "intro": "<p>A <strong>$57.99m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,832,146"
+   },
+   {
+    "label": "Per Week",
+    "value": "$1,115,111"
+   },
+   {
+    "label": "Per Day",
+    "value": "$158,865"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$6,619"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$110"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Joel Embiid’s Contract With the 76ers?",
+  "html": "<p>Embiid signed a three-year maximum extension worth <strong>$187.87m</strong> with Philadelphia in 2024, all of it guaranteed. It starts this season.</p><p>Signing it meant giving up the player option he held on this season. A new player option covers 2028-29, with a June 29, 2028 deadline. He would reach free agency in 2029 at 35.</p>"
+ },
+ "proportions": {
+  "heading": "Joel Embiid’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 35.151188462728,
+    "value": "35.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 27.987228818685,
+    "value": "27.99%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Embiid's <strong>$57.99m</strong> takes up <strong>35.15%</strong> of the <strong>$164.96m</strong> salary cap and <strong>27.99%</strong> of the 76ers' <strong>$207.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Maximum Veteran Extension",
+   "value": "$187,873,836",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Sep 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$187,873,836"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Joel Embiid",
+   "value": "#21",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Kansas"
+    ],
+    [
+     "Draft",
+     "2014 · Round 1 · No. 3"
+    ],
+    [
+     "Team",
+     "Philadelphia 76ers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Joel Embiid’s Net Worth?",
+  "html": "<p>Embiid has a published net worth of around <strong>$85m</strong>, against <strong>$379.92m</strong> in career salary. He has substantial endorsement income on top, which a figure like this is meant to include.</p><p>He is from Cameroon and played one season at Kansas. Philadelphia took him third in 2014, three months after he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$85M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Joel Embiid Paid a Maximum Salary?",
+  "html": "<p>Embiid is paid <strong>$57.99m</strong> because he has signed three maximum contracts in a row with the same club, each one starting before the last had finished.</p><ul><li>He went third in 2014 and his rookie contract was worth <strong>$19.98m</strong>.</li><li>His first extension in 2017 was worth <strong>$147.71m</strong>.</li><li>A designated veteran extension in 2021 was worth <strong>$213.28m</strong>.</li><li>This one is <strong>$187.87m</strong> over three years, fully guaranteed.</li><li>He has earned <strong>$379.92m</strong> without playing for another club.</li></ul><p>He takes up more than a quarter of what Philadelphia spends.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

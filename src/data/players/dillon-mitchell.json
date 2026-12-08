@@ -1,0 +1,506 @@
+{
+ "slug": "dillon-mitchell",
+ "meta": {
+  "title": "Dillon Mitchell Salary 2026: Boston Deal Explained",
+  "description": "Dillon Mitchell's 2026-27 salary at the Celtics is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/dillon-mitchell/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Dillon Mitchell Salary 2026: Boston Deal Explained",
+   "og:description": "Dillon Mitchell's 2026-27 salary at the Celtics is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
+   "og:url": "https://nbasalaries.com/players/dillon-mitchell/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-21T23:53:59+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/dillon-mitchell/",
+     "url": "https://nbasalaries.com/players/dillon-mitchell/",
+     "name": "Dillon Mitchell Salary 2026: Boston Deal Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T20:21:52+00:00",
+     "dateModified": "2026-10-21T23:53:59+00:00",
+     "description": "Dillon Mitchell's 2026-27 salary at the Celtics is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/dillon-mitchell/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/dillon-mitchell/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/dillon-mitchell/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/dillon-mitchell/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Dillon Mitchell"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/dillon-mitchell/#player",
+     "name": "Dillon Mitchell",
+     "url": "https://nbasalaries.com/players/dillon-mitchell/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png",
+     "sameAs": [
+      "https://www.nba.com/player/1641759/"
+     ],
+     "birthDate": "2003-10-03",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 678882
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Dillon Mitchell",
+ "wpId": 881,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641759.png",
+ "nbaId": "1641759",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Forward",
+  "#20"
+ ],
+ "ticker": {
+  "rate": 0.021527207001522,
+  "base": 678882,
+  "annual": 678882,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Dillon Mitchell Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$678,882",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $678,882 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/dillon-mitchell",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Dillon Mitchell’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.68M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#439 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#16 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.68M",
+    "change": {
+     "text": "+$678,882",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Dillon Mitchell’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$678,882",
+   "cap": "0.41%",
+   "payroll": "0.34%",
+   "draft": "2026 round 2, 40 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Dillon Mitchell’s Career Earnings Since 2026",
+  "intro": "<p>Mitchell has signed one contract, the two-way deal Boston gave him in August 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2026 Two-way",
+    "range": "$678,882 – $678,882",
+    "facts": [
+     [
+      "Signed",
+      "5 Aug 2026"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$678,882"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "22",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$678,882",
+       "n": 678882,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41154090966956,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.34%",
+       "n": 0.34162327925921,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Dillon Mitchell’s 2026-27 Salary?",
+  "html": "<p>Mitchell earns <strong>$678.88k</strong> in 2026-27 on a two-way contract, his first season with <a href=\"/teams/boston-celtics/\">Boston</a>. He’s last on the club’s salary list, <strong>$160</strong> behind <a href=\"/players/amari-williams/\">Amari Williams</a> on an almost identical deal.</p><p>Only <strong>$91k</strong> of it is guaranteed. The salary is not counted in Boston’s <strong>$198.72m</strong> payroll, and <a href=\"/players/jayson-tatum/\">Jayson Tatum</a> earns more in five days than Mitchell does across the season.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Dillon Mitchell Beyond 2026?",
+  "html": "<p>Mitchell's two-way deal covers this season only. Boston can convert him to a standard contract whenever it chooses, and if it doesn't he reaches free agency next summer. Most second-round picks get two or three years of this before a club decides either way.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Dillon Mitchell Earn Over Time?",
+  "intro": "<p>A <strong>$678.88k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$56,574"
+   },
+   {
+    "label": "Per Week",
+    "value": "$13,055"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,860"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$77"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Dillon Mitchell’s Contract Worth?",
+  "html": "<p>Mitchell signed a two-way contract with Boston on August 5, 2026, worth <strong>$678.88k</strong> with <strong>$91k</strong> guaranteed. It covers this season only.</p><p>Two-way contracts don’t use one of the 15 standard roster spots and limit how many NBA games a player can appear in. Boston can promote him to a standard deal at any point, which is the route every two-way player is aiming for.</p>"
+ },
+ "proportions": {
+  "heading": "Dillon Mitchell’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.41154090966956,
+    "value": "0.41%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.34162327925921,
+    "value": "0.34%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Mitchell's <strong>$678.88k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Celtics' <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Two-way",
+   "value": "$678,882",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "5 Aug 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     ""
+    ],
+    [
+     "Guaranteed",
+     "$91,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Dillon Mitchell",
+   "value": "#20",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "St. John's"
+    ],
+    [
+     "Draft",
+     "2026 · Round 2 · No. 40"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Dillon Mitchell’s Estimated Net Worth?",
+  "html": "<p>Mitchell’s net worth is estimated at under <strong>$300k</strong>, based on the single contract he’s signed. Nobody publishes a figure for a player in his first professional season.</p><p>With <strong>$91k</strong> guaranteed and the rest depending on roster time, his actual earnings this year could land anywhere in a wide range. He was taken 40th in the 2026 draft out of St. John’s, deep enough into the second round that a two-way deal was the likely outcome from the moment his name was called.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$270k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Dillon Mitchell on a Two-Way Contract?",
+  "html": "<p>Mitchell is on a two-way contract because the 40th pick in the draft has no guaranteed money attached to it.</p><ul><li>He went in the second round, where clubs owe a player nothing and a roster spot has to be earned.</li><li>Two-way deals cost a club very little and don’t take up one of its 15 standard places, so there’s no reason not to use them on second-rounders.</li><li>He’s an athletic forward who defends and finishes without needing the ball, which travels well but doesn’t command money early.</li><li>Boston’s wing rotation is deep, so his NBA minutes this season are likely to be limited by how many players sit ahead of him.</li><li>Two-way contracts cap how many NBA games he can appear in, which shapes the season regardless of how he plays.</li></ul><p>The deal gives him a season in the organization, and a promotion is Boston’s to offer whenever it wants.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

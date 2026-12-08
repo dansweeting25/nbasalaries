@@ -1,0 +1,578 @@
+{
+ "slug": "daeqwon-plowden",
+ "meta": {
+  "title": "Daeqwon Plowden Salary 2026 | Sacramento Kings Pay Explained",
+  "description": "Daeqwon Plowden's salary for 2026-27 is $2,449,421 at the Kings, running to free agency in 2028. The contract is worth $5,113,822 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/daeqwon-plowden/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Daeqwon Plowden Salary 2026 | Sacramento Kings Pay Explained",
+   "og:description": "Daeqwon Plowden's salary for 2026-27 is $2,449,421 at the Kings, running to free agency in 2028. The contract is worth $5,113,822 across its full term.",
+   "og:url": "https://nbasalaries.com/players/daeqwon-plowden/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T00:10:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631342.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631342.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/daeqwon-plowden/",
+     "url": "https://nbasalaries.com/players/daeqwon-plowden/",
+     "name": "Daeqwon Plowden Salary 2026 | Sacramento Kings Pay Explained",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:47:52+00:00",
+     "dateModified": "2026-12-02T00:10:28+00:00",
+     "description": "Daeqwon Plowden's salary for 2026-27 is $2,449,421 at the Kings, running to free agency in 2028. The contract is worth $5,113,822 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/daeqwon-plowden/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/daeqwon-plowden/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/daeqwon-plowden/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/daeqwon-plowden/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Daeqwon Plowden"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/daeqwon-plowden/#player",
+     "name": "Daeqwon Plowden",
+     "url": "https://nbasalaries.com/players/daeqwon-plowden/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631342.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631342/"
+     ],
+     "birthDate": "1998-08-29",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2449421
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Daeqwon Plowden",
+ "wpId": 1474,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631342.png",
+ "nbaId": "1631342",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Guard",
+  "#29"
+ ],
+ "ticker": {
+  "rate": 0.077670630390665,
+  "base": 2524421,
+  "annual": 2449421,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Daeqwon Plowden Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$2,524,421",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $2,524,421 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/daeqwon-plowden",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Daeqwon Plowden’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.45M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#388 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.48%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$2.52M",
+    "change": {
+     "text": "+$2,449,421",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Daeqwon Plowden’s Salary Trajectory",
+ "graphIntro": "<p>See how Plowden's pay has moved from <strong>$75k</strong> in 2025-26 to <strong>$2.45m</strong> this season. The 2024-25 season is missing because he was paid by two clubs and no single figure was published.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$75,000",
+   "cap": "0.05%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$2,449,421",
+   "cap": "1.48%",
+   "payroll": "1.26%",
+   "delta": {
+    "salary": 2374421,
+    "cap": 1.4363509939337582,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "mason-plumlee",
+   "alex-karaban",
+   "gabe-vincent",
+   "maxime-raynaud"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Daeqwon Plowden’s Career Earnings",
+  "intro": "<p>Plowden has signed seven contracts across five seasons, at New Orleans, Orlando, Golden State, Atlanta twice and Sacramento twice.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Free Agent",
+    "range": "$2,449,421 – $2,449,421",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$5,113,822"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$2,449,421",
+       "n": 2449421,
+       "ch": {
+        "text": "+$2,374,421",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.48%",
+       "n": 1.4848485399579,
+       "ch": {
+        "text": "+1.44 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.26%",
+       "n": 1.2574420433226,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2025 Two-way",
+    "range": "$75,000 – $75,000",
+    "facts": [
+     [
+      "Signed",
+      "30 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      ""
+     ],
+     [
+      "Contract Base Value",
+      "$0"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$75,000",
+       "n": 75000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.05%",
+       "n": 0.048497546024171,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Daeqwon Plowden’s Salary in 2026-27?",
+  "html": "<p>Plowden earns <strong>$2.45m</strong> in 2026-27, twelfth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of a new two-year contract. It rises from <strong>$75k</strong> last season.</p><p>His published career earnings come to <strong>$2.52m</strong> across three seasons, because most were spent on camp and two-way contracts. The salary is <strong>1.26%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Daeqwon Plowden Beyond 2026?",
+  "html": "<p>One more season follows this one. It starts non-guaranteed and locks in on July 10, 2027 if he is still on the roster.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Daeqwon Plowden Earn Over Time?",
+  "intro": "<p>A <strong>$2.45m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$204,118"
+   },
+   {
+    "label": "Per Week",
+    "value": "$47,104"
+   },
+   {
+    "label": "Per Day",
+    "value": "$6,711"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$280"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$5"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Daeqwon Plowden’s Contract at Sacramento?",
+  "html": "<p>Plowden signed a two-year contract worth <strong>$5.11m</strong> with Sacramento in 2026 at the veteran minimum, of which <strong>$2.45m</strong> is guaranteed.</p><p>Both seasons started non-guaranteed, with this one locking in on July 10, 2026 and the next on July 10, 2027. He would reach free agency in 2028 at 29.</p>"
+ },
+ "proportions": {
+  "heading": "Daeqwon Plowden’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.4848485399579,
+    "value": "1.48%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.2574420433226,
+    "value": "1.26%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Plowden's <strong>$2.45m</strong> takes up <strong>1.48%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.26%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$5,113,822",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "veteran minimum"
+    ],
+    [
+     "Guaranteed",
+     "$2,449,421"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Daeqwon Plowden",
+   "value": "#29",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Bowling Green"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Daeqwon Plowden’s Net Worth in 2026?",
+  "html": "<p>Plowden’s net worth is estimated at around <strong>$1.01m</strong>, taken from the <strong>$2.52m</strong> published against his name. Most of his contracts carry no published salary, so the real figure is higher.</p><p>He played four seasons at Bowling Green and went undrafted. <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> signed him in 2022, at 24.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$1M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Daeqwon Plowden on $2.45m in 2026-27?",
+  "html": "<p>Plowden is paid <strong>$2.45m</strong> because an undrafted player who spends four years on camp and two-way contracts eventually gets a standard one at the minimum.</p><ul><li>He went undrafted after four seasons at Bowling Green.</li><li>He signed three Exhibit 10 camp contracts at three different clubs.</li><li>He signed three two-way contracts after those.</li><li>His first published salary was <strong>$75k</strong>, in 2025-26.</li><li>This is the first standard NBA contract of his career.</li></ul><p>His salary this season is more than thirty times last season’s.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

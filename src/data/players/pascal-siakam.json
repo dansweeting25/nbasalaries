@@ -1,0 +1,1034 @@
+{
+ "slug": "pascal-siakam",
+ "meta": {
+  "title": "How Much Is Pascal Siakam Paid? Pacers Salary 2026",
+  "description": "Pascal Siakam earns a $48,924,624 salary at the Indiana Pacers in 2026-27, due for free agency in 2028. The full deal is worth $188,950,272.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/pascal-siakam/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Pascal Siakam Paid? Pacers Salary 2026",
+   "og:description": "Pascal Siakam earns a $48,924,624 salary at the Indiana Pacers in 2026-27, due for free agency in 2028. The full deal is worth $188,950,272.",
+   "og:url": "https://nbasalaries.com/players/pascal-siakam/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627783.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627783.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/pascal-siakam/",
+     "url": "https://nbasalaries.com/players/pascal-siakam/",
+     "name": "How Much Is Pascal Siakam Paid? Pacers Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-14T00:44:57+00:00",
+     "dateModified": "2026-09-21T20:34:20+00:00",
+     "description": "Pascal Siakam earns a $48,924,624 salary at the Indiana Pacers in 2026-27, due for free agency in 2028. The full deal is worth $188,950,272.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/pascal-siakam/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/pascal-siakam/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/pascal-siakam/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/pascal-siakam/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Pascal Siakam"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/indiana-pacers/#team",
+     "name": "Indiana Pacers",
+     "url": "https://nbasalaries.com/teams/indiana-pacers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/pascal-siakam/#player",
+     "name": "Pascal Siakam",
+     "url": "https://nbasalaries.com/players/pascal-siakam/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627783.png",
+     "sameAs": [
+      "https://www.nba.com/player/1627783/"
+     ],
+     "birthDate": "1994-04-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 48924624
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/indiana-pacers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Pascal Siakam",
+ "wpId": 1108,
+ "accent": "#002D62",
+ "accentText": "#002D62",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627783.png",
+ "nbaId": "1627783",
+ "team": {
+  "slug": "indiana-pacers",
+  "name": "Indiana Pacers"
+ },
+ "identity": [
+  "Forward",
+  "#43"
+ ],
+ "ticker": {
+  "rate": 1.5513896499239,
+  "base": 279962193,
+  "annual": 48924624,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Pascal Siakam Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$279,962,193",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $279,962,193 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/pascal-siakam",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Pascal Siakam’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$48.92M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#23 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "29.66%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "23.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#1 within Indiana Pacers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$279.96M",
+    "change": {
+     "text": "+$48,924,624",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Pascal Siakam’s Salary Trajectory",
+ "graphIntro": "<p>See how Siakam's pay has moved from <strong>$1.2m</strong> as a rookie in 2016-17 to <strong>$48.92m</strong> this season. The step at 2020-21 is the rookie maximum extension taking effect, and the line has risen every year since.</p>",
+ "graph": [
+  {
+   "season": "2016-17",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,196,040",
+   "cap": "1.27%",
+   "payroll": "Not verified",
+   "draft": "2016 round 1, 27 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,312,611",
+   "cap": "1.32%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 116571,
+    "cap": 0.05417507948425837,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$1,544,951",
+   "cap": "1.52%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 232340,
+    "cap": 0.19198028863548955,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$2,351,839",
+   "cap": "2.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 806888,
+    "cap": 0.6382770788653129,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$30,559,200",
+   "cap": "28.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 28207361,
+    "cap": 25.845117280557087,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$33,003,936",
+   "cap": "29.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444736,
+    "cap": 1.3592755350756995,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$35,448,672",
+   "cap": "28.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444736,
+    "cap": -0.6918767238670966,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$37,893,408",
+   "cap": "27.86%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444736,
+    "cap": -0.8089004910962707,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$42,176,400",
+   "cap": "30.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 4282992,
+    "cap": 2.1415016798876643,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$45,550,512",
+   "cap": "29.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3374112,
+    "cap": -0.5454926380725169,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$48,924,624",
+   "cap": "29.66%",
+   "payroll": "23.72%",
+   "delta": {
+    "salary": 3374112,
+    "cap": 0.20379005382533322,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Indiana Pacers Salaries",
+  "cta": {
+   "href": "/teams/indiana-pacers/",
+   "text": "Indiana Pacers"
+  },
+  "players": [
+   "tyrese-haliburton",
+   "ivica-zubac",
+   "andrew-nembhard",
+   "obi-toppin",
+   "aaron-nesmith",
+   "tj-mcconnell",
+   "jarace-walker",
+   "kelly-oubre-jr",
+   "ben-sheppard",
+   "larry-nance-jr",
+   "jay-huff",
+   "quenton-jackson"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Pascal Siakam’s Career Earnings Since 2016",
+  "intro": "<p>Siakam has signed three contracts in eleven seasons, two at Toronto and one at Indiana.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2027-28",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2024 Free Agent",
+    "range": "$42,176,400 – $48,924,624",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$188,950,272"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "30",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$42,176,400",
+       "n": 42176400,
+       "ch": {
+        "text": "+$4,282,992",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "+2.14 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "31",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$45,550,512",
+       "n": 45550512,
+       "ch": {
+        "text": "+$3,374,112",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "29.45%",
+       "n": 29.454507361927,
+       "ch": {
+        "text": "−0.55 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "32",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$48,924,624",
+       "n": 48924624,
+       "ch": {
+        "text": "+$3,374,112",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "29.66%",
+       "n": 29.658297415753,
+       "ch": {
+        "text": "+0.20 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "23.72%",
+       "n": 23.715288246287,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2019 Rookie-maximum-extension",
+    "range": "$30,559,200 – $37,893,408",
+    "facts": [
+     [
+      "Signed",
+      "21 Oct 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$136,905,216"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "26",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$30,559,200",
+       "n": 30559200,
+       "ch": {
+        "text": "+$28,207,361",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "28.00%",
+       "n": 28,
+       "ch": {
+        "text": "+25.85 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "27",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$33,003,936",
+       "n": 33003936,
+       "ch": {
+        "text": "+$2,444,736",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "29.36%",
+       "n": 29.359275535076,
+       "ch": {
+        "text": "+1.36 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "28",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$35,448,672",
+       "n": 35448672,
+       "ch": {
+        "text": "+$2,444,736",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "28.67%",
+       "n": 28.667398811209,
+       "ch": {
+        "text": "−0.69 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "29",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$37,893,408",
+       "n": 37893408,
+       "ch": {
+        "text": "+$2,444,736",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "27.86%",
+       "n": 27.858498320112,
+       "ch": {
+        "text": "−0.81 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2016-17 to 2019-20",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2016 Rookie",
+    "range": "$1,196,040 – $2,351,839",
+    "facts": [
+     [
+      "Signed",
+      "9 Jul 2016"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$6,405,441"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2016-17",
+      "age": "22",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,196,040",
+       "n": 1196040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.27%",
+       "n": 1.2704502724579,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "23",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,312,611",
+       "n": 1312611,
+       "ch": {
+        "text": "+$116,571",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "1.32%",
+       "n": 1.3246253519421,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "24",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$1,544,951",
+       "n": 1544951,
+       "ch": {
+        "text": "+$232,340",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "1.52%",
+       "n": 1.5166056405776,
+       "ch": {
+        "text": "+0.19 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "25",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$2,351,839",
+       "n": 2351839,
+       "ch": {
+        "text": "+$806,888",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "2.15%",
+       "n": 2.1548827194429,
+       "ch": {
+        "text": "+0.64 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Pascal Siakam’s Salary in 2026-27?",
+  "html": "<p>Siakam earns <strong>$48.92m</strong> in 2026-27, the largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll alongside Haliburton’s. It rises from <strong>$45.55m</strong> last season.</p><p>His career earnings reach <strong>$279.96m</strong> across eleven seasons. This year’s salary is <strong>23.72%</strong> of Indiana’s <strong>$206.30m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Pascal Siakam Beyond 2026?",
+  "html": "<p>One season remains after this one, worth <strong>$52.3m</strong> and fully guaranteed. He reaches unrestricted free agency in the summer of 2028 at 34, which is late for a forward to be signing his next large contract.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Pascal Siakam Earn Over Time?",
+  "intro": "<p>A <strong>$48.92m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,077,052"
+   },
+   {
+    "label": "Per Week",
+    "value": "$940,858"
+   },
+   {
+    "label": "Per Day",
+    "value": "$134,040"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$5,585"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$93"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Does Pascal Siakam’s Contract With the Pacers Include?",
+  "html": "<p>Siakam signed a four-year contract worth <strong>$188.95m</strong> with Indiana on July 6, 2024 under Bird rights, fully guaranteed with no options at either end.</p><p>It pays about <strong>$47.24m</strong> a season and runs to 2027-28, when he will be 34. He had been traded from <a href=\"/teams/toronto-raptors/\">Toronto</a> six months earlier and re-signed without reaching the market.</p>"
+ },
+ "proportions": {
+  "heading": "Pascal Siakam’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 29.658297415753,
+    "value": "29.66%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 23.715288246287,
+    "value": "23.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Siakam's <strong>$48.92m</strong> takes up <strong>29.66%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.72%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent",
+   "value": "$188,950,272",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$188,950,272"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Pascal Siakam",
+   "value": "#43",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "New Mexico State"
+    ],
+    [
+     "Draft",
+     "2016 · Round 1 · No. 27"
+    ],
+    [
+     "Team",
+     "Indiana Pacers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Pascal Siakam’s Estimated Net Worth?",
+  "html": "<p>Celebrity Net Worth puts Siakam at around <strong>$30m</strong>, against <strong>$279.96m</strong> in career earnings. The estimate carries no date and reads as one written before his second large contract.</p><p>He grew up in Douala, Cameroon and did not play organized basketball until he was 16. He went to New Mexico State, was taken 27th in 2016 and won a championship in his third season.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$30M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Pacers Pay Pascal Siakam $48.92m?",
+  "html": "<p>Siakam is paid <strong>$48.92m</strong> because he is a forward who scores above 20 points a game and can guard most positions, and because Indiana had no realistic way to replace him.</p><ul><li>He won a championship with Toronto in 2019 and was named Most Improved Player in the same season.</li><li>He has been selected to two All-NBA teams and four All-Star teams, most recently in 2026.</li><li>His pay went from <strong>$2.35m</strong> to <strong>$30.56m</strong> in one step in 2020, the largest single rise of his career.</li><li>He turned 32 in April, so the last two seasons of this contract cover the years when a forward usually starts to decline.</li><li>Nothing in the four years is optional, so Indiana carries every dollar of it.</li></ul><p>He has earned more in his career than any other player on this roster by a factor of almost two.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

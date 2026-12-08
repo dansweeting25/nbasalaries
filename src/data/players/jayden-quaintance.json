@@ -1,0 +1,506 @@
+{
+ "slug": "jayden-quaintance",
+ "meta": {
+  "title": "Jayden Quaintance Salary 2026: Spurs Pay, Full Breakdown",
+  "description": "Jayden Quaintance is paid a salary of $3,902,760 by the San Antonio Spurs in 2026-27, due for free agency in 2030, as part of a contract worth $18,913,141.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/jayden-quaintance/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Jayden Quaintance Salary 2026: Spurs Pay, Full Breakdown",
+   "og:description": "Jayden Quaintance is paid a salary of $3,902,760 by the San Antonio Spurs in 2026-27, due for free agency in 2030, as part of a contract worth $18,913,141.",
+   "og:url": "https://nbasalaries.com/players/jayden-quaintance/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T23:17:26+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/jayden-quaintance/",
+     "url": "https://nbasalaries.com/players/jayden-quaintance/",
+     "name": "Jayden Quaintance Salary 2026: Spurs Pay, Full Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:57:23+00:00",
+     "dateModified": "2026-09-21T23:17:26+00:00",
+     "description": "Jayden Quaintance is paid a salary of $3,902,760 by the San Antonio Spurs in 2026-27, due for free agency in 2030, as part of a contract worth $18,913,141.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/jayden-quaintance/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/jayden-quaintance/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/jayden-quaintance/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/jayden-quaintance/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Jayden Quaintance"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team",
+     "name": "San Antonio Spurs",
+     "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/jayden-quaintance/#player",
+     "name": "Jayden Quaintance",
+     "url": "https://nbasalaries.com/players/jayden-quaintance/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png",
+     "sameAs": [
+      "https://www.nba.com/player/1643519/"
+     ],
+     "birthDate": "2007-07-11",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3902760
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/san-antonio-spurs/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Jayden Quaintance",
+ "wpId": 1491,
+ "accent": "#C4CED4",
+ "accentText": "#696F73",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643519.png",
+ "nbaId": "1643519",
+ "team": {
+  "slug": "san-antonio-spurs",
+  "name": "San Antonio Spurs"
+ },
+ "identity": [
+  "Center",
+  "#22"
+ ],
+ "ticker": {
+  "rate": 0.12375570776256,
+  "base": 3902760,
+  "annual": 3902760,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Jayden Quaintance Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$3,902,760",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $3,902,760 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/jayden-quaintance",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Jayden Quaintance’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.90M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#288 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.37%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.97%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#12 within San Antonio Spurs"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$3.90M",
+    "change": {
+     "text": "+$3,902,760",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Jayden Quaintance’s Salary Trajectory",
+ "graphIntro": "<p>This is Quaintance's first NBA season, so there is one figure on the chart: the <strong>$3.9m</strong> his rookie contract pays him in 2026-27.</p>",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$3,902,760",
+   "cap": "2.37%",
+   "payroll": "1.97%",
+   "draft": "2026 round 1, 20 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More San Antonio Spurs Salaries",
+  "cta": {
+   "href": "/teams/san-antonio-spurs/",
+   "text": "San Antonio Spurs"
+  },
+  "players": [
+   "deaaron-fox",
+   "devin-vassell",
+   "keldon-johnson",
+   "victor-wembanyama",
+   "julian-champagnie",
+   "tobias-harris",
+   "dylan-harper",
+   "luke-kornet",
+   "stephon-castle",
+   "harrison-barnes",
+   "carter-bryant",
+   "jordan-mclaughlin"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Jayden Quaintance’s Career Earnings Since 2026",
+  "intro": "<p>Quaintance has signed one contract, with San Antonio in 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2029-30",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Rookie",
+    "range": "$3,902,760 – $3,902,760",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$18,913,141"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "19",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$3,902,760",
+       "n": 3902760,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.37%",
+       "n": 2.3658682961427,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "1.97%",
+       "n": 1.9683077716066,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Jayden Quaintance Paid in 2026-27?",
+  "html": "<p>Quaintance earns <strong>$3.9m</strong> in 2026-27, twelfth at <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>1.97%</strong> of the club’s <strong>$198.28m</strong> payroll and <strong>2.37%</strong> of the salary cap.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Jayden Quaintance Beyond 2026?",
+  "html": "<p>Next season is guaranteed. The two after that are club options, with deadlines of October 31, 2027 and October 31, 2028.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Jayden Quaintance Earn Over Time?",
+  "intro": "<p>A <strong>$3.9m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$325,230"
+   },
+   {
+    "label": "Per Week",
+    "value": "$75,053"
+   },
+   {
+    "label": "Per Day",
+    "value": "$10,692"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$446"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$7"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Jayden Quaintance’s Contract at San Antonio?",
+  "html": "<p>Quaintance signed the rookie scale with San Antonio in 2026, four years and <strong>$18.91m</strong> of which <strong>$8m</strong> is guaranteed.</p><p>The last two seasons are club options, with deadlines of October 31, 2027 and October 31, 2028. He would reach restricted free agency in 2030 at 22.</p>"
+ },
+ "proportions": {
+  "heading": "Jayden Quaintance’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.3658682961427,
+    "value": "2.37%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.9683077716066,
+    "value": "1.97%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Quaintance's <strong>$3.9m</strong> takes up <strong>2.37%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.97%</strong> of the Spurs' <strong>$198.28m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Rookie",
+   "value": "$18,913,141",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "3 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$8,000,640"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Jayden Quaintance",
+   "value": "#22",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "6-10"
+    ],
+    [
+     "College",
+     "Kentucky"
+    ],
+    [
+     "Draft",
+     "2026 · Round 1 · No. 20"
+    ],
+    [
+     "Team",
+     "San Antonio Spurs"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Jayden Quaintance’s Net Worth in 2026?",
+  "html": "<p>Quaintance’s net worth is estimated at around <strong>$1.56m</strong>, taken from the <strong>$3.9m</strong> he earns this season. He has no earlier NBA earnings and no outlet publishes a figure for him.</p><p>He played at Kentucky and San Antonio took him 20th in 2026, three weeks before he turned 19.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Spurs Pay Jayden Quaintance Rookie Money?",
+  "html": "<p>Quaintance is paid <strong>$3.9m</strong> because the rookie scale pays by pick number, and the 20th pick sits in the lower half of the first round.</p><ul><li>He went 20th in 2026, his first NBA contract.</li><li>The four years are worth <strong>$18.91m</strong> in total.</li><li><strong>$8m</strong> of that is guaranteed, the first two seasons.</li><li>The last two years are club options San Antonio decides on.</li><li>At 19 he is the youngest player on the San Antonio payroll.</li></ul><p>He is one of three Kentucky players on the San Antonio payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

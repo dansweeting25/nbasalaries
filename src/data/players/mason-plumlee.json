@@ -1,0 +1,1274 @@
+{
+ "slug": "mason-plumlee",
+ "meta": {
+  "title": "Mason Plumlee Salary 2026-27: Kings Minimum Contract",
+  "description": "Mason Plumlee earns $3,386,393 with the Sacramento Kings in 2026-27 on a one-year veteran minimum deal signed in November. See his contract and career pay.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/mason-plumlee/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Mason Plumlee Salary 2026-27: Kings Minimum Contract",
+   "og:description": "Mason Plumlee earns $3,386,393 with the Sacramento Kings in 2026-27 on a one-year veteran minimum deal signed in November. See his contract and career pay.",
+   "og:url": "https://nbasalaries.com/players/mason-plumlee/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-02T23:25:45+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203486.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203486.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/mason-plumlee/",
+     "url": "https://nbasalaries.com/players/mason-plumlee/",
+     "name": "Mason Plumlee Salary 2026-27: Kings Minimum Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-01T23:35:26+00:00",
+     "dateModified": "2026-12-02T23:25:45+00:00",
+     "description": "Mason Plumlee earns $3,386,393 with the Sacramento Kings in 2026-27 on a one-year veteran minimum deal signed in November. See his contract and career pay.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/mason-plumlee/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/mason-plumlee/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/mason-plumlee/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/mason-plumlee/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Mason Plumlee"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/sacramento-kings/#team",
+     "name": "Sacramento Kings",
+     "url": "https://nbasalaries.com/teams/sacramento-kings/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/mason-plumlee/#player",
+     "name": "Mason Plumlee",
+     "url": "https://nbasalaries.com/players/mason-plumlee/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203486.png",
+     "sameAs": [
+      "https://www.nba.com/player/203486/"
+     ],
+     "birthDate": "1990-03-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 3386393
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/sacramento-kings/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Mason Plumlee",
+ "wpId": 2306,
+ "accent": "#5A2D81",
+ "accentText": "#5A2D81",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203486.png",
+ "nbaId": "203486",
+ "team": {
+  "slug": "sacramento-kings",
+  "name": "Sacramento Kings"
+ },
+ "identity": [
+  "Center",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.10738181760528,
+  "base": 89980253,
+  "annual": 3386393,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Mason Plumlee Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$89,980,253",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $89,980,253 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/mason-plumlee",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Mason Plumlee’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$3.39M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#325 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.74%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#9 within Sacramento Kings"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$89.98M",
+    "change": {
+     "text": "+$3,386,393",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Mason Plumlee’s Salary Trajectory",
+ "graphIntro": "<p>See how Plumlee's pay has moved from <strong>$1.19m</strong> as a rookie in 2013-14 to a peak of <strong>$14.04m</strong> at Denver and <strong>$3.39m</strong> this season.</p>",
+ "graph": [
+  {
+   "season": "2013-14",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$1,190,420",
+   "cap": "2.03%",
+   "payroll": "Not verified",
+   "draft": "2013 round 1, 22 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
+   "salary": "$1,243,990",
+   "cap": "1.97%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 53570,
+    "cap": -0.0561463834885394,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$1,415,520",
+   "cap": "2.02%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 171530,
+    "cap": 0.049619299815383267,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$2,328,530",
+   "cap": "2.47%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 913010,
+    "cap": 0.45122542515109965,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$14,041,096",
+   "cap": "14.17%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11712566,
+    "cap": 11.696217548909344,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$12,917,808",
+   "cap": "12.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1123288,
+    "cap": -1.4888106252314852,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
+   "salary": "$14,041,096",
+   "cap": "12.87%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1123288,
+    "cap": 0.18441154237238244,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$8,000,000",
+   "cap": "7.33%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -6041096,
+    "cap": -5.5351805021073845,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$9,248,333",
+   "cap": "8.23%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1248333,
+    "cap": 0.8969947338139681,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$9,080,417",
+   "cap": "7.34%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -167916,
+    "cap": -0.8836815267330831,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$5,000,000",
+   "cap": "3.68%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -4080417,
+    "cap": -3.667445039177865,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$3,303,771",
+   "cap": "2.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -1696229,
+    "cap": -1.3259364165866994,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$4,782,879",
+   "cap": "3.09%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1479108,
+    "cap": 0.742805356758852,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Sacramento Kings",
+   "teamSlug": "sacramento-kings",
+   "color": "#5A2D81",
+   "salary": "$3,386,393",
+   "cap": "2.05%",
+   "payroll": "1.74%",
+   "delta": {
+    "salary": -1396486,
+    "cap": -1.039927313983839,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Sacramento Kings Salaries",
+  "cta": {
+   "href": "/teams/sacramento-kings/",
+   "text": "Sacramento Kings"
+  },
+  "players": [
+   "zach-lavine",
+   "domantas-sabonis",
+   "deandre-hunter",
+   "keegan-murray",
+   "malik-monk",
+   "darius-acuff-jr",
+   "precious-achiuwa",
+   "ben-simmons",
+   "alex-karaban",
+   "gabe-vincent",
+   "daeqwon-plowden",
+   "maxime-raynaud"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Mason Plumlee’s Career Earnings Since 2013",
+  "intro": "<p>Plumlee has signed nine NBA contracts across fourteen seasons, from his rookie deal at Brooklyn in 2013 to the minimum deal Sacramento gave him in November 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Sacramento Kings",
+    "short": "SAC",
+    "tagline": "2026 Free Agent",
+    "range": "$3,386,393 – $3,386,393",
+    "facts": [
+     [
+      "Signed",
+      "11 Nov 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "minimum salary exception"
+     ],
+     [
+      "Contract Base Value",
+      "$3,386,393"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "36",
+      "team": "sacramento-kings",
+      "short": "SAC",
+      "salary": {
+       "v": "$3,386,393",
+       "n": 3386393,
+       "ch": {
+        "text": "−$1,396,486",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.05%",
+       "n": 2.0528446117567,
+       "ch": {
+        "text": "−1.04 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.74%",
+       "n": 1.7384487735728,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2026 Rest-of-season",
+    "range": "$4,782,879 – $4,782,879",
+    "facts": [
+     [
+      "Signed",
+      "27 Feb 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$939,867"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "35",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$4,782,879",
+       "n": 4782879,
+       "ch": {
+        "text": "+$1,479,108",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "3.09%",
+       "n": 3.0927719257406,
+       "ch": {
+        "text": "+0.74 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2024-25",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2024 Free Agent",
+    "range": "$3,303,771 – $3,303,771",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$3,303,771"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "34",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$3,303,771",
+       "n": 3303771,
+       "ch": {
+        "text": "−$1,696,229",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "2.35%",
+       "n": 2.3499665689817,
+       "ch": {
+        "text": "−1.33 pp",
+        "dir": "down",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2023-24",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2023 Free Agent",
+    "range": "$5,000,000 – $5,000,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$5,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "33",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$5,000,000",
+       "n": 5000000,
+       "ch": {
+        "text": "−$4,080,417",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "3.68%",
+       "n": 3.6759029855684,
+       "ch": {
+        "text": "−3.67 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2022-23",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2020 Free Agent",
+    "range": "$8,000,000 – $9,248,333",
+    "facts": [
+     [
+      "Signed",
+      "1 Dec 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "cap room"
+     ],
+     [
+      "Contract Base Value",
+      "$24,662,500"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "30",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$8,000,000",
+       "n": 8000000,
+       "ch": {
+        "text": "−$6,041,096",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "7.33%",
+       "n": 7.3300348176654,
+       "ch": {
+        "text": "−5.54 pp",
+        "dir": "down",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "31",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$9,248,333",
+       "n": 9248333,
+       "ch": {
+        "text": "+$1,248,333",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "8.23%",
+       "n": 8.2270295514794,
+       "ch": {
+        "text": "+0.90 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "32",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$9,080,417",
+       "n": 9080417,
+       "ch": {
+        "text": "−$167,916",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "7.34%",
+       "n": 7.3433480247463,
+       "ch": {
+        "text": "−0.88 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2017-18 to 2019-20",
+    "team": "Denver Nuggets",
+    "short": "DEN",
+    "tagline": "2017 Free Agent",
+    "range": "$12,917,808 – $14,041,096",
+    "facts": [
+     [
+      "Signed",
+      "20 Sep 2017"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$41,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2017-18",
+      "age": "27",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$14,041,096",
+       "n": 14041096,
+       "ch": {
+        "text": "+$11,712,566",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "14.17%",
+       "n": 14.169614402632,
+       "ch": {
+        "text": "+11.70 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2018-19",
+      "age": "28",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$12,917,808",
+       "n": 12917808,
+       "ch": {
+        "text": "−$1,123,288",
+        "dir": "down",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "12.68%",
+       "n": 12.6808037774,
+       "ch": {
+        "text": "−1.49 pp",
+        "dir": "down",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "29",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$14,041,096",
+       "n": 14041096,
+       "ch": {
+        "text": "+$1,123,288",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "12.87%",
+       "n": 12.865215319773,
+       "ch": {
+        "text": "+0.18 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2013-14 to 2016-17",
+    "team": "Brooklyn Nets",
+    "short": "BKN",
+    "tagline": "2013 Rookie",
+    "range": "$1,190,420 – $2,328,530",
+    "facts": [
+     [
+      "Signed",
+      "3 Jul 2013"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$6,399,770"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2013-14",
+      "age": "23",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$1,190,420",
+       "n": 1190420,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.03%",
+       "n": 2.0286985122446,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2014-15",
+      "age": "24",
+      "team": "brooklyn-nets",
+      "short": "BKN",
+      "salary": {
+       "v": "$1,243,990",
+       "n": 1243990,
+       "ch": {
+        "text": "+$53,570",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "1.97%",
+       "n": 1.972552128756,
+       "ch": {
+        "text": "−0.06 pp",
+        "dir": "down",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "25",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$1,415,520",
+       "n": 1415520,
+       "ch": {
+        "text": "+$171,530",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "2.02%",
+       "n": 2.0221714285714,
+       "ch": {
+        "text": "+0.05 pp",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "26",
+      "team": "denver-nuggets",
+      "short": "DEN",
+      "salary": {
+       "v": "$2,328,530",
+       "n": 2328530,
+       "ch": {
+        "text": "+$913,010",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "2.47%",
+       "n": 2.4733968537225,
+       "ch": {
+        "text": "+0.45 pp",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Mason Plumlee’s Salary at Sacramento in 2026-27?",
+  "html": "<p>Plumlee earns <strong>$3.39m</strong> in 2026-27 on a one-year minimum contract with <a href=\"/teams/sacramento-kings/\">Sacramento</a>, signed on November 11, ninth at the club. The figure is the veteran minimum for a player with ten or more years of service, prorated from the signing date.</p><p>His cap hit is <strong>$2.14m</strong>, which is <strong>1.10%</strong> of the club’s <strong>$194.79m</strong> payroll. His career earnings come to about <strong>$89.98m</strong> across fourteen seasons.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Mason Plumlee Beyond 2026?",
+  "html": "<p>The contract runs for this season only, and he becomes an unrestricted free agent in 2027 at 37.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Mason Plumlee Earn Over Time?",
+  "intro": "<p>A <strong>$3.39m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$282,199"
+   },
+   {
+    "label": "Per Week",
+    "value": "$65,123"
+   },
+   {
+    "label": "Per Day",
+    "value": "$9,278"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$387"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Mason Plumlee’s Contract?",
+  "html": "<p>Plumlee signed a one-year contract with Sacramento on November 11, 2026 worth <strong>$3.39m</strong>, the veteran minimum prorated from the signing date. None of it is guaranteed until January 10, 2027.</p><p>Because it is a one-year minimum deal for a veteran, it counts against the cap at the two-year rate of <strong>$2.14m</strong>, and the league covers the rest. He becomes an unrestricted free agent in 2027.</p>"
+ },
+ "proportions": {
+  "heading": "Mason Plumlee’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.0528446117567,
+    "value": "2.05%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.7384487735728,
+    "value": "1.74%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Plumlee's <strong>$3.39m</strong> takes up <strong>2.05%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$2.14m</strong> cap hit is <strong>1.10%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$3,386,393",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "11 Nov 2026"
+    ],
+    [
+     "Starts",
+     "11 Nov 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "minimum salary exception"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Mason Plumlee",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-0"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2013 · Round 1 · No. 22"
+    ],
+    [
+     "Team",
+     "Sacramento Kings"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Mason Plumlee’s Net Worth in 2026?",
+  "html": "<p>Plumlee’s net worth is estimated at around <strong>$35.99m</strong>, taken from about <strong>$89.98m</strong> in career earnings. No outlet publishes a verified figure for him.</p><p>He played four seasons at Duke and won the 2010 national title there. <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> took him 22nd in the 2013 draft, and Sacramento is his tenth NBA club.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$36M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Mason Plumlee Paid the Veteran Minimum?",
+  "html": "<p>Plumlee is paid <strong>$3.39m</strong> because that is the league minimum for a player with his service, prorated because Sacramento signed him three weeks into the season.</p><ul><li>He went 22nd in 2013 and earned <strong>$6.18m</strong> on his rookie contract.</li><li><a href=\"/teams/denver-nuggets/\">Denver</a> paid him <strong>$41m</strong> over three seasons from 2017, the biggest deal of his career.</li><li><a href=\"/teams/detroit-pistons/\">Detroit</a> signed him for <strong>$24.66m</strong> over three years in 2020.</li><li>Every contract he has signed since 2024 has been at the minimum.</li><li>His cap hit is <strong>$2.14m</strong>, because a one-year minimum deal for a veteran counts at the two-year rate.</li></ul><p>He turns 37 in March 2027.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

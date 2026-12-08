@@ -1,0 +1,1370 @@
+{
+ "slug": "paul-george",
+ "meta": {
+  "title": "Paul George 2026 Salary and Boston Celtics Contract Details",
+  "description": "Paul George earns a $54,126,380 salary at the Boston Celtics in 2026-27, running to free agency in 2028. The full deal is worth $211,584,940.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/paul-george/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Paul George 2026 Salary and Boston Celtics Contract Details",
+   "og:description": "Paul George earns a $54,126,380 salary at the Boston Celtics in 2026-27, running to free agency in 2028. The full deal is worth $211,584,940.",
+   "og:url": "https://nbasalaries.com/players/paul-george/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T20:35:07+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/202331.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/202331.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/paul-george/",
+     "url": "https://nbasalaries.com/players/paul-george/",
+     "name": "Paul George 2026 Salary and Boston Celtics Contract Details",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:16:05+00:00",
+     "dateModified": "2026-09-21T20:35:07+00:00",
+     "description": "Paul George earns a $54,126,380 salary at the Boston Celtics in 2026-27, running to free agency in 2028. The full deal is worth $211,584,940.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/paul-george/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/paul-george/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/paul-george/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/paul-george/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Paul George"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/paul-george/#player",
+     "name": "Paul George",
+     "url": "https://nbasalaries.com/players/paul-george/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/202331.png",
+     "sameAs": [
+      "https://www.nba.com/player/202331/"
+     ],
+     "birthDate": "1990-05-02",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 54126380
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Paul George",
+ "wpId": 887,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/202331.png",
+ "nbaId": "202331",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Guard",
+  "#13"
+ ],
+ "ticker": {
+  "rate": 1.7163362506342,
+  "base": 462862483,
+  "annual": 54126380,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Paul George Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$462,862,483",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $462,862,483 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/paul-george",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Paul George’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$54.13M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#11 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "32.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "27.24%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#2 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$462.86M",
+    "change": {
+     "text": "+$54,126,380",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Paul George’s Salary Trajectory",
+ "graphIntro": "<p>See how George's pay has climbed from <strong>$2.24m</strong> as a rookie in 2010-11 to <strong>$54.13m</strong> this season. The steepest rise came in 2014-15, when his rookie extension took him from <strong>$3.28m</strong> to <strong>$15.93m</strong>.</p>",
+ "graph": [
+  {
+   "season": "2010-11",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,238,360",
+   "cap": "3.86%",
+   "payroll": "Not verified",
+   "draft": "2010 round 1, 10 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2011-12",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,406,240",
+   "cap": "4.15%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 167880,
+    "cap": 0.28922886086417243,
+    "payroll": null,
+    "previous": "2010-11"
+   }
+  },
+  {
+   "season": "2012-13",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$2,574,120",
+   "cap": "4.43%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 167880,
+    "cap": 0.28922886086417154,
+    "payroll": null,
+    "previous": "2011-12"
+   }
+  },
+  {
+   "season": "2013-14",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$3,282,003",
+   "cap": "5.59%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 707883,
+    "cap": 1.1583738433049673,
+    "payroll": null,
+    "previous": "2012-13"
+   }
+  },
+  {
+   "season": "2014-15",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$15,925,680",
+   "cap": "25.25%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 12643677,
+    "cap": 19.659655200600806,
+    "payroll": null,
+    "previous": "2013-14"
+   }
+  },
+  {
+   "season": "2015-16",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$17,120,106",
+   "cap": "24.46%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1194426,
+    "cap": -0.7955083782038948,
+    "payroll": null,
+    "previous": "2014-15"
+   }
+  },
+  {
+   "season": "2016-17",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$18,314,532",
+   "cap": "19.45%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1194426,
+    "cap": -5.003344443453042,
+    "payroll": null,
+    "previous": "2015-16"
+   }
+  },
+  {
+   "season": "2017-18",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$19,508,958",
+   "cap": "19.69%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1194426,
+    "cap": 0.23357399897880526,
+    "payroll": null,
+    "previous": "2016-17"
+   }
+  },
+  {
+   "season": "2018-19",
+   "team": "Oklahoma City Thunder",
+   "teamSlug": "oklahoma-city-thunder",
+   "color": "#007AC1",
+   "salary": "$30,560,700",
+   "cap": "30.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 11051742,
+    "cap": 10.312476158759953,
+    "payroll": null,
+    "previous": "2017-18"
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$33,005,556",
+   "cap": "30.24%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444856,
+    "cap": 0.24148433205057884,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$35,450,412",
+   "cap": "32.48%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2444856,
+    "cap": 2.240109950522264,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$39,344,970",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3894558,
+    "cap": 2.5184679872511992,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$42,492,492",
+   "cap": "34.36%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147522,
+    "cap": -0.6363147464727845,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$45,640,084",
+   "cap": "33.55%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3147592,
+    "cap": -0.8100433159127007,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$49,205,800",
+   "cap": "35.00%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 3565716,
+    "cap": 1.4462957925614432,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Philadelphia 76ers",
+   "teamSlug": "philadelphia-76ers",
+   "color": "#006BB6",
+   "salary": "$51,666,090",
+   "cap": "33.41%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2460290,
+    "cap": -1.590952297813729,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$54,126,380",
+   "cap": "32.81%",
+   "payroll": "27.24%",
+   "delta": {
+    "salary": 2460290,
+    "cap": -0.5974255611953723,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "hugo-gonzalez",
+   "luka-garza",
+   "baylor-scheierman",
+   "neemias-queta"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "kawhi-leonard",
+   "evan-mobley"
+  ]
+ },
+ "history": {
+  "heading": "Paul George’s Career Earnings Since 2010",
+  "intro": "<p>George has signed five contracts across four franchises, and this section takes them one at a time.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Philadelphia 76ers",
+    "short": "PHI",
+    "tagline": "2024 Maximum",
+    "range": "$49,205,800 – $54,126,380",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "cap-space"
+     ],
+     [
+      "Contract Base Value",
+      "$211,584,940"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "34",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$49,205,800",
+       "n": 49205800,
+       "ch": {
+        "text": "+$3,565,716",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35,
+       "ch": {
+        "text": "+1.45 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "35",
+      "team": "philadelphia-76ers",
+      "short": "PHI",
+      "salary": {
+       "v": "$51,666,090",
+       "n": 51666090,
+       "ch": {
+        "text": "+$2,460,290",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "33.41%",
+       "n": 33.409047702186,
+       "ch": {
+        "text": "−1.59 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "36",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$54,126,380",
+       "n": 54126380,
+       "ch": {
+        "text": "+$2,460,290",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "32.81%",
+       "n": 32.811622140991,
+       "ch": {
+        "text": "−0.60 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "27.24%",
+       "n": 27.237180290581,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2023-24",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2020 Maximum Veteran Extension",
+    "range": "$39,344,970 – $45,640,084",
+    "facts": [
+     [
+      "Signed",
+      "10 Dec 2020"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$176,265,466"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "31",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$39,344,970",
+       "n": 39344970,
+       "ch": {
+        "text": "+$3,894,558",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "35.00%",
+       "n": 35.000062269824,
+       "ch": {
+        "text": "+2.52 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "32",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$42,492,492",
+       "n": 42492492,
+       "ch": {
+        "text": "+$3,147,522",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "34.36%",
+       "n": 34.363747523351,
+       "ch": {
+        "text": "−0.64 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "33",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$45,640,084",
+       "n": 45640084,
+       "ch": {
+        "text": "+$3,147,592",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "33.55%",
+       "n": 33.553704207439,
+       "ch": {
+        "text": "−0.81 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2020-21",
+    "team": "Oklahoma City Thunder",
+    "short": "OKC",
+    "tagline": "2018 Maximum",
+    "range": "$30,560,700 – $35,450,412",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2018"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$136,911,936"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "28",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$30,560,700",
+       "n": 30560700,
+       "ch": {
+        "text": "+$11,051,742",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "cap": {
+       "v": "30.00%",
+       "n": 30,
+       "ch": {
+        "text": "+10.31 pp",
+        "dir": "up",
+        "title": "vs 2017-18"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "29",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$33,005,556",
+       "n": 33005556,
+       "ch": {
+        "text": "+$2,444,856",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "30.24%",
+       "n": 30.241484332051,
+       "ch": {
+        "text": "+0.24 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "30",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$35,450,412",
+       "n": 35450412,
+       "ch": {
+        "text": "+$2,444,856",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "32.48%",
+       "n": 32.481594282573,
+       "ch": {
+        "text": "+2.24 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2014-15 to 2017-18",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2013 Designated Rookie Extension",
+    "range": "$15,925,680 – $19,508,958",
+    "facts": [
+     [
+      "Signed",
+      "25 Sep 2013"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$91,572,660"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2014-15",
+      "age": "24",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$15,925,680",
+       "n": 15925680,
+       "ch": {
+        "text": "+$12,643,677",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "cap": {
+       "v": "25.25%",
+       "n": 25.252802663918,
+       "ch": {
+        "text": "+19.66 pp",
+        "dir": "up",
+        "title": "vs 2013-14"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2015-16",
+      "age": "25",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$17,120,106",
+       "n": 17120106,
+       "ch": {
+        "text": "+$1,194,426",
+        "dir": "up",
+        "title": "vs 2014-15"
+       }
+      },
+      "cap": {
+       "v": "24.46%",
+       "n": 24.457294285714,
+       "ch": {
+        "text": "−0.80 pp",
+        "dir": "down",
+        "title": "vs 2014-15"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2016-17",
+      "age": "26",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$18,314,532",
+       "n": 18314532,
+       "ch": {
+        "text": "+$1,194,426",
+        "dir": "up",
+        "title": "vs 2015-16"
+       }
+      },
+      "cap": {
+       "v": "19.45%",
+       "n": 19.453949842261,
+       "ch": {
+        "text": "−5.00 pp",
+        "dir": "down",
+        "title": "vs 2015-16"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2017-18",
+      "age": "27",
+      "team": "oklahoma-city-thunder",
+      "short": "OKC",
+      "salary": {
+       "v": "$19,508,958",
+       "n": 19508958,
+       "ch": {
+        "text": "+$1,194,426",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "cap": {
+       "v": "19.69%",
+       "n": 19.68752384124,
+       "ch": {
+        "text": "+0.23 pp",
+        "dir": "up",
+        "title": "vs 2016-17"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2010-11 to 2013-14",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2010 Rookie",
+    "range": "$2,238,360 – $3,282,003",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2010"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$10,501,023"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2010-11",
+      "age": "20",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,238,360",
+       "n": 2238360,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.86%",
+       "n": 3.8563158982841,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2011-12",
+      "age": "21",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,406,240",
+       "n": 2406240,
+       "ch": {
+        "text": "+$167,880",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "cap": {
+       "v": "4.15%",
+       "n": 4.1455447591482,
+       "ch": {
+        "text": "+0.29 pp",
+        "dir": "up",
+        "title": "vs 2010-11"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2012-13",
+      "age": "22",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$2,574,120",
+       "n": 2574120,
+       "ch": {
+        "text": "+$167,880",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "cap": {
+       "v": "4.43%",
+       "n": 4.4347736200124,
+       "ch": {
+        "text": "+0.29 pp",
+        "dir": "up",
+        "title": "vs 2011-12"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2013-14",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$3,282,003",
+       "n": 3282003,
+       "ch": {
+        "text": "+$707,883",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "cap": {
+       "v": "5.59%",
+       "n": 5.5931474633174,
+       "ch": {
+        "text": "+1.16 pp",
+        "dir": "up",
+        "title": "vs 2012-13"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Paul George’s 2026-27 Salary?",
+  "html": "<p>George earns <strong>$54.13m</strong> in 2026-27, up from <strong>$51.67m</strong> last season. He’s the second highest paid player in the <a href=\"/teams/boston-celtics/\">Boston</a> squad, a little under <strong>$4.34m</strong> behind <a href=\"/players/jayson-tatum/\">Jayson Tatum</a>.</p><p>He’s now been paid roughly <strong>$462.86m</strong> across 17 seasons, which is more than any other player on this roster including Tatum. His salary this year accounts for <strong>27.24%</strong> of Boston’s <strong>$198.72m</strong> active payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Paul George Beyond 2026?",
+  "html": "<p>George's deal runs through 2027-28, with a player option on that final season. He'll be 37 when the decision comes, and at that age a guaranteed year at maximum money is usually worth taking. If he does decline it, he reaches free agency in the summer of 2028 with 18 seasons behind him.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Paul George Earn Over Time?",
+  "intro": "<p>A <strong>$54.13m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$4,510,532"
+   },
+   {
+    "label": "Per Week",
+    "value": "$1,040,892"
+   },
+   {
+    "label": "Per Day",
+    "value": "$148,291"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$6,179"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$103"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Paul George’s Contract Worth?",
+  "html": "<p>George signed a four-year maximum contract on July 6, 2024, worth <strong>$211.58m</strong> and fully guaranteed. It runs from 2024-25 through 2027-28 and carries a player option on the final year.</p><p>The club he signed it with used cap space to do it, which is unusual at this level of money. Most maximum deals get done through Bird rights by the team that already has the player, and George has now been paid through both routes across his career.</p>"
+ },
+ "proportions": {
+  "heading": "Paul George’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 32.811622140991,
+    "value": "32.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 27.237180290581,
+    "value": "27.24%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>George's <strong>$54.13m</strong> takes up <strong>32.81%</strong> of the <strong>$164.96m</strong> salary cap and <strong>27.24%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Maximum",
+   "value": "$211,584,940",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "cap-space"
+    ],
+    [
+     "Guaranteed",
+     "$211,584,940"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Paul George",
+   "value": "#13",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Fresno State"
+    ],
+    [
+     "Draft",
+     "2010 · Round 1 · No. 10"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Paul George’s Net Worth?",
+  "html": "<p>Celebrity Net Worth puts George’s net worth at around <strong>$110m</strong>. He’s been earning at or near the maximum since 2014, and his shoe line has run alongside his contracts for most of that time.</p><p>The figure is lower than his <strong>$462.86m</strong> in career earnings, and that gap is normal. Taxes take close to half of a player’s gross pay before agent fees and escrow, and George has played in California, Oklahoma, Indiana and Pennsylvania, each with its own rate.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$110M",
+   "note": "Published estimate"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Paul George Paid a Maximum Salary?",
+  "html": "<p>George is paid what he is because he’s been a maximum-level player for more than a decade and the market has never really repriced him.</p><ul><li>He’s made All-NBA teams across three different franchises, so his value has never depended on one particular system.</li><li>He guards the opposing team’s best perimeter player and scores at volume, which is a rare combination and the reason clubs keep paying him.</li><li>He hit free agency in 2024 at a moment when a club had cap space and wanted a name, and that timing is worth a great deal.</li><li>He’s 36 now, and this contract was signed when he was 34, so the club accepted the back end would cost more than it returned.</li><li>The player option on the final year means he controls whether the deal ends in 2027 or 2028, which is more control than most players his age get.</li></ul><p>Boston is paying the last two years of a contract that was priced for who he was in 2024.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

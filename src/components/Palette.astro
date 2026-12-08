@@ -1,0 +1,12 @@
+---
+import Icon from './Icon.astro';
+---
+<dialog class="palette" id="palette" aria-label="Search">
+  <form class="pal-in" action="/" method="get" role="search">
+    <Icon name="search" />
+    <input name="s" type="search" placeholder="Search 519 players, 30 teams…" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="pal-res" aria-autocomplete="list" role="combobox" aria-expanded="true" />
+    <kbd>Esc</kbd>
+  </form>
+  <ul class="pal-res" id="pal-res" role="listbox" aria-label="Results"></ul>
+  <div class="pal-foot" aria-hidden="true"><span><kbd>↑</kbd> <kbd>↓</kbd> to move</span><span><kbd>Enter</kbd> to open</span></div>
+</dialog>

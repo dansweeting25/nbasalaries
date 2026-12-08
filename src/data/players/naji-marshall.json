@@ -1,0 +1,845 @@
+{
+ "slug": "naji-marshall",
+ "meta": {
+  "title": "What Is Naji Marshall's Salary? Mavericks Pay 2026",
+  "description": "Naji Marshall takes a $9,428,571 salary from the Mavericks this season, fully guaranteed. His current deal is worth $27,000,000 over its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/naji-marshall/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is Naji Marshall's Salary? Mavericks Pay 2026",
+   "og:description": "Naji Marshall takes a $9,428,571 salary from the Mavericks this season, fully guaranteed. His current deal is worth $27,000,000 over its full term.",
+   "og:url": "https://nbasalaries.com/players/naji-marshall/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-09-21T22:58:28+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630230.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630230.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/naji-marshall/",
+     "url": "https://nbasalaries.com/players/naji-marshall/",
+     "name": "What Is Naji Marshall's Salary? Mavericks Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:16:09+00:00",
+     "dateModified": "2026-09-21T22:58:28+00:00",
+     "description": "Naji Marshall takes a $9,428,571 salary from the Mavericks this season, fully guaranteed. His current deal is worth $27,000,000 over its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/naji-marshall/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/naji-marshall/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/naji-marshall/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/naji-marshall/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Naji Marshall"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team",
+     "name": "Dallas Mavericks",
+     "url": "https://nbasalaries.com/teams/dallas-mavericks/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/naji-marshall/#player",
+     "name": "Naji Marshall",
+     "url": "https://nbasalaries.com/players/naji-marshall/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630230.png",
+     "sameAs": [
+      "https://www.nba.com/player/1630230/"
+     ],
+     "birthDate": "1998-01-24",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 9428571
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/dallas-mavericks/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Naji Marshall",
+ "wpId": 1230,
+ "accent": "#00538C",
+ "accentText": "#00538C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630230.png",
+ "nbaId": "1630230",
+ "team": {
+  "slug": "dallas-mavericks",
+  "name": "Dallas Mavericks"
+ },
+ "identity": [
+  "Forward",
+  "#3"
+ ],
+ "ticker": {
+  "rate": 0.29897802511416,
+  "base": 32351283,
+  "annual": 9428571,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Naji Marshall Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$32,351,283",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $32,351,283 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/naji-marshall",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Naji Marshall’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$9.43M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#178 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "5.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "5.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#7 within Dallas Mavericks"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$32.35M",
+    "change": {
+     "text": "+$9,428,571",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Naji Marshall’s Salary Trajectory",
+ "graphIntro": "<p>See how Marshall's pay has moved from <strong>$120k</strong> in 2020-21 to <strong>$9.43m</strong> this season. The step at 2024-25 is the move to Dallas, which multiplied him more than fourfold in one summer.</p>",
+ "graph": [
+  {
+   "season": "2020-21",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$120,000",
+   "cap": "0.11%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$1,517,981",
+   "cap": "1.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1397981,
+    "cap": 1.2403981887496616,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$1,782,621",
+   "cap": "1.44%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 264640,
+    "cap": 0.09125979652650029,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
+   "salary": "$1,930,681",
+   "cap": "1.42%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 148060,
+    "cap": -0.022209297125104,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$8,571,429",
+   "cap": "6.10%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 6640748,
+    "cap": 4.677443336600777,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$9,000,000",
+   "cap": "5.82%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 428571,
+    "cap": -0.27713702411627494,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Dallas Mavericks",
+   "teamSlug": "dallas-mavericks",
+   "color": "#00538C",
+   "salary": "$9,428,571",
+   "cap": "5.72%",
+   "payroll": "5.32%",
+   "delta": {
+    "salary": 428571,
+    "cap": -0.10406909974597678,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Dallas Mavericks Salaries",
+  "cta": {
+   "href": "/teams/dallas-mavericks/",
+   "text": "Dallas Mavericks"
+  },
+  "players": [
+   "kyrie-irving",
+   "pj-washington",
+   "daniel-gafford",
+   "santi-aldama",
+   "cooper-flagg",
+   "zaccharie-risacher",
+   "caleb-martin",
+   "max-christie",
+   "dereck-lively-ii",
+   "morez-johnson",
+   "marcus-sasser",
+   "sergio-de-larrea"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Naji Marshall’s Career Earnings",
+  "intro": "<p>Marshall has signed four contracts in seven seasons, two at New Orleans and two at Dallas.</p>",
+  "stints": [
+   {
+    "years": "2024-25 to 2026-27",
+    "team": "Dallas Mavericks",
+    "short": "DAL",
+    "tagline": "2024 Free Agent",
+    "range": "$8,571,429 – $9,428,571",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2024"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$27,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$8,571,429",
+       "n": 8571429,
+       "ch": {
+        "text": "+$6,640,748",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "6.10%",
+       "n": 6.0968425470168,
+       "ch": {
+        "text": "+4.68 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$9,000,000",
+       "n": 9000000,
+       "ch": {
+        "text": "+$428,571",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "5.82%",
+       "n": 5.8197055229005,
+       "ch": {
+        "text": "−0.28 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "dallas-mavericks",
+      "short": "DAL",
+      "salary": {
+       "v": "$9,428,571",
+       "n": 9428571,
+       "ch": {
+        "text": "+$428,571",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "5.72%",
+       "n": 5.7156364231546,
+       "ch": {
+        "text": "−0.10 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "5.32%",
+       "n": 5.3210272897652,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2020-21 to 2023-24",
+    "team": "New Orleans Pelicans",
+    "short": "NOP",
+    "tagline": "2021 Rest-of-season",
+    "range": "$120,000 – $1,930,681",
+    "facts": [
+     [
+      "Signed",
+      "7 May 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$5,351,283"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$120,000",
+       "n": 120000,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.11%",
+       "n": 0.10995052226498,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$1,517,981",
+       "n": 1517981,
+       "ch": {
+        "text": "+$1,397,981",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "1.35%",
+       "n": 1.3503487110146,
+       "ch": {
+        "text": "+1.24 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$1,782,621",
+       "n": 1782621,
+       "ch": {
+        "text": "+$264,640",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "1.44%",
+       "n": 1.4416085075411,
+       "ch": {
+        "text": "+0.09 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
+      "salary": {
+       "v": "$1,930,681",
+       "n": 1930681,
+       "ch": {
+        "text": "+$148,060",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.42%",
+       "n": 1.419399210416,
+       "ch": {
+        "text": "−0.02 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Naji Marshall’s Salary in 2026-27?",
+  "html": "<p>Marshall earns <strong>$9.43m</strong> in 2026-27, seventh at <a href=\"/teams/dallas-mavericks/\">Dallas</a> and the last year of his contract. It rises from <strong>$9m</strong> last season.</p><p>His career earnings reach <strong>$32.35m</strong> across seven seasons. The salary is <strong>5.32%</strong> of the club’s <strong>$177.19m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Naji Marshall Beyond 2026?",
+  "html": "<p>The contract ends after this season, and the extension worth <strong>$51.86m</strong> takes over from 2027-28. He is contracted at Dallas until the summer of 2030, when he turns 32.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Naji Marshall Earn Over Time?",
+  "intro": "<p>A <strong>$9.43m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$785,714"
+   },
+   {
+    "label": "Per Week",
+    "value": "$181,319"
+   },
+   {
+    "label": "Per Day",
+    "value": "$25,832"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,076"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$18"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Naji Marshall’s Contract Worth at Dallas?",
+  "html": "<p>Marshall is in the last year of a three-year contract worth <strong>$27m</strong> that he signed with Dallas in 2024 out of the non-taxpayer mid-level exception, fully guaranteed, with a 5% trade bonus.</p><p>Dallas has already agreed an extension with him, three years and <strong>$51.86m</strong> from 2027-28 under Bird rights. That keeps him at the club until 2030.</p>"
+ },
+ "proportions": {
+  "heading": "Naji Marshall’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 5.7156364231546,
+    "value": "5.72%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 5.3210272897652,
+    "value": "5.32%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Marshall's <strong>$9.43m</strong> takes up <strong>5.72%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.32%</strong> of the Mavericks' <strong>$177.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2024 Free Agent2026 Veteran Extension",
+   "value": "$27,000,000$51,857,460",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2024"
+    ],
+    [
+     "Starts",
+     "1 Jul 2024"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2024-25 to 2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$27,000,000"
+    ],
+    [
+     "Status",
+     "Agreed"
+    ],
+    [
+     "Signed / Agreed",
+     "2 Aug 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2027"
+    ],
+    [
+     "Ends",
+     "30 Jun 2030"
+    ],
+    [
+     "Duration",
+     "2027-28 to 2029-30"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$51,857,460"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Naji Marshall",
+   "value": "#3",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     "Xavier"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Dallas Mavericks"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Naji Marshall’s Net Worth?",
+  "html": "<p>Marshall’s net worth is estimated at around <strong>$12.94m</strong>, taken from his <strong>$32.35m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played three seasons at Xavier and went undrafted in 2020 at 22. His first NBA season paid him <strong>$120k</strong>.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$13M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Naji Marshall Paid $9.43m?",
+  "html": "<p>Marshall is paid <strong>$9.43m</strong> because a forward who defends and handles the ball is worth the full mid-level exception, and Dallas spent it on him in 2024.</p><ul><li>He went undrafted in 2020 and started on a two-way contract worth <strong>$120k</strong>.</li><li>His first four seasons paid him <strong>$5.35m</strong> in total.</li><li>Dallas gave him <strong>$27m</strong> over three years, which was five times what he had earned to that point.</li><li>He is 6’6″ and 220 pounds, which lets a club switch him onto most of the floor.</li><li>The extension already agreed is worth <strong>$51.86m</strong>, nearly twice this contract.</li></ul><p>Counting the extension, Dallas has committed <strong>$78.86m</strong> to a player who went undrafted.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

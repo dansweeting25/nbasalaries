@@ -1,0 +1,938 @@
+{
+ "slug": "duncan-robinson",
+ "meta": {
+  "title": "What Is Duncan Robinson's Salary? Detroit Pay 2026",
+  "description": "Duncan Robinson's salary for 2026-27 is $15,992,957 at the Pistons, due for free agency in 2028. The contract is worth $47,978,871 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/duncan-robinson/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "What Is Duncan Robinson's Salary? Detroit Pay 2026",
+   "og:description": "Duncan Robinson's salary for 2026-27 is $15,992,957 at the Pistons, due for free agency in 2028. The contract is worth $47,978,871 across its full term.",
+   "og:url": "https://nbasalaries.com/players/duncan-robinson/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-12T02:06:41+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629130.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629130.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/duncan-robinson/",
+     "url": "https://nbasalaries.com/players/duncan-robinson/",
+     "name": "What Is Duncan Robinson's Salary? Detroit Pay 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T22:23:25+00:00",
+     "dateModified": "2026-10-12T02:06:41+00:00",
+     "description": "Duncan Robinson's salary for 2026-27 is $15,992,957 at the Pistons, due for free agency in 2028. The contract is worth $47,978,871 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/duncan-robinson/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/duncan-robinson/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/duncan-robinson/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/duncan-robinson/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Duncan Robinson"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/detroit-pistons/#team",
+     "name": "Detroit Pistons",
+     "url": "https://nbasalaries.com/teams/detroit-pistons/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/duncan-robinson/#player",
+     "name": "Duncan Robinson",
+     "url": "https://nbasalaries.com/players/duncan-robinson/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629130.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629130/"
+     ],
+     "birthDate": "1994-04-22",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 15992957
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/detroit-pistons/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Duncan Robinson",
+ "wpId": 1244,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629130.png",
+ "nbaId": "1629130",
+ "team": {
+  "slug": "detroit-pistons",
+  "name": "Detroit Pistons"
+ },
+ "identity": [
+  "Forward",
+  "#55"
+ ],
+ "ticker": {
+  "rate": 0.50713333967529,
+  "base": 105939836,
+  "annual": 15992957,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Duncan Robinson Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$105,939,836",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $105,939,836 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/duncan-robinson",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Duncan Robinson’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$15.99M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#114 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "9.69%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "8.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within Detroit Pistons"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$105.94M",
+    "change": {
+     "text": "+$15,992,957",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Duncan Robinson’s Salary Trajectory",
+ "graphIntro": "<p>See how Robinson's pay has moved from <strong>$9k</strong> in 2018-19 to a peak of <strong>$19.41m</strong> in 2024-25 and <strong>$15.99m</strong> this season. The step at 2021-22 is the five-year Miami contract starting.</p>",
+ "graph": [
+  {
+   "season": "2018-19",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$9,474",
+   "cap": "0.01%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2019-20",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$1,416,852",
+   "cap": "1.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1407378,
+    "cap": 1.2888966317923722,
+    "payroll": null,
+    "previous": "2018-19"
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$1,663,861",
+   "cap": "1.52%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 247009,
+    "cap": 0.2263230712845885,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$15,560,000",
+   "cap": "13.84%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 13896139,
+    "cap": 12.317172433184272,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$16,902,000",
+   "cap": "13.67%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1342000,
+    "cap": -0.17301737352370417,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$18,154,000",
+   "cap": "13.35%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1252000,
+    "cap": -0.32220638237824595,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Miami Heat",
+   "teamSlug": "miami-heat",
+   "color": "#98002E",
+   "salary": "$19,406,000",
+   "cap": "13.80%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1252000,
+    "cap": 0.45698550435650276,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$16,834,692",
+   "cap": "10.89%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -2571308,
+    "cap": -2.917570730054983,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Detroit Pistons",
+   "teamSlug": "detroit-pistons",
+   "color": "#C8102E",
+   "salary": "$15,992,957",
+   "cap": "9.69%",
+   "payroll": "8.39%",
+   "delta": {
+    "salary": -841735,
+    "cap": -1.1908905784397756,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Detroit Pistons Salaries",
+  "cta": {
+   "href": "/teams/detroit-pistons/",
+   "text": "Detroit Pistons"
+  },
+  "players": [
+   "cade-cunningham",
+   "jalen-duren",
+   "john-collins",
+   "isaiah-joe",
+   "ausar-thompson",
+   "kevin-huerter",
+   "ronald-holland-ii",
+   "paul-reed",
+   "ebuka-okorie",
+   "daniss-jenkins",
+   "javonte-green",
+   "taurean-prince"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Duncan Robinson’s Career Earnings",
+  "intro": "<p>Robinson has signed four contracts in nine seasons, three at Miami and one arranged with Detroit.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2027-28",
+    "team": "Detroit Pistons",
+    "short": "DET",
+    "tagline": "2025 Sign-and-trade",
+    "range": "$15,992,957 – $16,834,692",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$47,978,871"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "31",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$16,834,692",
+       "n": 16834692,
+       "ch": {
+        "text": "−$2,571,308",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "10.89%",
+       "n": 10.885883334303,
+       "ch": {
+        "text": "−2.92 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "32",
+      "team": "detroit-pistons",
+      "short": "DET",
+      "salary": {
+       "v": "$15,992,957",
+       "n": 15992957,
+       "ch": {
+        "text": "−$841,735",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "9.69%",
+       "n": 9.6949927558635,
+       "ch": {
+        "text": "−1.19 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "8.39%",
+       "n": 8.3872260687917,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2021-22 to 2025-26",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2021 Free Agent",
+    "range": "$15,560,000 – $19,406,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Aug 2021"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$90,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2021-22",
+      "age": "27",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$15,560,000",
+       "n": 15560000,
+       "ch": {
+        "text": "+$13,896,139",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "13.84%",
+       "n": 13.841692315904,
+       "ch": {
+        "text": "+12.32 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "28",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$16,902,000",
+       "n": 16902000,
+       "ch": {
+        "text": "+$1,342,000",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "13.67%",
+       "n": 13.66867494238,
+       "ch": {
+        "text": "−0.17 pp",
+        "dir": "down",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "29",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$18,154,000",
+       "n": 18154000,
+       "ch": {
+        "text": "+$1,252,000",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "13.35%",
+       "n": 13.346468560002,
+       "ch": {
+        "text": "−0.32 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "30",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$19,406,000",
+       "n": 19406000,
+       "ch": {
+        "text": "+$1,252,000",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "13.80%",
+       "n": 13.803454064358,
+       "ch": {
+        "text": "+0.46 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2018-19 to 2020-21",
+    "team": "Miami Heat",
+    "short": "MIA",
+    "tagline": "2019 Rest-of-season",
+    "range": "$9,474 – $1,663,861",
+    "facts": [
+     [
+      "Signed",
+      "9 Apr 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$3,090,187"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2018-19",
+      "age": "24",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$9,474",
+       "n": 9474,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.01%",
+       "n": 0.009300179642482,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2019-20",
+      "age": "25",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$1,416,852",
+       "n": 1416852,
+       "ch": {
+        "text": "+$1,407,378",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "cap": {
+       "v": "1.30%",
+       "n": 1.2981968114349,
+       "ch": {
+        "text": "+1.29 pp",
+        "dir": "up",
+        "title": "vs 2018-19"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "26",
+      "team": "miami-heat",
+      "short": "MIA",
+      "salary": {
+       "v": "$1,663,861",
+       "n": 1663861,
+       "ch": {
+        "text": "+$247,009",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "1.52%",
+       "n": 1.5245198827194,
+       "ch": {
+        "text": "+0.23 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Duncan Robinson’s 2026-27 Salary?",
+  "html": "<p>Robinson earns <strong>$15.99m</strong> in 2026-27, fourth at <a href=\"/teams/detroit-pistons/\">Detroit</a> and the second year of his contract. It falls from <strong>$16.83m</strong> last season.</p><p>His career earnings reach <strong>$105.94m</strong> across nine seasons. The salary is <strong>8.39%</strong> of the club’s <strong>$190.68m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Duncan Robinson Beyond 2026?",
+  "html": "<p>One season remains after this one, worth about <strong>$15.15m</strong> and unprotected until January 10, 2028. He reaches free agency in 2028 at 34.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Duncan Robinson Earn Over Time?",
+  "intro": "<p>A <strong>$15.99m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,332,746"
+   },
+   {
+    "label": "Per Week",
+    "value": "$307,557"
+   },
+   {
+    "label": "Per Day",
+    "value": "$43,816"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,826"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$30"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Duncan Robinson’s Contract Worth?",
+  "html": "<p>Robinson joined Detroit in 2025 on a three-year contract worth <strong>$47.98m</strong>, arranged as a sign-and-trade with <a href=\"/teams/miami-heat/\">Miami</a> under Bird rights, of which <strong>$18.83m</strong> is guaranteed.</p><p>Only <strong>$2m</strong> of this season was protected until January 10, 2027, and the last year is unprotected until January 2028. He reaches free agency in 2028 at 34.</p>"
+ },
+ "proportions": {
+  "heading": "Duncan Robinson’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 9.6949927558635,
+    "value": "9.69%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 8.3872260687917,
+    "value": "8.39%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Robinson's <strong>$15.99m</strong> takes up <strong>9.69%</strong> of the <strong>$164.96m</strong> salary cap and <strong>8.39%</strong> of the Pistons' <strong>$190.68m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Sign-and-trade",
+   "value": "$47,978,871",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$18,834,692"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Duncan Robinson",
+   "value": "#55",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Michigan"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Detroit Pistons"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Duncan Robinson’s Net Worth in 2026?",
+  "html": "<p>Robinson’s net worth is estimated at around <strong>$42.38m</strong>, taken from his <strong>$105.94m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He started at Williams, a Division III college in Massachusetts, before transferring to Michigan. He went undrafted in 2018 and his first NBA season paid him <strong>$9k</strong>.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$42M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Duncan Robinson Paid $15.99m After His Trade?",
+  "html": "<p>Robinson is paid <strong>$15.99m</strong> because he shoots threes at volume and at a rate almost nobody matches, and Miami established that price years ago.</p><ul><li>His first NBA season paid him <strong>$9k</strong> and his fourth paid him <strong>$15.56m</strong>.</li><li>Miami gave him <strong>$90m</strong> over five years in 2021, with <strong>$80m</strong> of it guaranteed.</li><li>He set a Miami club record for three-pointers made in a season.</li><li>He exercised an early termination option in June 2025 to leave a season on the table.</li><li>Only <strong>$18.83m</strong> of this three-year contract is guaranteed.</li></ul><p>He went from a Division III college to <strong>$105.94m</strong> in career salary.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

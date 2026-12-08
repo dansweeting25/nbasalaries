@@ -1,0 +1,890 @@
+{
+ "slug": "rui-hachimura",
+ "meta": {
+  "title": "Rui Hachimura Salary 2026: LA Clippers Pay in 2026-27",
+  "description": "Rui Hachimura's salary for 2026-27 is $14,000,000 at the LA Clippers, due for free agency in 2028. The contract is worth $28,000,000 across its full term.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/rui-hachimura/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Rui Hachimura Salary 2026: LA Clippers Pay in 2026-27",
+   "og:description": "Rui Hachimura's salary for 2026-27 is $14,000,000 at the LA Clippers, due for free agency in 2028. The contract is worth $28,000,000 across its full term.",
+   "og:url": "https://nbasalaries.com/players/rui-hachimura/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T01:07:13+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/rui-hachimura/",
+     "url": "https://nbasalaries.com/players/rui-hachimura/",
+     "name": "Rui Hachimura Salary 2026: LA Clippers Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-16T21:39:36+00:00",
+     "dateModified": "2026-10-22T01:07:13+00:00",
+     "description": "Rui Hachimura's salary for 2026-27 is $14,000,000 at the LA Clippers, due for free agency in 2028. The contract is worth $28,000,000 across its full term.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/rui-hachimura/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/rui-hachimura/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/rui-hachimura/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/rui-hachimura/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Rui Hachimura"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/rui-hachimura/#player",
+     "name": "Rui Hachimura",
+     "url": "https://nbasalaries.com/players/rui-hachimura/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+     "sameAs": [
+      "https://www.nba.com/player/1629060/"
+     ],
+     "birthDate": "1998-02-08",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 14000000
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Rui Hachimura",
+ "wpId": 1161,
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+ "nbaId": "1629060",
+ "team": {
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
+ },
+ "identity": [
+  "Forward",
+  "#28"
+ ],
+ "ticker": {
+  "rate": 0.4439370877727,
+  "base": 85341348,
+  "annual": 14000000,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Rui Hachimura Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$85,341,348",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $85,341,348 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/rui-hachimura",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Rui Hachimura’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$14.00M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#134 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "8.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "7.74%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#4 within LA Clippers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$85.34M",
+    "change": {
+     "text": "+$14,000,000",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Rui Hachimura’s Salary Trajectory",
+ "graphIntro": "<p>See how Hachimura's pay has moved from <strong>$4.47m</strong> as a rookie in 2019-20 to a peak of <strong>$18.26m</strong> in 2025-26 and <strong>$14m</strong> this season. The drop this year is the move across Los Angeles.</p>",
+ "graph": [
+  {
+   "season": "2019-20",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$4,469,160",
+   "cap": "4.09%",
+   "payroll": "Not verified",
+   "draft": "2019 round 1, 9 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2020-21",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$4,692,840",
+   "cap": "4.30%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 223680,
+    "cap": 0.2049477735019236,
+    "payroll": null,
+    "previous": "2019-20"
+   }
+  },
+  {
+   "season": "2021-22",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$4,916,160",
+   "cap": "4.37%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 223320,
+    "cap": 0.07342804247704748,
+    "payroll": null,
+    "previous": "2020-21"
+   }
+  },
+  {
+   "season": "2022-23",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$6,263,188",
+   "cap": "5.07%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1347028,
+    "cap": 0.6917872249827886,
+    "payroll": null,
+    "previous": "2021-22"
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$15,740,741",
+   "cap": "11.57%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 9477553,
+    "cap": 6.507237025715361,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$17,000,000",
+   "cap": "12.09%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1259259,
+    "cap": 0.5197830795880272,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Los Angeles Lakers",
+   "teamSlug": "los-angeles-lakers",
+   "color": "#552583",
+   "salary": "$18,259,259",
+   "cap": "11.81%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 1259259,
+    "cap": -0.2850137307163365,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Los Angeles Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
+   "salary": "$14,000,000",
+   "cap": "8.49%",
+   "payroll": "7.74%",
+   "delta": {
+    "salary": -4259259,
+    "cap": -3.32020224763151,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More LA Clippers Salaries",
+  "cta": {
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
+  },
+  "players": [
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "derrick-jones-jr",
+   "keaton-wagler",
+   "brook-lopez",
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "kris-dunn",
+   "jordan-miller",
+   "yanic-konan-niederhauser"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "devin-booker",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Rui Hachimura’s Career Earnings Since 2019",
+  "intro": "<p>Hachimura has signed three contracts in eight seasons, at Washington, the Lakers and the Clippers.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Los Angeles Clippers",
+    "short": "LAC",
+    "tagline": "2026 Free Agent",
+    "range": "$14,000,000 – $14,000,000",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Non-Taxpayer MLE"
+     ],
+     [
+      "Contract Base Value",
+      "$28,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "28",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
+      "salary": {
+       "v": "$14,000,000",
+       "n": 14000000,
+       "ch": {
+        "text": "−$4,259,259",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "8.49%",
+       "n": 8.486854468632,
+       "ch": {
+        "text": "−3.32 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "7.74%",
+       "n": 7.7384135000913,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2023-24 to 2025-26",
+    "team": "Los Angeles Lakers",
+    "short": "LAL",
+    "tagline": "2023 Free Agent",
+    "range": "$15,740,741 – $18,259,259",
+    "facts": [
+     [
+      "Signed",
+      "6 Jul 2023"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$51,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2023-24",
+      "age": "25",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$15,740,741",
+       "n": 15740741,
+       "ch": {
+        "text": "+$9,477,553",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "11.57%",
+       "n": 11.572287367392,
+       "ch": {
+        "text": "+6.51 pp",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "26",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$17,000,000",
+       "n": 17000000,
+       "ch": {
+        "text": "+$1,259,259",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "12.09%",
+       "n": 12.09207044698,
+       "ch": {
+        "text": "+0.52 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "27",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$18,259,259",
+       "n": 18259259,
+       "ch": {
+        "text": "+$1,259,259",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "11.81%",
+       "n": 11.807056716263,
+       "ch": {
+        "text": "−0.29 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2019-20 to 2022-23",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2019 Rookie",
+    "range": "$4,469,160 – $6,263,188",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2019"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$20,341,348"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2019-20",
+      "age": "21",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$4,469,160",
+       "n": 4469160,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "4.09%",
+       "n": 4.0948873007147,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2020-21",
+      "age": "22",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$4,692,840",
+       "n": 4692840,
+       "ch": {
+        "text": "+$223,680",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "cap": {
+       "v": "4.30%",
+       "n": 4.2998350742166,
+       "ch": {
+        "text": "+0.20 pp",
+        "dir": "up",
+        "title": "vs 2019-20"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2021-22",
+      "age": "23",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$4,916,160",
+       "n": 4916160,
+       "ch": {
+        "text": "+$223,320",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "cap": {
+       "v": "4.37%",
+       "n": 4.3732631166936,
+       "ch": {
+        "text": "+0.07 pp",
+        "dir": "up",
+        "title": "vs 2020-21"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2022-23",
+      "age": "24",
+      "team": "los-angeles-lakers",
+      "short": "LAL",
+      "salary": {
+       "v": "$6,263,188",
+       "n": 6263188,
+       "ch": {
+        "text": "+$1,347,028",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "cap": {
+       "v": "5.07%",
+       "n": 5.0650503416764,
+       "ch": {
+        "text": "+0.69 pp",
+        "dir": "up",
+        "title": "vs 2021-22"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "How Much Is Rui Hachimura’s Salary at the Clippers?",
+  "html": "<p>Hachimura earns <strong>$14m</strong> in 2026-27, fourth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the first year of a new contract. He was paid <strong>$18.26m</strong> at the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> last season.</p><p>His career earnings reach <strong>$85.34m</strong> across eight seasons. The salary is <strong>7.74%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Rui Hachimura Beyond 2026?",
+  "html": "<p>One season remains after this one, worth <strong>$14m</strong> on a team option with a deadline of June 29, 2027. If the Clippers exercise it he reaches free agency in 2028 at 30, and if they decline it he reaches free agency in 2027 at 29.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Rui Hachimura Earn Over Time?",
+  "intro": "<p>A <strong>$14m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$1,166,667"
+   },
+   {
+    "label": "Per Week",
+    "value": "$269,231"
+   },
+   {
+    "label": "Per Day",
+    "value": "$38,356"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,598"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$27"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Long Is Rui Hachimura’s Contract With the Clippers?",
+  "html": "<p>Hachimura signed a two-year contract worth <strong>$28m</strong> with the Clippers on July 6, 2026 using part of the non-taxpayer mid-level exception, of which <strong>$14m</strong> is guaranteed.</p><p>The second season is a team option with a deadline of June 29, 2027. He becomes an unrestricted free agent in 2028 at 30 if it is exercised, or in 2027 at 29 if it is declined.</p>"
+ },
+ "proportions": {
+  "heading": "Rui Hachimura’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 8.486854468632,
+    "value": "8.49%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 7.7384135000913,
+    "value": "7.74%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Hachimura's <strong>$14m</strong> takes up <strong>8.49%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.74%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$28,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "6 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "Non-Taxpayer MLE"
+    ],
+    [
+     "Guaranteed",
+     "$14,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Rui Hachimura",
+   "value": "#28",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-8"
+    ],
+    [
+     "College",
+     "Gonzaga"
+    ],
+    [
+     "Draft",
+     "2019 · Round 1 · No. 9"
+    ],
+    [
+     "Team",
+     "LA Clippers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Rui Hachimura’s Net Worth Today?",
+  "html": "<p>Hachimura’s net worth is estimated at around <strong>$34.1m</strong>, taken from his <strong>$85.34m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He was born in Toyama to a Japanese mother and a Beninese father, and did not start playing basketball until he was 13. <a href=\"/teams/washington-wizards/\">Washington</a> took him ninth in 2019, the first Japanese player ever drafted in the first round.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$34M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Rui Hachimura Paid $14m?",
+  "html": "<p>Hachimura is paid <strong>$14m</strong> because he scores efficiently as a forward who shoots from distance, and because the mid-level exception is the tool the Clippers had.</p><ul><li>He was the ninth pick in 2019, so his rookie contract alone paid <strong>$20.34m</strong>.</li><li>He was paid <strong>$18.26m</strong> last season, so the move cost him about <strong>$4.26m</strong> a year.</li><li>He has shot above 40% from three in multiple seasons, which is unusual for a forward his size.</li><li>Half of the contract is a team option, so only this season is certain.</li><li>His minutes have moved around a good deal across his career, which keeps the price down.</li></ul><p>He has now been paid by both of the clubs in Los Angeles, and by Washington before them.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

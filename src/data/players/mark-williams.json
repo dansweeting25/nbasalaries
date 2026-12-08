@@ -1,0 +1,722 @@
+{
+ "slug": "mark-williams",
+ "meta": {
+  "title": "Mark Williams Salary 2026: Full Phoenix Contract Breakdown",
+  "description": "Mark Williams's salary at the Suns is $11,728,395 for 2026-27, fully guaranteed. The deal is worth $38,000,000 in total. Full breakdown here.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/mark-williams/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Mark Williams Salary 2026: Full Phoenix Contract Breakdown",
+   "og:description": "Mark Williams's salary at the Suns is $11,728,395 for 2026-27, fully guaranteed. The deal is worth $38,000,000 in total. Full breakdown here.",
+   "og:url": "https://nbasalaries.com/players/mark-williams/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-10-22T02:00:47+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631109.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631109.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/mark-williams/",
+     "url": "https://nbasalaries.com/players/mark-williams/",
+     "name": "Mark Williams Salary 2026: Full Phoenix Contract Breakdown",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:26:16+00:00",
+     "dateModified": "2026-10-22T02:00:47+00:00",
+     "description": "Mark Williams's salary at the Suns is $11,728,395 for 2026-27, fully guaranteed. The deal is worth $38,000,000 in total. Full breakdown here.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/mark-williams/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/mark-williams/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/mark-williams/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/mark-williams/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Mark Williams"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/mark-williams/#player",
+     "name": "Mark Williams",
+     "url": "https://nbasalaries.com/players/mark-williams/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631109.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631109/"
+     ],
+     "birthDate": "2001-12-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 11728395
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Mark Williams",
+ "wpId": 1428,
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631109.png",
+ "nbaId": "1631109",
+ "team": {
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
+ },
+ "identity": [
+  "Center",
+  "#25"
+ ],
+ "ticker": {
+  "rate": 0.37190496575342,
+  "base": 29729406,
+  "annual": 11728395,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Mark Williams Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$29,729,406",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $29,729,406 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/mark-williams",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Mark Williams’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$11.73M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#155 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "7.11%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "6.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#5 within Phoenix Suns"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$29.73M",
+    "change": {
+     "text": "+$11,728,395",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Mark Williams’s Salary Trajectory",
+ "graphIntro": "<p>See how Williams's pay has moved from <strong>$3.72m</strong> as a rookie in 2022-23 to <strong>$11.73m</strong> this season. The jump this year is the new contract starting.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$3,722,040",
+   "cap": "3.01%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 15 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$3,908,160",
+   "cap": "2.87%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 186120,
+    "cap": -0.1368164107741201,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "Charlotte Hornets",
+   "teamSlug": "charlotte-hornets",
+   "color": "#1D1160",
+   "salary": "$4,094,280",
+   "cap": "2.91%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 186120,
+    "cap": 0.039050844034818066,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$6,276,531",
+   "cap": "4.06%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 2182251,
+    "cap": 1.1463637674778733,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
+   "salary": "$11,728,395",
+   "cap": "7.11%",
+   "payroll": "6.15%",
+   "delta": {
+    "salary": 5451864,
+    "cap": 3.051180665759431,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Phoenix Suns Salaries",
+  "cta": {
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
+  },
+  "players": [
+   "devin-booker",
+   "jalen-green",
+   "miles-bridges",
+   "dillon-brooks",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "jordan-goodwin",
+   "koa-peat",
+   "ryan-dunn",
+   "jamaree-bouyea",
+   "oso-ighodaro"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Mark Williams’s Career Earnings Since 2022",
+  "intro": "<p>Williams has signed two contracts in five seasons, one at Charlotte and one at Phoenix.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2028-29",
+    "team": "Phoenix Suns",
+    "short": "PHX",
+    "tagline": "2026 Free Agent",
+    "range": "$11,728,395 – $11,728,395",
+    "facts": [
+     [
+      "Signed",
+      "7 Jul 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "Bird Rights"
+     ],
+     [
+      "Contract Base Value",
+      "$38,000,000"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "24",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$11,728,395",
+       "n": 11728395,
+       "ch": {
+        "text": "+$5,451,864",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "7.11%",
+       "n": 7.1097986796879,
+       "ch": {
+        "text": "+3.05 pp",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "6.15%",
+       "n": 6.154084609328,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "Charlotte Hornets",
+    "short": "CHA",
+    "tagline": "2022 Rookie",
+    "range": "$3,722,040 – $6,276,531",
+    "facts": [
+     [
+      "Signed",
+      "2 Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$18,001,011"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "20",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$3,722,040",
+       "n": 3722040,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "3.01%",
+       "n": 3.0100198131899,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "21",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$3,908,160",
+       "n": 3908160,
+       "ch": {
+        "text": "+$186,120",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "2.87%",
+       "n": 2.8732034024158,
+       "ch": {
+        "text": "−0.14 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "22",
+      "team": "charlotte-hornets",
+      "short": "CHA",
+      "salary": {
+       "v": "$4,094,280",
+       "n": 4094280,
+       "ch": {
+        "text": "+$186,120",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "2.91%",
+       "n": 2.9122542464506,
+       "ch": {
+        "text": "+0.04 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2025-26",
+      "age": "23",
+      "team": "phoenix-suns",
+      "short": "PHX",
+      "salary": {
+       "v": "$6,276,531",
+       "n": 6276531,
+       "ch": {
+        "text": "+$2,182,251",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "4.06%",
+       "n": 4.0586180139285,
+       "ch": {
+        "text": "+1.15 pp",
+        "dir": "up",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Mark Williams’s Salary With the Suns?",
+  "html": "<p>Williams earns <strong>$11.73m</strong> in 2026-27, fifth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of a new three-year contract. It rises from <strong>$6.28m</strong> last season.</p><p>His career earnings come to <strong>$29.73m</strong> across five seasons. The salary is <strong>6.15%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Mark Williams Beyond 2026?",
+  "html": "<p>Two more guaranteed seasons follow this one, running to 2028-29. He reaches free agency in 2029 at 27, with no option year in between.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Mark Williams Earn Over Time?",
+  "intro": "<p>A <strong>$11.73m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$977,366"
+   },
+   {
+    "label": "Per Week",
+    "value": "$225,546"
+   },
+   {
+    "label": "Per Day",
+    "value": "$32,133"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$1,339"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$22"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "How Much Is Mark Williams’s Contract Worth?",
+  "html": "<p>Williams signed a three-year contract worth <strong>$38m</strong> with Phoenix in 2026 under Bird rights, all of it guaranteed.</p><p>There is no option year in it, so it runs the full three seasons. He reaches free agency in 2029 at 27.</p>"
+ },
+ "proportions": {
+  "heading": "Mark Williams’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 7.1097986796879,
+    "value": "7.11%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 6.154084609328,
+    "value": "6.15%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Williams's <strong>$11.73m</strong> takes up <strong>7.11%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.15%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$38,000,000",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "7 Jul 2026"
+    ],
+    [
+     "Starts",
+     "1 Jul 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "Bird Rights"
+    ],
+    [
+     "Guaranteed",
+     "$38,000,000"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Mark Williams",
+   "value": "#25",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-1"
+    ],
+    [
+     "College",
+     "Duke"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 15"
+    ],
+    [
+     "Team",
+     "Phoenix Suns"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Mark Williams’s Net Worth Today?",
+  "html": "<p>Williams’s net worth is estimated at around <strong>$11.89m</strong>, taken from his <strong>$29.73m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He played two seasons at Duke and <a href=\"/teams/charlotte-hornets/\">Charlotte</a> took him 15th in 2022, six months before he turned 21.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$12M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Do the Suns Pay Mark Williams $11.73m?",
+  "html": "<p>Williams is paid <strong>$11.73m</strong> because his rookie contract ran out and Phoenix held the Bird rights to re-sign him above the cap.</p><ul><li>He went 15th in 2022 and his rookie contract was worth <strong>$18m</strong>.</li><li>Charlotte exercised both options on it before trading him.</li><li>The new contract is <strong>$38m</strong> over three years, fully guaranteed.</li><li>His salary has nearly doubled since last season.</li><li>At 7 foot 1 he is the joint tallest player Phoenix is paying.</li></ul><p>He is one of four Duke players on the Phoenix payroll.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

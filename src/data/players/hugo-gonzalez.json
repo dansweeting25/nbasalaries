@@ -1,0 +1,554 @@
+{
+ "slug": "hugo-gonzalez",
+ "meta": {
+  "title": "Hugo González Salary 2026: Boston Celtics Pay in 2026-27",
+  "description": "Hugo González's salary is $2,923,560 with the Boston Celtics in 2026-27, with a team option for 2027-28, on a contract worth $14,298,145 in total.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/hugo-gonzalez/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Hugo González Salary 2026: Boston Celtics Pay in 2026-27",
+   "og:description": "Hugo González's salary is $2,923,560 with the Boston Celtics in 2026-27, with a team option for 2027-28, on a contract worth $14,298,145 in total.",
+   "og:url": "https://nbasalaries.com/players/hugo-gonzalez/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:00:54+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642864.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642864.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/hugo-gonzalez/",
+     "url": "https://nbasalaries.com/players/hugo-gonzalez/",
+     "name": "Hugo González Salary 2026: Boston Celtics Pay in 2026-27",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-13T21:20:16+00:00",
+     "dateModified": "2026-12-01T23:00:54+00:00",
+     "description": "Hugo González's salary is $2,923,560 with the Boston Celtics in 2026-27, with a team option for 2027-28, on a contract worth $14,298,145 in total.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/hugo-gonzalez/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/hugo-gonzalez/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/hugo-gonzalez/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/hugo-gonzalez/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Hugo González"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/boston-celtics/#team",
+     "name": "Boston Celtics",
+     "url": "https://nbasalaries.com/teams/boston-celtics/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/hugo-gonzalez/#player",
+     "name": "Hugo González",
+     "url": "https://nbasalaries.com/players/hugo-gonzalez/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642864.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642864/"
+     ],
+     "birthDate": "2006-02-05",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 2923560
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/boston-celtics/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Hugo González",
+ "wpId": 892,
+ "accent": "#007A33",
+ "accentText": "#007A33",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642864.png",
+ "nbaId": "1642864",
+ "team": {
+  "slug": "boston-celtics",
+  "name": "Boston Celtics"
+ },
+ "identity": [
+  "Forward",
+  "#28"
+ ],
+ "ticker": {
+  "rate": 0.092705479452055,
+  "base": 5707440,
+  "annual": 2923560,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Hugo González Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$5,707,440",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $5,707,440 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/hugo-gonzalez",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Hugo González’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$2.92M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#352 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.77%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "1.47%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Boston Celtics"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$5.71M",
+    "change": {
+     "text": "+$2,923,560",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Hugo González’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,783,880",
+   "cap": "1.80%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 28 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Boston Celtics",
+   "teamSlug": "boston-celtics",
+   "color": "#007A33",
+   "salary": "$2,923,560",
+   "cap": "1.77%",
+   "payroll": "1.47%",
+   "delta": {
+    "salary": 139680,
+    "cap": -0.027877865892615983,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Boston Celtics Salaries",
+  "cta": {
+   "href": "/teams/boston-celtics/",
+   "text": "Boston Celtics"
+  },
+  "players": [
+   "jayson-tatum",
+   "paul-george",
+   "derrick-white",
+   "mitchell-robinson",
+   "sam-hauser",
+   "payton-pritchard",
+   "mike-conley",
+   "ron-harper-jr",
+   "chris-cenac-jr",
+   "luka-garza",
+   "baylor-scheierman",
+   "neemias-queta"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "jaylen-brown",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Hugo González’s Career Earnings Since 2025",
+  "intro": "<p>González has signed one NBA contract, the rookie deal Boston gave him in July 2025.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Boston Celtics",
+    "short": "BOS",
+    "tagline": "2025 Rookie",
+    "range": "$2,783,880 – $2,923,560",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$14,298,145"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "19",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,783,880",
+       "n": 2783880,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.80%",
+       "n": 1.8001513123436,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "20",
+      "team": "boston-celtics",
+      "short": "BOS",
+      "salary": {
+       "v": "$2,923,560",
+       "n": 2923560,
+       "ch": {
+        "text": "+$139,680",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.77%",
+       "n": 1.772273446451,
+       "ch": {
+        "text": "−0.03 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "1.47%",
+       "n": 1.471177839906,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Hugo González’s Salary in 2026-27?",
+  "html": "<p>González earns <strong>$2.92m</strong> in 2026-27, his second season in the league, up from <strong>$2.78m</strong> as a rookie. He’s tenth on the <a href=\"/teams/boston-celtics/\">Boston</a> payroll and one of four players in the squad on a rookie scale contract.</p><p>His career earnings so far come to <strong>$5.71m</strong>. This year’s salary makes up <strong>1.47%</strong> of Boston’s <strong>$198.72m</strong> payroll, and like every first-round pick the figure was set by where he was drafted.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Hugo González Beyond 2026?",
+  "html": "<p>Boston exercised the 2027-28 club option, worth <strong>$3.06m</strong>, before the November 2, 2026 deadline. González is under contract to 2028-29 if the club also takes up the second option by October 31, 2027. He'll be 23 when the deal finishes. Restricted free agency would follow, which lets Boston match any offer another club makes.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Hugo González Earn Over Time?",
+  "intro": "<p>A <strong>$2.92m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$243,630"
+   },
+   {
+    "label": "Per Week",
+    "value": "$56,222"
+   },
+   {
+    "label": "Per Day",
+    "value": "$8,010"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$334"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$6"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "When Does Hugo González’s Contract Expire?",
+  "html": "<p>González signed his rookie contract on July 1, 2025, four years and <strong>$14.30m</strong> with <strong>$5.71m</strong> guaranteed. The third and fourth seasons were club options, and Boston exercised the first, worth <strong>$3.06m</strong>, before the November 2, 2026 deadline.</p><p>He was the 28th pick, and the rookie scale fixes first-round money by slot. Exercising the 2027-28 option took the guaranteed money to <strong>$8.77m</strong>, and Boston decides on 2028-29 by October 31, 2027.</p>"
+ },
+ "proportions": {
+  "heading": "Hugo González’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.772273446451,
+    "value": "1.77%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 1.471177839906,
+    "value": "1.47%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>González's <strong>$2.92m</strong> takes up <strong>1.77%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.47%</strong> of Boston's <strong>$198.72m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$14,298,145",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$8,770,080"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Hugo González",
+   "value": "#28",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-6"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 28"
+    ],
+    [
+     "Team",
+     "Boston Celtics"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Hugo González’s Net Worth in 2026?",
+  "html": "<p>González’s net worth is estimated at around <strong>$2.3m</strong>, derived from the <strong>$5.71m</strong> he’s been paid across two seasons. No outlet publishes a figure for a player at this stage.</p><p>He came to the NBA from Spain, having played professionally in Europe before he was drafted, so he was earning before his rookie contract started. Those earnings aren’t part of the NBA record and aren’t reflected here.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$2M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Hugo González Paid on the Rookie Scale?",
+  "html": "<p>González is paid <strong>$2.92m</strong> because he was the 28th pick in 2025, and the rookie scale did the rest.</p><ul><li>First-round salaries are set by draft slot, so nothing he does over four years changes the figure.</li><li>He went at the end of the first round, which pays roughly a sixth of what the top pick in the same draft earns.</li><li>He’s 20 and arrived from the Spanish league, where he was playing senior basketball as a teenager and skipped college entirely.</li><li>European prospects often take longer to establish a role, and Boston’s contract structure gave the club two option years to wait, and it has used the first.</li><li>Boston exercised the 2027-28 option before the November 2, 2026 deadline, so the first three seasons are now guaranteed.</li></ul><p>Boston has a 20-year-old on fixed money for up to four seasons, with the option to stop after three.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

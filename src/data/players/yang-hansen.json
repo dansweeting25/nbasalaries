@@ -1,0 +1,554 @@
+{
+ "slug": "yang-hansen",
+ "meta": {
+  "title": "How Much Is Yang Hansen Paid? Portland Salary 2026",
+  "description": "How much is Yang Hansen's salary? $4,643,520 at the Portland Trail Blazers for 2026-27, running to free agency in 2029, on a deal worth $21,393,588.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/yang-hansen/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "How Much Is Yang Hansen Paid? Portland Salary 2026",
+   "og:description": "How much is Yang Hansen's salary? $4,643,520 at the Portland Trail Blazers for 2026-27, running to free agency in 2029, on a deal worth $21,393,588.",
+   "og:url": "https://nbasalaries.com/players/yang-hansen/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-01T23:08:49+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642905.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642905.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/yang-hansen/",
+     "url": "https://nbasalaries.com/players/yang-hansen/",
+     "name": "How Much Is Yang Hansen Paid? Portland Salary 2026",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-09-17T00:40:46+00:00",
+     "dateModified": "2026-12-01T23:08:49+00:00",
+     "description": "How much is Yang Hansen's salary? $4,643,520 at the Portland Trail Blazers for 2026-27, running to free agency in 2029, on a deal worth $21,393,588.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/yang-hansen/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/yang-hansen/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/yang-hansen/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/yang-hansen/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Yang Hansen"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team",
+     "name": "Portland Trail Blazers",
+     "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/yang-hansen/#player",
+     "name": "Yang Hansen",
+     "url": "https://nbasalaries.com/players/yang-hansen/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642905.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642905/"
+     ],
+     "birthDate": "2005-06-26",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Centre",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 4643520
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/portland-trail-blazers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Yang Hansen",
+ "wpId": 1455,
+ "accent": "#E03A3E",
+ "accentText": "#CE3438",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642905.png",
+ "nbaId": "1642905",
+ "team": {
+  "slug": "portland-trail-blazers",
+  "name": "Portland Trail Blazers"
+ },
+ "identity": [
+  "Center",
+  "#16"
+ ],
+ "ticker": {
+  "rate": 0.14724505327245,
+  "base": 9065880,
+  "annual": 4643520,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Yang Hansen Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$9,065,880",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $9,065,880 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/yang-hansen",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Yang Hansen’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$4.64M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#273 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "2.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "2.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#10 within Portland Trail Blazers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$9.07M",
+    "change": {
+     "text": "+$4,643,520",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025–26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Yang Hansen’s Salary Trajectory",
+ "graphIntro": "<p>See how Yang's pay has moved from <strong>$4.42m</strong> as a rookie in 2025-26 to <strong>$4.64m</strong> this season. The rise is written into the rookie scale.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$4,422,360",
+   "cap": "2.86%",
+   "payroll": "Not verified",
+   "draft": "2025 round 1, 16 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$4,643,520",
+   "cap": "2.81%",
+   "payroll": "2.42%",
+   "delta": {
+    "salary": 221160,
+    "cap": -0.044728211650193916,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Portland Trail Blazers Salaries",
+  "cta": {
+   "href": "/teams/portland-trail-blazers/",
+   "text": "Portland Trail Blazers"
+  },
+  "players": [
+   "ja-morant",
+   "jrue-holiday",
+   "shaedon-sharpe",
+   "toumani-camara",
+   "robert-williams-iii",
+   "scoot-henderson",
+   "damian-lillard",
+   "deni-avdija",
+   "donovan-clingan",
+   "micah-potter",
+   "vit-krejci",
+   "sidy-cissoko"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "jayson-tatum",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Yang Hansen’s Career Earnings Since 2025",
+  "intro": "<p>Yang has signed one contract in two seasons, with Portland.</p>",
+  "stints": [
+   {
+    "years": "2025-26 to 2028-29",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2025 Rookie",
+    "range": "$4,422,360 – $4,643,520",
+    "facts": [
+     [
+      "Signed",
+      "1 Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$21,393,588"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "20",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$4,422,360",
+       "n": 4422360,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "2.86%",
+       "n": 2.859648101806,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2026-27",
+      "age": "21",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$4,643,520",
+       "n": 4643520,
+       "ch": {
+        "text": "+$221,160",
+        "dir": "up",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "2.81%",
+       "n": 2.8149198901559,
+       "ch": {
+        "text": "−0.04 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "2.42%",
+       "n": 2.4207109033505,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Yang Hansen’s Salary at Portland in 2026-27?",
+  "html": "<p>Yang earns <strong>$4.64m</strong> in 2026-27, tenth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the second year of his rookie contract. It rises from <strong>$4.42m</strong> last season.</p><p>His career earnings come to <strong>$9.07m</strong> across two seasons, both at Portland. The salary is <strong>2.42%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Yang Hansen Beyond 2026?",
+  "html": "<p>Portland exercised the 2027-28 club option, worth <strong>$4.86m</strong>, before the November 2, 2026 deadline, and 2028-29 is still a club option with an October 31, 2027 deadline. Of the <strong>$21.39m</strong> total, <strong>$13.93m</strong> is now guaranteed.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Yang Hansen Earn Over Time?",
+  "intro": "<p>A <strong>$4.64m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$386,960"
+   },
+   {
+    "label": "Per Week",
+    "value": "$89,298"
+   },
+   {
+    "label": "Per Day",
+    "value": "$12,722"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$530"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$9"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Yang Hansen’s Contract?",
+  "html": "<p>Yang signed the rookie scale with Portland in 2025, four years and <strong>$21.39m</strong> of which <strong>$9.07m</strong> was guaranteed at signing.</p><p>The last two seasons were club options, and Portland exercised the first, worth <strong>$4.86m</strong>, before the November 2, 2026 deadline. The second is due by October 31, 2027. He would reach restricted free agency in 2029 at 24.</p>"
+ },
+ "proportions": {
+  "heading": "Yang Hansen’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 2.8149198901559,
+    "value": "2.81%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 2.4207109033505,
+    "value": "2.42%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Yang's <strong>$4.64m</strong> takes up <strong>2.81%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.42%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2025 Rookie",
+   "value": "$21,393,588",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "1 Jul 2025"
+    ],
+    [
+     "Starts",
+     "1 Jul 2025"
+    ],
+    [
+     "Ends",
+     "30 Jun 2029"
+    ],
+    [
+     "Duration",
+     "2025-26 to 2028-29"
+    ],
+    [
+     "Signing Mechanism",
+     "rookie scale"
+    ],
+    [
+     "Guaranteed",
+     "$13,930,800"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Yang Hansen",
+   "value": "#16",
+   "facts": [
+    [
+     "Position",
+     "Center"
+    ],
+    [
+     "Height",
+     "7-1"
+    ],
+    [
+     "College",
+     ""
+    ],
+    [
+     "Draft",
+     "2025 · Round 1 · No. 16"
+    ],
+    [
+     "Team",
+     "Portland Trail Blazers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "How Much Is Yang Hansen’s Net Worth?",
+  "html": "<p>Yang’s net worth is estimated at around <strong>$3.63m</strong>, taken from his <strong>$9.07m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is from China and never played college basketball. Portland took him 16th in 2025, a day before he turned 20.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$4M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Yang Hansen on a Rookie Contract?",
+  "html": "<p>Yang is paid <strong>$4.64m</strong> because the rookie scale pays by pick number, and the 16th pick in 2025 is worth <strong>$21.39m</strong> across four years.</p><ul><li>He went 16th in 2025, straight from the Chinese league.</li><li>The four years are worth <strong>$21.39m</strong> in total.</li><li><strong>$13.93m</strong> of that is now guaranteed, the first three seasons.</li><li>Portland exercised the 2027-28 option before the November 2, 2026 deadline, and 2028-29 is still a club option.</li><li>At 7 foot 1 and 270 pounds he is one of three Portland players at 7 foot or taller.</li></ul><p>He is the only Chinese player on this site.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}
