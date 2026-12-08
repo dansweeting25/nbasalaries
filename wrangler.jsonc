@@ -28,9 +28,10 @@
   "env": {
     // Staging: https://staging.nbasalaries.com. Same build; the Worker runs for every request so it can mark every
     // response noindex and serve a disallow-all robots.txt. Canonicals still point at nbasalaries.com.
+    // The custom domain is attached in the Cloudflare dashboard (Workers → nbasalaries-staging → Domains), so the
+    // CI token needs no DNS permission.
     "staging": {
       "name": "nbasalaries-staging",
-      "routes": [{ "pattern": "staging.nbasalaries.com", "custom_domain": true }],
       "workers_dev": true,
       "assets": {
         "directory": "./dist",
