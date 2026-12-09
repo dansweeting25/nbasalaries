@@ -1,0 +1,74 @@
+---
+// Team map: every arena on a map of the US (or one division, zoomed in), logos linking to the team pages. Built at
+// build time; hover or focus a logo for its payroll. Two placements (desktop and phone) since logos are a fixed
+// share of the map's width.
+import { teamList, teamBySlug } from '../lib/data';
+import { short } from '../lib/format';
+import { LAND, BORDERS, W, H, place, project } from '../lib/usmap';
+
+interface Props { focus?: string[]; current?: string; filters?: boolean; id?: string }
+const { focus, current, filters = false, id = 'tmap' } = Astro.props;
+const slugs = focus?.length ? focus : teamList.map((t) => t.slug);
+const rankOf = Object.fromEntries(teamList.map((t, i) => [t.slug, i + 1]));
+
+// View box: the whole country, or the division's arenas with room around them.
+let vb = { x: 0, y: 0, w: W, h: H };
+if (focus?.length) {
+  const ps = slugs.map(project);
+  const x0 = Math.min(...ps.map((p) => p.x)), x1 = Math.max(...ps.map((p) => p.x));
+  const y0 = Math.min(...ps.map((p) => p.y)), y1 = Math.max(...ps.map((p) => p.y));
+  let w = Math.max(x1 - x0, 120) + 160, h = Math.max(y1 - y0, 80) + 140;
+  if (w / h < 1.5) w = h * 1.5; else h = w / 1.5;
+  vb = { x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - h / 2, w, h };
+}
+const zoom = vb.w / W;
+const rD = (focus ? 30 : 17) * zoom, rM = (focus ? 44 : 27) * zoom;
+const desk = Object.fromEntries(place(slugs, rD).map((p) => [p.s, p]));
+const mob = Object.fromEntries(place(slugs, rM).map((p) => [p.s, p]));
+const pct = (v: number, o: number, s: number) => (((v - o) / s) * 100).toFixed(2);
+const sw = 1.2 * zoom;
+---
+<figure class:list={['tmap', focus && 'tmap-z']} id={id} style={`--rd:${((rD * 2) / vb.w * 100).toFixed(2)}%;--rm:${((rM * 2) / vb.w * 100).toFixed(2)}%`}>
+  {filters && (
+    <div class="tmap-f chips" role="group" aria-label="Show conference">
+      <button type="button" class="chip" data-f="" aria-pressed="true">All 30 teams</button>
+      <button type="button" class="chip" data-f="Eastern" aria-pressed="false">Eastern</button>
+      <button type="button" class="chip" data-f="Western" aria-pressed="false">Western</button>
+    </div>
+  )}
+  <div class="tmap-box" style={`aspect-ratio:${vb.w.toFixed(1)} / ${vb.h.toFixed(1)}`}>
+    <svg viewBox={`${vb.x.toFixed(1)} ${vb.y.toFixed(1)} ${vb.w.toFixed(1)} ${vb.h.toFixed(1)}`} aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      <path class="tm-land" d={LAND} />
+      <path class="tm-bord" d={BORDERS} style={`stroke-width:${sw.toFixed(2)}`} />
+      {slugs.map((s) => [['d', desk[s]], ['m', mob[s]]].map(([k, p]: any) => p.moved && <line class={`tm-ld tm-${k}`} x1={p.ax} y1={p.ay} x2={p.x} y2={p.y} style={`stroke-width:${sw.toFixed(2)}`} />))}
+      {slugs.map((s) => <circle class="tm-dot" cx={desk[s].ax} cy={desk[s].ay} r={(2.6 * zoom).toFixed(2)} data-s={s} />)}
+    </svg>
+    {slugs.map((s, i) => {
+      const t = teamBySlug[s];
+      const d = desk[s], m = mob[s];
+      return (
+        <a class:list={['tm-pin', s === current && 'is-me']} href={`/teams/${s}/`} data-s={s} data-conf={t.conference}
+          style={`--team:${t.accent};--x:${pct(d.x, vb.x, vb.w)}%;--y:${pct(d.y, vb.y, vb.h)}%;--mx:${pct(m.x, vb.x, vb.w)}%;--my:${pct(m.y, vb.y, vb.h)}%;--i:${i}`}
+          aria-label={`${t.name}: ${short(t.payroll)} payroll, #${rankOf[s]} in the NBA`}>
+          <img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="48" height="48" loading="lazy" decoding="async" />
+          <span class="tm-tip" aria-hidden="true">
+            <b>{t.name}</b>
+            <span>{short(t.payroll)} · #{rankOf[s]} of 30</span>
+            {t.changeChip?.text && <span class:list={['chg', t.changeChip.dir]}>{t.changeChip.text}</span>}
+          </span>
+        </a>
+      );
+    })}
+  </div>
+</figure>
+{filters && (
+  <script is:inline>
+    document.querySelectorAll('.tmap-f').forEach(function (g) {
+      g.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return;
+        g.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        g.closest('.tmap').dataset.f = b.dataset.f;
+      });
+    });
+  </script>
+)}

@@ -4,6 +4,7 @@
 // node scripts/build-search-index.mjs
 import fs from 'node:fs';
 import * as cheerio from 'cheerio';
+import { tidy } from './extract/lib.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = (p) => fs.readFileSync(new URL(p, root), 'utf8');
@@ -46,5 +47,5 @@ for (const [kind, file] of [['page', 'rest-pages.json'], ['post', 'rest-posts.js
       text: kind === 'post' ? (s.text || '').toLowerCase() : '' });
   }
 }
-fs.writeFileSync(new URL('src/data/search.json', root), JSON.stringify(items));
+fs.writeFileSync(new URL('src/data/search.json', root), JSON.stringify(tidy(items)));
 console.log(`search index: ${items.length} items (${items.filter((i) => i.image).length} with images, ${items.filter((i) => !i.date).length} without dates)`);

@@ -5,10 +5,11 @@ export const GROUPS: [string, string][] = [
   ['Northwest', 'Northwest Division'], ['Pacific', 'Pacific Division'], ['Southwest', 'Southwest Division'],
 ];
 export const POSITIONS: [string, string][] = [['', 'All'], ['G', 'Guards'], ['F', 'Forwards'], ['C', 'Centers']];
+// Third item: how the chip marks it (a rise or a drop, as the table's change chips do).
 export const SORTS = {
-  players: [['salary-desc', 'Salary: High to Low'], ['salary-asc', 'Salary: Low to High'], ['change-desc', 'Salary Change: Biggest Rise'], ['change-asc', 'Salary Change: Biggest Drop'], ['name', 'Name: A–Z']] as [string, string][],
-  teams: [['salary-desc', 'Payroll: High to Low'], ['salary-asc', 'Payroll: Low to High'], ['change-desc', 'Payroll Change: Biggest Rise'], ['change-asc', 'Payroll Change: Biggest Drop'], ['name', 'Name: A–Z']] as [string, string][],
+  players: [['salary-desc', 'Highest salary', ''], ['salary-asc', 'Lowest salary', ''], ['change-desc', 'Biggest raise', 'up'], ['change-asc', 'Biggest pay cut', 'down'], ['name', 'Name A-Z', '']] as [string, string, string][],
+  teams: [['salary-desc', 'Highest payroll', ''], ['salary-asc', 'Lowest payroll', ''], ['change-desc', 'Biggest rise', 'up'], ['change-asc', 'Biggest drop', 'down'], ['name', 'Name A-Z', '']] as [string, string, string][],
 };
 export const PARAMS = ['salary_team', 'salary_group', 'salary_position', 'salary_sort'] as const;
 export const countText = (from: number, to: number, count: number, teamMode: boolean) =>
-  count ? `Showing ${from}–${to} of ${count} · 2026–27` : `No matching ${teamMode ? 'teams' : 'players'} · 2026–27`;
+  count ? `Showing ${from}-${to} of ${count} · 2026-27` : `No matching ${teamMode ? 'teams' : 'players'} · 2026-27`;

@@ -12,6 +12,23 @@ document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
   else apply();
 });
 
+// ---------- Team band ----------
+// Slides away once the visitor scrolls down past the hero, comes back on any scroll up.
+if (document.querySelector('[data-band]')) {
+  let last = scrollY, queued = false;
+  addEventListener('scroll', () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      const y = scrollY;
+      if (y < 140 || y < last) root.classList.remove('band-off');
+      else if (y > last) root.classList.add('band-off');
+      last = y;
+    });
+  }, { passive: true });
+}
+
 // ---------- Search palette ----------
 type Hit = [kind: 'p' | 't' | 'g', title: string, url: string, sub: string, value: string, img: string];
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();

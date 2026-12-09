@@ -20,6 +20,7 @@ export function getStaticPaths() {
   const top = playerList.slice(0, 3);
   out.push({ params: { path: 'home.jpg' }, props: { card: pageCard('index', { kicker: `${season} season`, images: top.map((p) => `/img/p/${p.nba}-640.avif`) }) } });
   out.push({ params: { path: 'teams.jpg' }, props: { card: pageCard('teams', { kicker: `${season} season`, logos: teamList.map((t) => `/img/t/${t.nbaTeamId}.svg`) }) } });
+  out.push({ params: { path: 'pages/compare.jpg' }, props: { card: { kind: 'page', kicker: 'Head to head', title: 'Compare NBA Salaries', text: 'Put any two players or teams side by side: salary, cap share, contract and career earnings.', season, images: top.slice(0, 2).map((p) => `/img/p/${p.nba}-640.avif`) } as Card } });
   for (const slug of [...INFO_PAGES, 'articles']) if (pages[slug]) out.push({ params: { path: `pages/${slug}.jpg` }, props: { card: pageCard(slug) } });
   for (const p of playerList) {
     const t = teamBySlug[p.team];

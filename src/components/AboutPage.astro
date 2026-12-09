@@ -1,0 +1,30 @@
+---
+// "About this page" tile at the foot of every page: when it was first published and last updated (from the page's
+// preserved schema), who writes it, what it covers, and where to send a correction.
+interface Props { meta: any; kind?: string }
+const { meta, kind } = Astro.props;
+const graph: any[] = meta?.ld?.['@graph'] || [];
+const page = graph.find((n) => n['@type'] === 'WebPage' || n['@type'] === 'CollectionPage' || n['@type'] === 'Article' || n.datePublished);
+const published = page?.datePublished || meta?.og?.['article:published_time'];
+const modified = page?.dateModified || meta?.og?.['article:modified_time'];
+const fmt = (s?: string) => (s ? new Date(s).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) : '');
+const url = meta?.canonical || '';
+const path = url ? new URL(url).pathname : '/';
+const what = kind || (path.startsWith('/players/') ? 'Player salary profile' : path.startsWith('/teams/') && path !== '/teams/' ? 'Team payroll profile' : path === '/' || path === '/teams/' ? 'Salary directory' : 'Guide');
+---
+<section class="about-page" aria-labelledby="about-page-h">
+  <div class="wrap">
+    <div class="ap">
+      <h2 id="about-page-h" class="ap-h">About this page</h2>
+      <dl class="ap-grid">
+        {published && <div><dt>Created</dt><dd><time datetime={published}>{fmt(published)}</time></dd></div>}
+        {modified && <div><dt>Last updated</dt><dd><time datetime={modified}>{fmt(modified)}</time></dd></div>}
+        <div><dt>Author</dt><dd><a href="/who-runs-nba-salaries/">Dan Sweeting</a></dd></div>
+        <div><dt>Page type</dt><dd>{what}</dd></div>
+        <div><dt>Season</dt><dd>2026-27 · figures in USD</dd></div>
+        <div><dt>Sources</dt><dd><a href="/methodology/">How we research</a></dd></div>
+      </dl>
+      <a class="btn btn-ghost ap-fix" href={`/contact/?page=${encodeURIComponent(path)}`}>Report a correction <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>

@@ -257,7 +257,7 @@
  "accent": "#CE1141",
  "name": "Houston Rockets",
  "h1": "Houston Rockets Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Western Conference · Southwest Division",
  "nbaTeamId": "1610612745",
  "stats": [
@@ -269,7 +269,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$200.41M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+$5.64M",
     "dir": "up"
@@ -278,7 +278,7 @@
   {
    "label": "Share of salary cap",
    "value": "121.49%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−4.45 pp",
     "dir": "down"
@@ -290,10 +290,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "Houston Rockets’ Payroll History",
-  "intro": "<p>Track Houston Rockets payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Houston Rockets payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -379,7 +379,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Houston Rockets Salaries by Player in 2026-27",
@@ -433,7 +433,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Compare the Rockets’ Payroll With Their Southwest Rivals",
@@ -442,48 +442,48 @@
    {
     "slug": "san-antonio-spurs",
     "value": "$198.28M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
     "value": "$196.67M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "dallas-mavericks",
     "value": "$189.07M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "memphis-grizzlies",
     "value": "$161.79M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "How Much Is the Houston Rockets’ Payroll in 2026-27?",
-  "prose": "<p>Houston Rockets salaries for 2026–27 add up to a cap payroll of <strong>$200.41 million</strong>, putting the club <strong>$35.45 million</strong> above the <strong>$164.96 million</strong> salary cap.</p><p>The three biggest salaries belong to Kevin Durant at <strong>$43.90 million</strong>, Alperen Sengun at <strong>$35.64 million</strong> and Fred VanVleet at <strong>$25.00 million</strong>, close to <strong>52.2%</strong> of the roster total. Their tax salary is a fraction below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$8.60 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "prose": "<p>Houston Rockets salaries for 2026-27 add up to a cap payroll of <strong>$200.41 million</strong>, putting the club <strong>$35.45 million</strong> above the <strong>$164.96 million</strong> salary cap.</p><p>The three biggest salaries belong to Kevin Durant at <strong>$43.90 million</strong>, Alperen Sengun at <strong>$35.64 million</strong> and Fred VanVleet at <strong>$25.00 million</strong>, close to <strong>52.2%</strong> of the roster total. Their tax salary is a fraction below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$8.60 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
   "intro": "<p>The Houston Rockets standard roster accounts for $200.41M. Add $0.00M in dead cap to reach $200.41M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -522,19 +522,19 @@
    "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Below tax"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Below tax"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Below tax"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Taxpayer"
     ]
    ],
@@ -548,11 +548,11 @@
   "heading": "The Rockets Spending Eras",
   "items": [
    {
-    "title": "1967–71 · San Diego to Houston",
+    "title": "1967-71 · San Diego to Houston",
     "html": "<p>The Rockets began in San Diego in 1967 and moved to Houston in 1971.</p>"
    },
    {
-    "title": "1994–95 · Back-To-Back Champions",
+    "title": "1994-95 · Back-To-Back Champions",
     "html": "<p>Houston won consecutive NBA championships in 1994 and 1995.</p>"
    }
   ],
@@ -560,7 +560,7 @@
  },
  "contracts": {
   "heading": "Rockets Contracts and Future Salaries",
-  "prose": "<p>Rockets contracts and future salaries reach further than most. Amen Thompson’s five-year, <strong>$208.00 million</strong> extension, signed in September, starts next season and runs to <strong>2031–32</strong>, the longest on the roster. Jabari Smith Jr. and Tari Eason are both signed to <strong>2030–31</strong>, and Sengun’s rookie extension, worth <strong>$185.00 million</strong>, runs to 2029–30.</p><p>Three deals end after this season: Fred VanVleet, Bogdan Bogdanović and Jae’Sean Tate. Durant’s veteran extension, worth <strong>$90.00 million</strong>, runs through 2027–28.</p><p>For each player’s 2026–27 figure, see the full list of Houston Rockets salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Rockets contracts and future salaries reach further than most. Amen Thompson’s five-year, <strong>$208.00 million</strong> extension, signed in September, starts next season and runs to <strong>2031-32</strong>, the longest on the roster. Jabari Smith Jr. and Tari Eason are both signed to <strong>2030-31</strong>, and Sengun’s rookie extension, worth <strong>$185.00 million</strong>, runs to 2029-30.</p><p>Three deals end after this season: Fred VanVleet, Bogdan Bogdanović and Jae’Sean Tate. Durant’s veteran extension, worth <strong>$90.00 million</strong>, runs through 2027-28.</p><p>For each player’s 2026-27 figure, see the full list of Houston Rockets salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -581,12 +581,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1113,7 +1113,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$200.84M",
     "rank": "#9 of 30",
     "list": [
@@ -1240,7 +1240,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$123.30M",
     "rank": "#15 of 30",
     "list": [
@@ -1367,7 +1367,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$129.79M",
     "rank": "#4 of 30",
     "list": [
@@ -1497,7 +1497,7 @@
  },
  "peers": {
   "heading": "How Does the Houston Rockets’ Payroll Compare With the Rest of the NBA?",
-  "intro": "<p>Houston Rockets rank #14 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Houston Rockets rank #14 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1506,7 +1506,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1516,7 +1516,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1526,7 +1526,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1536,7 +1536,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1546,7 +1546,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1556,7 +1556,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1566,7 +1566,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1576,7 +1576,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1586,7 +1586,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1596,7 +1596,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1606,7 +1606,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1616,7 +1616,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1626,7 +1626,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1636,7 +1636,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1646,7 +1646,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1656,7 +1656,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1666,7 +1666,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1676,7 +1676,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1686,7 +1686,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1696,7 +1696,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1706,7 +1706,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1716,7 +1716,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1726,7 +1726,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1736,7 +1736,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1746,7 +1746,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1756,7 +1756,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1766,7 +1766,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1776,7 +1776,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1786,7 +1786,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1796,7 +1796,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1807,61 +1807,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1875,7 +1875,7 @@
    },
    {
     "q": "What Is the Houston Rockets Payroll?",
-    "a": "<p>The active roster cap payroll is $200,413,923 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $200,413,923 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

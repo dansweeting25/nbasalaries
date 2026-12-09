@@ -3,11 +3,14 @@ import Logo from './Logo.astro';
 import Icon from './Icon.astro';
 import { NAV } from '../lib/site';
 import { teamList } from '../lib/data';
+import { short } from '../lib/format';
 
 const path = Astro.url.pathname;
 const current = (href: string) =>
   href === '/' ? path === '/' || path.startsWith('/players/') : path === href || path.startsWith(href);
 const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
+// Nickname for the band: "Portland Trail Blazers" → "Trail Blazers", everything else the last word.
+const nick = (n: string) => (/Trail Blazers$/.test(n) ? 'Trail Blazers' : n.split(' ').pop());
 ---
 <a class="skip" href="#main">Skip to content</a>
 <header class="hdr">
@@ -27,13 +30,24 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
     </div>
   </div>
 </header>
+<nav class="band" aria-label="All 30 teams by payroll" data-band>
+  <div class="band-in">
+    {[0, 1].map((copy) => (
+      <ul aria-hidden={copy === 1 ? 'true' : undefined}>
+        {teamList.map((t) => (
+          <li><a href={`/teams/${t.slug}/`} tabindex={copy === 1 ? -1 : undefined}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="22" height="22" decoding="async" fetchpriority="low" />{nick(t.name)}<b>{short(t.payroll, 1)}</b></a></li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</nav>
 <div id="menu" class="menu" popover>
   <div class="wrap menu-top">
     <Logo />
     <button class="icon-btn" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu"><Icon name="close" /></button>
   </div>
   <nav class="wrap menu-nav" aria-label="Mobile">
-    {NAV.map((n, i) => <a href={n.href} style={`--i:${i}`} aria-current={current(n.href) ? 'page' : undefined}><small>{String(i + 1).padStart(2, '0')}</small>{n.label}</a>)}
+    {NAV.map((n, i) => <a href={n.href} style={`--i:${i}`} aria-current={current(n.href) ? 'page' : undefined}>{n.label}</a>)}
   </nav>
   <div class="wrap menu-teams">
     {teamsAZ.map((t) => <a href={`/teams/${t.slug}/`} aria-label={t.name}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="40" height="40" loading="lazy" /></a>)}

@@ -11,10 +11,20 @@ export function load(name) {
   return { $: cheerio.load(html), html };
 }
 
+// House style for visible text: number ranges such as 2026–27 use a plain hyphen (2026-27). The preserved SEO
+// meta (titles, descriptions, schema) is left exactly as WordPress had it.
+export function tidy(v, key) {
+  if (key === 'meta') return v;
+  if (typeof v === 'string') return v.replace(/(\d)[–—](\d)/g, '$1-$2');
+  if (Array.isArray(v)) return v.map((x) => tidy(x));
+  if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, tidy(x, k)]));
+  return v;
+}
+
 export function write(rel, data) {
   const file = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, JSON.stringify(data, null, 1) + '\n');
+  fs.writeFileSync(file, JSON.stringify(tidy(data), null, 1) + '\n');
 }
 
 const text = (s) => (s || '').replace(/\s+/g, ' ').trim();

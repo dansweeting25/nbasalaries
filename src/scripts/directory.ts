@@ -13,14 +13,18 @@ if (sec) {
   const count = sec.querySelector('#dir-count') as HTMLElement;
   const reset = sec.querySelector('#dir-reset') as HTMLAnchorElement;
   const more = sec.querySelector('#dir-load') as HTMLButtonElement | null;
-  const sortSel = form.querySelector('select[name="salary_sort"]') as HTMLSelectElement;
+  const sortSel = form.elements.namedItem('salary_sort') as RadioNodeList;
+  const fs = sec.querySelector('#dir-fs') as HTMLDetailsElement;
+  const badge = sec.querySelector('#fs-n') as HTMLElement;
+  const clear = sec.querySelector('#fs-clear') as HTMLAnchorElement;
+  const field = (k: string) => form.elements.namedItem(k) as RadioNodeList | HTMLSelectElement | null;
   let rows: (PlayerRow | TeamRow)[] | null = null;
   let loading: Promise<void> | null = null;
   let shown = PER_PAGE;
 
   // Start from whatever the URL says (the Worker already rendered it; this keeps the controls in step).
   const url = new URL(location.href);
-  for (const k of PARAMS) { const el = form.elements.namedItem(k) as HTMLSelectElement | null; const v = url.searchParams.get(k); if (el && v) el.value = v; }
+  for (const k of PARAMS) { const el = field(k); const v = url.searchParams.get(k); if (el && v) el.value = v; }
   if (url.searchParams.get('q')) q.value = url.searchParams.get('q')!;
   const page = parseInt(url.searchParams.get('directory_page') || '1', 10) || 1;
   if (more && !url.searchParams.has('directory_page')) more.hidden = false;
@@ -30,7 +34,7 @@ if (sec) {
 
   const params = (): Params => {
     const p: any = { q: q.value };
-    for (const k of PARAMS) p[k] = ((form.elements.namedItem(k) as HTMLSelectElement | null)?.value || '');
+    for (const k of PARAMS) p[k] = field(k)?.value || '';
     return p;
   };
 
@@ -62,14 +66,22 @@ if (sec) {
     history.replaceState(null, '', u.pathname + u.search + u.hash);
     const filtered = PARAMS.some((k) => k !== 'salary_sort' && (p as any)[k]) || !!p.q;
     reset.hidden = !filtered;
+    const n = PARAMS.filter((k) => (p as any)[k] && !(k === 'salary_sort' && (p as any)[k] === 'salary-desc')).length;
+    badge.hidden = !n;
+    badge.textContent = String(n);
   }
 
   let t = 0;
   q.addEventListener('input', () => { clearTimeout(t); t = window.setTimeout(update, 90); });
   form.addEventListener('change', () => update());
-  form.addEventListener('submit', (e) => { e.preventDefault(); update(); });
+  form.addEventListener('submit', (e) => { e.preventDefault(); fs.open = false; update(); sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  // The panel closes like a menu: outside click or Escape.
+  document.addEventListener('click', (e) => { if (fs.open && !fs.contains(e.target as Node)) fs.open = false; });
+  fs.addEventListener('keydown', (e) => { if (e.key === 'Escape' && fs.open) { fs.open = false; fs.querySelector('summary')?.focus(); } });
   more?.addEventListener('click', () => { shown += PER_PAGE; update({ keep: true }); });
-  reset.addEventListener('click', (e) => { e.preventDefault(); form.reset(); q.value = ''; update(); });
+  const clearAll = (e: Event) => { e.preventDefault(); for (const k of PARAMS) { const el = field(k); if (el) el.value = k === 'salary_sort' ? 'salary-desc' : ''; } q.value = ''; update(); };
+  reset.addEventListener('click', clearAll);
+  clear.addEventListener('click', clearAll);
   table.querySelector('thead')?.addEventListener('click', (e) => {
     const b = (e.target as Element).closest('button[data-sort]') as HTMLButtonElement | null;
     if (!b) return;

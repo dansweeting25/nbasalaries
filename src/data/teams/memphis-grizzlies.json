@@ -275,7 +275,7 @@
  "accent": "#5D76A9",
  "name": "Memphis Grizzlies",
  "h1": "Memphis Grizzlies Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Western Conference · Southwest Division",
  "nbaTeamId": "1610612763",
  "stats": [
@@ -287,7 +287,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$161.79M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+$3.15M",
     "dir": "up"
@@ -296,7 +296,7 @@
   {
    "label": "Share of salary cap",
    "value": "98.08%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−4.50 pp",
     "dir": "down"
@@ -308,10 +308,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Has the Grizzlies’ Payroll Changed Over Time?",
-  "intro": "<p>Track Memphis Grizzlies payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Memphis Grizzlies payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -397,7 +397,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Memphis Grizzlies Salaries by Player in 2026-27",
@@ -452,7 +452,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Which Southwest Team Spends the Most?",
@@ -461,48 +461,48 @@
    {
     "slug": "houston-rockets",
     "value": "$200.41M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "san-antonio-spurs",
     "value": "$198.28M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
     "value": "$196.67M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "dallas-mavericks",
     "value": "$189.07M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "Where Do the Grizzlies Sit Against the Salary Cap?",
-  "prose": "<p>Memphis Grizzlies salaries add up to a cap payroll of <strong>$161.79 million</strong> for 2026–27, <strong>$3.17 million</strong> below the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$41.24 million</strong> in dead cap, which rose after D’Angelo Russell and Jordan Hawkins were waived and again when Walter Clayton Jr. and Micah Peavy were waived in October, on top of a standard roster of <strong>$120.55 million</strong>.</p><p>Jerami Grant tops the payroll at <strong>$34.21 million</strong>, ahead of Isaiah Stewart on <strong>$15.00 million</strong> and Cameron Boozer on <strong>$11.85 million</strong>, together about <strong>50.6%</strong> of the roster total. Their tax salary is <strong>$38.64 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$44.87 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "prose": "<p>Memphis Grizzlies salaries add up to a cap payroll of <strong>$161.79 million</strong> for 2026-27, <strong>$3.17 million</strong> below the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$41.24 million</strong> in dead cap, which rose after D’Angelo Russell and Jordan Hawkins were waived and again when Walter Clayton Jr. and Micah Peavy were waived in October, on top of a standard roster of <strong>$120.55 million</strong>.</p><p>Jerami Grant tops the payroll at <strong>$34.21 million</strong>, ahead of Isaiah Stewart on <strong>$15.00 million</strong> and Cameron Boozer on <strong>$11.85 million</strong>, together about <strong>50.6%</strong> of the roster total. Their tax salary is <strong>$38.64 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$44.87 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
   "intro": "<p>The Memphis Grizzlies standard roster accounts for $120.55M. Add $41.24M in dead cap to reach $161.79M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -541,19 +541,19 @@
    "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Below tax"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Below tax"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Below tax"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Below tax"
     ]
    ],
@@ -567,7 +567,7 @@
   "heading": "Memphis Grizzlies’ History and Payroll Eras",
   "items": [
    {
-    "title": "1995–2001 · Vancouver to Memphis",
+    "title": "1995-2001 · Vancouver to Memphis",
     "html": "<p>The Grizzlies began in Vancouver in 1995 and moved to Memphis in 2001.</p>"
    },
    {
@@ -579,7 +579,7 @@
  },
  "contracts": {
   "heading": "Grizzlies Contracts and Future Salaries",
-  "prose": "<p>Grizzlies contracts run longest through Cameron Boozer and Karim Lopez, both on the books to <strong>2029–30</strong>. Grant’s deal is the largest in total value at <strong>$160.00 million</strong> and runs through 2027–28.</p><p>Four deals expire after this season: Taylor Hendricks, Kris Murray, Olivier-Maxence Prosper and GG Jackson. Future salaries stay modest as a result, with most of the long-term money tied to the two rookie deals.</p><p>For each player’s 2026–27 figure, see the full list of Memphis Grizzlies salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Grizzlies contracts run longest through Cameron Boozer and Karim Lopez, both on the books to <strong>2029-30</strong>. Grant’s deal is the largest in total value at <strong>$160.00 million</strong> and runs through 2027-28.</p><p>Four deals expire after this season: Taylor Hendricks, Kris Murray, Olivier-Maxence Prosper and GG Jackson. Future salaries stay modest as a result, with most of the long-term money tied to the two rookie deals.</p><p>For each player’s 2026-27 figure, see the full list of Memphis Grizzlies salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -600,12 +600,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1087,7 +1087,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$108.25M",
     "rank": "#29 of 30",
     "list": [
@@ -1214,7 +1214,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$36.88M",
     "rank": "#29 of 30",
     "list": [
@@ -1341,7 +1341,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$23.04M",
     "rank": "#26 of 30",
     "list": [
@@ -1471,7 +1471,7 @@
  },
  "peers": {
   "heading": "How Does the Memphis Grizzlies’ Payroll Compare With the Rest of the NBA?",
-  "intro": "<p>Memphis Grizzlies rank #29 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Memphis Grizzlies rank #29 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1480,7 +1480,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1490,7 +1490,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1500,7 +1500,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1510,7 +1510,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1520,7 +1520,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1530,7 +1530,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1540,7 +1540,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1550,7 +1550,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1560,7 +1560,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1570,7 +1570,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1580,7 +1580,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1590,7 +1590,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1600,7 +1600,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1610,7 +1610,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1620,7 +1620,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1630,7 +1630,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1640,7 +1640,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1650,7 +1650,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1660,7 +1660,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1670,7 +1670,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1680,7 +1680,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1690,7 +1690,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1700,7 +1700,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1710,7 +1710,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1720,7 +1720,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1730,7 +1730,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1740,7 +1740,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1750,7 +1750,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1760,7 +1760,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1770,7 +1770,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1781,61 +1781,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1849,7 +1849,7 @@
    },
    {
     "q": "What Is the Memphis Grizzlies Payroll?",
-    "a": "<p>The active roster cap payroll is $120,551,052 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $120,551,052 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

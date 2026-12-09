@@ -251,7 +251,7 @@
  "accent": "#0E2240",
  "name": "Denver Nuggets",
  "h1": "Denver Nuggets Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Western Conference · Northwest Division",
  "nbaTeamId": "1610612743",
  "stats": [
@@ -263,7 +263,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$218.13M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+$30.91M",
     "dir": "up"
@@ -272,7 +272,7 @@
   {
    "label": "Share of salary cap",
    "value": "132.23%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+11.17 pp",
     "dir": "up"
@@ -284,10 +284,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Much Have the Nuggets Spent Each Season?",
-  "intro": "<p>Track Denver Nuggets payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Denver Nuggets payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -373,7 +373,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Denver Nuggets Salaries by Player in 2026-27",
@@ -427,7 +427,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Compare the Nuggets’ Payroll With Their Northwest Rivals",
@@ -436,48 +436,48 @@
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "portland-trail-blazers",
     "value": "$192.09M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "utah-jazz",
     "value": "$183.58M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "What Does the Denver Nuggets’ Payroll Look Like in 2026-27?",
-  "prose": "<p>For 2026–27, Denver Nuggets salaries add up to <strong>$218.13 million</strong> in cap payroll, <strong>$53.17 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$0.67 million</strong> in dead cap on top of a standard roster of <strong>$217.46 million</strong>.</p><p>Nikola Jokić is the largest salary at <strong>$59.03 million</strong>, followed by Jamal Murray on <strong>$50.11 million</strong> and Aaron Gordon on <strong>$31.98 million</strong>, about <strong>64.9%</strong> of the roster total between them. Tax salary is <strong>$18.79 million</strong> above the <strong>$200.43 million</strong> luxury-tax line and apron salary clears both aprons, <strong>$3.15 million</strong> past the <strong>$221.69 million</strong> second apron.</p>",
+  "prose": "<p>For 2026-27, Denver Nuggets salaries add up to <strong>$218.13 million</strong> in cap payroll, <strong>$53.17 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$0.67 million</strong> in dead cap on top of a standard roster of <strong>$217.46 million</strong>.</p><p>Nikola Jokić is the largest salary at <strong>$59.03 million</strong>, followed by Jamal Murray on <strong>$50.11 million</strong> and Aaron Gordon on <strong>$31.98 million</strong>, about <strong>64.9%</strong> of the roster total between them. Tax salary is <strong>$18.79 million</strong> above the <strong>$200.43 million</strong> luxury-tax line and apron salary clears both aprons, <strong>$3.15 million</strong> past the <strong>$221.69 million</strong> second apron.</p>",
   "intro": "<p>The Denver Nuggets standard roster accounts for $217.46M. Add $0.67M in dead cap to reach $218.13M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -516,19 +516,19 @@
    "text": "<p>Based on $219,218,837 in tax salary, $18,790,837 above the tax line. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Taxpayer"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Taxpayer"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Taxpayer"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Below tax"
     ]
    ],
@@ -575,7 +575,7 @@
  },
  "contracts": {
   "heading": "Nuggets Contracts and Future Salaries",
-  "prose": "<p>Nuggets contracts and future salaries are built around three long deals. Murray and Gordon are signed to <strong>2028–29</strong>, worth <strong>$207.85 million</strong> and <strong>$103.61 million</strong>, and Jokić’s designated veteran extension, worth <strong>$276.12 million</strong>, runs to 2027–28.</p><p>Seven contracts end after this season, Cameron Johnson, Julian Strawther, DeMar DeRozan and Tyus Jones among them, plus DaRon Holmes II, whose 2027–28 team option was declined. Christian Braun runs longest, to <strong>2030–31</strong>.</p><p>For each player’s 2026–27 figure, see the full list of Denver Nuggets salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Nuggets contracts and future salaries are built around three long deals. Murray and Gordon are signed to <strong>2028-29</strong>, worth <strong>$207.85 million</strong> and <strong>$103.61 million</strong>, and Jokić’s designated veteran extension, worth <strong>$276.12 million</strong>, runs to 2027-28.</p><p>Seven contracts end after this season, Cameron Johnson, Julian Strawther, DeMar DeRozan and Tyus Jones among them, plus DaRon Holmes II, whose 2027-28 team option was declined. Christian Braun runs longest, to <strong>2030-31</strong>.</p><p>For each player’s 2026-27 figure, see the full list of Denver Nuggets salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -596,12 +596,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1022,7 +1022,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$189.98M",
     "rank": "#14 of 30",
     "list": [
@@ -1149,7 +1149,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$122.32M",
     "rank": "#16 of 30",
     "list": [
@@ -1276,7 +1276,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$29.64M",
     "rank": "#24 of 30",
     "list": [
@@ -1406,7 +1406,7 @@
  },
  "peers": {
   "heading": "How Do the Nuggets Rank Against NBA Payrolls?",
-  "intro": "<p>Denver Nuggets rank #4 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Denver Nuggets rank #4 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1415,7 +1415,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1425,7 +1425,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1435,7 +1435,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1445,7 +1445,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1455,7 +1455,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1465,7 +1465,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1475,7 +1475,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1485,7 +1485,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1495,7 +1495,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1505,7 +1505,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1515,7 +1515,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1525,7 +1525,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1535,7 +1535,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1545,7 +1545,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1555,7 +1555,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1565,7 +1565,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1575,7 +1575,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1585,7 +1585,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1595,7 +1595,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1605,7 +1605,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1615,7 +1615,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1625,7 +1625,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1635,7 +1635,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1645,7 +1645,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1655,7 +1655,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1665,7 +1665,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1675,7 +1675,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1685,7 +1685,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1695,7 +1695,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1705,7 +1705,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1716,61 +1716,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1784,7 +1784,7 @@
    },
    {
     "q": "What Is the Denver Nuggets Payroll?",
-    "a": "<p>The active roster cap payroll is $217,460,512 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $217,460,512 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

@@ -1,10 +1,21 @@
 ---
+// A labelled figure. Money and percentages count up when they scroll into view (src/scripts/site.ts).
 import { chip } from '../render/rows';
 interface Props { label: string; value: string; change?: any; note?: string; class?: string }
 const { label, value, change, note, class: cls } = Astro.props;
+const count = (() => {
+  let m = value.match(/^\$([\d.]+)([MB])$/);
+  if (m) return { n: parseFloat(m[1]) * (m[2] === 'B' ? 1e9 : 1e6), fmt: 'short', dec: (m[1].split('.')[1] || '').length };
+  m = value.match(/^\$([\d,]+)$/);
+  if (m) return { n: Number(m[1].replace(/,/g, '')), fmt: 'usd', dec: 0 };
+  m = value.match(/^([\d.]+)%$/);
+  if (m) return { n: parseFloat(m[1]), fmt: 'pct', dec: (m[1].split('.')[1] || '').length };
+  return null;
+})();
+const c = chip(change);
 ---
 <div class:list={['stat', cls]}>
   <span class="stat-l">{label}</span>
-  <span class="stat-v">{value}</span>
-  {(change || note) && <span class="stat-n"><Fragment set:html={chip(change)} />{note && <span>{note}</span>}</span>}
+  <span class="stat-v" data-count={count?.n} data-fmt={count?.fmt} data-dec={count?.dec}>{value}</span>
+  {(c || note) && <span class="stat-n"><Fragment set:html={c} />{note && <span>{note}</span>}</span>}
 </div>

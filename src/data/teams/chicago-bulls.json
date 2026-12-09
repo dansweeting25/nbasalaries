@@ -245,7 +245,7 @@
  "accent": "#CE1141",
  "name": "Chicago Bulls",
  "h1": "Chicago Bulls Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Eastern Conference · Central Division",
  "nbaTeamId": "1610612741",
  "stats": [
@@ -257,7 +257,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$165.77M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−$17.11M",
     "dir": "down"
@@ -266,7 +266,7 @@
   {
    "label": "Share of salary cap",
    "value": "100.49%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−17.77 pp",
     "dir": "down"
@@ -278,10 +278,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Has the Bulls’ Payroll Changed Over Time?",
-  "intro": "<p>Track Chicago Bulls payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Chicago Bulls payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -367,7 +367,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Chicago Bulls Salaries by Player in 2026-27",
@@ -421,7 +421,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Which Central Team Spends the Most?",
@@ -430,48 +430,48 @@
    {
     "slug": "cleveland-cavaliers",
     "value": "$208.97M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "indiana-pacers",
     "value": "$206.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "detroit-pistons",
     "value": "$194.50M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "milwaukee-bucks",
     "value": "$187.41M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "Where Do the Bulls Sit Against the Salary Cap?",
-  "prose": "<p>Chicago Bulls salaries for 2026–27 add up to a cap payroll of <strong>$165.77 million</strong>, putting the club <strong>$809,083</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$1.08 million</strong> in dead cap on top of a standard roster of <strong>$164.69 million</strong>.</p><p>Josh Giddey tops the payroll at <strong>$25.00 million</strong>, ahead of Nic Claxton on <strong>$23.32 million</strong> and Norman Powell on <strong>$21.50 million</strong>, together about <strong>42.4%</strong> of the roster total. Their tax salary is <strong>$34.66 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$40.93 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "prose": "<p>Chicago Bulls salaries for 2026-27 add up to a cap payroll of <strong>$165.77 million</strong>, putting the club <strong>$809,083</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$1.08 million</strong> in dead cap on top of a standard roster of <strong>$164.69 million</strong>.</p><p>Josh Giddey tops the payroll at <strong>$25.00 million</strong>, ahead of Nic Claxton on <strong>$23.32 million</strong> and Norman Powell on <strong>$21.50 million</strong>, together about <strong>42.4%</strong> of the roster total. Their tax salary is <strong>$34.66 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$40.93 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
   "intro": "<p>The Chicago Bulls standard roster accounts for $164.69M. Add $1.08M in dead cap to reach $165.77M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -510,19 +510,19 @@
    "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Below tax"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Below tax"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Below tax"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Below tax"
     ]
    ],
@@ -540,7 +540,7 @@
     "html": "<p>Chicago’s Bulls franchise began in 1966.</p>"
    },
    {
-    "title": "1991–98 · Six Championships",
+    "title": "1991-98 · Six Championships",
     "html": "<p>Chicago won NBA titles in 1991, 1992, 1993, 1996, 1997 and 1998.</p>"
    }
   ],
@@ -548,7 +548,7 @@
  },
  "contracts": {
   "heading": "Bulls Contracts and Future Salaries",
-  "prose": "<p>Bulls contracts and future salaries center on Giddey, whose <strong>$100.00 million</strong> agreement runs to <strong>2028–29</strong>. Claxton and Powell are both signed through 2027–28, at <strong>$97.00 million</strong> and <strong>$44.08 million</strong> in total value, and Buddy Hield, acquired from Charlotte in September, is signed through 2027–28 with a player option.</p><p>Three deals expire after this season: Isaac Okoro, Jalen Smith and Leonard Miller. The furthest commitments belong to Caleb Wilson and Dailyn Swain, both on the books to 2029–30.</p><p>For each player’s 2026–27 figure, see the full list of Chicago Bulls salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Bulls contracts and future salaries center on Giddey, whose <strong>$100.00 million</strong> agreement runs to <strong>2028-29</strong>. Claxton and Powell are both signed through 2027-28, at <strong>$97.00 million</strong> and <strong>$44.08 million</strong> in total value, and Buddy Hield, acquired from Charlotte in September, is signed through 2027-28 with a player option.</p><p>Three deals expire after this season: Isaac Okoro, Jalen Smith and Leonard Miller. The furthest commitments belong to Caleb Wilson and Dailyn Swain, both on the books to 2029-30.</p><p>For each player’s 2026-27 figure, see the full list of Chicago Bulls salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -569,12 +569,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1033,7 +1033,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$143.26M",
     "rank": "#22 of 30",
     "list": [
@@ -1160,7 +1160,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$68.44M",
     "rank": "#25 of 30",
     "list": [
@@ -1287,7 +1287,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$23.24M",
     "rank": "#25 of 30",
     "list": [
@@ -1417,7 +1417,7 @@
  },
  "peers": {
   "heading": "How Does the Chicago Bulls’ Payroll Compare With the Rest of the NBA?",
-  "intro": "<p>Chicago Bulls rank #28 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Chicago Bulls rank #28 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1426,7 +1426,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1436,7 +1436,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1446,7 +1446,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1456,7 +1456,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1466,7 +1466,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1476,7 +1476,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1486,7 +1486,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1496,7 +1496,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1506,7 +1506,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1516,7 +1516,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1526,7 +1526,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1536,7 +1536,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1546,7 +1546,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1556,7 +1556,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1566,7 +1566,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1576,7 +1576,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1586,7 +1586,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1596,7 +1596,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1606,7 +1606,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1616,7 +1616,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1626,7 +1626,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1636,7 +1636,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1646,7 +1646,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1656,7 +1656,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1666,7 +1666,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1676,7 +1676,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1686,7 +1686,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1696,7 +1696,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1706,7 +1706,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1716,7 +1716,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1727,61 +1727,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1795,7 +1795,7 @@
    },
    {
     "q": "What Is the Chicago Bulls Payroll?",
-    "a": "<p>The active roster cap payroll is $164,694,624 for 2026–27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $164,694,624 for 2026-27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

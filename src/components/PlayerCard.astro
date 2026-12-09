@@ -2,24 +2,27 @@
 // Player card for carousels and team rosters. `vs` compares the card's salary with another player's.
 import { leagueBySlug, teamBySlug } from '../lib/data';
 import { short } from '../lib/format';
+import { chip } from '../render/rows';
 interface Props { slug: string; vs?: { name: string; salary: number } | null; current?: boolean; eager?: boolean }
 const { slug, vs, current, eager } = Astro.props;
 const p = leagueBySlug[slug];
 const t = p && teamBySlug[p.team];
 const diff = p && vs && p.salary != null ? p.salary - vs.salary : null;
+const vsFirst = vs?.name.split(' ').slice(-1)[0];
 ---
 {p && (
   <article class:list={['pcard', current && 'is-current']} style={`--team:${p.accent || t?.accent}`}>
     <figure>
       <img src={p.nba ? `/img/p/${p.nba}-360.avif` : '/img/player.svg'} alt="" width="360" height="263" loading={eager ? undefined : 'lazy'} decoding="async" />
-      {t && <img class="tl" src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="34" height="34" loading="lazy" />}
+      {t && <span class="pc-logo"><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="28" height="28" loading="lazy" /></span>}
+      {p.cap && <span class="cap">{p.cap} of cap</span>}
     </figure>
     <div class="pcard-b">
       <h3 class="pcard-n"><a href={`/players/${slug}/`}>{p.name}</a></h3>
       <p class="pcard-id">{[p.posShort, p.age && `Age ${p.age}`, t?.name].filter(Boolean).join(' · ')}</p>
-      <div class="pcard-pay"><b>{p.salary != null ? short(p.salary) : '—'}</b>{p.cap && <span class="chg none">{p.cap} of cap</span>}</div>
-      {diff != null && vs && !current && diff !== 0 && <p class="pcard-cmp">{short(Math.abs(diff))} {diff < 0 ? 'less' : 'more'} than {vs.name}</p>}
-      {current && <p class="pcard-cmp">You are here</p>}
+      <div class="pcard-pay"><b>{p.salary != null ? short(p.salary) : 'Not set'}</b><Fragment set:html={chip(p.changeChip)} /></div>
+      {diff != null && vs && !current && diff !== 0 && <p class:list={['pcard-cmp', diff < 0 ? 'less' : 'more']}><span>{diff < 0 ? '▼' : '▲'}</span>{short(Math.abs(diff))} {diff < 0 ? 'less' : 'more'} than {vsFirst}</p>}
+      {current && <p class="pcard-cmp here">This player</p>}
     </div>
   </article>
 )}

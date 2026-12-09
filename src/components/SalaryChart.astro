@@ -8,7 +8,7 @@ interface Point { season: string; team: string; teamSlug: string; salary: string
 interface Props { points: Point[]; title: string; name: string }
 const { points, title, name } = Astro.props;
 
-const W = 1000, H = 360, L = 64, R = 20, T = 24, B = 40;
+const W = 1000, H = 380, L = 78, R = 24, T = 24, B = 48;
 const vals = points.map((p) => parseMoney(p.salary) ?? 0);
 const niceMax = (v: number) => { const step = v > 40e6 ? 10e6 : v > 10e6 ? 5e6 : v > 2e6 ? 1e6 : 250e3; return Math.ceil((v * 1.08) / step) * step; };
 const max = niceMax(Math.max(...vals, 1));
@@ -30,7 +30,7 @@ const tips = points.map((p) => JSON.stringify({
 const lastPast = points[past - 1];
 const summary = `${name}'s salary rose from ${points[0]?.salary} in ${points[0]?.season} to ${lastPast?.salary} in ${lastPast?.season}.`;
 ---
-<figure class="chart draw" data-chart style={`--len:${len}`}>
+<figure class:list={['chart draw', points.length > 14 && 'dense']} data-chart data-cur={past - 1} style={`--len:${len}`}>
   <div class="chart-box">
     <div class="chart-top">
       <figcaption class="chart-title" style="margin:0">{title}</figcaption>
@@ -42,8 +42,8 @@ const summary = `${name}'s salary rose from ${points[0]?.salary} in ${points[0]?
     <div class="chart-scroll">
       <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={summary}>
         <defs><linearGradient id="areaGrad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--team-ink)" stop-opacity=".35" /><stop offset="1" stop-color="var(--team-ink)" stop-opacity="0" /></linearGradient></defs>
-        {ticks.map((t) => <g><line class="grid-l" x1={L} x2={W - R} y1={y(t)} y2={y(t)} /><text class="axis" x={L - 10} y={y(t) + 4} text-anchor="end">{t === 0 ? '$0' : short(t, t % 1e6 ? 1 : 0)}</text></g>)}
-        {points.map((p, i) => <text class="axis" x={x(i)} y={H - 12} text-anchor="middle">{p.season.replace(/^20/, '’').replace(/-20?/, '–')}</text>)}
+        {ticks.map((t) => <g><line class="grid-l" x1={L} x2={W - R} y1={y(t)} y2={y(t)} /><text class="axis" x={L - 12} y={y(t) + 6} text-anchor="end">{t === 0 ? '$0' : short(t, t % 1e6 ? 1 : 0)}</text></g>)}
+        {points.map((p, i) => <text class:list={['axis', i === past - 1 && 'cur']} x={x(i)} y={H - 14} text-anchor="middle">{`’${p.season.slice(2, 4)}-${p.season.slice(-2)}`}</text>)}
         {area && <path class="area" d={area} />}
         <path class="line" d={solid} />
         {dashed && <path class="line future" d={dashed} />}
@@ -53,5 +53,6 @@ const summary = `${name}'s salary rose from ${points[0]?.salary} in ${points[0]?
       </svg>
     </div>
   </div>
+  <p class="chart-hint" aria-hidden="true">Swipe the chart and tap a season for details</p>
   <div class="tip" role="status" aria-live="polite"></div>
 </figure>

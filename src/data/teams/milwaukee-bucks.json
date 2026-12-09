@@ -263,7 +263,7 @@
  "accent": "#00471B",
  "name": "Milwaukee Bucks",
  "h1": "Milwaukee Bucks Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Eastern Conference · Central Division",
  "nbaTeamId": "1610612749",
  "stats": [
@@ -275,7 +275,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$187.41M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+$5.46M",
     "dir": "up"
@@ -284,7 +284,7 @@
   {
    "label": "Share of salary cap",
    "value": "113.61%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−4.05 pp",
     "dir": "down"
@@ -296,10 +296,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Has the Bucks’ Payroll Changed Over Time?",
-  "intro": "<p>Track Milwaukee Bucks payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Milwaukee Bucks payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -385,7 +385,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Milwaukee Bucks Salaries by Player in 2026-27",
@@ -440,7 +440,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Bucks and Their Central Rivals, by Payroll",
@@ -449,48 +449,48 @@
    {
     "slug": "cleveland-cavaliers",
     "value": "$208.97M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "indiana-pacers",
     "value": "$206.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "detroit-pistons",
     "value": "$194.50M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "chicago-bulls",
     "value": "$165.77M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "How Much Is the Milwaukee Bucks’ Payroll in 2026-27?",
-  "prose": "<p>Milwaukee Bucks salaries put <strong>$187.41 million</strong> on the books for 2026–27, which is <strong>$22.45 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$27.02 million</strong> in dead cap, which rose when Kevin Porter Jr. was waived in October, less a <strong>$0.35 million</strong> set-off after he signed with Orlando, on top of a standard roster of <strong>$160.39 million</strong>.</p><p>Tyler Herro leads the roster on <strong>$33.00 million</strong>, with Myles Turner at <strong>$26.58 million</strong> and Kyle Kuzma at <strong>$19.43 million</strong>, roughly <strong>49.3%</strong> of the roster total. Their tax salary is <strong>$13.02 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$16.83 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "prose": "<p>Milwaukee Bucks salaries put <strong>$187.41 million</strong> on the books for 2026-27, which is <strong>$22.45 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$27.02 million</strong> in dead cap, which rose when Kevin Porter Jr. was waived in October, less a <strong>$0.35 million</strong> set-off after he signed with Orlando, on top of a standard roster of <strong>$160.39 million</strong>.</p><p>Tyler Herro leads the roster on <strong>$33.00 million</strong>, with Myles Turner at <strong>$26.58 million</strong> and Kyle Kuzma at <strong>$19.43 million</strong>, roughly <strong>49.3%</strong> of the roster total. Their tax salary is <strong>$13.02 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$16.83 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
   "intro": "<p>The Milwaukee Bucks standard roster accounts for $160.39M. Add $27.02M in dead cap to reach $187.41M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -529,19 +529,19 @@
    "text": "<p>The recorded tax salary is below the tax line, so this snapshot produces no luxury-tax bill. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Taxpayer"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Taxpayer"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Below tax"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Below tax"
     ]
    ],
@@ -567,7 +567,7 @@
  },
  "contracts": {
   "heading": "Bucks Contracts and Future Salaries",
-  "prose": "<p>Bucks contracts and future salaries are unusually short. Five deals run out after this season, Herro, Kuzma, Caris LeVert and Jaime Jaquez Jr. among them, which clears a large share of the payroll in one go.</p><p>What remains is spread thin: Turner is signed to <strong>2028–29</strong> at <strong>$108.87 million</strong>, while Gary Trent Jr., AJ Green and Brayden Burries run to <strong>2029–30</strong>.</p><p>For each player’s 2026–27 figure, see the full list of Milwaukee Bucks salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Bucks contracts and future salaries are unusually short. Five deals run out after this season, Herro, Kuzma, Caris LeVert and Jaime Jaquez Jr. among them, which clears a large share of the payroll in one go.</p><p>What remains is spread thin: Turner is signed to <strong>2028-29</strong> at <strong>$108.87 million</strong>, while Gary Trent Jr., AJ Green and Brayden Burries run to <strong>2029-30</strong>.</p><p>For each player’s 2026-27 figure, see the full list of Milwaukee Bucks salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -588,12 +588,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1112,7 +1112,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$90.82M",
     "rank": "#30 of 30",
     "list": [
@@ -1239,7 +1239,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$84.93M",
     "rank": "#23 of 30",
     "list": [
@@ -1366,7 +1366,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$49.02M",
     "rank": "#17 of 30",
     "list": [
@@ -1496,7 +1496,7 @@
  },
  "peers": {
   "heading": "How Do the Bucks Rank Against NBA Payrolls?",
-  "intro": "<p>Milwaukee Bucks rank #24 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Milwaukee Bucks rank #24 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1505,7 +1505,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1515,7 +1515,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1525,7 +1525,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1535,7 +1535,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1545,7 +1545,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1555,7 +1555,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1565,7 +1565,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1575,7 +1575,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1585,7 +1585,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1595,7 +1595,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1605,7 +1605,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1615,7 +1615,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1625,7 +1625,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1635,7 +1635,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1645,7 +1645,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1655,7 +1655,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1665,7 +1665,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1675,7 +1675,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1685,7 +1685,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1695,7 +1695,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1705,7 +1705,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1715,7 +1715,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1725,7 +1725,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1735,7 +1735,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1745,7 +1745,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1755,7 +1755,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1765,7 +1765,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1775,7 +1775,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1785,7 +1785,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1795,7 +1795,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1806,61 +1806,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1874,7 +1874,7 @@
    },
    {
     "q": "What Is the Milwaukee Bucks Payroll?",
-    "a": "<p>The active roster cap payroll is $160,392,370 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $160,392,370 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

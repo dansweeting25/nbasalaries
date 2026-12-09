@@ -4,12 +4,19 @@
 import Base from '../../layouts/Base.astro';
 import Stat from '../../components/Stat.astro';
 import Faqs from '../../components/Faqs.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Lineup from '../../components/Lineup.astro';
+import TeamMap from '../../components/TeamMap.astro';
+import Carousel from '../../components/Carousel.astro';
+import Sources from '../../components/Sources.astro';
 import '../../styles/profile.css';
 import '../../styles/directory.css';
-import { teams, teamBySlug, leagueBySlug, playerRows } from '../../lib/data';
+import { teams, teamBySlug, leagueBySlug, playerRows, playerList, teamList } from '../../lib/data';
+import { teamIntro } from '../../lib/intro';
+import { fiveOf } from '../../lib/lineup';
 import { playerRow, chip, PLAYER_HEAD } from '../../render/rows';
 import { short } from '../../lib/format';
-import { LEAGUE } from '../../lib/site';
+import { LEAGUE, SITE } from '../../lib/site';
 import { faqLd } from '../../lib/schema';
 
 export function getStaticPaths() {
@@ -19,7 +26,15 @@ const t = teams[Astro.params.slug!];
 const lt = teamBySlug[t.slug];
 const logo = `/img/t/${t.nbaTeamId}.svg`;
 const nick = t.name.split(' ').slice(-1)[0] === 'Blazers' ? 'Trail Blazers' : t.name.split(' ').slice(-1)[0];
-const rank = Number((t.stats[0]?.note || '').match(/#(\d+)/)?.[1] || 0);
+const rank = teamList.findIndex((x: any) => x.slug === t.slug) + 1;
+const city = t.name.slice(0, t.name.length - nick.length).trim();
+const intro = teamIntro(t.slug);
+// Court hero: the five best-paid by position, everyone else on the bench.
+const mine = playerList.filter((p: any) => p.team === t.slug && p.salary != null);
+const five = fiveOf(mine);
+const divRows = [...t.division.teams.filter((d: any) => d.slug !== t.slug), { slug: t.slug, value: short(lt?.payroll || 0), label: t.division.teams[0]?.label || `${SITE.season} cap payroll`, change: lt?.changeChip }]
+  .sort((a: any, b: any) => (teamBySlug[b.slug]?.payroll || 0) - (teamBySlug[a.slug]?.payroll || 0));
+const bench = mine.filter((p: any) => !five.includes(p.slug)).map((p: any) => p.slug);
 
 // Payroll history bars: heights for both tabs, plus a tax-line tick per season.
 const seasons = t.history.seasons;
@@ -37,9 +52,17 @@ const current = bars[bars.length - 1];
 
 // Threshold gauge.
 const payroll = current.payroll;
-const gMax = Math.max(LEAGUE.apron2, payroll) * 1.08;
-const marks = [['Cap', LEAGUE.cap], ['Tax', LEAGUE.tax], ['1st apron', LEAGUE.apron1], ['2nd apron', LEAGUE.apron2]] as const;
-const fillW = (payroll / gMax) * 100;
+// The scale starts at $100M so the thresholds spread out; labels that would collide drop to a second row.
+const g0 = 100e6;
+const gMax = Math.max(LEAGUE.apron2, payroll) * 1.06;
+const gx = (v: number) => Math.max(0, ((v - g0) / (gMax - g0)) * 100);
+// Greedy rows: a label goes on the first row whose last label is far enough left (wider gap on phones).
+const rowsOf = (xs: number[], gap: number) => { const ends: number[] = []; const rows = xs.map((x) => { let r = ends.findIndex((e) => x - e >= gap); if (r < 0) { r = ends.length; ends.push(x); } else ends[r] = x; return r; }); return { rows, n: ends.length }; };
+const marks0 = ([['Cap', LEAGUE.cap], ['Tax line', LEAGUE.tax], ['1st apron', LEAGUE.apron1], ['2nd apron', LEAGUE.apron2]] as const).map(([l, v]) => ({ l, v, x: gx(v) }));
+const rd = rowsOf(marks0.map((m) => m.x), 15), rm = rowsOf(marks0.map((m) => m.x), 30);
+const marks = marks0.map((m, i) => ({ ...m, row: rd.rows[i], rowm: rm.rows[i] }));
+const gRows = rd.n, gRowsM = rm.n;
+const fillW = gx(payroll);
 
 // Roster rows use the directory renderer (same expandable rows as the home page).
 const rosterRows = t.roster.players.map((s: string) => playerRows.find((r) => r.slug === s)).filter(Boolean);
@@ -51,18 +74,24 @@ const faqItems = t.faq?.items || [];
 ---
 <Base meta={t.meta} ogImage={`/og/teams/${t.slug}.jpg`} ogAlt={`${t.name} payroll card`} team={t.accent} ld={faqItems.length ? [faqLd(t.meta.canonical || Astro.url.pathname, faqItems)] : []}>
   <section class="phero thero">
+    <img class="thero-logo" src={logo} alt="" width="420" height="420" />
     <div class="wrap phero-grid">
       <div class="phero-copy">
-        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/teams/">Teams</a></li><li aria-current="page">{t.name}</li></ol>
-        <p class="eyebrow team">{t.group}</p>
-        <h1 class="h1">{t.h1}</h1>
-        <p class="lede">{t.tagline}</p>
-        <div class="stats hero-stats">{t.stats.map((s: any) => <Stat label={s.label} value={s.value} change={s.change} note={s.note} />)}</div>
-        <p class="xs faint">{t.snapshotNote}</p>
+        <Crumbs items={[{ href: '/teams/', label: 'Teams' }, { label: t.name, img: logo }]} />
+        <h1 class="h1"><span class="first">{city}</span> {t.h1.slice(city.length).trim()}</h1>
+        <p class="pmeta">{t.group.split(' · ').map((g: string) => <span>{g}</span>)}</p>
+        <div class="phero-pay">
+          <p class="pay"><span class="pay-v">{short(payroll)}</span><span class="pay-tag">{SITE.season} cap payroll</span></p>
+          <ul class="pay-facts">
+            {chip(lt?.changeChip) && <li><Fragment set:html={chip(lt.changeChip)} /><span>vs 2025-26</span></li>}
+            <li><b>#{rank}</b><span>of 30 teams</span></li>
+            {lt?.cap && <li><b>{lt.cap}</b><span>of the cap</span></li>}
+          </ul>
+        </div>
+        {intro && <p class="intro" set:html={intro} />}
       </div>
-      <div class="phero-shot tlogo">
-        {rank > 0 && <span class="phero-num" aria-hidden="true">#{rank}</span>}
-        <img src={logo} width="420" height="420" alt={`${t.name} logo`} fetchpriority="high" />
+      <div class="thero-court">
+        <Lineup lineups={[{ label: 'Highest-paid five', slugs: five }]} bench={bench} payroll={payroll} label={`${t.name} lineup`} eager />
       </div>
     </div>
   </section>
@@ -92,6 +121,15 @@ const faqItems = t.faq?.items || [];
         </div>
       </div>
       {t.history.note && <p class="chart-note">{t.history.note}</p>}
+      <details class="acc explain mt">
+        <summary><span class="sum">What do cap payroll and % of the salary cap mean?</span></summary>
+        <div class="acc-b prose small">
+          <p><strong>Cap payroll</strong> is the total of every salary that counts against the {nick}' books in a season, including money still owed to players who have left (dead cap).</p>
+          <p><strong>The salary cap</strong> ({short(LEAGUE.cap)} in {SITE.season}) is the league's spending benchmark. Teams can go over it to keep their own players, so many payrolls sit above 100%.</p>
+          <p><strong>% of the salary cap</strong> divides payroll by that season's cap. The cap rises most years, so this view compares seasons fairly: 120% means the payroll is a fifth bigger than the cap.</p>
+          <p>Above the <strong>tax line</strong> ({short(LEAGUE.tax)}) a team pays luxury tax on every extra dollar, and past the two <strong>aprons</strong> it loses trade and signing tools. <a href="https://www.nba.com/news/free-agency-explained" rel="noopener" target="_blank">Read the NBA's explainer</a> or <a href="/methodology/">how we count payroll</a>.</p>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -100,14 +138,14 @@ const faqItems = t.faq?.items || [];
       <div class="sec-hd rv"><h2 class="h2">{t.roster.heading}</h2><div class="prose" set:html={t.roster.intro} /></div>
       <div class="tbl"><div class="tbl-x">
         <table class="dt">
-          <caption class="sr">{t.name} player salaries, 2026–27</caption>
+          <caption class="sr">{t.name} player salaries, 2026-27</caption>
           <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}</th>)}</tr></thead>
           <Fragment set:html={rosterRows.map((r: any) => playerRow(r)).join('')} />
         </table>
       </div></div>
       {t.roster.extra?.players?.length > 0 && (
         <details class="acc" style="margin-top:14px">
-          <summary>Two-way and other roster contracts <span class="chg none">{t.roster.extra.summaryParts?.[0] || `${t.roster.extra.players.length} Players`}</span></summary>
+          <summary><span class="sum">Two-way and other roster contracts</span><span class="pill">{t.roster.extra.summaryParts?.[0] || `${t.roster.extra.players.length} players`}</span></summary>
           <div class="acc-b">
             {t.roster.extra.note && <p class="small muted">{t.roster.extra.note}</p>}
             <div class="twoway">
@@ -125,17 +163,20 @@ const faqItems = t.faq?.items || [];
   <section class="sec" id="division">
     <div class="wrap">
       <div class="sec-hd rv"><h2 class="h2">{t.division.heading}</h2><div class="prose" set:html={t.division.intro} /></div>
-      <div class="grid g4">
-        {t.division.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
-          <div class:list={['tcard rv', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
-            <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
-            <b>{dt.name}</b>
-            <span class="stat-v">{d.value}</span>
-            <small>{d.label}</small>
-            <span><Fragment set:html={chip(d.change)} /></span>
-            <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
-          </div>
-        ); })}
+      <div class="div-map">
+        <TeamMap focus={divRows.map((d: any) => d.slug)} current={t.slug} id="div-map" />
+        <ol class="div-list">
+          {divRows.map((d: any, i: number) => { const dt = teamBySlug[d.slug]; return dt && (
+            <li class:list={[d.slug === t.slug && 'me']} style={`--team:${dt.accent}`}>
+              <a href={`/teams/${d.slug}/`}>
+                <span class="rk">{i + 1}</span>
+                <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="36" height="36" loading="lazy" />
+                <span class="nm"><b>{dt.name}</b><small>{d.label}</small></span>
+                <span class="v"><b>{d.value}</b><Fragment set:html={chip(d.change)} /></span>
+              </a>
+            </li>
+          ); })}
+        </ol>
       </div>
     </div>
   </section>
@@ -145,10 +186,11 @@ const faqItems = t.faq?.items || [];
       <div class="sec-hd rv"><h2 class="h2">{t.cap.heading}</h2><div class="prose" set:html={t.cap.prose} /></div>
       <div class="card rv">
         <div class="prose small" set:html={t.cap.intro} />
-        <div class="gauge" role="img" aria-label={`${t.name} payroll ${short(payroll)} against the cap ${short(LEAGUE.cap)}, tax line ${short(LEAGUE.tax)}, first apron ${short(LEAGUE.apron1)} and second apron ${short(LEAGUE.apron2)}.`}>
+        <div class="gauge" style={`--rows:${gRows};--rowsm:${gRowsM}`} role="img" aria-label={`${t.name} payroll ${short(payroll)} against the cap ${short(LEAGUE.cap)}, tax line ${short(LEAGUE.tax)}, first apron ${short(LEAGUE.apron1)} and second apron ${short(LEAGUE.apron2)}.`}>
           <span class="gauge-you" style={`--w:${fillW.toFixed(2)}%`}>{short(payroll)}</span>
-          <div class="gauge-track"><div class="gauge-fill" style={`--w:${fillW.toFixed(2)}%;--bgw:${(10000 / fillW).toFixed(1)}%`}></div></div>
-          {marks.map(([l, v]) => <span class="gauge-mark" style={`--x:${((v / gMax) * 100).toFixed(2)}%`}><span>{l}<br />{short(v)}</span></span>)}
+          <div class="gauge-track"><div class="gauge-fill" style={`--w:${fillW.toFixed(2)}%;--bgw:${(10000 / Math.max(fillW, 1)).toFixed(1)}%`}></div></div>
+          {marks.map((m) => <span class:list={['gauge-mark', m.x > 84 && 'r']} style={`--x:${m.x.toFixed(2)}%;--rd:${m.row};--rm:${m.rowm}`}><span><b>{m.l}</b>{short(m.v)}</span></span>)}
+          <span class="gauge-0">{short(g0, 0)}</span>
         </div>
         <div class="thr">
           {t.cap.thresholds.map((h: any) => (
@@ -175,7 +217,7 @@ const faqItems = t.faq?.items || [];
             {t.cap.tax.note && <div class="prose small" style="margin-top:12px" set:html={t.cap.tax.note} />}
             {t.cap.tax.bands?.length > 0 && (
               <details class="acc" style="margin-top:14px">
-                <summary>{t.cap.tax.bandsTitle}</summary>
+                <summary><span class="sum">{t.cap.tax.bandsTitle}</span></summary>
                 <div class="acc-b"><div class="bands">{t.cap.tax.bands.map((r: string[]) => <div><span>{r[0]}</span><span class="muted">{r[1]}</span><b>{r[2]}</b></div>)}</div></div>
               </details>
             )}
@@ -193,8 +235,8 @@ const faqItems = t.faq?.items || [];
           <h2 class="h2 rv">{t.eras.heading}</h2>
           {t.eras.after && <div class="prose rv" style="margin-top:20px" set:html={t.eras.after} />}
         </div>
-        <div class="era">
-          {t.eras.items.map((e: any, i: number) => <details class="acc rv" open={i === t.eras.items.length - 1 ? true : undefined}><summary>{e.title}</summary><div class="acc-b prose" set:html={e.html} /></details>)}
+        <div class="tl">
+          {t.eras.items.map((e: any, i: number) => <details class="acc rv" open={i === t.eras.items.length - 1 ? true : undefined}><summary><span class="sum">{e.title}</span></summary><div class="acc-b prose" set:html={e.html} /></details>)}
         </div>
       </div>
     </section>
@@ -232,10 +274,10 @@ const faqItems = t.faq?.items || [];
   <section class="sec" id="future">
     <div class="wrap">
       <div class="sec-hd rv"><h2 class="h2">{t.future.heading}</h2><div class="prose" set:html={t.future.intro} /></div>
-      <div class="fut-grid">
+      <div class="tl fut-list">
         {t.future.seasons.map((s: any) => (
           <details class="acc fut rv">
-            <summary><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary</span></summary>
+            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary</span></span></summary>
             <div class="acc-b">
               <ol>{s.list.map(([slug, v]: [string, string]) => { const ft = teamBySlug[slug]; return ft && (
                 <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}</b></li>
@@ -265,20 +307,15 @@ const faqItems = t.faq?.items || [];
   </section>
 
   {t.topTeams?.teams?.length > 0 && (
-    <section class="sec" id="top-teams">
-      <div class="wrap">
-        <div class="sec-hd rv"><h2 class="h2">{t.topTeams.heading}</h2></div>
-        <div class="car-track">
-          {t.topTeams.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
-            <div class:list={['tcard', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
-              <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
-              <b>{dt.name}</b><span class="stat-v">{d.value}</span><small>{d.label}</small><span><Fragment set:html={chip(d.change)} /></span>
-              <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
-            </div>
-          ); })}
+    <Carousel id="top-teams" heading={t.topTeams.heading} cta={{ href: '/teams/', text: 'All 30 team payrolls' }}>
+      {t.topTeams.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
+        <div class:list={['tcard', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
+          <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
+          <b>{dt.name}</b><span class="stat-v">{d.value}</span><small>{d.label}</small><span><Fragment set:html={chip(d.change)} /></span>
+          <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
         </div>
-      </div>
-    </section>
+      ); })}
+    </Carousel>
   )}
 
   {faqItems.length > 0 && (
@@ -293,8 +330,9 @@ const faqItems = t.faq?.items || [];
   <section class="sec sec-tight">
     <div class="wrap-narrow">
       {t.footnote && <div class="prose small" set:html={t.footnote} />}
+      {t.snapshotNote && <p class="small faint mt">{t.snapshotNote}</p>}
       {t.references?.length > 0 && (
-        <details class="note-box" style="margin-top:14px"><summary>References</summary><ol class="refs">{t.references.map((r: any) => <li><a href={r.href} rel="nofollow noopener" target="_blank">{r.text}</a></li>)}</ol></details>
+        <details class="note-box mt"><summary><span class="sum">References</span><span class="n">{t.references.length} sources</span></summary><ol class="refs">{t.references.map((r: any) => <li><a href={r.href} rel="nofollow noopener" target="_blank">{r.text}</a></li>)}</ol></details>
       )}
     </div>
   </section>

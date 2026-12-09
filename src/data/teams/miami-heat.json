@@ -257,7 +257,7 @@
  "accent": "#98002E",
  "name": "Miami Heat",
  "h1": "Miami Heat Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Eastern Conference · Southeast Division",
  "nbaTeamId": "1610612748",
  "stats": [
@@ -269,7 +269,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$206.62M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+$20.15M",
     "dir": "up"
@@ -278,7 +278,7 @@
   {
    "label": "Share of salary cap",
    "value": "125.26%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+4.68 pp",
     "dir": "up"
@@ -290,10 +290,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Much Have the Heat Spent Each Season?",
-  "intro": "<p>Track Miami Heat payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Miami Heat payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -379,7 +379,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Miami Heat Salaries by Player in 2026-27",
@@ -433,7 +433,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "How Do the Heat Spend Against the Southeast?",
@@ -442,48 +442,48 @@
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "atlanta-hawks",
     "value": "$198.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "washington-wizards",
     "value": "$194.46M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "How Much Cap Space Do the Heat Have in 2026-27?",
-  "prose": "<p>Miami Heat salaries add up to a cap payroll of <strong>$206.62 million</strong> for 2026–27, <strong>$41.66 million</strong> above the <strong>$164.96 million</strong> salary cap.</p><p>The three biggest salaries belong to Giannis Antetokounmpo at <strong>$58.46 million</strong>, Bam Adebayo at <strong>$49.49 million</strong> and Andrew Wiggins at <strong>$30.17 million</strong>, close to <strong>66.8%</strong> of the roster total. Tax salary is <strong>$6.19 million</strong> above the <strong>$200.43 million</strong> luxury-tax line while apron salary stays <strong>$2.39 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "prose": "<p>Miami Heat salaries add up to a cap payroll of <strong>$206.62 million</strong> for 2026-27, <strong>$41.66 million</strong> above the <strong>$164.96 million</strong> salary cap.</p><p>The three biggest salaries belong to Giannis Antetokounmpo at <strong>$58.46 million</strong>, Bam Adebayo at <strong>$49.49 million</strong> and Andrew Wiggins at <strong>$30.17 million</strong>, close to <strong>66.8%</strong> of the roster total. Tax salary is <strong>$6.19 million</strong> above the <strong>$200.43 million</strong> luxury-tax line while apron salary stays <strong>$2.39 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
   "intro": "<p>The Miami Heat standard roster accounts for $206.62M. Add $0.00M in dead cap to reach $206.62M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -522,19 +522,19 @@
    "text": "<p>Based on $206,622,878 in tax salary, $6,194,878 above the tax line. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Below tax"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Taxpayer"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Taxpayer"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Below tax"
     ]
    ],
@@ -563,7 +563,7 @@
     "html": "<p>Miami won its first NBA championship in 2006.</p>"
    },
    {
-    "title": "2010–14 · The Big Three Era",
+    "title": "2010-14 · The Big Three Era",
     "html": "<p>LeBron James, Dwyane Wade and Chris Bosh reached four consecutive Finals, winning in 2012 and 2013.</p>"
    }
   ],
@@ -571,7 +571,7 @@
  },
  "contracts": {
   "heading": "Miami Heat’s Contracts Beyond 2026-27",
-  "prose": "<p>Miami Heat’s contracts beyond 2026–27 carry most of the payroll forward. Four deals end after this season: Davion Mitchell, Tim Hardaway Jr., Simone Fontecchio and Nick Richards.</p><p>Adebayo’s maximum veteran extension, worth <strong>$160.34 million</strong>, runs to <strong>2028–29</strong>, and Antetokounmpo’s <strong>$175.37 million</strong> extension to 2027–28. Pelle Larsson is signed furthest, to 2030–31, after agreeing a four-year extension in September, with Nikola Jović next, to 2029–30.</p><p>For each player’s 2026–27 figure, see the full list of Miami Heat salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Miami Heat’s contracts beyond 2026-27 carry most of the payroll forward. Four deals end after this season: Davion Mitchell, Tim Hardaway Jr., Simone Fontecchio and Nick Richards.</p><p>Adebayo’s maximum veteran extension, worth <strong>$160.34 million</strong>, runs to <strong>2028-29</strong>, and Antetokounmpo’s <strong>$175.37 million</strong> extension to 2027-28. Pelle Larsson is signed furthest, to 2030-31, after agreeing a four-year extension in September, with Nikola Jović next, to 2029-30.</p><p>For each player’s 2026-27 figure, see the full list of Miami Heat salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -592,12 +592,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1053,7 +1053,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$190.27M",
     "rank": "#13 of 30",
     "list": [
@@ -1180,7 +1180,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$106.98M",
     "rank": "#17 of 30",
     "list": [
@@ -1307,7 +1307,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$31.74M",
     "rank": "#22 of 30",
     "list": [
@@ -1437,7 +1437,7 @@
  },
  "peers": {
   "heading": "Miami Heat’s Payroll Against the Rest of the League",
-  "intro": "<p>Miami Heat rank #10 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Miami Heat rank #10 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1446,7 +1446,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1456,7 +1456,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1466,7 +1466,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1476,7 +1476,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1486,7 +1486,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1496,7 +1496,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1506,7 +1506,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1516,7 +1516,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1526,7 +1526,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1536,7 +1536,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1546,7 +1546,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1556,7 +1556,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1566,7 +1566,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1576,7 +1576,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1586,7 +1586,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1596,7 +1596,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1606,7 +1606,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1616,7 +1616,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1626,7 +1626,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1636,7 +1636,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1646,7 +1646,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1656,7 +1656,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1666,7 +1666,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1676,7 +1676,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1686,7 +1686,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1696,7 +1696,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1706,7 +1706,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1716,7 +1716,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1726,7 +1726,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1736,7 +1736,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1747,61 +1747,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1815,7 +1815,7 @@
    },
    {
     "q": "What Is the Miami Heat Payroll?",
-    "a": "<p>The active roster cap payroll is $206,622,878 for 2026–27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $206,622,878 for 2026-27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

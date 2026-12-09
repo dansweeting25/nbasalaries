@@ -1,5 +1,5 @@
 ---
-// Home ("/", players) and "/teams/" share one shape: hero with a live counter, the directory, then the editorial
+// Home ("/", players) and "/teams/" share one shape: hero with the headline numbers, the directory, then the editorial
 // sections from WordPress (each starts at an anchor) with charts beside the copy.
 import Base from '../layouts/Base.astro';
 import Court from './Court.astro';
@@ -8,11 +8,15 @@ import Directory from './Directory.astro';
 import Skyline from './Skyline.astro';
 import Bars from './Bars.astro';
 import TeamGroups from './TeamGroups.astro';
+import TeamMap from './TeamMap.astro';
+import Lineup from './Lineup.astro';
+import { fiveOf } from '../lib/lineup';
 import Faqs from './Faqs.astro';
-import Icon from './Icon.astro';
 import '../styles/directory.css';
 import { faqLd } from '../lib/schema';
-import { totals } from '../lib/data';
+import { totals, playerList, teamList } from '../lib/data';
+import { SITE } from '../lib/site';
+import { usd } from '../lib/format';
 
 interface Props { page: any; mode: 'players' | 'teams'; og: string }
 const { page, mode, og } = Astro.props;
@@ -23,7 +27,6 @@ const h1 = heroBlocks.find((b: any) => b.type === 'h1')?.text;
 const lede = heroBlocks.find((b: any) => b.type === 'html')?.html;
 const stats: [string, string][] = heroBlocks.find((b: any) => b.type === 'stats')?.items || [];
 const updated = heroBlocks.find((b: any) => b.type === 'updated');
-const buttons = (heroBlocks.find((b: any) => b.type === 'buttons')?.items || []).filter((b: any) => b.href !== '#cap-guide');
 
 type Sec = { id: string; blocks: any[] };
 const sections: Sec[] = [];
@@ -32,33 +35,46 @@ for (const b of page.blocks.slice(di + 1)) {
   else (sections.at(-1) || sections[sections.push({ id: '', blocks: [] }) - 1]).blocks.push(b);
 }
 const faqs = page.blocks.find((b: any) => b.type === 'faqs')?.items || [];
-const total = teamMode ? totals.payroll : totals.salary;
-const perSec = total / (365 * 86400);
+const leader: any = teamMode ? teamList[0] : playerList[0];
+const lineups = teamMode ? [] : [
+  { label: 'League', slugs: fiveOf(playerList) },
+  { label: 'East', slugs: fiveOf(playerList.filter((p: any) => p.conference === 'Eastern')) },
+  { label: 'West', slugs: fiveOf(playerList.filter((p: any) => p.conference === 'Western')) },
+  { label: '25 & under', slugs: fiveOf(playerList.filter((p: any) => Number(p.age) <= 25)) },
+];
 const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString().slice(0, 10) : undefined;
 ---
 <Base meta={page.meta} ogImage={og} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
-  <section class="hero">
-    <Court />
+  <section class:list={['hero', !teamMode && 'hero-lu']}>
+    {teamMode && <Court />}
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">2026–27 season · {teamMode ? 'All 30 teams' : `All ${totals.players} players`}</p>
+        <p class="eyebrow">{SITE.season} season · {teamMode ? 'All 30 teams' : `All ${totals.players} players`}</p>
         <h1 class="h1" style="margin-top:16px">{h1}</h1>
         {lede && <div class="lede" set:html={lede} />}
-        {updated && <p class="updated">{updated.label} <time datetime={updatedIso}>{updated.date}</time></p>}
-        <div class="pills" style="margin-top:24px">
-          {buttons.map((b: any) => <a class="pill" href={b.href}>{b.text}</a>)}
-          <a class="pill" href="/search/" data-palette><Icon name="search" />Search</a>
+        <div class="hero-act">
+          <a class="btn" href={teamMode ? '/compare/?type=teams' : '/compare/'}>{teamMode ? 'Compare teams' : 'Compare players'} <span class="arr" aria-hidden="true">→</span></a>
+          {updated && <p class="updated">Updated <time datetime={updatedIso}>{updated.date}</time></p>}
         </div>
       </div>
-      <div class="live" data-live data-rate={perSec} data-cents="false">
-        <p class="live-l"><i></i>{teamMode ? 'League payroll spent since you arrived' : 'Paid to NBA players since you arrived'}</p>
-        <output class="live-v" data-arrival>$0</output>
-        <small>{teamMode ? 'All 30 cap payrolls' : `All ${totals.players} salaries`} spread over 365 days: about ${Math.round(perSec).toLocaleString('en-US')} every second.</small>
-        <div class="stats">
-          {stats.map(([l, v]) => <div class="stat"><span class="stat-l">{l}</span><span class="stat-v">{v}</span></div>)}
+      {teamMode ? (
+        <div class="hs">
+          <a class="hs-top" href={`/teams/${leader.slug}/`} style={`--team:${leader.accent}`}>
+            <img src={`/img/t/${leader.nbaTeamId}.svg`} alt="" width="44" height="44" class="logo-img" />
+            <span><small>Highest payroll</small><b>{leader.name}</b></span>
+            <strong>{usd(leader.payroll)}</strong>
+          </a>
+          <dl class="hs-grid">
+            {stats.map(([l, v]) => <div><dt>{l.replace(/ (Salary|Payroll)$/, '')}</dt><dd>{v}</dd></div>)}
+          </dl>
         </div>
-      </div>
+      ) : (
+        <div class="hero-court">
+          <Lineup lineups={lineups} label="Show the highest-paid five" eager />
+        </div>
+      )}
     </div>
+    {!teamMode && stats.length > 0 && <div class="wrap"><dl class="hs-grid hs-row">{stats.map(([l, v]) => <div><dt>{l.replace(/ (Salary|Payroll)$/, '')}</dt><dd>{v}</dd></div>)}</dl></div>}
   </section>
   {!teamMode && <Tape />}
   <div class="sec sec-tight"><div class="wrap"><Directory mode={mode} /></div></div>
@@ -83,11 +99,10 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
           ) : si === 0 ? (
             <>{head}<Skyline mode={mode} /></>
           ) : (
-            <>{head}{groups && <TeamGroups groups={groups.groups} />}{fq && <Faqs items={fq.items} />}</>
+            <>{head}{groups && (teamMode ? <TeamGroups groups={groups.groups} /> : <TeamMap filters id="team-map" />)}{fq && <Faqs items={fq.items} />}</>
           )}
         </div>
       </section>
     );
   })}
 </Base>
-<script src="../scripts/live.ts"></script>

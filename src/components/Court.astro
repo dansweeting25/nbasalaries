@@ -1,16 +1,46 @@
 ---
-// Half-court line drawing behind index heroes.
+// Regulation NBA court (94 × 50 ft, 10 units a foot) drawn as a floor in perspective behind index heroes.
+// Lane 16 × 19 ft, free-throw circle 6 ft, three-point arc 23.75 ft (22 ft in the corners, 14 ft deep),
+// restricted area 4 ft, backboard 4 ft from the baseline, rim centre 5.25 ft, centre circles 6 ft and 2 ft.
+const end = (flip: boolean) => {
+  const x = (v: number) => (flip ? 940 - v : v);
+  const sweep = flip ? 0 : 1;
+  const hoop = x(52.5);
+  return {
+    lane: `M${x(0)} 170H${x(190)}V330H${x(0)}`,
+    ftSolid: `M${x(190)} 190A60 60 0 0 ${sweep} ${x(190)} 310`,
+    ftDash: `M${x(190)} 190A60 60 0 0 ${1 - sweep} ${x(190)} 310`,
+    three: `M${x(0)} 30H${x(142)}A237.5 237.5 0 0 ${sweep} ${x(142)} 470H${x(0)}`,
+    ra: `M${x(40)} 210H${hoop}A40 40 0 0 ${sweep} ${hoop} 290H${x(40)}`,
+    board: `M${x(40)} 220V280`,
+    hoop,
+    ticks: [70, 80, 110, 140].map((t) => `M${x(t)} 170v-6M${x(t)} 330v6`).join('') + `M${x(280)} 0v30M${x(280)} 500v-30`,
+    block: [x(70), x(80)].sort((a, b) => a - b),
+  };
+};
+const ends = [end(false), end(true)];
 ---
 <div class="court" aria-hidden="true">
-  <svg viewBox="0 0 940 500" fill="none" stroke="currentColor" stroke-width="2">
-    <rect x="1" y="1" width="938" height="498" rx="2" />
-    <path d="M470 1v498" />
-    <circle cx="470" cy="250" r="60" /><circle cx="470" cy="250" r="20" />
-    <rect x="1" y="170" width="190" height="160" /><circle cx="191" cy="250" r="60" />
-    <path d="M1 30h140a237.5 237.5 0 0 1 0 440H1" />
-    <circle cx="52" cy="250" r="7.5" /><path d="M40 220v60" />
-    <rect x="749" y="170" width="190" height="160" /><circle cx="749" cy="250" r="60" />
-    <path d="M939 30H799a237.5 237.5 0 0 0 0 440h140" />
-    <circle cx="888" cy="250" r="7.5" /><path d="M900 220v60" />
+  <svg viewBox="-4 -4 948 508" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <rect x="0" y="0" width="940" height="500" class="court-floor" />
+    {ends.map((e) => (
+      <g>
+        <path d={e.lane + 'Z'} class="court-paint" />
+        <path d={e.lane} />
+        <path d={e.ftSolid} />
+        <path d={e.ftDash} stroke-dasharray="8 9" />
+        <path d={e.three} />
+        <path d={e.ra} />
+        <path d={e.board} stroke-width="3" />
+        <circle cx={e.hoop} cy="250" r="7.5" />
+        <path d={e.ticks} />
+        <rect x={e.block[0]} y="164" width="10" height="6" fill="currentColor" stroke="none" />
+        <rect x={e.block[0]} y="330" width="10" height="6" fill="currentColor" stroke="none" />
+      </g>
+    ))}
+    <path d="M470 0V500" />
+    <circle cx="470" cy="250" r="60" class="court-paint" />
+    <circle cx="470" cy="250" r="60" />
+    <circle cx="470" cy="250" r="20" />
   </svg>
 </div>

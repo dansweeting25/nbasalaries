@@ -22,7 +22,8 @@ export const headshot = (nba: string | null, size: 'thumb' | 360 | 640 = 'thumb'
 export const teamLogo = (id: string | null | undefined) => (id ? `/img/t/${id}.svg` : '/img/player.svg');
 
 export function chip(c: Chip | undefined, extraClass = ''): string {
-  if (!c || !c.text) return '';
+  // A dash means "no comparison": show nothing rather than an empty pill.
+  if (!c || !c.text || /^[—–-]$/.test(c.text.trim())) return '';
   const sr = c.title && c.title.startsWith('vs') ? `<span class="sr"> ${esc(c.title)}</span>` : '';
   const title = c.title ? ` title="${esc(c.title)}"` : '';
   return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}</span>`;
@@ -44,8 +45,8 @@ export function playerRow(r: PlayerRow, opts: { lazy?: boolean; uid?: string } =
   const opt = r.option ? ` <span class="badge${r.option === 'TO' ? ' to' : ''}" title="${r.option === 'PO' ? 'Player option' : r.option === 'TO' ? 'Team option' : 'Option'}">${esc(r.option)}</span>` : '';
   return `<tbody style="--team:${esc(r.accent || 'var(--accent)')}" data-slug="${esc(r.slug)}"><tr class="row">`
     + `<td class="rk">${r.rank}</td>`
-    + `<th scope="row"><a class="who" href="${href}"><span class="av"><img src="${headshot(r.nba)}" width="44" height="44" alt=""${lazy} decoding="async"></span><span class="nm">${esc(r.name)}<small>${esc(r.posShort)}${r.age ? ' · Age ' + esc(r.age) : ''}</small></span></a></th>`
-    + `<td><a class="tm" href="/teams/${esc(r.team)}/" title="${esc(r.teamName)}"><img src="${teamLogo(r.teamLogo)}" width="24" height="24" alt=""${lazy}><span>${esc(r.teamName)}</span></a></td>`
+    + `<th scope="row"><a class="who" href="${href}"><span class="av"><img src="${headshot(r.nba)}" width="44" height="44" alt=""${lazy} decoding="async"></span><span class="nm">${esc(r.name)}<small>${r.teamLogo ? `<span class="tm-m"><img src="${teamLogo(r.teamLogo)}" width="16" height="16" alt=""${lazy}><span class="sr">${esc(r.teamName)}, </span></span>` : ''}${esc(r.posShort)}${r.age ? ' · Age ' + esc(r.age) : ''}</small></span></a></th>`
+    + `<td class="c-md"><a class="tm" href="/teams/${esc(r.team)}/" title="${esc(r.teamName)}"><img src="${teamLogo(r.teamLogo)}" width="24" height="24" alt=""${lazy}><span>${esc(r.teamName)}</span></a></td>`
     + `<td class="n"><div class="money"><b>${r.salary != null ? '$' + r.salary.toLocaleString('en-US') : '—'}</b>${chip(r.changeChip)}</div></td>`
     + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${esc(r.cap)}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${pct(r.cap)}%"></i></div></div></td>`
     + `<td class="c-lg n">${esc(r.age)}</td>`
@@ -76,7 +77,7 @@ export function teamRow(r: TeamRow, opts: { lazy?: boolean; uid?: string } = {})
 export const PLAYER_HEAD = [
   { key: 'rank', label: '#', cls: 'rk', sr: 'Rank' },
   { key: 'name', label: 'Player', sort: 'name' },
-  { key: 'team', label: 'Team' },
+  { key: 'team', label: 'Team', cls: 'c-md' },
   { key: 'salary', label: 'Salary', cls: 'n', sort: 'salary' },
   { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary' },
   { key: 'age', label: 'Age', cls: 'c-lg n' },

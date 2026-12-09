@@ -24,17 +24,48 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
       <Icon name="search" />
       <input type="search" name="q" placeholder={teamMode ? 'Find a team…' : 'Find a player or team…'} aria-label={teamMode ? 'Find a team' : 'Find a player'} autocomplete="off" />
     </div>
-    <div class="dir-f">
-      {!teamMode && (
-        <div class="sel"><label for="f-team">Team</label><select id="f-team" name="salary_team"><option value="">All</option>{teamsAZ.map((t) => <option value={String(t.id)}>{t.name}</option>)}</select></div>
-      )}
-      {!teamMode && (
-        <div class="sel"><label for="f-pos">Position</label><select id="f-pos" name="salary_position">{POSITIONS.map(([v, l]) => <option value={v}>{l}</option>)}</select></div>
-      )}
-      <div class="sel"><label for="f-group">Conference / Division</label><select id="f-group" name="salary_group">{GROUPS.map(([v, l]) => <option value={v}>{l}</option>)}</select></div>
-      <div class="sel"><label for="f-sort">Sort by</label><select id="f-sort" name="salary_sort">{SORTS[mode].map(([v, l]) => <option value={v}>{l}</option>)}</select></div>
-      <button class="btn dir-apply" type="submit">Apply</button>
-    </div>
+    <details class="fs" id="dir-fs">
+      <summary class="fs-btn"><Icon name="sliders" />Filter &amp; Sort<span class="fs-n" id="fs-n" hidden></span></summary>
+      <div class="fs-panel">
+        <fieldset class="fs-g">
+          <legend>Sort by</legend>
+          <div class="chips">
+            {SORTS[mode].map(([v, l, dir]) => (
+              <label class="chip-r"><input type="radio" name="salary_sort" value={v} checked={v === 'salary-desc'} /><span class={dir ? `d-${dir}` : undefined}>{dir && <Icon name={dir === 'up' ? 'up' : 'down'} />}{l}</span></label>
+            ))}
+          </div>
+        </fieldset>
+        {!teamMode && (
+          <fieldset class="fs-g">
+            <legend>Position</legend>
+            <div class="chips">
+              {POSITIONS.map(([v, l]) => <label class="chip-r"><input type="radio" name="salary_position" value={v} checked={v === ''} /><span>{l}</span></label>)}
+            </div>
+          </fieldset>
+        )}
+        <fieldset class="fs-g">
+          <legend>Conference &amp; division</legend>
+          <div class="chips">
+            {GROUPS.map(([v, l]) => <label class="chip-r"><input type="radio" name="salary_group" value={v} checked={v === ''} /><span>{l.replace(/ (Conference|Division)$/, '').replace(/^(East|West)ern$/, '$1')}</span></label>)}
+          </div>
+        </fieldset>
+        {!teamMode && (
+          <fieldset class="fs-g">
+            <legend>Team</legend>
+            <div class="fs-teams">
+              <label class="chip-r fs-all"><input type="radio" name="salary_team" value="" checked /><span>All</span></label>
+              {teamsAZ.map((t) => (
+                <label class="chip-r fs-t" title={t.name}><input type="radio" name="salary_team" value={String(t.id)} /><span><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="28" height="28" loading="lazy" /><i class="sr">{t.name}</i></span></label>
+              ))}
+            </div>
+          </fieldset>
+        )}
+        <div class="fs-foot">
+          <a class="fs-clear" href={`${base}#salary-directory`} id="fs-clear">Clear all</a>
+          <button class="btn" type="submit">Show {teamMode ? 'teams' : 'players'}</button>
+        </div>
+      </div>
+    </details>
   </form>
   <div class="dir-meta">
     <span id="dir-count" aria-live="polite">{countText(1, Math.min(PER_PAGE, rows.length), rows.length, teamMode)}</span>
@@ -43,7 +74,7 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
   <div class="tbl">
     <div class="tbl-x">
       <table class="dt" id="dir-table">
-        <caption class="sr">{teamMode ? 'NBA team payrolls, 2026–27' : 'NBA player salaries, 2026–27'}</caption>
+        <caption class="sr">{teamMode ? 'NBA team payrolls, 2026-27' : 'NBA player salaries, 2026-27'}</caption>
         <thead><tr>
           {head.map((h) => (
             <th scope="col" class={h.cls} aria-sort={h.key === (teamMode ? 'payroll' : 'salary') ? 'descending' : undefined}>

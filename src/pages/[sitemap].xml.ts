@@ -13,9 +13,9 @@ const xml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const nba = Object.fromEntries(playerList.map((p) => [p.slug, p.nba]));
 const MAPS: Record<string, () => Entry[]> = {
-  'page-sitemap': () => ['index', ...INFO_PAGES, 'articles'].filter((s) => pages[s]).map((s) => ({
+  'page-sitemap': () => [...['index', ...INFO_PAGES, 'articles'].filter((s) => pages[s]).map((s) => ({
     loc: abs(s === 'index' ? '/' : `/${s}/`), lastmod: modified(pages[s].meta),
-  })),
+  })), { loc: abs('/compare/'), lastmod: modified(pages.index?.meta) }],
   'post-sitemap': () => Object.values(articles).map((a: any) => ({
     loc: abs(`/${a.slug}/`), lastmod: a.modified || modified(a.meta), image: a.cover ? abs(`/img/a/${a.slug}-1600.avif`) : undefined,
   })),

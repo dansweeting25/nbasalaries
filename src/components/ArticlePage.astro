@@ -1,4 +1,5 @@
 ---
+import Crumbs from './Crumbs.astro';
 // A long-form article: cover, key takeaways, body with a sticky contents rail, "summarise with AI", author, CTA.
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
@@ -19,7 +20,7 @@ const top = playerRows.slice(0, 5);
   <article>
     <header class="ehero">
       <div class="wrap-narrow">
-        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="/articles/">Articles</a></li><li aria-current="page">{a.title}</li></ol>
+        <Crumbs items={[{ href: '/articles/', label: 'Articles' }, { label: a.title }]} />
         <h1 class="h1" style="margin-top:18px;max-width:18ch">{a.title}</h1>
         <p class="lede">{a.excerpt}</p>
         <ul class="byline">
@@ -56,7 +57,7 @@ const top = playerRows.slice(0, 5);
         <aside class="side">
           <nav class="side-card" aria-label={a.toc.heading}><p class="side-t">{a.toc.heading}</p><div class="toc">{a.toc.items.map((t: any) => <a href={t.href}>{t.text}</a>)}</div></nav>
           <div class="side-card">
-            <p class="side-t">Top salaries, 2026–27</p>
+            <p class="side-t">Top salaries, 2026-27</p>
             {top.map((p) => <a class="side-row" href={`/players/${p.slug}/`} style={`--team:${p.accent}`}><span class="rk">{p.rank}</span><span class="av"><img src={`/img/p/${p.nba}-t.avif`} alt="" width="36" height="36" loading="lazy" /></span><span><b>{p.name}</b><small>{p.teamName}</small></span><span class="v">{short(p.salary || 0)}</span></a>)}
             <a class="side-more" href="/">All 519 salaries <span class="arr" aria-hidden="true">→</span></a>
           </div>

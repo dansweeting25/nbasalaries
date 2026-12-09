@@ -1,0 +1,90 @@
+---
+// Court hero: five players on a half court in perspective. Tap a player to pass them the ball and open their card;
+// switch lineups with the tabs (or page through ranks); on team pages, sub players in from the bench.
+// Static HTML shows the first lineup; src/scripts/lineup.ts adds the interaction.
+import { W, H, LINES, spotXY } from '../lib/halfcourt';
+import { luPlayer, type LuPlayer } from '../lib/lineup';
+import { chip } from '../render/rows';
+import { short } from '../lib/format';
+
+interface Lineup { label: string; slugs: string[]; tags?: string[] }
+interface Props { lineups: Lineup[]; bench?: string[]; payroll?: number; pager?: boolean; label: string; eager?: boolean }
+const { lineups, bench = [], payroll, pager, label, eager } = Astro.props;
+const all = [...new Set([...lineups.flatMap((l) => l.slugs), ...bench])];
+const P: Record<string, LuPlayer> = Object.fromEntries(all.map((s) => [s, luPlayer(s)]));
+const first = lineups[0];
+const lead = P[first.slugs[0]];
+const onFloor = first.slugs.reduce((s, x) => s + (P[x]?.v || 0), 0);
+const data = JSON.stringify({ p: P, l: lineups, payroll: payroll || 0 }).replace(/</g, '\\u003c');
+const av = (x: LuPlayer) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
+---
+<div class="lu" data-lineup style={`--team:${lead?.ac}`}>
+  <div class="lu-hd">
+    {pager ? (
+      <div class="lu-pager">
+        <button class="icon-btn" type="button" data-lu-step="-1" aria-label="Previous five" disabled><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg></button>
+        <output data-lu-label>{first.label}</output>
+        <button class="icon-btn" type="button" data-lu-step="1" aria-label="Next five" disabled={lineups.length < 2}><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></button>
+      </div>
+    ) : lineups.length > 1 ? (
+      <div class="tabs lu-tabs" role="group" aria-label={label}>
+        {lineups.map((l, i) => <button type="button" data-lu-tab={i} aria-pressed={String(i === 0)}>{l.label}</button>)}
+      </div>
+    ) : <span class="lu-title">{first.label}</span>}
+    {payroll ? <p class="lu-total"><span>On the floor</span><b data-lu-total>{short(onFloor)}</b><small data-lu-share>{((onFloor / payroll) * 100).toFixed(1)}% of payroll</small></p> : null}
+  </div>
+  <div class="lu-court" style={`aspect-ratio:${W}/${H}`}>
+    <svg class="lu-floor" viewBox={`0 0 ${W} ${H}`} aria-hidden="true" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="lu-wood" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--floor-a)" /><stop offset="1" stop-color="var(--floor-b)" /></linearGradient>
+        <radialGradient id="lu-glow" cx=".5" cy=".2" r=".7"><stop offset="0" stop-color="var(--team)" stop-opacity=".45" /><stop offset="1" stop-color="var(--team)" stop-opacity="0" /></radialGradient>
+      </defs>
+      <path d={LINES.floor} fill="url(#lu-wood)" />
+      <path d={LINES.floor} fill="url(#lu-glow)" class="lu-tint" />
+      <path d={LINES.paint} class="lu-paint" />
+      <path d={LINES.centerFill} class="lu-paint" />
+      <g class="lu-lines">
+        <path d={LINES.floor} /><path d={LINES.lane} /><path d={LINES.ft} /><path d={LINES.ftBack} stroke-dasharray="6 8" />
+        <path d={LINES.three} /><path d={LINES.ra} /><path d={LINES.half} /><path d={LINES.center} /><path d={LINES.ticks} />
+      </g>
+      <path d={LINES.board} class="lu-board" />
+      <path d={LINES.rim} class="lu-rim" />
+      <path class="lu-pass" d="" />
+      <circle class="lu-ball" r="9" cx="-50" cy="-50" />
+    </svg>
+    {spotXY.map((sp, i) => {
+      const x = P[first.slugs[i]];
+      return x && (
+        <button type="button" class:list={['lu-p', i === 0 && 'on']} data-i={i} style={`--x:${sp.x.toFixed(2)}%;--y:${sp.y.toFixed(2)}%;--s:${sp.s.toFixed(3)};--team:${x.ac};--d:${i * 90}ms;z-index:${Math.round(sp.y)}`} aria-pressed={String(i === 0)} aria-label={`${x.n}, ${x.vs}`}>
+          <span class="lu-sh"></span>
+          <span class="lu-av"><img src={av(x)} alt="" width="120" height="120" loading={eager ? undefined : 'lazy'} decoding="async" /></span>
+          <span class="lu-nm"><b>{x.l}</b><small>{x.vs}</small></span>
+          <span class="lu-k">{first.tags?.[i] || x.p}</span>
+        </button>
+      );
+    })}
+  </div>
+  {lead && (
+    <a class="lu-card" href={`/players/${lead.s}/`} style={`--team:${lead.ac}`} data-lu-card>
+      <span class="lu-c-av"><img src={lead.i ? `/img/p/${lead.i}-360.avif` : '/img/player.svg'} alt="" width="360" height="263" loading={eager ? undefined : 'lazy'} decoding="async" /></span>
+      <span class="lu-c-who"><small>{lead.ti && <img src={`/img/t/${lead.ti}.svg`} alt="" width="18" height="18" />}{[lead.t, lead.pn, lead.a && `Age ${lead.a}`].filter(Boolean).join(' · ')}</small><b>{lead.n}</b></span>
+      <span class="lu-c-pay"><b>{lead.vs}</b><Fragment set:html={chip(lead.c || undefined)} /></span>
+      <span class="lu-c-rk">{lead.r ? `#${lead.r} in the NBA` : ''}{lead.cap ? ` · ${lead.cap} of cap` : ''}</span>
+      <span class="lu-c-go" aria-hidden="true">→</span>
+    </a>
+  )}
+  {bench.length > 0 && (
+    <div class="lu-bench">
+      <p>Bench <span>Tap a player to sub them in</span></p>
+      <div class="lu-bench-row">
+        {bench.map((s) => { const x = P[s]; return x && (
+          <button type="button" class="lu-b" data-slug={s} style={`--team:${x.ac}`} aria-label={`Sub in ${x.n}, ${x.vs}`}>
+            <img src={av(x)} alt="" width="40" height="40" loading="lazy" decoding="async" /><span><b>{x.l}</b><small>{x.p} · {x.vs}</small></span>
+          </button>
+        ); })}
+      </div>
+    </div>
+  )}
+  <script is:inline type="application/json" data-lu set:html={data} />
+</div>
+<script src="../scripts/lineup.ts"></script>

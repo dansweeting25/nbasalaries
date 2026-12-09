@@ -1,19 +1,27 @@
 ---
+// Horizontal card rail: heading, then the call to action (a team button carries its logo) with the arrows at the
+// far right, and page dots under the cards (src/scripts/profile.ts).
 import Icon from './Icon.astro';
+import { teamBySlug } from '../lib/data';
 interface Props { id: string; heading: string; cta?: { href: string; text: string } | null; level?: 'h2' | 'h3' }
 const { id, heading, cta, level = 'h2' } = Astro.props;
 const H = level;
+const team = cta?.href.match(/^\/teams\/([^/]+)\/$/)?.[1];
+const t = team ? teamBySlug[team] : null;
 ---
 <section class="carousel sec" id={id} aria-labelledby={`${id}-h`}>
   <div class="wrap">
-    <div class="car-hd">
-      <H class="h2" id={`${id}-h`}>{heading}</H>
-      <div class="car-ctl">
-        {cta && <a class="btn btn-ghost" href={cta.href}>{cta.text} <span class="arr" aria-hidden="true">→</span></a>}
+    <H class="h2 rv" id={`${id}-h`}>{heading}</H>
+    <div class="car-ctl">
+      {cta && (t
+        ? <a class="team-chip" href={cta.href} style={`--team:${t.accent}`}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />{cta.text}<span class="arr" aria-hidden="true">→</span></a>
+        : <a class="btn btn-ghost" href={cta.href}>{cta.text} <span class="arr" aria-hidden="true">→</span></a>)}
+      <div class="car-arrows">
         <button class="icon-btn" type="button" data-car="-1" aria-label="Scroll back"><Icon name="arrow" class="mirror" /></button>
         <button class="icon-btn" type="button" data-car="1" aria-label="Scroll forward"><Icon name="arrow" /></button>
       </div>
     </div>
     <div class="car-track" tabindex="0" role="region" aria-label={heading}><slot /></div>
+    <div class="car-dots" aria-hidden="true"></div>
   </div>
 </section>

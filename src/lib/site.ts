@@ -1,9 +1,9 @@
-// Site-wide constants. League figures are the 2026–27 values used across the site (see the methodology page).
+// Site-wide constants. League figures are the 2026-27 values used across the site (see the methodology page).
 export const SITE = {
   url: 'https://nbasalaries.com',
   name: 'NBA Salaries',
   tagline: 'A clearer view of the business of basketball.',
-  season: '2026–27',
+  season: '2026-27',
   seasonShort: '2026-27',
   gaId: 'G-QPK9L46XZ6',
   // Microsoft Clarity project id. Leave empty to disable; Clarity then never loads.

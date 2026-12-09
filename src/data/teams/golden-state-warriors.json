@@ -263,7 +263,7 @@
  "accent": "#1D428A",
  "name": "Golden State Warriors",
  "h1": "Golden State Warriors Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Western Conference · Pacific Division",
  "nbaTeamId": "1610612744",
  "stats": [
@@ -275,7 +275,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$220.84M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+$15.72M",
     "dir": "up"
@@ -284,7 +284,7 @@
   {
    "label": "Share of salary cap",
    "value": "133.87%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "+1.24 pp",
     "dir": "up"
@@ -296,10 +296,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Has the Warriors’ Payroll Changed Over Time?",
-  "intro": "<p>Track Golden State Warriors payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Golden State Warriors payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -385,7 +385,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Golden State Warriors Salaries by Player in 2026-27",
@@ -440,7 +440,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Which Pacific Team Spends the Most?",
@@ -449,48 +449,48 @@
    {
     "slug": "phoenix-suns",
     "value": "$213.78M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "los-angeles-lakers",
     "value": "$200.90M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "sacramento-kings",
     "value": "$198.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "los-angeles-clippers",
     "value": "$183.07M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "What Does the Golden State Warriors’ Payroll Look Like in 2026-27?",
-  "prose": "<p>Golden State Warriors salaries across 15 standard contracts add up to <strong>$220.84 million</strong> in projected cap payroll for 2026–27. Curry leads at <strong>$62.59 million</strong>, followed by Butler at <strong>$56.83 million</strong> and Green at <strong>$27.68 million</strong>. Together they take roughly <strong>66.6%</strong> of that total.</p><p>That leaves around a third of the payroll for the other twelve standard contracts. Porzingis is the next-largest commitment at <strong>$20 million</strong>, while Moody’s salary reaches <strong>$12.5 million</strong>. The Warriors are concentrating most of their spending on the veterans around Curry, with smaller deals filling out the rotation.</p>",
+  "prose": "<p>Golden State Warriors salaries across 15 standard contracts add up to <strong>$220.84 million</strong> in projected cap payroll for 2026-27. Curry leads at <strong>$62.59 million</strong>, followed by Butler at <strong>$56.83 million</strong> and Green at <strong>$27.68 million</strong>. Together they take roughly <strong>66.6%</strong> of that total.</p><p>That leaves around a third of the payroll for the other twelve standard contracts. Porzingis is the next-largest commitment at <strong>$20 million</strong>, while Moody’s salary reaches <strong>$12.5 million</strong>. The Warriors are concentrating most of their spending on the veterans around Curry, with smaller deals filling out the rotation.</p>",
   "intro": "<p>The Golden State Warriors standard roster accounts for $220.84M. Add $0.00M in dead cap to reach $220.84M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -529,19 +529,19 @@
    "text": "<p>Based on $220,838,432 in tax salary, $20,410,432 above the tax line. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Taxpayer"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Taxpayer"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Taxpayer"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Taxpayer"
     ]
    ],
@@ -580,7 +580,7 @@
     "html": "<p>The Warriors began in Philadelphia in 1946.</p>"
    },
    {
-    "title": "2015–22 · Four Titles in Eight Seasons",
+    "title": "2015-22 · Four Titles in Eight Seasons",
     "html": "<p>Golden State won championships in 2015, 2017, 2018 and 2022.</p>"
    }
   ],
@@ -588,7 +588,7 @@
  },
  "contracts": {
   "heading": "Which Warriors Contracts Expire Next?",
-  "prose": "<p>Butler and Green are both under contract through 2026–27, so Golden State faces big decisions next summer. Curry signed a two-year extension worth about <strong>$116 million</strong> in September that runs through 2028–29, with a player option in the final year, and Brandin Podziemski’s five-year, <strong>$110.00 million</strong> extension, agreed in October, runs to 2031–32. Porzingis, Horford and Melton hold player options for 2027–28.</p><p>Scheduled cap payroll for 2027–28 stands at <strong>$135.55 million</strong>, including options and non-guaranteed amounts, with Curry’s <strong>$55.70 million</strong> the largest piece. That gives the next round of signings a major role in shaping the Warriors’ future spending.</p><p>For each player’s 2026–27 figure, see the full list of Golden State Warriors salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Butler and Green are both under contract through 2026-27, so Golden State faces big decisions next summer. Curry signed a two-year extension worth about <strong>$116 million</strong> in September that runs through 2028-29, with a player option in the final year, and Brandin Podziemski’s five-year, <strong>$110.00 million</strong> extension, agreed in October, runs to 2031-32. Porzingis, Horford and Melton hold player options for 2027-28.</p><p>Scheduled cap payroll for 2027-28 stands at <strong>$135.55 million</strong>, including options and non-guaranteed amounts, with Curry’s <strong>$55.70 million</strong> the largest piece. That gives the next round of signings a major role in shaping the Warriors’ future spending.</p><p>For each player’s 2026-27 figure, see the full list of Golden State Warriors salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -609,12 +609,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1091,7 +1091,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$135.55M",
     "rank": "#25 of 30",
     "list": [
@@ -1218,7 +1218,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$95.45M",
     "rank": "#18 of 30",
     "list": [
@@ -1345,7 +1345,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$30.90M",
     "rank": "#23 of 30",
     "list": [
@@ -1475,7 +1475,7 @@
  },
  "peers": {
   "heading": "How Does the Golden State Warriors’ Payroll Compare With the Rest of the NBA?",
-  "intro": "<p>Golden State Warriors rank #2 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Golden State Warriors rank #2 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1484,7 +1484,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1494,7 +1494,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1504,7 +1504,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1514,7 +1514,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1524,7 +1524,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1534,7 +1534,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1544,7 +1544,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1554,7 +1554,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1564,7 +1564,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1574,7 +1574,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1584,7 +1584,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1594,7 +1594,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1604,7 +1604,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1614,7 +1614,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1624,7 +1624,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1634,7 +1634,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1644,7 +1644,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1654,7 +1654,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1664,7 +1664,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1674,7 +1674,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1684,7 +1684,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1694,7 +1694,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1704,7 +1704,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1714,7 +1714,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1724,7 +1724,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1734,7 +1734,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1744,7 +1744,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1754,7 +1754,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1764,7 +1764,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1774,7 +1774,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1785,61 +1785,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1853,7 +1853,7 @@
    },
    {
     "q": "What Is the Golden State Warriors Payroll?",
-    "a": "<p>The active roster cap payroll is $220,838,432 for 2026–27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $220,838,432 for 2026-27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

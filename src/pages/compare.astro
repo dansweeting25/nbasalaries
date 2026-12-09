@@ -1,0 +1,48 @@
+---
+// Compare two players (or, with ?type=teams, two teams). The static page shows the top two; the script reads
+// ?a=&b= (slugs) from the URL and lets visitors pick anyone, keeping the URL shareable.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Crumbs from '../components/Crumbs.astro';
+import '../styles/compare.css';
+import { playerRows, teamRows } from '../lib/data';
+import { compareHtml } from '../render/compare';
+import { SITE } from '../lib/site';
+
+const url = `${SITE.url}/compare/`;
+const meta = {
+  title: `Compare NBA Player Salaries & Team Payrolls ${SITE.season} | NBA Salaries`,
+  description: `Compare any two NBA players or teams side by side for ${SITE.season}: salary, share of the cap, contract length, guaranteed money and career earnings.`,
+  robots: 'index, follow, max-image-preview:large',
+  canonical: url,
+  og: { 'og:locale': 'en_US', 'og:type': 'website', 'og:title': `Compare NBA Salaries ${SITE.season}`, 'og:description': `Put any two NBA players or teams side by side for ${SITE.season}.`, 'og:url': url, 'og:site_name': 'NBA Salaries' },
+  twitter: { 'twitter:card': 'summary_large_image' },
+  ld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id': url, url, name: `Compare NBA Salaries ${SITE.season}`, isPartOf: { '@id': `${SITE.url}/#website` }, breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE.url}/` }, { '@type': 'ListItem', position: 2, name: 'Compare' }] } }] },
+};
+---
+<Base meta={meta} ogImage="/og/pages/compare.jpg" ogAlt="Compare NBA salaries">
+  <section class="cmp-hero">
+    <div class="wrap">
+      <Crumbs items={[{ label: 'Compare' }]} />
+      <h1 class="h1">Compare <span class="cmp-what">players</span></h1>
+      <p class="lede">Pick any two and see who earns more this season, how much of the cap each takes up, and how their contracts and career pay stack up.</p>
+      <div class="tabs cmp-tabs" role="tablist" aria-label="Compare">
+        <a role="tab" href="/compare/" aria-selected="true" data-type="players">Players</a>
+        <a role="tab" href="/compare/?type=teams" aria-selected="false" data-type="teams">Teams</a>
+      </div>
+    </div>
+  </section>
+  <section class="sec sec-tight">
+    <div class="wrap">
+      <div class="cmp" id="cmp" data-type="players" set:html={compareHtml(playerRows[0], playerRows[1], false)} />
+      <div class="cmp-share"><button type="button" class="btn btn-ghost" id="cmp-copy"><Icon name="external" />Copy link to this comparison</button></div>
+    </div>
+  </section>
+  <dialog class="cmp-dlg" id="cmp-dlg" aria-label="Choose">
+    <div class="cmp-dlg-in">
+      <div class="dir-q"><Icon name="search" /><input type="search" placeholder="Search…" aria-label="Search" autocomplete="off" /></div>
+      <ul class="cmp-res" role="listbox"></ul>
+    </div>
+  </dialog>
+</Base>
+<script src="../scripts/compare.ts"></script>

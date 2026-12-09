@@ -265,11 +265,11 @@
  "blocks": [
   {
    "type": "h1",
-   "text": "NBA Player Salaries & Contracts, 2026–27"
+   "text": "NBA Player Salaries & Contracts, 2026-27"
   },
   {
    "type": "html",
-   "html": "<p>Every NBA player salary for the 2026–27 season, plus contract details, salary history, net worth, and team-by-team breakdowns.</p>"
+   "html": "<p>Every NBA player salary for the 2026-27 season, plus contract details, salary history, net worth, and team-by-team breakdowns.</p>"
   },
   {
    "type": "stats",
@@ -304,7 +304,7 @@
     {
      "type": "button",
      "href": "#salary-directory",
-     "text": "2026–27 salaries"
+     "text": "2026-27 salaries"
     },
     {
      "type": "button",
@@ -337,7 +337,7 @@
   },
   {
    "type": "html",
-   "html": "<p>NBA players earn an average of <strong>$11.15M</strong> in 2026–27, but the typical player makes far less: the median salary is <strong>$5.09M</strong>. Pay ranges from $565,735 on a two-way contract to $62.59M for Stephen Curry, and the league’s 526 players earn $5.86B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
+   "html": "<p>NBA players earn an average of <strong>$11.15M</strong> in 2026-27, but the typical player makes far less: the median salary is <strong>$5.09M</strong>. Pay ranges from $565,735 on a two-way contract to $62.59M for Stephen Curry, and the league’s 526 players earn $5.86B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
   },
   {
    "type": "anchor",
@@ -345,7 +345,7 @@
   },
   {
    "type": "bars",
-   "title": "Top 5 Salaries, 2026–27",
+   "title": "Top 5 Salaries, 2026-27",
    "items": [
     {
      "href": "/players/stephen-curry/",
@@ -397,7 +397,7 @@
   },
   {
    "type": "html",
-   "html": "<p>Stephen Curry is the highest-paid NBA player in 2026–27 at <strong>$62,587,158</strong>, followed by Nikola Jokić, Anthony Davis, Giannis Antetokounmpo, and Jayson Tatum.</p><p>Together, the top five earn $296.99M, or 5.1% of all player salaries this season. Each is on a maximum-level contract tied to the salary cap.</p>"
+   "html": "<p>Stephen Curry is the highest-paid NBA player in 2026-27 at <strong>$62,587,158</strong>, followed by Nikola Jokić, Anthony Davis, Giannis Antetokounmpo, and Jayson Tatum.</p><p>Together, the top five earn $296.99M, or 5.1% of all player salaries this season. Each is on a maximum-level contract tied to the salary cap.</p>"
   },
   {
    "type": "anchor",
@@ -410,11 +410,11 @@
   },
   {
    "type": "html",
-   "html": "<p>The lowest standard NBA salary in 2026–27 is <strong>$1,357,763</strong>, the minimum for a player with no NBA experience. 11 players are on exactly that figure, including Alpha Diallo, Bogoljub Marković, and Bruce Thornton.</p><p>Two-way contracts pay even less: a flat $565,735, half the rookie minimum, for players who split time between the NBA and the G League. 90 players are on two-way deals this season.</p>"
+   "html": "<p>The lowest standard NBA salary in 2026-27 is <strong>$1,357,763</strong>, the minimum for a player with no NBA experience. 11 players are on exactly that figure, including Alpha Diallo, Bogoljub Marković, and Bruce Thornton.</p><p>Two-way contracts pay even less: a flat $565,735, half the rookie minimum, for players who split time between the NBA and the G League. 90 players are on two-way deals this season.</p>"
   },
   {
    "type": "bars",
-   "title": "Lowest Standard Salaries, 2026–27",
+   "title": "Lowest Standard Salaries, 2026-27",
    "items": [
     {
      "href": "/players/alpha-diallo/",
@@ -552,22 +552,22 @@
     {
      "type": "faq",
      "q": "What Is the Average NBA Salary?",
-     "a": "<p>The average NBA salary for 2026–27 is $11.15M across the 526 players in our database, including two-way contracts. The median is much lower at $5.09M, because a small group of maximum contracts pulls the average up.</p>"
+     "a": "<p>The average NBA salary for 2026-27 is $11.15M across the 526 players in our database, including two-way contracts. The median is much lower at $5.09M, because a small group of maximum contracts pulls the average up.</p>"
     },
     {
      "type": "faq",
      "q": "What Is the NBA Minimum Salary?",
-     "a": "<p>For 2026–27, the minimum salary for a player with no NBA experience is $1,357,763. The minimum rises with years of service, so veterans on minimum deals earn more. Two-way contracts pay a flat $565,735.</p>"
+     "a": "<p>For 2026-27, the minimum salary for a player with no NBA experience is $1,357,763. The minimum rises with years of service, so veterans on minimum deals earn more. Two-way contracts pay a flat $565,735.</p>"
     },
     {
      "type": "faq",
      "q": "Does the NBA Have a Salary Cap?",
-     "a": "<p>Yes. The 2026–27 salary cap is $164,961,000. It is a soft cap, so teams can exceed it using exceptions such as Bird rights, but spending above $200,428,000 triggers the luxury tax, and the first apron ($209,015,000) and second apron ($221,686,000) add further roster-building limits.</p>"
+     "a": "<p>Yes. The 2026-27 salary cap is $164,961,000. It is a soft cap, so teams can exceed it using exceptions such as Bird rights, but spending above $200,428,000 triggers the luxury tax, and the first apron ($209,015,000) and second apron ($221,686,000) add further roster-building limits.</p>"
     },
     {
      "type": "faq",
      "q": "What Season Do These NBA Salaries Cover?",
-     "a": "<p>The directory covers 2026–27. Player profiles separate annual salaries from whole-contract values and historical earnings.</p>"
+     "a": "<p>The directory covers 2026-27. Player profiles separate annual salaries from whole-contract values and historical earnings.</p>"
     },
     {
      "type": "faq",

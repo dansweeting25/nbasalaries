@@ -6,10 +6,12 @@ import SalaryChart from '../../components/SalaryChart.astro';
 import Carousel from '../../components/Carousel.astro';
 import PlayerCard from '../../components/PlayerCard.astro';
 import Sources from '../../components/Sources.astro';
+import Crumbs from '../../components/Crumbs.astro';
 import '../../styles/profile.css';
-import { players, leagueBySlug, teamBySlug } from '../../lib/data';
+import { players, leagueBySlug, teamBySlug, teamList } from '../../lib/data';
+import { playerIntro, playerRank } from '../../lib/intro';
 import { chip } from '../../render/rows';
-import { short } from '../../lib/format';
+import { short, parseMoney, usd } from '../../lib/format';
 import { SITE } from '../../lib/site';
 
 export function getStaticPaths() {
@@ -21,10 +23,16 @@ const team = teamBySlug[p.team.slug];
 const first = p.name.split(' ')[0];
 const last = p.name.split(' ').slice(1).join(' ') || p.name;
 const number = p.identity.find((i: string) => /^#\d/.test(i));
-const idents = [...p.identity.filter((i: string) => i !== '#' && i !== number), lp.age && `Age ${lp.age}`, number && `No. ${number.slice(1)}`].filter(Boolean);
+const detail = (k: string) => lp.details?.find((d: any) => d.k === k)?.v;
+const posName = (p.identity.find((i: string) => !/^#/.test(i)) || detail('Position') || '').replace(/^Centre$/, 'Center');
+const meta = [posName, lp.age && `Age ${lp.age}`, number && `No. ${number.slice(1)}`, detail('Height')].filter(Boolean);
+const rank = playerRank(p.slug);
+const intro = playerIntro(p.slug);
+const dash = (c: any) => !c || /^[—–-]$/.test(String(c.text || '').trim());
 const salaryStat = p.metrics.stats[0];
-const img640 = p.nbaId ? `/img/p/${p.nbaId}-640.avif` : '/img/player.svg';
-const img360 = p.nbaId ? `/img/p/${p.nbaId}-360.avif` : null;
+const nba = p.nbaId || lp.nba;
+const img640 = nba ? `/img/p/${nba}-640.avif` : '/img/player.svg';
+const img360 = nba ? `/img/p/${nba}-360.avif` : null;
 const vs = lp.salary != null ? { name: p.name, salary: lp.salary } : null;
 const pageUrl = `/players/${p.slug}/`;
 const plain = (s: string) => s.replace(/’/g, "'");
@@ -33,30 +41,52 @@ const nav = [
   ['over-time', 'Over time'], ['contract', 'Contract'], ['net-worth', 'Net worth'], ['why', 'Why'], ['teammates', 'Teammates'],
 ];
 const cards = p.cards || [];
+// Glance tiles: season label and deltas from the league row where the page data has none.
+const glance = p.metrics.stats.map((st: any, i: number) => ({
+  ...st,
+  label: i === 0 ? `${SITE.season} salary` : st.label,
+  change: !dash(st.change) ? st.change : i === 0 ? lp.changeChip : /cap/i.test(st.label) ? lp.capChip : null,
+}));
+const donuts = (p.proportions?.donuts || []).map((d: any) => ({ ...d, change: !dash(d.change) ? d.change : /cap/i.test(d.label) ? lp.capChip : null }));
+const stintTeam = (s: any) => teamList.find((t: any) => t.name === s.team) || teamBySlug[s.rows?.[0]?.team];
+const na = (v: string) => (/^[—–-]$/.test(String(v).trim()) ? 'n/a' : v);
+// Over time: what each slice of the salary would buy (rounded US prices), drawn on a log scale.
+const THINGS: [number, string, string][] = [[5, 'coffee', 'coffees'], [25, 'pizza night', 'pizza nights'], [130, 'NBA jersey', 'NBA jerseys'], [500, 'games console', 'games consoles'], [1000, 'new phone', 'new phones'], [2000, "month's rent", "months' rent"], [6000, 'family holiday', 'family holidays'], [25000, 'used car', 'used cars'], [48000, 'new car', 'new cars'], [63000, 'year of typical US pay', 'years of typical US pay'], [420000, 'typical US home', 'typical US homes']];
+const buys = (v: number) => { const t = [...THINGS].reverse().find(([n]) => v >= n); if (!t) return 'Less than a coffee'; const k = Math.floor(v / t[0]); return k === 1 ? `Enough for a ${t[1]}` : `Enough for ${k.toLocaleString('en-US')} ${t[2]}`; };
+const timeTiles = (p.time?.stats || []).map((st: any) => { const v = parseMoney(st.value) || 0; return { ...st, n: v, buy: buys(v) }; });
+const logMax = Math.log10(Math.max(...timeTiles.map((t: any) => t.n), 10));
+const PRESETS: [string, number][] = [['US median', 63000], ['Teacher', 65000], ['Nurse', 94000], ['Software developer', 133000]];
+const annual = p.ticker.annual || lp.salary || 0;
+const dur = (s: number) => s < 60 ? `${s.toFixed(s < 10 ? 1 : 0)} seconds` : s < 3600 ? `${(s / 60).toFixed(1)} minutes` : s < 86400 ? `${(s / 3600).toFixed(1)} hours` : `${(s / 86400).toFixed(1)} days`;
+const yrs = (y: number) => `${y >= 10 ? Math.round(y).toLocaleString('en-US') : y.toFixed(1)} years`;
+const calc0 = annual ? { a: dur(63000 / (annual / (365 * 86400))), b: yrs(annual / 63000) } : null;
+// Net worth against what the NBA has paid him.
+const worthN = parseMoney(p.worth?.stat?.value) || parseMoney(detail('Net Worth')) || 0;
+const careerN = p.ticker.base || parseMoney(detail('Career Earnings')) || 0;
 const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
 ---
-<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent} preload={[{ href: img640, as: 'image', type: p.nbaId ? 'image/avif' : 'image/svg+xml' }]}>
+<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent} preload={[{ href: img640, as: 'image', type: nba ? 'image/avif' : 'image/svg+xml' }]}>
   <section class="phero">
     <div class="wrap phero-grid">
       <div class="phero-copy">
-        <ol class="crumbs" aria-label="Breadcrumb">
-          <li><a href="/">Players</a></li>
-          {team && <li><a href={`/teams/${team.slug}/`}>{team.name}</a></li>}
-          <li aria-current="page">{p.name}</li>
-        </ol>
+        <Crumbs items={[{ href: '/', label: 'Players' }, ...(team ? [{ href: `/teams/${team.slug}/`, label: team.name, img: `/img/t/${team.nbaTeamId}.svg` }] : []), { label: p.name }]} />
         {team && <a class="team-chip" href={`/teams/${team.slug}/`}><img src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="30" height="30" />{team.name}</a>}
         <h1 class="h1"><span class="first">{first}</span> {last}</h1>
-        <div class="idents">{idents.map((i) => <span class="ident">{i}</span>)}</div>
+        {meta.length > 0 && <p class="pmeta">{meta.map((m) => <span>{m}</span>)}</p>}
         <div class="phero-pay">
-          <span class="stat-l">{SITE.season} salary</span>
-          <span class="stat-v">{lp.salary != null ? '$' + lp.salary.toLocaleString('en-US') : salaryStat?.value}</span>
-          <span class="stat-n"><Fragment set:html={chip(lp.changeChip)} /><span>{salaryStat?.note}</span>{lp.through && <span>· Contract through {lp.through}{lp.option ? ` (${lp.option})` : ''}</span>}</span>
+          <p class="pay"><span class="pay-v">{lp.salary != null ? usd(lp.salary) : salaryStat?.value}</span><span class="pay-tag">{SITE.season} salary</span></p>
+          <ul class="pay-facts">
+            {chip(lp.changeChip) && <li><Fragment set:html={chip(lp.changeChip)} /><span>vs 2025-26</span></li>}
+            {rank && <li><b>#{rank}</b><span>in the NBA</span></li>}
+            {lp.through && <li><span>Through</span><b>{lp.through}</b>{lp.option && <span class="opt">{lp.option}</span>}</li>}
+          </ul>
         </div>
+        {intro && <p class="intro" set:html={intro} />}
       </div>
       <div class="phero-shot">
-        {number && <span class="phero-num" aria-hidden="true">{number.slice(1)}</span>}
         {team && <img class="phero-logo" src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="560" height="560" />}
-        <img src={img640} srcset={img360 ? `${img360} 360w, ${img640} 640w` : undefined} sizes="(min-width: 900px) 620px, 100vw" width="640" height="468" alt={`${p.name} headshot`} fetchpriority="high" />
+        {number && <span class="phero-num" aria-hidden="true">{number.slice(1)}</span>}
+        <img class="phero-img" src={img640} srcset={img360 ? `${img360} 360w, ${img640} 640w` : undefined} sizes="(min-width: 900px) 620px, 100vw" width="640" height="468" alt={`${p.name} headshot`} fetchpriority="high" />
       </div>
     </div>
   </section>
@@ -65,12 +95,26 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
   <section class="sec" id="glance">
     <div class="wrap">
       <div class="sec-hd rv"><h2 class="h2">{p.metrics.heading}</h2></div>
-      <div class="stats rv">{p.metrics.stats.map((s: any) => <Stat label={s.label} value={s.value} change={s.change} note={s.note} />)}</div>
-      <div class="ticker rv" style="margin-top:14px" data-live data-rate={p.ticker.rate}>
-        <div><span class="stat-l">{p.ticker.labels[0]}</span><output class="arrival" data-arrival>$0.00</output><small class="faint">At {short(p.ticker.annual)} a year, {first} earns ${p.ticker.rate.toFixed(2)} every second.</small></div>
-        <div><span class="stat-l">{p.ticker.labels[1]}</span><output data-career data-base={p.ticker.base} data-annual={p.ticker.annual} data-start={p.ticker.start} data-end={p.ticker.end}>{p.ticker.career}</output><small class="faint">Scheduled base pay to date, accruing through the season.</small></div>
+      <div class="stats glance rv">{glance.map((s: any) => <Stat label={s.label} value={s.value} change={s.change} note={s.note} />)}</div>
+      <div class="ticker rv" data-live data-rate={p.ticker.rate}>
+        <div class="tk-main">
+          <span class="stat-l">Since this page loaded, {first} has earned</span>
+          <output class="arrival" data-arrival>$0.00</output>
+          <div class="tk-buy" data-buy>
+            <p class="tk-next"><span>Next up</span><b data-buy-name>a coffee</b><small data-buy-left></small></p>
+            <span class="tk-bar"><i data-buy-bar></i></span>
+            <ul class="tk-got" data-buy-got aria-live="polite"></ul>
+          </div>
+          <p class="tk-vs"><span class="tk-dot"></span>A typical US worker earned <b data-worker>$0.00</b> in the same time.</p>
+        </div>
+        <div class="tk-side">
+          <span class="stat-l">Estimated career earnings</span>
+          <output data-career data-base={p.ticker.base} data-annual={p.ticker.annual} data-start={p.ticker.start} data-end={p.ticker.end}>{p.ticker.career}</output>
+          <div class="tk-season"><p><span>{SITE.season} salary paid so far</span><b data-season-pct>0%</b></p><span class="tk-bar"><i data-season-bar></i></span></div>
+          <p class="small faint">At {short(p.ticker.annual)} a year, {first} earns ${p.ticker.rate.toFixed(2)} every second.</p>
+        </div>
       </div>
-      <div style="margin-top:12px"><Sources note={p.ticker.note} items={p.ticker.sources} /></div>
+      <Sources note={p.ticker.note} items={p.ticker.sources} class="mt" />
     </div>
   </section>
 
@@ -90,37 +134,40 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
   <section class="sec" id="career">
     <div class="wrap">
       <div class="sec-hd rv"><h2 class="h2">{p.history.heading}</h2>{p.history.intro && <div class="prose" set:html={p.history.intro} />}</div>
-      <div class="stints">
+      <div class="tl stints">
         {p.history.stints.map((s: any, i: number) => {
-          const t = teamBySlug[s.rows?.[0]?.team];
+          const t = stintTeam(s);
           return (
             <details class="acc stint rv" open={i === 0 ? true : undefined} style={t ? `--team:${t.accent}` : undefined}>
               <summary>
-                <span class="stint-l">
-                  <span class="stint-y">{s.years}{s.status ? ` · ${s.status}` : ''}</span>
-                  <span class="stint-t">{t && <img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="28" height="28" loading="lazy" />}{s.team}</span>
-                  {s.tagline && <span class="stint-tag">{s.tagline}</span>}
+                <span class="sum stint-sum">
+                  {t ? <span class="stint-logo"><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="34" height="34" loading="lazy" /></span> : <span class="stint-logo"></span>}
+                  <span class="stint-l">
+                    <span class="stint-y">{s.years}{s.status ? ` · ${s.status}` : ''}</span>
+                    <span class="stint-t">{s.team}</span>
+                    {s.tagline && <span class="stint-tag">{s.tagline}</span>}
+                  </span>
+                  <span class="stint-r">{String(s.range || '').replace(/\s*[–—-]\s*(?=\$)/, ' to ')}</span>
                 </span>
-                <span class="stint-r">{s.range}</span>
               </summary>
               <div class="acc-b">
-                {s.facts?.length > 0 && <div class="facts">{s.facts.map(([k, v]: [string, string]) => <span class="fact"><b>{k}</b>{v}</span>)}</div>}
-                {s.context && <div class="prose" style="margin-bottom:16px" set:html={s.context} />}
+                {s.facts?.length > 0 && <div class="facts">{s.facts.map(([k, v]: [string, string]) => <span class="fact"><b>{k}</b>{na(v)}</span>)}</div>}
+                {s.context && <div class="prose" set:html={s.context} />}
                 {s.rows?.length > 0 && (
-                  <div class="tbl-x"><table class="mini">
+                  <table class="mini">
                     <thead><tr><th scope="col">Season</th><th scope="col">Age</th><th scope="col">Team</th><th scope="col">Salary</th><th scope="col">% of cap</th><th scope="col">% of payroll</th></tr></thead>
                     <tbody>{s.rows.map((r: any) => { const rt = teamBySlug[r.team]; return (
-                      <tr><th scope="row">{r.season}</th><td>{r.age}</td><td><span class="tm">{rt && <img src={`/img/t/${rt.nbaTeamId}.svg`} alt="" width="20" height="20" loading="lazy" />}{r.short}</span></td>
-                        <td>{r.salary.v}<Fragment set:html={chip(r.salary.ch)} /></td><td>{r.cap.v}<Fragment set:html={chip(r.cap.ch)} /></td><td>{r.payroll.v}<Fragment set:html={chip(r.payroll.ch)} /></td></tr>
+                      <tr><th scope="row">{r.season}</th><td data-l="Age">{na(r.age)}</td><td data-l="Team"><span class="tm">{rt && <img src={`/img/t/${rt.nbaTeamId}.svg`} alt="" width="20" height="20" loading="lazy" />}{r.short}</span></td>
+                        <td data-l="Salary">{na(r.salary.v)}<Fragment set:html={chip(r.salary.ch)} /></td><td data-l="% of cap">{na(r.cap.v)}<Fragment set:html={chip(r.cap.ch)} /></td><td data-l="% of payroll">{na(r.payroll.v)}<Fragment set:html={chip(r.payroll.ch)} /></td></tr>
                     ); })}</tbody>
-                  </table></div>
+                  </table>
                 )}
               </div>
             </details>
           );
         })}
       </div>
-      {p.history.sources && <div class="note-box" style="margin-top:12px" set:html={p.history.sources} />}
+      <Sources html={p.history.sources} class="mt" />
     </div>
   </section>
 
@@ -128,9 +175,9 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
     <div class="wrap split" style="align-items:start">
       <div class="rv">
         <h2 class="h2">{p.salary.heading}</h2>
-        <div class="prose" style="margin-top:20px" set:html={p.salary.html} />
-        {p.salary.sources && <div class="note-box" style="margin-top:12px" set:html={p.salary.sources} />}
-        {has(p.whatsNext) && <><h3 class="h3d" style="margin-top:40px">{p.whatsNext.heading}</h3><div class="prose" style="margin-top:16px" set:html={p.whatsNext.html} /></>}
+        <div class="prose mt-l" set:html={p.salary.html} />
+        <Sources html={p.salary.sources} class="mt" />
+        {has(p.whatsNext) && <><h3 class="h3d" style="margin-top:40px">{p.whatsNext.heading}</h3><div class="prose mt" set:html={p.whatsNext.html} /></>}
       </div>
       {cards.length > 0 && (
         <div class="card rv deal-card" data-tabs>
@@ -141,7 +188,7 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
             <div class:list={['deal', i === 0 && 'on']} role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} data-tabpanel>
               <p class="deal-t">{c.title}</p>
               <p class="stat-v">{c.value}</p>
-              <dl>{c.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+              <dl>{c.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd>{na(v)}</dd></div>)}</dl>
             </div>
           ))}
         </div>
@@ -152,16 +199,31 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
   <section class="sec" id="over-time">
     <div class="wrap">
       <div class="sec-hd rv"><h2 class="h2">{p.time.heading}</h2>{p.time.intro && <div class="prose" set:html={p.time.intro} />}</div>
-      <div class="time rv">{p.time.stats.map((s: any) => <Stat label={s.label} value={s.value} />)}</div>
-      {p.ticker.annual > 0 && (
-        <form class="calc rv" style="margin-top:18px" data-calc data-annual={p.ticker.annual} data-name={plain(first)} onsubmit="return false">
-          <label for="calc-in">How long would it take {first} to earn your salary?</label>
-          <div class="calc-row">
-            <div class="calc-in"><span aria-hidden="true">$</span><input id="calc-in" inputmode="numeric" autocomplete="off" placeholder="Your yearly salary, e.g. 60,000" /></div>
+      {calc0 && (
+        <form class="calc rv" data-calc data-annual={annual} data-name={plain(first)} onsubmit="return false">
+          <div class="calc-q">
+            <label for="calc-in" class="calc-h">How long would it take {first} to earn your salary?</label>
+            <div class="calc-in"><span aria-hidden="true">$</span><input id="calc-in" inputmode="numeric" autocomplete="off" value="63,000" aria-describedby="calc-note" /></div>
+            <div class="calc-pre" role="group" aria-label="Typical salaries">{PRESETS.map(([l, v], i) => <button type="button" data-v={v} aria-pressed={String(i === 0)}>{l}<small>{short(v, 0)}</small></button>)}</div>
+            <p class="small faint" id="calc-note">Presets are rounded US median pay (Bureau of Labor Statistics).</p>
           </div>
-          <p class="calc-out" aria-live="polite">Type a yearly salary to compare it with {first}’s {short(p.ticker.annual)}.</p>
+          <div class="calc-res" aria-live="polite">
+            <div><span class="stat-l">{first} earns it in</span><b data-r1>{calc0.a}</b><small>of his {SITE.season} salary</small></div>
+            <div><span class="stat-l">You would need</span><b data-r2>{calc0.b}</b><small>to earn what he makes this season</small></div>
+            <div class="calc-race" aria-hidden="true"><span class="cr-l">{first}</span><span class="cr-t"><i data-race-a></i></span><span class="cr-l">You</span><span class="cr-t"><i data-race-b></i></span></div>
+          </div>
         </form>
       )}
+      <ul class="time rv" data-in>
+        {timeTiles.map((t: any, i: number) => (
+          <li style={`--i:${i};--w:${(Math.max(0.04, Math.log10(Math.max(t.n, 1)) / logMax) * 100).toFixed(1)}%`}>
+            <span class="stat-l">{t.label}</span>
+            <b class="stat-v" data-count={t.n} data-fmt="usd" data-dec="0">{t.value}</b>
+            <span class="time-bar"><i></i></span>
+            <small>{t.buy}</small>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
@@ -169,21 +231,21 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
     <div class="wrap split" style="align-items:start">
       <div class="rv">
         <h2 class="h2">{p.contract.heading}</h2>
-        <div class="prose" style="margin-top:20px" set:html={p.contract.html} />
+        <div class="prose mt-l" set:html={p.contract.html} />
       </div>
-      {p.proportions?.donuts?.length > 0 && (
+      {donuts.length > 0 && (
         <div class="rv">
           <h3 class="h3d">{p.proportions.heading}</h3>
-          <div class="donuts" style="margin-top:18px">
-            {p.proportions.donuts.map((d: any) => (
+          <div class="donuts mt">
+            {donuts.map((d: any) => (
               <figure class="donut">
-                <div class="ring-w"><div class="ring pre" style={`--p:${Math.min(100, d.share).toFixed(2)}`} data-ring></div><div class="ring-v"><b>{d.value}</b><Fragment set:html={chip(d.change)} /></div></div>
+                <div class="ring-w"><div class="ring pre" style={`--p:${Math.min(100, d.share).toFixed(2)}`} data-ring></div><div class="ring-v"><b data-count={Number(d.share.toFixed(2))} data-fmt="pct" data-dec="2">{d.value}</b><Fragment set:html={chip(d.change)} /></div></div>
                 <figcaption>{d.label}</figcaption>
               </figure>
             ))}
           </div>
-          {p.proportions.copy && <div class="prose small" style="margin-top:16px" set:html={p.proportions.copy} />}
-          {p.proportions.sources && <div class="note-box" style="margin-top:12px" set:html={p.proportions.sources} />}
+          {p.proportions.copy && <div class="prose small mt" set:html={p.proportions.copy} />}
+          <Sources html={p.proportions.sources} class="mt" />
         </div>
       )}
     </div>
@@ -197,11 +259,25 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
 
   <section class="sec" id="net-worth">
     <div class="wrap worth">
-      {p.worth.stat && <div class="card glow rv"><Stat label={p.worth.stat.label} value={p.worth.stat.value} note={p.worth.stat.note} /></div>}
+      {worthN > 0 && (
+        <div class="worth-card rv" data-worth>
+          <span class="stat-l">{p.worth.stat?.label || 'Estimated net worth'}</span>
+          <b class="worth-v" data-count={worthN} data-fmt="short" data-dec={worthN >= 1e9 ? 2 : 0}>{p.worth.stat?.value || short(worthN, 0)}</b>
+          {careerN > 0 && (
+            <div class="wbars">
+              <div class="wb" style={`--wb:${Math.min(100, (careerN / Math.max(worthN, careerN)) * 100).toFixed(1)}%`}><span>NBA salary to date</span><b>{short(careerN)}</b><i></i></div>
+              {worthN > careerN
+                ? <div class="wb alt" style={`--wb:${(((worthN - careerN) / worthN) * 100).toFixed(1)}%`}><span>Everything else</span><b>{short(worthN - careerN)}</b><i></i></div>
+                : <p class="small">His NBA pay is larger than the estimate: taxes, agents' fees and spending take a big share.</p>}
+            </div>
+          )}
+          {p.worth.stat?.note && <small class="faint">{p.worth.stat.note}</small>}
+        </div>
+      )}
       <div class="rv">
         <h2 class="h2">{p.worth.heading}</h2>
-        <div class="prose" style="margin-top:20px" set:html={p.worth.html} />
-        {p.worth.sources && <div class="note-box" style="margin-top:12px" set:html={p.worth.sources} />}
+        <div class="prose mt-l" set:html={p.worth.html} />
+        <Sources html={p.worth.sources} class="mt" />
       </div>
     </div>
   </section>
@@ -209,16 +285,15 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
   <section class="sec" id="why">
     <div class="wrap-narrow rv">
       <h2 class="h2">{p.why.heading}</h2>
-      <div class="prose" style="margin-top:20px" set:html={p.why.html} />
-      {p.why.sources && <div class="note-box" style="margin-top:12px" set:html={p.why.sources} />}
+      <div class="prose mt-l" set:html={p.why.html} />
+      <Sources html={p.why.sources} class="mt" />
     </div>
   </section>
 
   <section class="sec sec-tight" id="methodology">
     <div class="wrap-narrow">
       <h2 class="h3d">{p.methodology.heading}</h2>
-      <details class="acc" style="margin-top:16px"><summary>{p.methodology.summary}</summary><div class="acc-b prose small" set:html={p.methodology.html} /></details>
-      <p class="small faint" style="margin-top:16px"><a href="/methodology/">Research methodology</a> · <a href="/contact/">Report a correction</a></p>
+      <details class="acc mt"><summary><span class="sum">{p.methodology.summary}</span></summary><div class="acc-b prose small" set:html={p.methodology.html} /></details>
     </div>
   </section>
 </Base>

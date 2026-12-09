@@ -141,8 +141,8 @@ async function pageTree(card: PageCard) {
   const logos = (await Promise.all((c.logos || []).map((f) => dataUri(f, 120)))).filter(Boolean) as string[];
   const art = heads.length || logos.length;
   const width = art ? 600 : 960;
-  // Keep season ranges such as 2026–27 on one line (word joiner after the dash).
-  c = { ...c, title: c.title.replace(/(\d)–(\d)/g, '$1–\u2060$2') };
+  // Keep season ranges such as 2026-27 on one line (word joiner after the dash).
+  c = { ...c, title: c.title.replace(/(\d)[–-](\d)/g, "$1-\u2060$2") };
   const text = c.text ? (lines(c.text, width, 26, 0.5) > 3 ? '' : c.text) : '';
   const textH = text ? lines(text, width, 26, 0.5) * 35 + 22 : 0;
   const size = fitBox(c.title, width, H - 52 - 92 - 44 - 30 - 22 - textH - 24, art ? 84 : 96);

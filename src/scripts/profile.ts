@@ -13,7 +13,7 @@ const seen = new IntersectionObserver((entries) => {
     seen.unobserve(e.target);
   }
 }, { rootMargin: '0px 0px -15% 0px' });
-$$('[data-chart], [data-ring]').forEach((el) => seen.observe(el));
+$$('[data-chart], [data-ring], [data-in], [data-worth]').forEach((el) => seen.observe(el));
 
 // ---------- Sub navigation scroll spy ----------
 const links = $$<HTMLAnchorElement>('.subnav a');
@@ -31,43 +31,103 @@ if (links.length) {
   map.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
 }
 
-// ---------- Salary chart tooltip ----------
+// ---------- Salary chart: tooltip (a readout under the chart on phones), then a guided pan on first view ----------
+const phone = matchMedia('(max-width: 700px)');
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 $$('[data-chart]').forEach((fig) => {
   const tip = fig.querySelector<HTMLElement>('.tip')!;
+  const scroller = fig.querySelector<HTMLElement>('.chart-scroll');
+  const pts = $$<SVGCircleElement>('.pt', fig);
+  let pinned: SVGCircleElement | null = null;
   const show = (pt: SVGCircleElement) => {
     const d = JSON.parse(pt.dataset.tip || '{}');
-    $$('.pt.on', fig).forEach((x) => x.classList.toggle('on', x === pt));
-    pt.classList.add('on');
+    pts.forEach((x) => x.classList.toggle('on', x === pt));
     tip.innerHTML = `${d.f ? `<span class="fut">${esc(d.f)}</span>` : ''}<b>${esc(d.s)}</b>`
       + `<span class="tt">${d.l ? `<img src="/img/t/${d.l}.svg" alt="" width="22" height="22">` : ''}${esc(d.t)}</span>`
       + `<dl><dt>Salary</dt><dd>${esc(d.v)} ${chip(d.ds)}</dd><dt>% of cap</dt><dd>${esc(d.c)} ${chip(d.dc)}</dd><dt>% of payroll</dt><dd>${esc(d.p)}</dd></dl>`
       + (d.d ? `<small>Drafted ${esc(d.d)}</small>` : d.pv ? `<small>Change vs ${esc(d.pv)}</small>` : '');
-    const fr = fig.getBoundingClientRect(), r = pt.getBoundingClientRect();
-    tip.style.left = Math.max(125, Math.min(fr.width - 125, r.left + r.width / 2 - fr.left)) + 'px';
-    tip.style.top = r.top - fr.top + 'px';
+    if (!phone.matches) {
+      const fr = fig.getBoundingClientRect(), r = pt.getBoundingClientRect();
+      const cx = r.left + r.width / 2 - fr.left;
+      tip.style.left = Math.max(125, Math.min(fr.width - 125, cx)) + 'px';
+      tip.style.top = r.top - fr.top + 'px';
+    }
     tip.classList.add('on');
   };
   const hide = () => {
+    if (phone.matches) return;
+    if (pinned) { show(pinned); return; }
     tip.classList.remove('on');
-    $$('.pt.on', fig).forEach((x) => x.classList.toggle('on', false));
+    pts.forEach((x) => x.classList.remove('on'));
   };
-  $$<SVGCircleElement>('.pt', fig).forEach((pt) => {
+  pts.forEach((pt) => {
     pt.addEventListener('pointerenter', () => show(pt));
     pt.addEventListener('focus', () => show(pt));
-    pt.addEventListener('click', () => show(pt));
+    pt.addEventListener('click', () => { pinned = pt; show(pt); });
     pt.addEventListener('blur', hide);
   });
   fig.querySelector('svg')?.addEventListener('pointerleave', hide);
+  // After the line draws: pan across to the latest season (so it is clear the chart scrolls), then open its details.
+  const cur = pts[Number(fig.dataset.cur)] || pts.at(-1);
+  const intro = () => {
+    if (!cur) return;
+    const end = () => { pinned = cur; show(cur); };
+    if (!scroller || scroller.scrollWidth <= scroller.clientWidth + 4 || calm) {
+      if (scroller) scroller.scrollLeft = scroller.scrollWidth;
+      return end();
+    }
+    const to = scroller.scrollWidth - scroller.clientWidth, t0 = performance.now(), dur = 1600;
+    const step = (t: number) => {
+      const k = Math.min(1, (t - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      scroller.scrollLeft = to * e;
+      if (k < 1) requestAnimationFrame(step); else end();
+    };
+    requestAnimationFrame(step);
+  };
+  const once = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return;
+    once.disconnect();
+    setTimeout(intro, calm ? 0 : 1500);
+  }, { rootMargin: '0px 0px -25% 0px' });
+  once.observe(fig);
 });
 
-// ---------- Carousels ----------
+// ---------- Carousels: arrows at the ends, page dots that follow the scroll ----------
 $$('.carousel').forEach((c) => {
   const track = c.querySelector<HTMLElement>('.car-track')!;
-  $$<HTMLButtonElement>('[data-car]', c).forEach((b) => b.addEventListener('click', () => {
-    track.scrollBy({ left: Number(b.dataset.car) * track.clientWidth * 0.85, behavior: 'smooth' });
+  const dots = c.querySelector<HTMLElement>('.car-dots');
+  const [back, fwd] = $$<HTMLButtonElement>('[data-car]', c);
+  const pages = () => Math.max(1, Math.ceil((track.scrollWidth - 4) / track.clientWidth));
+  const page = () => Math.round(track.scrollLeft / Math.max(1, track.scrollWidth - track.clientWidth) * (pages() - 1));
+  const draw = () => {
+    if (!dots) return;
+    const n = pages();
+    if (dots.childElementCount !== n + 1) {
+      dots.innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" tabindex="-1" data-p="${i}"></button>`).join('') + '<span></span>';
+    }
+    const k = page();
+    $$<HTMLButtonElement>('button', dots).forEach((b, i) => b.setAttribute('aria-current', String(i === k)));
+    dots.querySelector('span')!.textContent = `${k + 1} / ${n}`;
+    dots.hidden = n < 2;
+  };
+  const edges = () => {
+    if (back) back.disabled = track.scrollLeft < 4;
+    if (fwd) fwd.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 4;
+    draw();
+  };
+  [back, fwd].forEach((b) => b?.addEventListener('click', () => {
+    track.scrollBy({ left: Number(b.dataset.car) * track.clientWidth * 0.9, behavior: 'smooth' });
   }));
+  dots?.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLElement>('[data-p]');
+    if (b) track.scrollTo({ left: Number(b.dataset.p) / Math.max(1, pages() - 1) * (track.scrollWidth - track.clientWidth), behavior: 'smooth' });
+  });
+  let raf = 0;
+  track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(edges); }, { passive: true });
+  addEventListener('resize', edges);
   const cur = track.querySelector<HTMLElement>('.is-current');
   if (cur) track.scrollLeft = Math.max(0, cur.offsetLeft - track.offsetLeft - 8);
+  edges();
 });
 
 // ---------- Tabs ----------
@@ -94,21 +154,35 @@ $$('[data-tabs]').forEach((box) => {
   });
 });
 
-// ---------- "How long would it take him to earn your salary?" ----------
+// ---------- "How long would it take him to earn your salary?" with presets and a race bar ----------
 $$<HTMLFormElement>('[data-calc]').forEach((f) => {
   const input = f.querySelector('input')!;
-  const out = f.querySelector<HTMLElement>('.calc-out')!;
-  const annual = Number(f.dataset.annual), name = f.dataset.name || 'He';
+  const r1 = f.querySelector<HTMLElement>('[data-r1]'), r2 = f.querySelector<HTMLElement>('[data-r2]');
+  const ra = f.querySelector<HTMLElement>('[data-race-a]'), rb = f.querySelector<HTMLElement>('[data-race-b]');
+  const presets = $$<HTMLButtonElement>('[data-v]', f);
+  const annual = Number(f.dataset.annual);
   const perSec = annual / (365 * 86400);
   const dur = (s: number) =>
     s < 60 ? `${s.toFixed(s < 10 ? 1 : 0)} seconds` : s < 3600 ? `${(s / 60).toFixed(1)} minutes` : s < 86400 ? `${(s / 3600).toFixed(1)} hours` : `${(s / 86400).toFixed(1)} days`;
+  const yrs = (y: number) => `${y >= 10 ? Math.round(y).toLocaleString('en-US') : y.toFixed(1)} ${y === 1 ? 'year' : 'years'}`;
+  const run = (v: number) => {
+    if (!v) return;
+    if (r1) r1.textContent = dur(v / perSec);
+    if (r2) r2.textContent = yrs(annual / v);
+    // The race: his time to earn your year, as a share of your year (log scale so it stays visible).
+    const share = Math.min(1, v / annual);
+    if (ra) ra.style.setProperty('--f', String(Math.max(0.015, 1 + Math.log10(share) / 6)));
+    if (rb) rb.style.setProperty('--f', '1');
+    presets.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.v) === v)));
+  };
   input.addEventListener('input', () => {
     const v = Number(input.value.replace(/[^\d.]/g, ''));
-    if (!v) { out.textContent = ''; return; }
+    if (!v) return;
     input.value = Math.round(v).toLocaleString('en-US');
-    const years = annual / v;
-    out.innerHTML = `${esc(name)} earns your yearly pay in <b>${dur(v / perSec)}</b>. You would need <b>${years >= 10 ? Math.round(years).toLocaleString('en-US') : years.toFixed(1)} years</b> to earn his salary for one season.`;
+    run(v);
   });
+  presets.forEach((b) => b.addEventListener('click', () => { input.value = Number(b.dataset.v).toLocaleString('en-US'); run(Number(b.dataset.v)); }));
+  run(Number(input.value.replace(/[^\d.]/g, '')));
 });
 
 // ---------- Team payroll history: bars, details and the "% of cap" tab ----------
@@ -153,3 +227,25 @@ document.addEventListener('click', (e) => {
   openCell = cell;
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCell(); });
+
+// ---------- Division: the list and the map point at each other ----------
+const divMap = document.getElementById('div-map');
+if (divMap) {
+  const rows = $$<HTMLLIElement>('.div-list li');
+  const pin = (slug: string) => divMap.querySelector<HTMLElement>(`.tm-pin[data-s="${slug}"]`);
+  const slugOf = (li: HTMLLIElement) => li.querySelector('a')?.getAttribute('href')?.split('/')[2] || '';
+  const mark = (slug: string, on: boolean) => {
+    pin(slug)?.classList.toggle('hl', on);
+    rows.forEach((li) => li.classList.toggle('hl', on && slugOf(li) === slug));
+  };
+  rows.forEach((li) => {
+    const s = slugOf(li);
+    li.addEventListener('pointerenter', () => mark(s, true));
+    li.addEventListener('pointerleave', () => mark(s, false));
+    li.addEventListener('focusin', () => mark(s, true));
+    li.addEventListener('focusout', () => mark(s, false));
+    const p = pin(s);
+    p?.addEventListener('pointerenter', () => mark(s, true));
+    p?.addEventListener('pointerleave', () => mark(s, false));
+  });
+}

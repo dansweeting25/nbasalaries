@@ -1,28 +1,36 @@
 ---
-// Ranked bar list (top / bottom five). Player rows get a headshot, team rows a logo.
+// Ranked bar list (top / bottom five). Players get a headshot with their team's logo and this season's change;
+// teams get their logo and payroll change.
 import { leagueBySlug, teamBySlug } from '../lib/data';
+import { chip } from '../render/rows';
 interface Item { href: string; name: string; value: string; bar: number; sub: string; color: string }
 interface Props { title?: string; items: Item[]; note?: string }
 const { title, items, note } = Astro.props;
-const img = (href: string) => {
+const info = (href: string) => {
   const m = href.match(/^\/(players|teams)\/([^/]+)\//);
   if (!m) return null;
-  if (m[1] === 'players') { const p = leagueBySlug[m[2]]; return p?.nba ? { src: `/img/p/${p.nba}-t.avif`, logo: false } : null; }
+  if (m[1] === 'players') {
+    const p = leagueBySlug[m[2]], t = p && teamBySlug[p.team];
+    return p ? { src: p.nba ? `/img/p/${p.nba}-t.avif` : '', logo: false, team: t ? `/img/t/${t.nbaTeamId}.svg` : '', chg: p.changeChip } : null;
+  }
   const t = teamBySlug[m[2]];
-  return t ? { src: `/img/t/${t.nbaTeamId}.svg`, logo: true } : null;
+  return t ? { src: `/img/t/${t.nbaTeamId}.svg`, logo: true, team: '', chg: t.changeChip } : null;
 };
 ---
 <figure class="rv">
   {title && <figcaption class="chart-title">{title}</figcaption>}
   <ol class="bars">
-    {items.map((it, i) => { const im = img(it.href); return (
+    {items.map((it, i) => { const im = info(it.href); return (
       <li style={`--team:${it.color};--w:${it.bar}%`}>
         <span class="rk">{i + 1}</span>
-        <span class:list={['av', im?.logo && 'logo']}>{im && <img src={im.src} alt="" width="48" height="48" loading="lazy" decoding="async" />}</span>
+        <span class:list={['av', im?.logo && 'logo']}>
+          {im?.src && <img src={im.src} alt="" width="48" height="48" loading="lazy" decoding="async" />}
+          {im?.team && <img class="av-tm" src={im.team} alt="" width="22" height="22" loading="lazy" decoding="async" />}
+        </span>
         <div>
           <div class="top"><a href={it.href}>{it.name}</a><b>{it.value}</b></div>
           <div class="track"><i></i></div>
-          <small>{it.sub}</small>
+          <div class="bot"><small>{it.sub}</small>{im?.chg?.text && <Fragment set:html={chip(im.chg)} />}</div>
         </div>
       </li>
     ); })}

@@ -274,11 +274,11 @@
  "blocks": [
   {
    "type": "h1",
-   "text": "NBA Team Payrolls & Salaries, 2026–27"
+   "text": "NBA Team Payrolls & Salaries, 2026-27"
   },
   {
    "type": "html",
-   "html": "<p>Every NBA team payroll for the 2026–27 season, plus salary cap space, luxury-tax bills, dead money, and full roster breakdowns.</p>"
+   "html": "<p>Every NBA team payroll for the 2026-27 season, plus salary cap space, luxury-tax bills, dead money, and full roster breakdowns.</p>"
   },
   {
    "type": "stats",
@@ -313,7 +313,7 @@
     {
      "type": "button",
      "href": "#salary-directory",
-     "text": "2026–27 salaries"
+     "text": "2026-27 salaries"
     },
     {
      "type": "button",
@@ -346,7 +346,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026–27, an average of <strong>$197.71M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
+   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026-27, an average of <strong>$197.71M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
   },
   {
    "type": "anchor",
@@ -354,7 +354,7 @@
   },
   {
    "type": "bars",
-   "title": "Top 5 Payrolls, 2026–27",
+   "title": "Top 5 Payrolls, 2026-27",
    "items": [
     {
      "href": "/teams/new-york-knicks/",
@@ -406,7 +406,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026–27 at <strong>$220,861,653</strong>, ahead of Golden State Warriors, Orlando Magic, Denver Nuggets, and Oklahoma City Thunder.</p><p>Those five alone account for $1.10B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
+   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026-27 at <strong>$220,861,653</strong>, ahead of Golden State Warriors, Orlando Magic, Denver Nuggets, and Oklahoma City Thunder.</p><p>Those five alone account for $1.10B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
   },
   {
    "type": "anchor",
@@ -423,7 +423,7 @@
   },
   {
    "type": "bars",
-   "title": "Lowest 5 Payrolls, 2026–27",
+   "title": "Lowest 5 Payrolls, 2026-27",
    "items": [
     {
      "href": "/teams/brooklyn-nets/",
@@ -561,7 +561,7 @@
     {
      "type": "faq",
      "q": "What Season Do These NBA Salaries Cover?",
-     "a": "<p>The directory covers 2026–27. Player profiles separate annual salaries from whole-contract values and historical earnings.</p>"
+     "a": "<p>The directory covers 2026-27. Player profiles separate annual salaries from whole-contract values and historical earnings.</p>"
     },
     {
      "type": "faq",

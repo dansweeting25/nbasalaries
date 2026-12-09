@@ -83,6 +83,15 @@ function renderDirectory(page: Response, mode: 'players' | 'teams', url: URL): R
     .on('#dir-reset', { element(e) { if (filtered) e.removeAttribute('hidden'); } })
     .on('#dir-pager', { element(e) { e.setInnerContent(nav, { html: true }); } })
     .on('#salary-directory input[name="q"]', { element(e) { if (p.q) e.setAttribute('value', p.q); } })
+    .on('#salary-directory input[type="radio"]', { element(e) {
+      const name = e.getAttribute('name') || '';
+      const want = (p as any)[name] || (name === 'salary_sort' ? 'salary-desc' : '');
+      if ((e.getAttribute('value') ?? '') === want) e.setAttribute('checked', ''); else e.removeAttribute('checked');
+    } })
+    .on('#fs-n', { element(e) {
+      const n = PARAMS.filter((k) => (p as any)[k] && !(k === 'salary_sort' && (p as any)[k] === 'salary-desc')).length;
+      if (n) { e.removeAttribute('hidden'); e.setInnerContent(String(n)); }
+    } })
     .on('#salary-directory select', { element(e) { select = e.getAttribute('name') || ''; } })
     .on('#salary-directory select option', { element(e) {
       const want = (p as any)[select] || (select === 'salary_sort' ? 'salary-desc' : '');
@@ -131,7 +140,7 @@ function resultCard(i: Item): string {
     const p = leagueBySlug[slug];
     kind = 'Player';
     img = p?.nba ? `/img/p/${p.nba}-t.avif` : '/img/player.svg';
-    if (p) sub = `${teamBySlug[p.team]?.name || ''} · ${p.salary ? '$' + p.salary.toLocaleString('en-US') : ''} in 2026–27`;
+    if (p) sub = `${teamBySlug[p.team]?.name || ''} · ${p.salary ? '$' + p.salary.toLocaleString('en-US') : ''} in 2026-27`;
   } else if (i.type === 'teams') {
     const t = teamBySlug[slug];
     kind = 'Team';

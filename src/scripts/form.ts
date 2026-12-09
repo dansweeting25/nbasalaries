@@ -35,3 +35,8 @@ if (form) {
     }
   });
 }
+
+// "Report a correction" links pass the page they came from: fill it in.
+const from = new URLSearchParams(location.search).get('page');
+const pageField = document.getElementById('f-url') as HTMLInputElement | null;
+if (from && from.startsWith('/') && pageField && !pageField.value) pageField.value = location.origin + from;

@@ -1,41 +1,63 @@
 ---
-// "Salary skyline": every salary (or team payroll) in the league as one bar, tallest first, coloured by team.
-// Players: one SVG path per team keeps the DOM small. The hover card reads the directory's /data/<mode>.json.
-import { playerRows, teamRows, teamBySlug } from '../lib/data';
+// Salary explorer: every salary (or payroll) as a bar, coloured by team. Chips change what the bars measure and
+// who is in them; the whole chart re-sorts and rescales with motion (src/scripts/skyline.ts). The first view is
+// rendered here, so the chart reads and links work before (or without) any script.
+import Icon from './Icon.astro';
+import { chartData } from '../lib/chartdata';
 import { LEAGUE } from '../lib/site';
-import { short } from '../lib/format';
+import { DEFAULT, pick, ticks, bar, summary, money } from '../render/chart';
 
 interface Props { mode: 'players' | 'teams' }
 const { mode } = Astro.props;
 const teamMode = mode === 'teams';
-const vals = teamMode ? teamRows.map((t) => ({ team: t.slug, v: t.payroll })) : playerRows.filter((p) => p.salary).map((p) => ({ team: p.team, v: p.salary! }));
-const W = 1000, H = 300;
-const top = teamMode ? Math.max(vals[0].v, LEAGUE.apron2) * 1.03 : vals[0].v;
-const bw = W / vals.length;
-const gap = teamMode ? bw * .18 : Math.min(.6, bw * .25);
-const y = (v: number) => H - (v / top) * H;
-const byTeam: Record<string, string[]> = {};
-vals.forEach((p, i) => {
-  (byTeam[p.team] ||= []).push(`M${(i * bw + (teamMode ? gap / 2 : 0)).toFixed(2)} ${H}V${y(p.v).toFixed(1)}H${((i + 1) * bw - (teamMode ? gap / 2 : gap)).toFixed(2)}V${H}Z`);
-});
+const all = teamMode ? chartData.teams : chartData.players;
+const st = DEFAULT(teamMode);
+const { rows, m, total } = pick(all, st);
+const avg = all.reduce((s, p) => s + p.v, 0) / all.length;
 const refs = teamMode
-  ? [{ v: LEAGUE.apron2, label: 'Second apron' }, { v: LEAGUE.apron1, label: 'First apron' }, { v: LEAGUE.tax, label: 'Tax line' }, { v: LEAGUE.cap, label: 'Salary cap' }]
-  : [{ v: LEAGUE.cap * .35, label: '35% max · 10+ yrs' }, { v: LEAGUE.cap * .25, label: '25% max · 0–6 yrs' }, { v: vals.reduce((s, p) => s + p.v, 0) / vals.length, label: 'Average' }];
-const last = vals[vals.length - 1].v;
+  ? [{ v: LEAGUE.apron2, l: 'Second apron' }, { v: LEAGUE.apron1, l: 'First apron' }, { v: LEAGUE.tax, l: 'Tax line' }, { v: LEAGUE.cap, l: 'Salary cap' }]
+  : [{ v: LEAGUE.cap * .35, l: '35% max' }, { v: LEAGUE.cap * .25, l: '25% max' }, { v: avg, l: 'League average' }];
+const maxV = Math.max(m(rows[0]), teamMode ? LEAGUE.apron2 : 0);
+const tk = ticks(maxV);
+const top = Math.ceil(maxV / tk[0]) * tk[0];
+const k = (v: number) => (v / top).toFixed(4);
+const tops = teamMode ? [10, 20, 30] : [10, 50, 100, 0];
 const label = teamMode
-  ? `Bar chart of all 30 NBA team payrolls for 2026–27, from ${short(vals[0].v)} down to ${short(last)}, against the salary cap, tax line and aprons.`
-  : `Bar chart of all ${vals.length} NBA salaries for 2026–27, from ${short(vals[0].v)} down to ${short(last)}.`;
+  ? 'Bar chart of NBA team payrolls for 2026-27, with the salary cap, tax line and aprons marked.'
+  : 'Bar chart of the highest NBA salaries for 2026-27, with the maximum contract levels and league average marked.';
 ---
-<div class="sky" id="skyline" data-n={vals.length} data-mode={mode} data-top={top}>
-  <svg class="sky-svg" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role="img" aria-label={label}>
-    {Object.keys(byTeam).map((t, i) => <path d={byTeam[t].join('')} fill={`color-mix(in oklch, ${teamBySlug[t]?.accent || '#888'} 70%, var(--ink))`} style={`--d:${teamMode ? vals.findIndex((v) => v.team === t) * 30 : i * 22}`} />)}
-    <g class="ref">{refs.map((r) => <line x1="0" x2={W} y1={y(r.v)} y2={y(r.v)} vector-effect="non-scaling-stroke" />)}</g>
-    <rect class="sky-hl" x="0" y="0" width={bw} height="0" hidden />
-  </svg>
-  <div class="sky-refs" aria-hidden="true">
-    {refs.map((r) => <span style={`bottom:${(r.v / top) * 100}%`}>{r.label} <b>{short(r.v)}</b></span>)}
+<div class="sky" id="skyline" data-mode={mode}>
+  <div class="sky-ctl" role="group" aria-label="Chart options">
+    <div class="chips" role="group" aria-label="Measure">
+      <button type="button" class="chip" data-by="v" aria-pressed="true">{teamMode ? 'Payroll' : 'Salary'}</button>
+      <button type="button" class="chip" data-by="up" aria-pressed="false"><Icon name="up" class="d-up" />{teamMode ? 'Biggest rise' : 'Biggest raise'}</button>
+      <button type="button" class="chip" data-by="down" aria-pressed="false"><Icon name="down" class="d-down" />{teamMode ? 'Biggest drop' : 'Biggest pay cut'}</button>
+      {teamMode && <button type="button" class="chip" data-by="x" aria-pressed="false">Tax bill</button>}
+    </div>
+    {!teamMode && (
+      <div class="chips" role="group" aria-label="Position">
+        {[['', 'All'], ['G', 'Guards'], ['F', 'Forwards'], ['C', 'Centers']].map(([v, l]) => <button type="button" class="chip" data-pos={v} aria-pressed={String(v === '')}>{l}{!v && <span class="lg"> positions</span>}</button>)}
+      </div>
+    )}
+    <div class="chips" role="group" aria-label="Conference">
+      {[['', 'Both'], ['Eastern', 'East'], ['Western', 'West']].map(([v, l]) => <button type="button" class="chip" data-conf={v} aria-pressed={String(v === '')}>{l}{!v && <span class="lg"> conferences</span>}</button>)}
+    </div>
+    <div class="sel sky-top">
+      <label for={`sky-top-${mode}`}>Show</label>
+      <select id={`sky-top-${mode}`}>{tops.map((n) => <option value={n} selected={n === st.top}>{n && n < all.length ? `Top ${n}` : `All ${all.length}`}</option>)}</select>
+    </div>
   </div>
-  <div class="sky-axis" aria-hidden="true"><span>#1 · {short(vals[0].v)}</span><span>{teamMode ? 'Every team, highest to lowest' : 'Every player, highest to lowest'}</span><span>#{vals.length} · {short(last)}</span></div>
-  <div class="sky-tip" role="status"></div>
+  <p class="sky-sum" aria-live="polite" set:html={summary(rows, total, st, m, teamMode)} />
+  <div class="sky-plot" data-d="l" role="figure" aria-label={label}>
+    <div class="sky-area">
+      <div class="sky-grid" aria-hidden="true">{tk.map((v) => <span data-v={v} style={`--k:${k(v)}`}>{money(v, 0)}</span>)}</div>
+      <div class="sky-refs" aria-hidden="true">{refs.map((r) => <span style={`--k:${k(r.v)}`} hidden={!teamMode && r.v > top}><em><b>{r.l}</b> {money(r.v)}</em></span>)}</div>
+      <ol class="sky-bars" style={`--n:${rows.length}`} set:html={rows.map((p, i) => bar(p, i, m(p) / top, st, teamMode, 'l')).join('')} />
+    </div>
+  </div>
+  <div class="sky-read" aria-live="polite" hidden></div>
+  <div class="sky-tip" aria-hidden="true"></div>
+  <p class="sky-key">{teamMode ? 'Each bar is one team, in its colours.' : 'Each bar is one player, in his team’s colours.'} <span class="sky-how">Hover a bar for details, click to open it.</span></p>
 </div>
+<script is:inline type="application/json" id="sky-data" set:html={JSON.stringify({ refs, avg })}></script>
 <script src="../scripts/skyline.ts"></script>

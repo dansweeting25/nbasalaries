@@ -9,7 +9,6 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
     <div class="ftr-grid">
       <div>
         <Logo />
-        <p class="muted" style="margin-top:14px;max-width:36ch">{SITE.tagline}</p>
         <nav class="teams-strip" aria-label="Teams">
           {teamsAZ.map((t) => <a href={`/teams/${t.slug}/`} title={t.name} aria-label={t.name}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="24" height="24" loading="lazy" /></a>)}
         </nav>
@@ -17,10 +16,10 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
       <nav aria-labelledby="f-explore"><h2 id="f-explore">Explore</h2><ul>{FOOTER.explore.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></nav>
       <nav aria-labelledby="f-info"><h2 id="f-info">Information</h2><ul>{FOOTER.info.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></nav>
     </div>
-    <p class="ftr-big" aria-hidden="true">NBA Salaries</p>
     <div class="ftr-base">
       <span>© {new Date().getFullYear()} {SITE.name}. {FOOTER.notes[0]}</span>
       <span>{FOOTER.notes[1]}</span>
     </div>
   </div>
+  <p class="ftr-big" aria-hidden="true"><span>NBA</span><span>Salaries</span></p>
 </footer>

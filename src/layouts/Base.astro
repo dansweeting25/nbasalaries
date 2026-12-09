@@ -5,11 +5,12 @@ import '../styles/base.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Palette from '../components/Palette.astro';
+import AboutPage from '../components/AboutPage.astro';
 import { SITE } from '../lib/site';
 
 interface Meta { title: string; description?: string; robots?: string; canonical?: string; og?: Record<string, string>; twitter?: Record<string, string>; ld?: unknown }
-interface Props { meta: Meta; ogImage?: string; ogAlt?: string; team?: string | null; ld?: Record<string, unknown>[]; preload?: { href: string; as: string; type?: string }[] }
-const { meta, ogImage, ogAlt, team, ld = [], preload = [] } = Astro.props;
+interface Props { meta: Meta; ogImage?: string; ogAlt?: string; team?: string | null; ld?: Record<string, unknown>[]; preload?: { href: string; as: string; type?: string }[]; about?: false | string }
+const { meta, ogImage, ogAlt, team, ld = [], preload = [], about } = Astro.props;
 
 const og = { ...(meta.og || {}) };
 const tw = { ...(meta.twitter || {}) };
@@ -59,7 +60,7 @@ const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not
 </head>
 <body>
   <Header />
-  <main id="main"><slot /></main>
+  <main id="main"><slot />{about !== false && <AboutPage meta={meta} kind={about || undefined} />}</main>
   <Footer />
   <Palette />
   <script src="../scripts/site.ts"></script>

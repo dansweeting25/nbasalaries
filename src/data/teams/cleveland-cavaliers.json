@@ -257,7 +257,7 @@
  "accent": "#860038",
  "name": "Cleveland Cavaliers",
  "h1": "Cleveland Cavaliers Salaries",
- "tagline": "2026–27 roster, contracts and future commitments",
+ "tagline": "2026-27 roster, contracts and future commitments",
  "group": "Eastern Conference · Central Division",
  "nbaTeamId": "1610612739",
  "stats": [
@@ -269,7 +269,7 @@
   {
    "label": "Cap payroll incl. dead cap",
    "value": "$208.97M",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−$3.17M",
     "dir": "down"
@@ -278,7 +278,7 @@
   {
    "label": "Share of salary cap",
    "value": "126.68%",
-   "note": "vs. 2025–26",
+   "note": "vs. 2025-26",
    "change": {
     "text": "−10.50 pp",
     "dir": "down"
@@ -290,10 +290,10 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026–27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "Cleveland Cavaliers’ Payroll History",
-  "intro": "<p>Track Cleveland Cavaliers payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
+  "intro": "<p>Track Cleveland Cavaliers payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
   "tabs": [
    "Payroll in Dollars",
    "% of Salary Cap"
@@ -379,7 +379,7 @@
     }
    ]
   ],
-  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026–27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
+  "note": "Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure."
  },
  "roster": {
   "heading": "Cleveland Cavaliers Salaries by Player in 2026-27",
@@ -433,7 +433,7 @@
     }
    ]
   },
-  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025–26 salary, and cap share changes compare with the 2025–26 salary cap. Salary protection is shown only where confirmed.</p>"
+  "after": "<p>Two-way and other roster contracts are separated from the standard-roster cap total. Salary changes compare with each player’s 2025-26 salary, and cap share changes compare with the 2025-26 salary cap. Salary protection is shown only where confirmed.</p>"
  },
  "division": {
   "heading": "Compare the Cavaliers’ Payroll With Their Central Rivals",
@@ -442,48 +442,48 @@
    {
     "slug": "indiana-pacers",
     "value": "$206.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "detroit-pistons",
     "value": "$194.50M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "milwaukee-bucks",
     "value": "$187.41M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "chicago-bulls",
     "value": "$165.77M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
  },
  "cap": {
   "heading": "Where Does the Cavaliers’ Payroll Sit Against the Salary Cap?",
-  "prose": "<p>Cleveland Cavaliers salaries for 2026–27 add up to a cap payroll of <strong>$208.97 million</strong>, putting the club <strong>$44.01 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$2.24 million</strong> in dead cap on top of a standard roster of <strong>$206.73 million</strong>.</p><p>Donovan Mitchell and Evan Mobley are both paid <strong>$50.11 million</strong>, with James Harden next on <strong>$30.65 million</strong>, about <strong>63.3%</strong> of the roster total between them. Tax salary is <strong>$8.54 million</strong> above the <strong>$200.43 million</strong> luxury-tax line while apron salary stays a fraction under the <strong>$209.02 million</strong> first apron.</p>",
+  "prose": "<p>Cleveland Cavaliers salaries for 2026-27 add up to a cap payroll of <strong>$208.97 million</strong>, putting the club <strong>$44.01 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$2.24 million</strong> in dead cap on top of a standard roster of <strong>$206.73 million</strong>.</p><p>Donovan Mitchell and Evan Mobley are both paid <strong>$50.11 million</strong>, with James Harden next on <strong>$30.65 million</strong>, about <strong>63.3%</strong> of the roster total between them. Tax salary is <strong>$8.54 million</strong> above the <strong>$200.43 million</strong> luxury-tax line while apron salary stays a fraction under the <strong>$209.02 million</strong> first apron.</p>",
   "intro": "<p>The Cleveland Cavaliers standard roster accounts for $206.73M. Add $2.24M in dead cap to reach $208.97M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
@@ -522,19 +522,19 @@
    "text": "<p>Based on $208,969,955 in tax salary, $8,541,955 above the tax line. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
-     "2022–23",
+     "2022-23",
      "Below tax"
     ],
     [
-     "2023–24",
+     "2023-24",
      "Below tax"
     ],
     [
-     "2024–25",
+     "2024-25",
      "Below tax"
     ],
     [
-     "2025–26",
+     "2025-26",
      "Taxpayer"
     ]
    ],
@@ -564,14 +564,14 @@
    },
    {
     "title": "2016 · The Comeback Championship",
-    "html": "<p>Cleveland overturned a 3–1 Finals deficit to win the 2016 NBA championship.</p>"
+    "html": "<p>Cleveland overturned a 3-1 Finals deficit to win the 2016 NBA championship.</p>"
    }
   ],
   "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $149.25M to $212.14M. The current roster puts 63.30% of active cap payroll into its three largest contracts.</p>"
  },
  "contracts": {
   "heading": "What Do the Cavaliers Owe in Future Salary?",
-  "prose": "<p>What the Cavaliers owe in future salary is heavily weighted to two players. Mitchell’s new maximum veteran extension, worth <strong>$272.89 million</strong>, starts next season and runs to <strong>2030–31</strong>, and Mobley’s designated rookie extension, worth <strong>$269.09 million</strong>, runs to 2029–30. Harden is signed through 2028–29 at <strong>$96.54 million</strong>.</p><p>Almost nothing of consequence comes off the books soon: the four deals ending after this season belong to Thomas Bryant, Mario Hezonja, Nae’Qwan Tomlin and Craig Porter Jr. Peyton Watson and Khalifa Diop also run to 2029–30.</p><p>For each player’s 2026–27 figure, see the full list of Cleveland Cavaliers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>What the Cavaliers owe in future salary is heavily weighted to two players. Mitchell’s new maximum veteran extension, worth <strong>$272.89 million</strong>, starts next season and runs to <strong>2030-31</strong>, and Mobley’s designated rookie extension, worth <strong>$269.09 million</strong>, runs to 2029-30. Harden is signed through 2028-29 at <strong>$96.54 million</strong>.</p><p>Almost nothing of consequence comes off the books soon: the four deals ending after this season belong to Thomas Bryant, Mario Hezonja, Nae’Qwan Tomlin and Craig Porter Jr. Peyton Watson and Khalifa Diop also run to 2029-30.</p><p>For each player’s 2026-27 figure, see the full list of Cleveland Cavaliers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -592,12 +592,12 @@
    ]
   ],
   "seasons": [
-   "2026–27",
-   "2027–28",
-   "2028–29",
-   "2029–30",
-   "2030–31",
-   "2031–32"
+   "2026-27",
+   "2027-28",
+   "2028-29",
+   "2029-30",
+   "2030-31",
+   "2031-32"
   ],
   "rows": [
    {
@@ -1108,7 +1108,7 @@
   "intro": "<p>How much is already scheduled for next year and beyond? These rankings compare future cap charges for current contracts across all 30 teams, including options, conditional years and estimated future amounts marked in the contract table. These are scheduled figures, not fully guaranteed totals. They exclude unsigned free-agent cap holds.</p>",
   "seasons": [
    {
-    "season": "2027–28",
+    "season": "2027-28",
     "value": "$221.23M",
     "rank": "#3 of 30",
     "list": [
@@ -1235,7 +1235,7 @@
     ]
    },
    {
-    "season": "2028–29",
+    "season": "2028-29",
     "value": "$230.66M",
     "rank": "#2 of 30",
     "list": [
@@ -1362,7 +1362,7 @@
     ]
    },
    {
-    "season": "2029–30",
+    "season": "2029-30",
     "value": "$161.27M",
     "rank": "#2 of 30",
     "list": [
@@ -1492,7 +1492,7 @@
  },
  "peers": {
   "heading": "Compare the Cleveland Cavaliers’ Payroll With Every NBA Team",
-  "intro": "<p>Cleveland Cavaliers rank #8 of 30 by 2026–27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025–26.</p>",
+  "intro": "<p>Cleveland Cavaliers rank #8 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1501,7 +1501,7 @@
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1511,7 +1511,7 @@
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1521,7 +1521,7 @@
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1531,7 +1531,7 @@
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1541,7 +1541,7 @@
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1551,7 +1551,7 @@
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1561,7 +1561,7 @@
     "change": {
      "text": "+$26.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1571,7 +1571,7 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1581,7 +1581,7 @@
     "change": {
      "text": "+$13.68M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1591,7 +1591,7 @@
     "change": {
      "text": "+$20.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1601,7 +1601,7 @@
     "change": {
      "text": "+$19.39M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1611,7 +1611,7 @@
     "change": {
      "text": "+$14.22M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1621,7 +1621,7 @@
     "change": {
      "text": "+$5.57M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1631,7 +1631,7 @@
     "change": {
      "text": "+$5.64M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1641,7 +1641,7 @@
     "change": {
      "text": "+$10.84M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1651,7 +1651,7 @@
     "change": {
      "text": "+$14.03M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1661,7 +1661,7 @@
     "change": {
      "text": "+$15.32M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1671,7 +1671,7 @@
     "change": {
      "text": "+$10.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1681,7 +1681,7 @@
     "change": {
      "text": "+$9.07M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1691,7 +1691,7 @@
     "change": {
      "text": "+$8.52M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1701,7 +1701,7 @@
     "change": {
      "text": "+$7.76M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1711,7 +1711,7 @@
     "change": {
      "text": "+$4.90M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1721,7 +1721,7 @@
     "change": {
      "text": "+$6.29M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1731,7 +1731,7 @@
     "change": {
      "text": "+$5.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1741,7 +1741,7 @@
     "change": {
      "text": "+$10.46M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1751,7 +1751,7 @@
     "change": {
      "text": "−$7.05M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1761,7 +1761,7 @@
     "change": {
      "text": "−$13.07M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1771,7 +1771,7 @@
     "change": {
      "text": "−$17.11M",
      "dir": "down",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1781,7 +1781,7 @@
     "change": {
      "text": "+$3.15M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
@@ -1791,7 +1791,7 @@
     "change": {
      "text": "+$9.30M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1802,61 +1802,61 @@
    {
     "slug": "new-york-knicks",
     "value": "$220.86M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$13.41M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "golden-state-warriors",
     "value": "$220.84M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$15.72M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "orlando-magic",
     "value": "$220.30M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "denver-nuggets",
     "value": "$218.13M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.91M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$30.92M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    },
    {
     "slug": "minnesota-timberwolves",
     "value": "$215.33M",
-    "label": "2026–27 Cap Payroll",
+    "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$21.28M",
      "dir": "up",
-     "title": "vs 2025–26"
+     "title": "vs 2025-26"
     }
    }
   ]
@@ -1870,7 +1870,7 @@
    },
    {
     "q": "What Is the Cleveland Cavaliers Payroll?",
-    "a": "<p>The active roster cap payroll is $206,725,846 for 2026–27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $206,725,846 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

@@ -1,14 +1,20 @@
 ---
-// "Sources & Methodology" disclosure. `html` is extracted markup (a list of links); `items` are {href,text}.
-interface Props { html?: string; items?: { href: string; text: string }[]; note?: string; label?: string }
-const { html, items, note, label = 'Sources & Methodology' } = Astro.props;
-const has = (html && html.trim()) || items?.length || note;
+// "Sources & Methodology" disclosure with a count of sources. `html` is extracted markup: either a list of links or
+// a whole <details> block from WordPress (its summary becomes the label); `items` are {href,text}.
+interface Props { html?: string; items?: { href: string; text: string }[]; note?: string; label?: string; class?: string }
+const { html, items, note, label = 'Sources & methodology', class: cls } = Astro.props;
+let title = label, body = html?.trim() || '';
+const m = body.match(/^<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>([\s\S]*)<\/details>$/);
+if (m) { title = m[1].replace(/Sources &amp; Methodology/i, 'Sources &amp; methodology'); body = m[2]; }
+body = body.replace(/ — /g, ': ');
+const count = items?.length || (body.match(/<li[\s>]/g) || []).length;
+const has = body || items?.length || note;
 ---
 {has && (
-  <details class="note-box">
-    <summary>{label}</summary>
+  <details class:list={['note-box', cls]}>
+    <summary><span class="sum" set:html={title} />{count > 0 && <span class="n">{count} {count === 1 ? 'source' : 'sources'}</span>}</summary>
     {note && <p set:html={note} />}
     {items?.length ? <ul>{items.map((s) => <li><a href={s.href} rel="nofollow noopener" target="_blank">{s.text}</a></li>)}</ul> : null}
-    {html && <div set:html={html} />}
+    {body && <div set:html={body} />}
   </details>
 )}
