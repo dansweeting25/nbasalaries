@@ -381,8 +381,8 @@
 .pid.has-shot { grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; }
 .pid > :not(.pid-shot) { grid-column: 1; }
 .pid .pmeta { margin-top: -4px; }
-.pid-shot { grid-column: 2; grid-row: 1 / span 3; align-self: end; position: relative; margin: 0; width: clamp(140px, 40vw, 260px); }
-.pid-shot::before { content: ""; position: absolute; inset: 8% 4% 0; z-index: -1; border-radius: 50% 50% 24px 24px; background: radial-gradient(circle at 50% 30%, color-mix(in oklch, var(--team) 75%, #fff 10%), color-mix(in oklch, var(--team) 35%, transparent) 70%); }
-.pid-shot img { display: block; width: 100%; height: auto; filter: drop-shadow(0 18px 22px rgb(0 0 0 / .4)); mask-image: linear-gradient(to bottom, #000 82%, transparent); }
+/* The headshot in a rounded panel like the player cards' photos: team colour behind, shoulders on the bottom edge. */
+.pid-shot { grid-column: 2; grid-row: 1 / span 3; align-self: end; position: relative; margin: 0; width: clamp(140px, 40vw, 260px); aspect-ratio: 640 / 468; border-radius: var(--r-lg); overflow: hidden; isolation: isolate; border: 1px solid color-mix(in oklch, var(--team-ink) 35%, var(--line)); background: radial-gradient(70% 80% at 50% 100%, color-mix(in oklch, var(--team) 80%, var(--bg-3)), transparent 75%), linear-gradient(180deg, color-mix(in oklch, var(--team) 35%, var(--bg-2)), color-mix(in oklch, var(--team) 15%, var(--bg-2))); box-shadow: 0 24px 40px -26px color-mix(in oklch, var(--team) 80%, #000); }
+.pid-shot img { position: absolute; inset: auto 0 0; display: block; width: 100%; height: auto; }
 @media (max-width: 520px) { .pid.has-shot .h1 { font-size: clamp(2.4rem, 11vw, 3.4rem); } .pid .team-chip { font-size: .86rem; } .pid.has-shot .pmeta { grid-column: 1 / -1; } .pid-shot { grid-row: 1 / span 2; } }
-@media (prefers-reduced-motion: no-preference) { .pid-shot img { animation: shot-in .9s var(--ease) both; } .pid-shot::before { animation: logo-in 1.1s var(--ease) both; } }
+@media (prefers-reduced-motion: no-preference) { .pid-shot img { animation: shot-in .9s var(--ease) both; } }

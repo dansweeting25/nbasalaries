@@ -1,46 +1,80 @@
 ---
-// Regulation NBA court (94 × 50 ft, 10 units a foot) drawn as a floor in perspective behind index heroes.
+// Regulation NBA court (94 × 50 ft, 10 units a foot) as a floor in perspective behind index heroes.
 // Lane 16 × 19 ft, free-throw circle 6 ft, three-point arc 23.75 ft (22 ft in the corners, 14 ft deep),
 // restricted area 4 ft, backboard 4 ft from the baseline, rim centre 5.25 ft, centre circles 6 ft and 2 ft.
-const end = (flip: boolean) => {
-  const x = (v: number) => (flip ? 940 - v : v);
-  const sweep = flip ? 0 : 1;
-  const hoop = x(52.5);
-  return {
-    lane: `M${x(0)} 170H${x(190)}V330H${x(0)}`,
-    ftSolid: `M${x(190)} 190A60 60 0 0 ${sweep} ${x(190)} 310`,
-    ftDash: `M${x(190)} 190A60 60 0 0 ${1 - sweep} ${x(190)} 310`,
-    three: `M${x(0)} 30H${x(142)}A237.5 237.5 0 0 ${sweep} ${x(142)} 470H${x(0)}`,
-    ra: `M${x(40)} 210H${hoop}A40 40 0 0 ${sweep} ${hoop} 290H${x(40)}`,
-    board: `M${x(40)} 220V280`,
-    hoop,
-    ticks: [70, 80, 110, 140].map((t) => `M${x(t)} 170v-6M${x(t)} 330v6`).join('') + `M${x(280)} 0v30M${x(280)} 500v-30`,
-    block: [x(70), x(80)].sort((a, b) => a - b),
-  };
+//
+// The perspective is worked out here at build time and the court is drawn as a flat SVG, so every line is drawn
+// sharp at screen resolution. (Tilting a flat SVG with a CSS 3D transform rasterises it once and stretches the
+// picture, which blurred the near end, magnified about four times.) Each line is drawn as its own outline,
+// projected, so lines get thicker towards the viewer as painted lines on a real floor do.
+//
+// The view is the one the 3D version had in a 1425 × 912 hero, measured from it: a plane seen in perspective is a
+// homography, fixed by where the four corners landed (it puts the centre spot and half-court line within a pixel of
+// where the 3D version had them). CSS scales the drawing with the hero above 1083px wide and crops it at the centre
+// below that, as the 3D version did.
+const VW = 1425, VH = 912;
+const H = [1.953472007704226, -0.5688132536923872, 746, -0.18565559540213436, 0.7467796049742124, 282, 0.00034782952878899015, -0.0013934384058425671, 1];
+type P = [number, number];
+const project = ([u, v]: P): P => {
+  const w = H[6] * u + H[7] * v + H[8];
+  return [(H[0] * u + H[1] * v + H[2]) / w, (H[3] * u + H[4] * v + H[5]) / w];
 };
-const ends = [end(false), end(true)];
+const area = (ps: P[]) => ps.reduce((a, p, i) => { const q = ps[(i + 1) % ps.length]; return a + p[0] * q[1] - q[0] * p[1]; }, 0);
+const oriented = (ps: P[], sign = 1) => (Math.sign(area(ps)) === sign ? ps : [...ps].reverse());
+const d = (ps: P[]) => 'M' + ps.map(project).map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join('L') + 'Z';
+
+// Offset a polyline sideways by h (mitred corners).
+const offset = (ps: P[], h: number, closed: boolean): P[] => ps.map((p, i) => {
+  const n = ps.length;
+  const a = closed ? ps[(i - 1 + n) % n] : ps[Math.max(0, i - 1)];
+  const b = closed ? ps[(i + 1) % n] : ps[Math.min(n - 1, i + 1)];
+  const seg = (s: P, e: P): P => { const l = Math.hypot(e[0] - s[0], e[1] - s[1]) || 1; return [-(e[1] - s[1]) / l, (e[0] - s[0]) / l]; };
+  const n1 = i > 0 || closed ? seg(a, p) : seg(p, b), n2 = i < n - 1 || closed ? seg(p, b) : seg(a, p);
+  const m: P = [n1[0] + n2[0], n1[1] + n2[1]], ml = Math.hypot(m[0], m[1]) || 1;
+  const k = h / Math.max(0.3, (m[0] / ml) * n1[0] + (m[1] / ml) * n1[1]);
+  return [p[0] + (m[0] / ml) * k, p[1] + (m[1] / ml) * k];
+});
+// A painted line of half-width h along a polyline: one outline, or for a closed loop an outer ring and a hole.
+const line = (ps: P[], h = 1, closed = false) => closed
+  ? d(oriented(offset(ps, h, true), 1)) + d(oriented(offset(ps, -h, true), -1))
+  : d(oriented([...offset(ps, h, false), ...offset(ps, -h, false).reverse()]));
+const arc = (cx: number, cy: number, r: number, a0: number, a1: number): P[] => {
+  const n = Math.max(8, Math.ceil(Math.abs(a1 - a0) * r / 6));
+  return Array.from({ length: n + 1 }, (_, i) => { const t = ((a0 + (a1 - a0) * (i / n)) * Math.PI) / 180; return [cx + r * Math.cos(t), cy + r * Math.sin(t)] as P; });
+};
+const circle = (cx: number, cy: number, r: number) => arc(cx, cy, r, 0, 360).slice(0, -1);
+const rect = (x: number, y: number, w: number, h: number): P[] => [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+
+const lines: string[] = [], paint: string[] = [];
+for (const flip of [false, true]) {
+  const X = (v: number) => (flip ? 940 - v : v);
+  const pts = (ps: P[]) => ps.map(([u, v]) => [X(u), v] as P);
+  const hoop = 52.5;
+  const lane: P[] = [[0, 170], [190, 170], [190, 330], [0, 330]];
+  paint.push(d(oriented(pts(lane))));
+  lines.push(line(pts(lane)));
+  lines.push(line(pts(arc(190, 250, 60, -90, 90))));
+  // The dashed half of the free-throw circle, towards the baseline: 8-unit dashes with 9-unit gaps.
+  for (let a = 90; a < 270; a += (17 / (Math.PI * 60)) * 180) lines.push(line(pts(arc(190, 250, 60, a, Math.min(270, a + (8 / (Math.PI * 60)) * 180)))));
+  const t = (Math.atan2(220, 89.5) * 180) / Math.PI;
+  lines.push(line(pts([[0, 30], [142, 30], ...arc(hoop, 250, 237.5, -t, t), [142, 470], [0, 470]])));
+  lines.push(line(pts([[40, 210], ...arc(hoop, 250, 40, -90, 90), [40, 290]])));
+  lines.push(line(pts([[40, 220], [40, 280]]), 1.5));
+  lines.push(line(pts(circle(hoop, 250, 7.5)), 1, true));
+  for (const k of [70, 80, 110, 140]) { lines.push(line(pts([[k, 164], [k, 170]]))); lines.push(line(pts([[k, 330], [k, 336]]))); }
+  lines.push(line(pts([[280, 0], [280, 30]]))); lines.push(line(pts([[280, 470], [280, 500]])));
+  lines.push(d(oriented(pts(rect(70, 164, 10, 6)))), d(oriented(pts(rect(70, 330, 10, 6)))));
+}
+lines.push(line([[470, 0], [470, 500]]));
+lines.push(line(circle(470, 250, 60), 1, true), line(circle(470, 250, 20), 1, true));
+lines.push(line(rect(0, 0, 940, 500), 1.5, true));
+paint.push(d(oriented(circle(470, 250, 60))));
+const floor = d(oriented(rect(0, 0, 940, 500)));
 ---
 <div class="court" aria-hidden="true">
-  <svg viewBox="-4 -4 948 508" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-    <rect x="0" y="0" width="940" height="500" class="court-floor" />
-    {ends.map((e) => (
-      <g>
-        <path d={e.lane + 'Z'} class="court-paint" />
-        <path d={e.lane} />
-        <path d={e.ftSolid} />
-        <path d={e.ftDash} stroke-dasharray="8 9" />
-        <path d={e.three} />
-        <path d={e.ra} />
-        <path d={e.board} stroke-width="3" />
-        <circle cx={e.hoop} cy="250" r="7.5" />
-        <path d={e.ticks} />
-        <rect x={e.block[0]} y="164" width="10" height="6" fill="currentColor" stroke="none" />
-        <rect x={e.block[0]} y="330" width="10" height="6" fill="currentColor" stroke="none" />
-      </g>
-    ))}
-    <path d="M470 0V500" />
-    <circle cx="470" cy="250" r="60" class="court-paint" />
-    <circle cx="470" cy="250" r="60" />
-    <circle cx="470" cy="250" r="20" />
+  <svg viewBox={`0 0 ${VW} ${VH}`} width={VW} height={VH}>
+    <path class="court-floor" d={floor} />
+    <path class="court-paint" d={paint.join('')} />
+    <path class="court-lines" d={lines.join('')} />
   </svg>
 </div>

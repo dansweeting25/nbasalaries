@@ -16,12 +16,12 @@ const vsFirst = vs?.name.split(' ').filter((w, i, a) => i === 0 || !/^(Jr\.?|Sr\
     <figure>
       <img src={p.nba ? `/img/p/${p.nba}-360.avif` : '/img/player.svg'} alt="" width="360" height="263" loading={eager ? undefined : 'lazy'} decoding="async" />
       {t && <span class="pc-logo"><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="28" height="28" loading="lazy" /></span>}
-      {p.cap && <span class="cap"><b>{p.cap}</b><small>Cap</small></span>}
     </figure>
     <div class="pcard-b">
       <h3 class="pcard-n"><a href={`/players/${slug}/`}>{p.name}</a></h3>
       <p class="pcard-id">{[p.posShort, p.age && `Age ${p.age}`, t?.name].filter(Boolean).join(' · ')}</p>
       <div class="pcard-pay"><b>{p.salary != null ? short(p.salary) : 'Not set'}</b><Fragment set:html={chip(p.changeChip)} /></div>
+      {p.cap && <p class="pcard-cap"><span class="pcard-cap-bar" aria-hidden="true"><i style={`width:${Math.min(100, parseFloat(p.cap) || 0)}%`}></i></span><span><b>{p.cap}</b> of the salary cap</span></p>}
       {diff != null && vs && !current && diff !== 0 && <p class:list={['pcard-cmp', diff < 0 ? 'less' : 'more']}><span>{diff < 0 ? '▼' : '▲'}</span>{short(Math.abs(diff))} {diff < 0 ? 'less' : 'more'} than {vsFirst}</p>}
       {current && <p class="pcard-cmp here">This player</p>}
     </div>

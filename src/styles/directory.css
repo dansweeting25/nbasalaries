@@ -1,10 +1,13 @@
 /* ---------- Hero (home / index pages) ---------- */
 .hero { position: relative; padding-block: clamp(40px, 7vw, 96px) clamp(36px, 5vw, 64px); overflow: hidden; isolation: isolate; }
 .hero::before { content: ""; position: absolute; inset: -20% -10% auto; height: 120%; z-index: -1; background: radial-gradient(60% 55% at 85% 10%, var(--accent-soft), transparent 70%), radial-gradient(40% 40% at 0% 100%, color-mix(in oklch, var(--team) 12%, transparent), transparent 70%); }
-.court { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; perspective: 1100px; perspective-origin: 50% 0; mask-image: linear-gradient(to bottom, transparent 0, #000 45%, #000 70%, transparent 100%); }
-.court svg { position: absolute; left: 50%; top: 18%; width: max(1300px, 120%); height: auto; translate: -50% 0; transform: rotateX(64deg) rotateZ(-14deg); transform-origin: 50% 0; color: color-mix(in oklch, var(--ink) 16%, transparent); }
-.court-floor { fill: color-mix(in oklch, var(--accent) 3%, transparent); stroke-width: 3; }
-.court-paint { fill: color-mix(in oklch, var(--accent) 9%, transparent); stroke: none; }
+.court { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; mask-image: linear-gradient(to bottom, transparent 0, #000 45%, #000 70%, transparent 100%); }
+/* The court is drawn already in perspective (Court.astro) for a 1425 × 912 hero: it scales with the hero above
+   1083px wide (the court stays 1.2 times the hero's width) and is cropped at the centre below that. */
+.court svg { position: absolute; left: 50%; top: 18%; width: max(1083px, 100%); height: auto; translate: -50% -18%; overflow: visible; }
+.court-floor { fill: color-mix(in oklch, var(--accent) 3%, transparent); }
+.court-paint { fill: color-mix(in oklch, var(--accent) 9%, transparent); }
+.court-lines { fill: color-mix(in oklch, var(--ink) 16%, transparent); }
 .hero-grid { display: grid; gap: clamp(28px, 4vw, 56px); align-items: end; }
 @media (min-width: 1000px) { .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); } }
 .hero .lede { margin-top: 22px; }
@@ -256,14 +259,14 @@
 @media (min-width: 900px) { .pulse-c { border-bottom: 0; border-right: 1px solid var(--line); } }
 .pulse-c output { font-family: var(--display); font-stretch: 66%; font-weight: 900; font-size: clamp(2rem, 1.4rem + 2vw, 2.8rem); line-height: 1; color: var(--up); font-variant-numeric: tabular-nums; }
 .pulse-c small { font-size: .76rem; color: var(--ink-3); }
-.pulse-m { display: flex; align-items: center; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+/* The figures drift and can be swiped or scrolled by hand (src/scripts/site.ts, drift()). */
+.pulse-m { display: flex; align-items: center; overflow: auto hidden; scrollbar-width: none; overscroll-behavior-x: contain; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.pulse-m::-webkit-scrollbar { display: none; }
 .pulse-track { list-style: none; margin: 0; padding: 14px 0; display: flex; width: max-content; }
 .pulse-track li { display: grid; gap: 2px; padding: 0 28px; border-right: 1px solid var(--line); }
 .pulse-track span { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
 .pulse-track b { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.1rem); line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
-@media (prefers-reduced-motion: no-preference) { .pulse-track { animation: pulse-run 48s linear infinite; } .pulse-m:hover .pulse-track { animation-play-state: paused; } }
 @media (prefers-reduced-motion: reduce) { .pulse-track { flex-wrap: wrap; width: auto; } .pulse-track li[aria-hidden] { display: none; } }
-@keyframes pulse-run { to { transform: translateX(-50%); } }
 
 /* Teams hero leaderboard (TeamBoard.astro) */
 .tb { display: grid; gap: 14px; min-width: 0; align-self: center; }

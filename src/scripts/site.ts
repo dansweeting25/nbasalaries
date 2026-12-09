@@ -29,39 +29,48 @@ if (band) {
     });
   }, { passive: true });
 
-  // It drifts on its own and can also be swiped or scrolled by hand: the drift stops while a finger, pointer or
-  // focus is on it and picks up from wherever it was left a moment later. The logos are there twice, so the
-  // drift wraps from the end of the first copy back to its start without a jump.
   const copy = band.querySelector<HTMLElement>('ul');
-  if (copy && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let pos = band.scrollLeft, wrote = pos, t0 = 0, held = false, rest = 0;
-    const pause = () => { rest = performance.now() + 2500; };
-    const grab = () => { held = true; pause(); };
-    const drop = () => { held = false; pause(); };
-    band.addEventListener('pointerdown', grab);
-    band.addEventListener('touchstart', grab, { passive: true });
-    band.addEventListener('mouseenter', grab);
-    band.addEventListener('focusin', grab);
-    ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach((t) => addEventListener(t, () => held && drop(), { passive: true }));
-    band.addEventListener('mouseleave', drop);
-    band.addEventListener('focusout', drop);
-    band.addEventListener('wheel', pause, { passive: true });
-    const tick = (t: number) => {
-      const dt = Math.min(64, t - (t0 || t));
-      t0 = t;
-      const w = copy.offsetWidth, now = band.scrollLeft;
-      if (Math.abs(now - wrote) > 1.5) { pos = now; pause(); } // moved by hand (or still gliding after a swipe)
-      if (!held && t > rest && w > band.clientWidth / 2) {
-        pos += dt * (w / 120000); // one full lap every two minutes
-        if (pos >= w) pos -= w;
-        band.scrollLeft = pos;
-      }
-      wrote = band.scrollLeft;
-      requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  }
+  if (copy) drift(band, () => copy.offsetWidth, 120000);
 }
+
+// ---------- Drifting strips (team band, figure strips) ----------
+// A strip drifts on its own and can also be swiped or scrolled by hand: the drift stops while a finger, pointer or
+// focus is on it and picks up from wherever it was left a moment later. Its contents are there twice, so the drift
+// wraps from the end of the first copy back to its start without a jump. `lap` is the width of one copy and
+// `ms` how long one lap takes.
+function drift(el: HTMLElement, lap: () => number, ms: number) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let pos = el.scrollLeft, wrote = pos, t0 = 0, held = false, rest = 0;
+  const pause = () => { rest = performance.now() + 2500; };
+  const grab = () => { held = true; pause(); };
+  const drop = () => { held = false; pause(); };
+  el.addEventListener('pointerdown', grab);
+  el.addEventListener('touchstart', grab, { passive: true });
+  el.addEventListener('mouseenter', grab);
+  el.addEventListener('focusin', grab);
+  ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach((t) => addEventListener(t, () => held && drop(), { passive: true }));
+  el.addEventListener('mouseleave', drop);
+  el.addEventListener('focusout', drop);
+  el.addEventListener('wheel', pause, { passive: true });
+  const tick = (t: number) => {
+    const dt = Math.min(64, t - (t0 || t));
+    t0 = t;
+    const w = lap(), now = el.scrollLeft;
+    if (Math.abs(now - wrote) > 1.5) { pos = now; pause(); } // moved by hand (or still gliding after a swipe)
+    if (!held && t > rest && w > el.clientWidth / 2) {
+      pos += dt * (w / ms);
+      if (pos >= w) pos -= w;
+      el.scrollLeft = pos;
+    }
+    wrote = el.scrollLeft;
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+document.querySelectorAll<HTMLElement>('.pulse-m').forEach((m) => {
+  const track = m.querySelector<HTMLElement>('.pulse-track');
+  if (track) drift(m, () => track.offsetWidth / 2, 48000);
+});
 
 // ---------- Search palette ----------
 type Hit = [kind: 'p' | 't' | 'g', title: string, url: string, sub: string, value: string, img: string];
