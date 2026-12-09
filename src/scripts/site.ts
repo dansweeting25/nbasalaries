@@ -14,7 +14,8 @@ document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
 
 // ---------- Team band ----------
 // Slides away once the visitor scrolls down past the hero, comes back on any scroll up.
-if (document.querySelector('[data-band]')) {
+const band = document.querySelector<HTMLElement>('[data-band]');
+if (band) {
   let last = scrollY, queued = false;
   addEventListener('scroll', () => {
     if (queued) return;
@@ -27,6 +28,39 @@ if (document.querySelector('[data-band]')) {
       last = y;
     });
   }, { passive: true });
+
+  // It drifts on its own and can also be swiped or scrolled by hand: the drift stops while a finger, pointer or
+  // focus is on it and picks up from wherever it was left a moment later. The logos are there twice, so the
+  // drift wraps from the end of the first copy back to its start without a jump.
+  const copy = band.querySelector<HTMLElement>('ul');
+  if (copy && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let pos = band.scrollLeft, wrote = pos, t0 = 0, held = false, rest = 0;
+    const pause = () => { rest = performance.now() + 2500; };
+    const grab = () => { held = true; pause(); };
+    const drop = () => { held = false; pause(); };
+    band.addEventListener('pointerdown', grab);
+    band.addEventListener('touchstart', grab, { passive: true });
+    band.addEventListener('mouseenter', grab);
+    band.addEventListener('focusin', grab);
+    ['pointerup', 'pointercancel', 'touchend', 'touchcancel'].forEach((t) => addEventListener(t, () => held && drop(), { passive: true }));
+    band.addEventListener('mouseleave', drop);
+    band.addEventListener('focusout', drop);
+    band.addEventListener('wheel', pause, { passive: true });
+    const tick = (t: number) => {
+      const dt = Math.min(64, t - (t0 || t));
+      t0 = t;
+      const w = copy.offsetWidth, now = band.scrollLeft;
+      if (Math.abs(now - wrote) > 1.5) { pos = now; pause(); } // moved by hand (or still gliding after a swipe)
+      if (!held && t > rest && w > band.clientWidth / 2) {
+        pos += dt * (w / 120000); // one full lap every two minutes
+        if (pos >= w) pos -= w;
+        band.scrollLeft = pos;
+      }
+      wrote = band.scrollLeft;
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
 }
 
 // ---------- Search palette ----------
@@ -166,6 +200,7 @@ if (!reduce && 'IntersectionObserver' in window) {
 // Blocks further down the page rise in as they reach the screen, neighbours one after another, and section headings
 // wipe up. Only what starts below the fold is touched (nothing already on screen flashes), the classes come off once
 // the move is done (so each block's own hover transitions work again), and without JS everything is simply there.
+// It uses its own class (rv-in): charts, rings and skylines draw on their own `in` class, which must stay.
 if (!reduce && 'IntersectionObserver' in window) {
   const SEL = '.sec-hd > *, .stats > *, .bars > li, .car-track > *, .tiles > *, .faq > *, .divs > *, .tbl, .ap, .chart, .sky, .tmap, .lu, .ticker, .deal, .calc, .hist, .worth-card, .rank > *, .prose > h2, .prose > h3, .prose > p, .prose > ul, .prose > ol, .prose > table, .prose > figure, .ed-card, .sec > .wrap > .h2';
   // Blocks marked .rv count too; a block whose children are themselves revealed steps aside so they can stagger.
@@ -173,13 +208,13 @@ if (!reduce && 'IntersectionObserver' in window) {
   const els = Array.from(document.querySelectorAll<HTMLElement>(ALL)).filter((el) =>
     !el.closest('.phero, .hero, .hdr, .band, .menu, .palette, dialog, [hidden]') && !el.querySelector(ALL));
   const set = new Set(els);
-  const done = (el: HTMLElement) => { el.classList.remove('rvx', 'rv-h', 'in'); el.style.removeProperty('--rv-i'); };
+  const done = (el: HTMLElement) => { el.classList.remove('rvx', 'rv-h', 'rv-in'); el.style.removeProperty('--rv-i'); };
   const show = new IntersectionObserver((entries) => {
     for (const en of entries) {
       if (!en.isIntersecting) continue;
       show.unobserve(en.target);
       const el = en.target as HTMLElement;
-      el.classList.add('in');
+      el.classList.add('rv-in');
       setTimeout(() => done(el), 1400);
     }
   }, { rootMargin: '0px 0px -6% 0px' });

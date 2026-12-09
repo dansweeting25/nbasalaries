@@ -70,7 +70,7 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow">{SITE.season} season · {teamMode ? 'All 30 teams' : `All ${totals.players} players`}</p>
-        <h1 class="h1" style="margin-top:16px">{h1}</h1>
+        <h1 class="h1 h1-fit" style={`margin-top:16px;--lw:${Math.max(8, ...h1.split(/\s+/).map((w: string) => w.length))}`}>{h1}</h1>
         {lede && <div class="lede" set:html={lede} />}
         <div class="hero-act">
           <a class="btn" href={teamMode ? '/compare/?type=teams' : '/compare/'}>{teamMode ? 'Compare teams' : 'Compare players'} <span class="arr" aria-hidden="true">→</span></a>

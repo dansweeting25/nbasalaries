@@ -64,7 +64,7 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
       pass.style.strokeDashoffset = String(len);
       return;
     }
-    const t0 = performance.now(), dur = 1150;
+    const t0 = performance.now(), dur = 650;
     const step = (t: number) => {
       const k = Math.min(1, (t - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
       const p = pass.getPointAtLength(len * e);
@@ -184,7 +184,7 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     if (!e.isIntersecting) return;
     io.disconnect();
     root.classList.add('in');
-    setTimeout(() => throwTo(sel, sel), calm ? 0 : 700);
+    setTimeout(() => throwTo(sel, sel), calm ? 0 : 300);
   });
   io.observe(root);
 });
