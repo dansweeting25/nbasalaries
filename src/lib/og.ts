@@ -6,7 +6,7 @@ import crypto from 'node:crypto';
 import satori from 'satori';
 import sharp from 'sharp';
 
-const VERSION = 5; // bump to redraw every card after changing the design below
+const VERSION = 6; // bump to redraw every card after changing the design below
 const W = 1200, H = 630;
 const C = { bg: '#0a0b0d', bg3: '#181b22', ink: '#f4f0e8', ink2: '#b9b4aa', ink3: '#8a867e', accent: '#ff6a1f', accentInk: '#ff8a4c', line: 'rgba(255,255,255,.1)' };
 const root = process.cwd();
@@ -91,7 +91,8 @@ function readable(hex: string) {
 export interface PlayerCard { kind: 'player'; name: string; team: string; pos: string; accent: string; salary: string; season: string; stats: [string, string][]; headshot: string | null; logo: string | null }
 export interface TeamCard { kind: 'team'; name: string; group: string; accent: string; payroll: string; season: string; stats: [string, string][]; logo: string | null }
 export interface PageCard { kind: 'page'; kicker: string; title: string; text?: string; season: string; images?: string[]; logos?: string[] }
-export type Card = PlayerCard | TeamCard | PageCard;
+export interface ArticleCard { kind: 'article'; kicker: string; title: string; byline: string; cover: string | null; avatar: string | null }
+export type Card = PlayerCard | TeamCard | PageCard | ArticleCard;
 
 async function playerTree(c: PlayerCard) {
   const ink = readable(c.accent);
@@ -162,11 +163,32 @@ async function pageTree(card: PageCard) {
     footer(art ? '' : `${c.season} season`));
 }
 
+// Articles: the cover framed on the right, the headline and byline on the left.
+async function articleTree(c: ArticleCard) {
+  const cover = c.cover ? await dataUri(c.cover, 1120) : null;
+  const av = c.avatar ? await dataUri(c.avatar, 96) : null;
+  const width = cover ? 560 : 960;
+  const title = c.title.replace(/(\d)[–-](\d)/g, "$1-\u2060$2");
+  const size = fitBox(title, width, 300, cover ? 72 : 96);
+  return h('div', { width: W, height: H, background: C.bg, color: C.ink, fontFamily: 'Archivo', position: 'relative', overflow: 'hidden' },
+    glow(C.accent, 980, 200, 1100, 0.5),
+    cover && h('div', { position: 'absolute', right: 56, top: 168, width: 520, height: 260, borderRadius: 22, overflow: 'hidden', border: `2px solid ${C.line}`, boxShadow: '0 40px 90px rgba(0,0,0,.55)' },
+      img(cover, { width: 520, height: 260, objectFit: 'cover' })),
+    h('div', { position: 'absolute', left: 64, top: 52, flexDirection: 'column', width, height: H - 52 - 92 },
+      brand(),
+      h('div', { flexDirection: 'column', marginTop: 'auto', gap: 22 },
+        eyebrow(c.kicker, C.accentInk),
+        h('div', { fontSize: size, fontWeight: 900, lineHeight: 1, letterSpacing: -2 }, title),
+        h('div', { alignItems: 'center', gap: 14, fontSize: 22, fontWeight: 500, color: C.ink2 },
+          av && img(av, { width: 44, height: 44, borderRadius: 22 }), c.byline))),
+    footer());
+}
+
 export async function renderCard(card: Card): Promise<Buffer> {
   const key = crypto.createHash('sha1').update(JSON.stringify([VERSION, card])).digest('hex');
   const file = path.join(cacheDir, key + '.jpg');
   if (fs.existsSync(file)) return fs.readFileSync(file);
-  const tree = card.kind === 'player' ? await playerTree(card) : card.kind === 'team' ? await teamTree(card) : await pageTree(card);
+  const tree = card.kind === 'player' ? await playerTree(card) : card.kind === 'team' ? await teamTree(card) : card.kind === 'article' ? await articleTree(card) : await pageTree(card);
   const svg = await satori(tree as any, { width: W, height: H, fonts });
   const out = await sharp(Buffer.from(svg)).jpeg({ quality: 84, mozjpeg: true }).toBuffer();
   fs.mkdirSync(cacheDir, { recursive: true });

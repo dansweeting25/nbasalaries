@@ -5,7 +5,7 @@ const page = pages['404'];
 const h1 = page.blocks.find((b: any) => b.type === 'h1')?.text;
 const copy = page.blocks.filter((b: any) => b.type === 'html').at(-1)?.html;
 ---
-<Base meta={{ ...page.meta, robots: 'noindex, follow' }} about={false}>
+<Base meta={{ ...page.meta, robots: 'noindex, follow' }} ogImage="/og/pages/404.jpg" ogAlt="NBA Salaries" about={false}>
   <section class="ehero">
     <div class="wrap">
       <p class="big404" aria-hidden="true">404</p>

@@ -15,25 +15,30 @@ const what = kind || (path.startsWith('/players/') ? 'Player salary profile' : p
 <section class="about-page" aria-labelledby="about-page-h">
   <div class="wrap">
     <div class="ap rv">
-      <div class="ap-top">
-        <h2 id="about-page-h" class="ap-h">About this page</h2>
-        <a class="btn btn-ghost ap-fix" href={`/contact/?page=${encodeURIComponent(path)}`}>Report a correction <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-      <div class="ap-body">
-        <a class="ap-who" href="/who-runs-nba-salaries/">
-          <img src="/img/dan-sweeting-160.avif" srcset="/img/dan-sweeting-160.avif 160w, /img/dan-sweeting-320.avif 320w" sizes="76px" alt="Dan Sweeting" width="160" height="160" loading="lazy" decoding="async" />
-          <span class="ap-who-t">
-            <small>Written and checked by</small>
-            <b>Dan Sweeting</b>
-            <span>Founder and editor of NBA Salaries and its sister site, F1 Salaries</span>
-          </span>
+      <div class="ap-by">
+        <a class="ap-pic" href="/who-runs-nba-salaries/" tabindex="-1" aria-hidden="true">
+          <img src="/img/dan-sweeting-320.avif" srcset="/img/dan-sweeting-160.avif 160w, /img/dan-sweeting-320.avif 320w" sizes="112px" alt="" width="320" height="320" loading="lazy" decoding="async" />
+          <span class="ap-tick"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
         </a>
+        <div class="ap-by-t">
+          <p class="ap-k">Written and checked by</p>
+          <p class="ap-name"><a href="/who-runs-nba-salaries/">Dan Sweeting</a></p>
+          <p class="ap-role">Founder and editor of NBA Salaries and its sister site, F1 Salaries. Independent, with no ties to the NBA, the players' union or any team.</p>
+          <p class="ap-links"><a href="/who-runs-nba-salaries/">About Dan <span aria-hidden="true">→</span></a><a href="/methodology/">How we research <span aria-hidden="true">→</span></a></p>
+        </div>
+      </div>
+      <div class="ap-side">
+        <div class="ap-top">
+          <h2 id="about-page-h" class="ap-h">About this page</h2>
+          <a class="btn btn-ghost ap-fix" href={`/contact/?page=${encodeURIComponent(path)}`}>Report a correction <span class="arr" aria-hidden="true">→</span></a>
+        </div>
         <dl class="ap-grid">
           {published && <div><dt>Created</dt><dd><time datetime={published}>{fmt(published)}</time></dd></div>}
           {modified && <div><dt>Last updated</dt><dd><time datetime={modified}>{fmt(modified)}</time></dd></div>}
           <div><dt>Page type</dt><dd>{what}</dd></div>
-          <div><dt>Season</dt><dd>2026-27 · figures in USD</dd></div>
-          <div><dt>Sources</dt><dd><a href="/methodology/">How we research</a></dd></div>
+          <div><dt>Season</dt><dd>2026-27</dd></div>
+          <div><dt>Figures</dt><dd>US dollars</dd></div>
+          <div><dt>Sources</dt><dd><a href="/methodology/">Methodology</a></dd></div>
         </dl>
       </div>
     </div>

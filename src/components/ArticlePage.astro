@@ -16,7 +16,7 @@ const cover = a.cover;
 const base = cover.src.replace(/\.jpg$/, '');
 const top = playerRows.slice(0, 5);
 ---
-<Base meta={m} ogImage={cover.src} ogAlt={cover.alt} preload={[{ href: `/img/a/${a.slug}-800.avif`, as: 'image', type: 'image/avif' }]}>
+<Base meta={m} ogImage={`/og/articles/${a.slug}.jpg`} ogAlt={a.title} preload={[{ href: `/img/a/${a.slug}-800.avif`, as: 'image', type: 'image/avif' }]}>
   <article>
     <header class="ehero">
       <div class="wrap-narrow">

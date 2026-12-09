@@ -247,10 +247,13 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .ftr-links a { color: var(--ink-2); font-size: .92rem; font-weight: 500; transition: color .2s; }
 .ftr-links a:hover { color: var(--accent-ink); }
 /* The wordmark: full width, NBA in ink and SALARIES in the accent, both fading into the page and cut by its edge. */
-.ftr-big { container-type: inline-size; margin: 18px 0 0; padding-inline: max(var(--gut), calc((100% - var(--wrap)) / 2)); display: flex; justify-content: space-between; gap: .12em; font-family: var(--display); font-stretch: 62%; font-weight: 900; text-transform: uppercase; line-height: .74; letter-spacing: -.01em; white-space: nowrap; user-select: none; height: .5em; overflow: hidden; font-size: clamp(4.4rem, 21.5vw, 22rem); }
-.ftr-big span { background: linear-gradient(180deg, color-mix(in oklch, var(--ink) 16%, transparent), transparent 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.ftr-big span + span { background-image: linear-gradient(180deg, color-mix(in oklch, var(--accent) 75%, transparent), transparent 80%); }
-@media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .ftr-big span { animation: big-in linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; } } }
+/* Sized from the container (100cqi = the page width inside the gutters) so the two words always fill it exactly:
+   the pair measures 5.22em in Archivo at 62% width, so 100cqi / 5.3 leaves a small gap between them. */
+.ftr-big { container-type: inline-size; margin: 18px 0 0; padding-inline: max(var(--gut), calc((100% - var(--wrap)) / 2)); user-select: none; }
+.ftr-big-in { display: flex; justify-content: space-between; gap: .06em; font-family: var(--display); font-stretch: 62%; font-weight: 900; text-transform: uppercase; line-height: .74; letter-spacing: -.01em; white-space: nowrap; height: .5em; overflow: hidden; font-size: calc(100cqi / 5.3); }
+.ftr-big-in > span { background: linear-gradient(180deg, color-mix(in oklch, var(--ink) 16%, transparent), transparent 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ftr-big-in > span + span { background-image: linear-gradient(180deg, color-mix(in oklch, var(--accent) 75%, transparent), transparent 80%); }
+@media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .ftr-big-in > span { animation: big-in linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; } } }
 @keyframes big-in { from { translate: 0 40%; opacity: 0; } }
 .ftr-base { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .8rem; color: var(--ink-3); }
 .teams-strip { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
@@ -556,24 +559,45 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 
 /* ---------- About this page ---------- */
 .about-page { padding-block: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
-.ap { display: grid; gap: 18px; padding: clamp(18px, 2.4vw, 26px); border-radius: var(--r-lg); border: 1px solid var(--line); background: radial-gradient(70% 140% at 0% 0%, color-mix(in oklch, var(--team, var(--accent)) 22%, transparent), transparent 70%), color-mix(in oklch, var(--team, var(--accent)) 6%, var(--bg-2)); }
+.ap { position: relative; overflow: hidden; isolation: isolate; display: grid; border-radius: var(--r-lg); border: 1px solid var(--line); background: color-mix(in oklch, var(--team, var(--accent)) 5%, var(--bg-2)); }
+@media (min-width: 900px) { .ap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } }
+/* The byline: Dan's portrait on the page colour's glow, a verified tick, his name set like a heading. */
+.ap-by { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 20px; padding: clamp(20px, 2.6vw, 30px); background: radial-gradient(90% 120% at 0% 0%, color-mix(in oklch, var(--team, var(--accent)) 30%, transparent), transparent 72%), color-mix(in oklch, var(--team, var(--accent)) 10%, var(--bg-2)); border-bottom: 1px solid var(--line); }
+@media (min-width: 900px) { .ap-by { border-bottom: 0; border-right: 1px solid var(--line); } }
+.ap-pic { position: relative; display: block; width: clamp(84px, 9vw, 112px); aspect-ratio: 1; border-radius: 26px; padding: 4px; background: conic-gradient(from 210deg, var(--team-ink, var(--accent)), color-mix(in oklch, var(--team-ink, var(--accent)) 25%, transparent), var(--team-ink, var(--accent))); transition: transform .5s var(--spring); }
+.ap-pic img { width: 100%; height: 100%; border-radius: 22px; object-fit: cover; display: block; background: var(--bg-3); }
+.ap-by:hover .ap-pic { transform: rotate(-3deg) scale(1.03); }
+.ap-tick { position: absolute; right: -6px; bottom: -6px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; color: #fff; background: var(--team-ink, var(--accent)); box-shadow: 0 0 0 3px color-mix(in oklch, var(--team, var(--accent)) 10%, var(--bg-2)); }
+.ap-by-t { display: grid; gap: 6px; min-width: 0; }
+.ap-k { display: inline-flex; align-items: center; gap: 8px; font-size: .68rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--team-ink, var(--accent-ink)); }
+.ap-k::before { content: ""; width: 16px; height: 3px; border-radius: 2px; background: currentColor; }
+.ap-name { font-family: var(--display); font-stretch: 62%; font-weight: 900; font-size: clamp(1.9rem, 1.4rem + 1.4vw, 2.5rem); line-height: .92; text-transform: uppercase; letter-spacing: -.005em; }
+.ap-name a { color: var(--ink); }
+.ap-role { max-width: 46ch; font-size: .88rem; line-height: 1.5; color: var(--ink-2); text-wrap: pretty; }
+.ap-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+.ap-links a { font-size: .84rem; font-weight: 700; color: var(--ink); text-decoration: underline; text-decoration-color: var(--team-ink, var(--accent)); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.ap-links a:hover { color: var(--team-ink, var(--accent-ink)); }
+@media (max-width: 599px) {
+  .ap-by { grid-template-columns: 76px minmax(0, 1fr); gap: 4px 16px; }
+  .ap-by-t { display: contents; }
+  .ap-pic { grid-row: 1 / 3; width: 76px; border-radius: 22px; }
+  .ap-pic img { border-radius: 18px; }
+  .ap-tick { width: 24px; height: 24px; right: -5px; bottom: -5px; }
+  .ap-tick svg { width: 13px; height: 13px; }
+  .ap-k { align-self: end; letter-spacing: .1em; }
+  .ap-k::before { display: none; }
+  .ap-name { align-self: start; }
+  .ap-role, .ap-links { grid-column: 1 / -1; }
+  .ap-role { margin-top: 12px; }
+}
+.ap-side { display: grid; align-content: center; gap: 18px; padding: clamp(20px, 2.6vw, 30px); }
 .ap-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .ap-h { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: 1.35rem; text-transform: uppercase; line-height: 1; }
-.ap-body { display: grid; gap: 18px 32px; align-items: center; }
-@media (max-width: 699px) { .ap-top { display: contents; } .ap-fix { order: 3; justify-self: start; } }
-@media (min-width: 900px) { .ap-body { grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); } }
-.ap-who { display: flex; align-items: center; gap: 14px; padding: 12px 16px 12px 12px; border-radius: var(--r); background: color-mix(in oklch, var(--bg) 55%, transparent); border: 1px solid var(--line); transition: border-color .2s, transform .35s var(--spring); }
-.ap-who:hover { border-color: var(--team-ink, var(--accent)); transform: translateY(-2px); }
-.ap-who img { flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--bg-2), 0 0 0 5px var(--team-ink, var(--accent)); transition: transform .5s var(--spring); }
-.ap-who:hover img { transform: rotate(-4deg) scale(1.05); }
-.ap-who-t { display: grid; gap: 1px; min-width: 0; }
-.ap-who-t small { font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
-.ap-who-t b { font-size: 1.1rem; font-weight: 800; }
-.ap-who-t span { font-size: .84rem; line-height: 1.45; color: var(--ink-2); }
-.ap-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; margin: 0; }
-@media (min-width: 700px) { .ap-grid { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); } }
+.ap-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; margin: 0; }
+@media (min-width: 700px) { .ap-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ap-grid > div { padding: 12px 0; border-top: 1px solid var(--line); }
 .ap-grid dt { font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
-.ap-grid dd { margin: 3px 0 0; font-size: .9rem; font-weight: 600; }
+.ap-grid dd { margin: 4px 0 0; font-size: .9rem; font-weight: 600; }
 .ap-grid a { text-decoration: underline; text-decoration-color: var(--team-ink, var(--accent)); text-underline-offset: 3px; }
 
 /* ---------- Timeline (eras, contracts, future seasons): a line down the left with a dot per item ---------- */

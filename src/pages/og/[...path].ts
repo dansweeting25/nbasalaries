@@ -1,6 +1,7 @@
-// Social share cards: /og/home.jpg, /og/teams.jpg, /og/players/<slug>.jpg, /og/teams/<slug>.jpg, /og/pages/<slug>.jpg.
+// Social share cards: /og/home.jpg, /og/teams.jpg, /og/players/<slug>.jpg, /og/teams/<slug>.jpg, /og/pages/<slug>.jpg,
+// /og/articles/<slug>.jpg. Every page has one (search and the 404 page included).
 import type { APIRoute } from 'astro';
-import { pages, playerList, teamList, teamBySlug, strip } from '../../lib/data';
+import { pages, articles, playerList, teamList, teamBySlug, strip } from '../../lib/data';
 import { INFO_PAGES, SITE } from '../../lib/site';
 import { usd } from '../../lib/format';
 import { renderCard, type Card } from '../../lib/og';
@@ -28,6 +29,12 @@ export function getStaticPaths() {
     out.push({ params: { path: `pages/positions-${pos.slug}.jpg` }, props: { card: { kind: 'page', kicker: `${season} season`, title: `NBA ${pos.one[0].toUpperCase() + pos.one.slice(1)} Salaries`,
       text: `${d.paid.length} ${pos.many.toLowerCase()} ranked by salary: ${short(d.total)} combined, led by ${d.paid[0]?.name} on ${short(d.paid[0]?.salary || 0)}.`, season,
       images: d.paid.slice(0, 3).filter((p) => p.nba).map((p) => `/img/p/${p.nba}-640.avif`) } as Card } });
+  }
+  out.push({ params: { path: 'pages/search.jpg' }, props: { card: { kind: 'page', kicker: 'Search', title: 'Search NBA Salaries', text: 'Find any player or team: salary, contract length, cap share and payroll for the season.', season, images: top.slice(0, 2).map((p) => `/img/p/${p.nba}-640.avif`) } as Card } });
+  out.push({ params: { path: 'pages/404.jpg' }, props: { card: { kind: 'page', kicker: 'Page not found', title: 'This Page Has Moved', text: 'Every player salary and team payroll is a search away.', season } as Card } });
+  for (const a of Object.values(articles) as any[]) {
+    const date = new Date(a.published).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+    out.push({ params: { path: `articles/${a.slug}.jpg` }, props: { card: { kind: 'article', kicker: a.readTime ? `Article · ${String(a.readTime).toLowerCase()}` : 'Article', title: a.title, byline: `By ${a.author === 'Dan' ? 'Dan Sweeting' : a.author} · ${date}`, cover: a.cover?.src || null, avatar: '/img/dan-sweeting-160.avif' } as Card } });
   }
   for (const slug of [...INFO_PAGES, 'articles']) if (pages[slug]) out.push({ params: { path: `pages/${slug}.jpg` }, props: { card: pageCard(slug) } });
   for (const p of playerList) {
