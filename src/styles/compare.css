@@ -34,7 +34,7 @@
 .w-a .cmp-bar.a, .w-b .cmp-bar.b { background: var(--accent); opacity: 1; }
 .cmp-share { display: flex; justify-content: center; margin-top: 18px; }
 .cmp-share svg { width: 16px; height: 16px; }
-.cmp-dlg { width: min(560px, calc(100% - 24px)); max-height: min(640px, 86vh); padding: 0; border: 1px solid var(--line-2); border-radius: var(--r-lg); background: var(--bg-2); color: var(--ink); box-shadow: 0 30px 80px -20px rgb(0 0 0 / .6); }
+.cmp-dlg { width: min(560px, calc(100% - 24px)); max-height: min(640px, 86vh); margin: 10svh auto auto; padding: 0; border: 1px solid var(--line-2); border-radius: var(--r-lg); background: var(--bg-2); color: var(--ink); box-shadow: 0 30px 80px -20px rgb(0 0 0 / .6); }
 .cmp-dlg::backdrop { background: rgb(0 0 0 / .5); backdrop-filter: blur(4px); }
 .cmp-dlg-in { display: grid; gap: 10px; padding: 14px; }
 .cmp-res { list-style: none; margin: 0; padding: 0; max-height: 60vh; overflow: auto; display: grid; gap: 2px; }

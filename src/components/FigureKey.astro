@@ -1,0 +1,12 @@
+---
+// The figure-tag key: what V, R, E and C mean beside a number. A slim strip; links to the methodology.
+import { vt, VT_NAME, type VT } from '../render/tags';
+interface Props { class?: string; only?: VT[] }
+const { class: extra = '', only } = Astro.props;
+const kinds = (only || ['V', 'R', 'C', 'E']) as VT[];
+---
+<div class:list={['vkey', extra]}>
+  <span class="vkey-t">Figure key</span>
+  <ul aria-label="Figure key">{kinds.map((k) => <li><Fragment set:html={vt(k)} />{VT_NAME[k]}</li>)}</ul>
+  <a href="/methodology/">How we label figures</a>
+</div>

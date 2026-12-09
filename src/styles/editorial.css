@@ -1,0 +1,97 @@
+/* Information pages as landing pages: split hero with a panel, numbered split sections, full-width card rows. */
+.lhero { padding-block: clamp(44px, 7vw, 96px) clamp(40px, 6vw, 80px); }
+.lhero-in { display: grid; gap: clamp(32px, 4vw, 64px); align-items: center; }
+@media (min-width: 1000px) { .lhero-in { grid-template-columns: minmax(0, 1.25fr) minmax(360px, .85fr); } }
+.lhero .h1 { max-width: 12ch; font-size: clamp(2.9rem, 1.2rem + 5.6vw, 6.6rem); }
+.lhero .lede { max-width: 52ch; }
+.lhero .pills { margin-top: 30px; }
+.jump { gap: 10px; padding-left: 8px; }
+.jump-n { display: inline-grid; place-items: center; min-width: 26px; height: 26px; padding-inline: 4px; border-radius: 999px; background: var(--bg-3); font-size: .68rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink-3); transition: background .2s, color .2s; }
+.jump:hover .jump-n { background: var(--accent); color: var(--on-accent); }
+
+.lpanel { position: relative; overflow: hidden; isolation: isolate; border-radius: calc(var(--r-lg) + 6px); border: 1px solid var(--line-2); background: linear-gradient(160deg, color-mix(in oklch, var(--bg-3) 90%, transparent), color-mix(in oklch, var(--bg-2) 96%, transparent)); padding: clamp(22px, 2.4vw, 32px); box-shadow: 0 1px 0 rgb(255 255 255 / .05) inset, 0 40px 80px -40px rgb(0 0 0 / .7); }
+:root[data-theme="light"] .lpanel { box-shadow: 0 1px 0 #fff inset, 0 30px 60px -36px rgb(18 16 12 / .35); }
+.lpanel::before { content: ""; position: absolute; z-index: -1; inset: -40% -30% auto auto; width: 80%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, var(--accent-soft), transparent); pointer-events: none; }
+.lpanel-k { font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 16px; }
+.lpanel-f { margin-top: 18px; font-size: .82rem; color: var(--ink-3); }
+
+/* Panel: league numbers and a payroll skyline. */
+.lstats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 0; border-radius: var(--r); overflow: hidden; background: var(--line); border: 1px solid var(--line); }
+.lstats > div { background: var(--bg-2); padding: 14px 16px; }
+.lstats dt { font-size: .72rem; font-weight: 700; color: var(--ink-3); }
+.lstats dd { margin: 4px 0 0; font-family: var(--display); font-stretch: 68%; font-weight: 800; font-size: clamp(1.9rem, 1.4rem + 1.2vw, 2.5rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.lstats-sm { margin-top: 18px; }
+.lsky { margin: 20px 0 0; }
+.lsky-plot { position: relative; height: 150px; display: flex; align-items: flex-end; gap: 3px; border-bottom: 1px solid var(--line-2); }
+.lsky-plot > span { flex: 1; height: var(--h); border-radius: 3px 3px 0 0; background: linear-gradient(180deg, var(--team), color-mix(in oklch, var(--team) 45%, transparent)); transform-origin: 50% 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  .lsky-plot > span { animation: lsky-up .9s var(--ease) both; animation-delay: calc(var(--i) * 22ms + 150ms); }
+  @keyframes lsky-up { from { scale: 1 0; } }
+}
+.lsky-line { position: absolute; left: 0; right: 0; border-top: 1px dashed color-mix(in oklch, var(--ink) 55%, transparent); pointer-events: none; }
+.lsky-line b { position: absolute; right: 0; bottom: 3px; padding: 1px 6px; border-radius: 5px; background: var(--bg); font-size: .64rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); }
+.lsky-line.cap b { bottom: auto; top: 3px; }
+.lsky figcaption { margin-top: 8px; font-size: .76rem; color: var(--ink-3); }
+
+/* Panel: figure key. */
+.lkey { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.lkey li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; padding: 12px; border-radius: var(--r); transition: background .2s; }
+.lkey li:hover { background: color-mix(in oklch, var(--bg-4) 60%, transparent); }
+.lkey .vt { width: 26px; height: 26px; margin: 0; border-width: 2px; font-size: 12px; }
+.lkey-t { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-weight: 800; font-size: 1.02rem; }
+.lkey-t span { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.lkey-d { margin-top: 3px; font-size: .88rem; line-height: 1.45; color: var(--ink-2); }
+
+/* Panel: the person behind the site. */
+.lperson { display: flex; align-items: center; gap: 18px; }
+.lperson img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg); box-shadow: 0 0 0 2px var(--accent); }
+.lperson-n { margin-top: 6px; font-family: var(--display); font-stretch: 68%; font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 1.4rem + 1.4vw, 2.7rem); line-height: .9; }
+.lchips { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 20px 0 0; }
+.lchips li { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line-2); font-size: .8rem; font-weight: 700; color: var(--ink-2); background: var(--bg-2); }
+
+/* Panel: does and doesn't. */
+.lcheck { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lcheck li { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: center; padding: 10px 12px; border-radius: var(--r-sm); background: var(--bg-2); border: 1px solid var(--line); font-weight: 700; font-size: .95rem; }
+.lcheck li::before { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: .8rem; font-weight: 900; }
+.lcheck .yes::before { content: "✓"; background: var(--up-soft); color: var(--up); }
+.lcheck .no::before { content: "✕"; background: var(--down-soft); color: var(--down); }
+
+/* Panel: ways to get in touch. */
+.lways { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lways a { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 14px; border-radius: var(--r); background: var(--bg-2); border: 1px solid var(--line); transition: border-color .2s, transform .25s var(--spring); }
+.lways a:hover { border-color: var(--ink-3); transform: translateX(3px); }
+.lways .arr { color: var(--accent-ink); }
+
+/* Sections: number and heading on the left (sticky), the text on the right; cards across the full width. */
+.lsplit { display: grid; gap: clamp(20px, 3vw, 32px); }
+@media (min-width: 1000px) {
+  .lsplit { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(40px, 6vw, 112px); align-items: start; }
+  .lsec-hd { position: sticky; top: calc(var(--hdr) + var(--band) + 32px); }
+  .lsplit.solo { grid-template-columns: minmax(0, 1fr); }
+  .lsplit.solo .lsec-hd { position: static; }
+}
+.lsec-hd { display: grid; gap: 18px; }
+.lsec-hd .h2 { max-width: 13ch; }
+.solo .lsec-hd .h2 { max-width: 24ch; }
+.solo .lsec-bd { display: none; }
+.lsec-n { display: flex; align-items: center; gap: 12px; font-size: .74rem; font-weight: 800; letter-spacing: .14em; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.lsec-n span { color: var(--accent-ink); }
+.lsec-n i { width: 56px; height: 1px; background: var(--line-2); }
+.lsec-bd { display: grid; gap: 24px; align-content: start; min-width: 0; }
+.lsec-bd .prose { max-width: 62ch; font-size: 1.08rem; line-height: 1.7; }
+.lsec-bd .prose > p:first-child { font-size: 1.2rem; line-height: 1.6; color: var(--ink); }
+.lsec-bd .prose .defs, .lsec-bd .defs { max-width: none; }
+.lsec-bd .faq { margin-top: 0; }
+.lwide { display: grid; gap: 24px; margin-top: clamp(32px, 4vw, 56px); }
+.lwide .ecards { margin-top: 0; }
+.lwide > .prose { max-width: 70ch; color: var(--ink-3); font-size: .95rem; }
+.eform { max-width: 760px; }
+@media (min-width: 640px) { .ecards.n4, .ecards.n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) {
+  .lwide .ecards.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lwide .ecards.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.lwide .ecard { padding: clamp(22px, 2.2vw, 30px); gap: 12px; background: linear-gradient(180deg, var(--bg-2), color-mix(in oklch, var(--bg-2) 60%, transparent)); }
+.lwide .ecard .h3 { font-size: 1.3rem; }
+.lwide .ecard::before { font-size: 3rem; margin-bottom: 8px; }
+.lwide .btns { margin-top: 4px; }

@@ -1,12 +1,18 @@
 ---
 // About, methodology, contact, policies and other information pages, rendered from their WordPress blocks.
-// Pages with anchors become numbered sections; policy pages (h2s only) get a sticky contents rail.
+// Pages with anchors are landing pages: a split hero with a panel on the right, then numbered sections with the
+// heading on the left and the text on the right, and card rows across the full width. Policy pages (h2s only) keep
+// a sticky contents rail.
 import Base from '../layouts/Base.astro';
 import Faqs from './Faqs.astro';
 import ContactForm from './ContactForm.astro';
 import Bars from './Bars.astro';
 import { faqLd } from '../lib/schema';
-import { defs, slugify } from '../lib/format';
+import { defs, slugify, short } from '../lib/format';
+import { totals, teamRows, playerRows } from '../lib/data';
+import { LEAGUE } from '../lib/league-figures';
+import { vt, VT_NAME, VT_ABOUT, type VT } from '../render/tags';
+import '../styles/editorial.css';
 
 interface Props { page: any; slug: string }
 const { page, slug } = Astro.props;
@@ -30,14 +36,92 @@ for (const b of rest) {
 }
 const faqs = blocks.filter((b) => b.type === 'faqs').flatMap((b) => b.items);
 const legal = !hasAnchors;
+// Text, questions and forms sit beside the heading; card rows (and whatever follows them) run the full width.
+const wideType = (b: any) => b.type === 'cards' || b.type === 'bars';
+const split = (s: Sec) => { const k = s.blocks.findIndex(wideType); if (k < 0) return [s.blocks, []]; const after = s.blocks.slice(k); return [[...s.blocks.slice(0, k), ...after.filter((b) => b.type === 'html')], after.filter((b) => b.type !== 'html')]; };
+
+// The hero panel, per page.
+const sec = (id: string) => sections.find((s) => s.id === id);
+const cardsOf = (id: string) => (sec(id)?.blocks.find((b) => b.type === 'cards')?.items || []) as any[];
+const panel = slug === 'methodology' ? 'key' : slug === 'who-runs-nba-salaries' ? 'person' : slug === 'how-we-use-ai' ? 'ai' : slug === 'contact' ? 'contact' : 'league';
+const payrolls = [...teamRows].sort((a, b) => b.payroll - a.payroll);
+const pmax = Math.max(...payrolls.map((t) => t.payroll), LEAGUE.apron2) * 1.04;
+const lineY = (v: number) => (100 - (v / pmax) * 100).toFixed(2);
+const top1 = playerRows[0];
+const vtOrder: VT[] = ['V', 'R', 'C', 'E'];
+const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries', C: 'Payrolls and cap shares', E: 'Net worth' };
 ---
 <Base meta={page.meta} ogImage={`/og/pages/${slug}.jpg`} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
-  <section class="ehero">
-    <div class="wrap">
-      <p class="eyebrow">{kicker || 'NBA Salaries'}</p>
-      <h1 class="h1" style="margin-top:16px">{h1}</h1>
-      {lede && <div class="lede" set:html={lede} />}
-      {pills.length > 0 && <nav class="pills" aria-label="On this page">{pills.map((p: any) => <a class="pill" href={p.href}>{p.text}</a>)}</nav>}
+  <section class:list={['ehero', !legal && 'lhero']}>
+    <div class:list={['wrap', !legal && 'lhero-in']}>
+      <div class="lhero-copy">
+        <p class="eyebrow">{kicker || 'NBA Salaries'}</p>
+        <h1 class="h1" style="margin-top:16px">{h1}</h1>
+        {lede && <div class="lede" set:html={lede} />}
+        {pills.length > 0 && <nav class="pills" aria-label="On this page">{pills.map((p: any, n: number) => <a class="pill jump" href={p.href}><span class="jump-n">{String(n + 1).padStart(2, '0')}</span>{p.text}</a>)}</nav>}
+      </div>
+      {!legal && (
+        <aside class:list={['lpanel', `lpanel-${panel}`]} aria-label="At a glance">
+          {panel === 'key' && (
+            <>
+              <p class="lpanel-k">How to read our figures</p>
+              <ul class="lkey">
+                {vtOrder.map((k) => (
+                  <li><Fragment set:html={vt(k)} /><div><p class="lkey-t">{VT_NAME[k]}<span>{vtFor[k]}</span></p><p class="lkey-d">{VT_ABOUT[k]}</p></div></li>
+                ))}
+              </ul>
+              <p class="lpanel-f">You will find these tags beside figures across the site.</p>
+            </>
+          )}
+          {panel === 'league' && (
+            <>
+              <p class="lpanel-k">The league at a glance, 2026-27</p>
+              <dl class="lstats">
+                <div><dt>Players tracked</dt><dd>{totals.players}</dd></div>
+                <div><dt>Team payrolls</dt><dd>{teamRows.length}</dd></div>
+                <div><dt>League payroll</dt><dd>{short(totals.payroll, 1)}</dd></div>
+                <div><dt>Top salary</dt><dd>{short(top1.salary || 0, 1)}</dd></div>
+              </dl>
+              <figure class="lsky">
+                <div class="lsky-plot">
+                  {payrolls.map((t, n) => <span style={`--team:${t.accent};--h:${((t.payroll / pmax) * 100).toFixed(2)}%;--i:${n}`} title={`${t.name}: ${short(t.payroll)}`}></span>)}
+                  <i class="lsky-line" style={`top:${lineY(LEAGUE.tax)}%`}><b>Tax line</b></i>
+                  <i class="lsky-line cap" style={`top:${lineY(LEAGUE.cap)}%`}><b>Salary cap</b></i>
+                </div>
+                <figcaption>All 30 payrolls, highest to lowest</figcaption>
+              </figure>
+            </>
+          )}
+          {panel === 'person' && (
+            <>
+              <div class="lperson">
+                <img src="/img/dan-sweeting-320.avif" srcset="/img/dan-sweeting-160.avif 160w, /img/dan-sweeting-320.avif 320w" sizes="120px" alt="Dan Sweeting" width="320" height="320" />
+                <div><p class="lpanel-k" style="margin:0">Founder and editor</p><p class="lperson-n">Dan Sweeting</p></div>
+              </div>
+              <ul class="lchips"><li>Independent</li><li>Based in the UK</li><li>Started in 2026</li><li>Also runs F1 Salaries</li></ul>
+              <dl class="lstats lstats-sm">
+                <div><dt>Players tracked</dt><dd>{totals.players}</dd></div>
+                <div><dt>Team payrolls</dt><dd>{teamRows.length}</dd></div>
+              </dl>
+            </>
+          )}
+          {panel === 'ai' && (
+            <>
+              <p class="lpanel-k">{sec('coverage')?.title}</p>
+              <ul class="lcheck">{cardsOf('coverage').map((c) => <li class="yes">{c.title}</li>)}</ul>
+              <p class="lpanel-k" style="margin-top:22px">{sec('standards')?.title}</p>
+              <ul class="lcheck">{cardsOf('standards').map((c) => <li class="no">{c.title}</li>)}</ul>
+            </>
+          )}
+          {panel === 'contact' && (
+            <>
+              <p class="lpanel-k">{sec('helpful')?.title || 'We can help with'}</p>
+              <ul class="lways">{cardsOf('helpful').map((c, n) => <li><a href="#contact-message"><span class="jump-n">{String(n + 1).padStart(2, '0')}</span><b>{c.title}</b><span class="arr" aria-hidden="true">→</span></a></li>)}</ul>
+              <a class="btn" href="#contact-message" style="margin-top:18px;width:100%">Send a message <span class="arr" aria-hidden="true">→</span></a>
+            </>
+          )}
+        </aside>
+      )}
     </div>
   </section>
   {legal ? (
@@ -56,32 +140,38 @@ const legal = !hasAnchors;
         </aside>
       </div>
     </div>
-  ) : sections.map((s, n) => (
-    <section class="sec" id={s.id || undefined}>
-      <div class="wrap">
-        <div class="sec-hd rv">
-          <p class="eyebrow">{String(n + 1).padStart(2, '0')}</p>
-          {s.title && <h2 class="h2">{s.title}</h2>}
+  ) : sections.map((s, n) => {
+    const [side, wide] = split(s);
+    const render = (b: any) =>
+      b.type === 'html' ? <div class="prose rv" set:html={defs(b.html)} />
+      : b.type === 'cards' ? (
+        <div class:list={['ecards', `n${b.items.length}`]}>{b.items.map((c: any) => (
+          <article class="ecard rv">
+            {c.eyebrow && <p class="eyebrow">{c.eyebrow}</p>}
+            <h3 class="h3">{c.href ? <a href={c.href}>{c.title}</a> : c.title}</h3>
+            <div set:html={c.html} />
+          </article>
+        ))}</div>
+      )
+      : b.type === 'faqs' ? <Faqs items={b.items} />
+      : b.type === 'buttons' ? <div class="btns rv">{b.items.map((x: any, k: number) => <a class:list={['btn', k > 0 && 'btn-ghost']} href={x.href}>{x.text} <span class="arr" aria-hidden="true">→</span></a>)}</div>
+      : b.type === 'form' ? <div class="eform"><ContactForm id={b.id} /></div>
+      : b.type === 'bars' ? <Bars title={b.title} items={b.items} note={b.note} />
+      : null;
+    return (
+      <section class="sec lsec" id={s.id || undefined}>
+        <div class="wrap">
+          <div class:list={['lsplit', !side.length && 'solo']}>
+            <header class="lsec-hd rv">
+              <p class="lsec-n"><span>{String(n + 1).padStart(2, '0')}</span><i></i>{String(sections.length).padStart(2, '0')}</p>
+              {s.title && <h2 class="h2">{s.title}</h2>}
+            </header>
+            <div class="lsec-bd">{side.map(render)}</div>
+          </div>
+          {wide.length > 0 && <div class="lwide">{wide.map(render)}</div>}
         </div>
-        {s.blocks.map((b) =>
-          b.type === 'html' ? <div class="prose rv" style="margin-top:12px" set:html={defs(b.html)} />
-          : b.type === 'cards' ? (
-            <div class="ecards">{b.items.map((c: any) => (
-              <article class="ecard rv">
-                {c.eyebrow && <p class="eyebrow">{c.eyebrow}</p>}
-                <h3 class="h3">{c.href ? <a href={c.href}>{c.title}</a> : c.title}</h3>
-                <div set:html={c.html} />
-              </article>
-            ))}</div>
-          )
-          : b.type === 'faqs' ? <Faqs items={b.items} />
-          : b.type === 'buttons' ? <div class="btns" style="margin-top:28px">{b.items.map((x: any, k: number) => <a class:list={['btn', k > 0 && 'btn-ghost']} href={x.href}>{x.text} <span class="arr" aria-hidden="true">→</span></a>)}</div>
-          : b.type === 'form' ? <div style="margin-top:20px;max-width:760px"><ContactForm id={b.id} /></div>
-          : b.type === 'bars' ? <Bars title={b.title} items={b.items} note={b.note} />
-          : null
-        )}
-      </div>
-    </section>
-  ))}
+      </section>
+    );
+  })}
 </Base>
 {legal && <script src="../scripts/toc.ts"></script>}

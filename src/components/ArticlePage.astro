@@ -1,69 +1,94 @@
 ---
 import Crumbs from './Crumbs.astro';
-// A long-form article: cover, key takeaways, body with a sticky contents rail, "summarise with AI", author, CTA.
+// A long-form article: a centred masthead over the scorecard cover, then the story with a sticky rail on the right
+// (contents with reading progress, and the top salaries). Key takeaways open the story as a numbered brief.
 import Base from '../layouts/Base.astro';
-import Icon from './Icon.astro';
 import { dropComments } from '../lib/schema';
-import { playerRows } from '../lib/data';
+import { playerRows, totals, shortTeam } from '../lib/data';
 import { short } from '../lib/format';
+import '../styles/article.css';
 
 interface Props { a: any; meta: any }
 const { a, meta } = Astro.props;
 const m = { ...meta, ld: dropComments(meta.ld) };
 const pub = new Date(a.published), mod = new Date(a.modified);
-const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const cover = a.cover;
 const base = cover.src.replace(/\.jpg$/, '');
 const top = playerRows.slice(0, 5);
+const author = a.author === 'Dan' ? 'Dan Sweeting' : a.author;
+const mins = String(a.readTime).match(/\d+/)?.[0];
+// Figures in the takeaways stand out: dollar amounts, percentages and counts.
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const mark = (s: string) => esc(s).replace(/\$\d[\d,]*(?:\.\d+)?(?:\s?(?:million|billion)|[MB])?|\d+(?:\.\d+)?%|\b(?:a third|half|ten|\d{3})\b(?= players| of)/gi, (x) => `<b>${x}</b>`);
+// Tables scroll inside their own frame on small screens and fill the column on large ones.
+const body = String(a.body).replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>');
+const toc = a.toc.items as { href: string; text: string }[];
 ---
 <Base meta={m} ogImage={`/og/articles/${a.slug}.jpg`} ogAlt={a.title} preload={[{ href: `/img/a/${a.slug}-800.avif`, as: 'image', type: 'image/avif' }]}>
-  <article>
-    <header class="ehero">
-      <div class="wrap-narrow">
+  <article class="art">
+    <header class="ahero">
+      <div class="wrap ahero-in">
         <Crumbs items={[{ href: '/articles/', label: 'Articles' }, { label: a.title }]} />
-        <h1 class="h1" style="margin-top:18px;max-width:18ch">{a.title}</h1>
-        <p class="lede">{a.excerpt}</p>
-        <ul class="byline">
-          <li><img src={a.authorBox.avatar} alt="" width="32" height="32" />By {a.author}</li>
-          <li><time datetime={a.published}>{fmt(pub)}</time></li>
-          {mod > pub && <li>Updated <time datetime={a.modified}>{fmt(mod)}</time></li>}
-          <li>{a.readTime}</li>
-        </ul>
+        <h1 class="ahero-h">{a.title}</h1>
+        <p class="ahero-lede">{a.excerpt}</p>
+        <div class="ahero-meta">
+          <a class="ahero-by" href="/who-runs-nba-salaries/">
+            <img src={a.authorBox.avatar} alt="" width="40" height="40" />
+            <span><b>{author}</b><small>Founder and editor</small></span>
+          </a>
+          <dl class="ahero-dl">
+            <div><dt>Published</dt><dd><time datetime={a.published}>{fmt(pub)}</time></dd></div>
+            {mod > pub && <div><dt>Updated</dt><dd><time datetime={a.modified}>{fmt(mod)}</time></dd></div>}
+            {mins && <div><dt>Read</dt><dd>{mins} min</dd></div>}
+          </dl>
+        </div>
       </div>
     </header>
-    <div class="wrap">
+    <div class="wrap art-wrap">
       <figure class="article-cover">
         <picture>
-          <source type="image/avif" srcset={`/img/a/${a.slug}-800.avif 800w, /img/a/${a.slug}-1600.avif 1600w`} sizes="(min-width: 1320px) 1240px, 100vw" />
-          <img src={cover.src} srcset={`${base}-768x384.jpg 768w, ${base}-1536x768.jpg 1536w, ${cover.src} 1600w`} sizes="(min-width: 1320px) 1240px, 100vw" width={cover.width} height={cover.height} alt={cover.alt} fetchpriority="high" />
+          <source type="image/avif" srcset={`/img/a/${a.slug}-800.avif 800w, /img/a/${a.slug}-1600.avif 1600w`} sizes="(min-width: 1280px) 1200px, 100vw" />
+          <img src={cover.src} srcset={`${base}-768x384.jpg 768w, ${base}-1536x768.jpg 1536w, ${cover.src} 1600w`} sizes="(min-width: 1280px) 1200px, 100vw" width={cover.width} height={cover.height} alt={cover.alt} fetchpriority="high" />
         </picture>
       </figure>
     </div>
-    <div class="sec sec-tight" style="padding-top:0">
-      <div class="wrap with-side">
-        <div class="wrap-narrow" style="margin:0;width:auto;max-width:760px">
-          <aside class="takeaways"><h2 class="eyebrow">{a.takeaways.heading}</h2><ul>{a.takeaways.items.map((t: string) => <li>{t}</li>)}</ul></aside>
-          <div class="prose article-body" style="margin-top:36px;max-width:none" set:html={a.body} />
-          <aside class="card" style="margin-top:40px">
-            <h2 class="h3">{a.ai.heading}</h2>
-            <p class="muted small" style="margin-top:6px">{a.ai.intro}</p>
-            <div class="ai-row">{a.ai.links.map((l: any) => <a class="pill" href={l.href} target="_blank" rel="noopener nofollow">{l.name}<Icon name="external" /></a>)}</div>
-          </aside>
-          <aside class="author card" style="margin-top:16px">
-            <img src={a.authorBox.avatar} alt="" width="64" height="64" loading="lazy" />
-            <div><p class="eyebrow">{a.authorBox.kicker}</p><p class="h3" style="margin-top:6px">{a.authorBox.name}</p><p class="muted small" style="margin-top:6px">{a.authorBox.bio}</p><a class="side-more" href={a.authorBox.link.href}>{a.authorBox.link.text} <span class="arr" aria-hidden="true">→</span></a></div>
-          </aside>
-        </div>
-        <aside class="side">
-          <nav class="side-card" aria-label={a.toc.heading}><p class="side-t">{a.toc.heading}</p><div class="toc">{a.toc.items.map((t: any) => <a href={t.href}>{t.text}</a>)}</div></nav>
-          <div class="side-card">
-            <p class="side-t">Top salaries, 2026-27</p>
-            {top.map((p) => <a class="side-row" href={`/players/${p.slug}/`} style={`--team:${p.accent}`}><span class="rk">{p.rank}</span><span class="av"><img src={`/img/p/${p.nba}-t.avif`} alt="" width="36" height="36" loading="lazy" /></span><span><b>{p.name}</b><small>{p.teamName}</small></span><span class="v">{short(p.salary || 0)}</span></a>)}
-            <a class="side-more" href="/">All 519 salaries <span class="arr" aria-hidden="true">→</span></a>
-          </div>
-          <p class="xs faint">{a.railNote}</p>
-        </aside>
+    <div class="wrap art-wrap art-grid">
+      <div class="art-main">
+        <section class="brief" aria-labelledby="brief-h">
+          <header class="brief-hd">
+            <h2 id="brief-h" class="brief-t">{a.takeaways.heading}</h2>
+            <p class="brief-n">{a.takeaways.items.length} points</p>
+          </header>
+          <ol class="brief-l">{a.takeaways.items.map((t: string) => <li><span set:html={mark(t)} /></li>)}</ol>
+        </section>
+        <details class="toc-m">
+          <summary><span>{a.toc.heading}</span><small>{toc.length} sections</small></summary>
+          <ol class="toc toc-n">{toc.map((t) => <li><a href={t.href}>{t.text}</a></li>)}</ol>
+        </details>
+        <div class="prose article-body" set:html={body} />
       </div>
+      <aside class="art-side" aria-label="More on this story">
+        <nav class="rail rail-toc" aria-label={a.toc.heading}>
+          <div class="rail-hd"><p class="side-t">{a.toc.heading}</p><span class="rail-pct" data-read-pct>0%</span></div>
+          <span class="rail-bar" aria-hidden="true"><i data-read-bar></i></span>
+          <ol class="toc toc-n">{toc.map((t) => <li><a href={t.href}>{t.text}</a></li>)}</ol>
+        </nav>
+        <div class="rail">
+          <p class="side-t">Top salaries, 2026-27</p>
+          <ol class="rail-top">
+            {top.map((p) => (
+              <li><a href={`/players/${p.slug}/`} style={`--team:${p.accent}`}>
+                <span class="rk">{p.rank}</span>
+                <span class="av"><img src={`/img/p/${p.nba}-t.avif`} alt="" width="36" height="36" loading="lazy" /></span>
+                <span class="nm"><b>{p.name}</b><small>{shortTeam(p.teamName)}</small></span>
+                <span class="v">{short(p.salary || 0)}</span>
+              </a></li>
+            ))}
+          </ol>
+          <a class="side-more" href="/">All {totals.players} salaries <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </aside>
     </div>
     <section class="sec sec-tight">
       <div class="wrap">

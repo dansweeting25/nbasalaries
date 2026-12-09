@@ -1,0 +1,7 @@
+---
+// One figure tag (see src/render/tags.ts).
+import { vt, type VT as Kind } from '../render/tags';
+interface Props { t: Kind }
+const { t } = Astro.props;
+---
+<Fragment set:html={vt(t)} />
