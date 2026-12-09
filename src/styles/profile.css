@@ -298,17 +298,17 @@
 .fut ol li.me { background: color-mix(in oklch, var(--team) 22%, var(--bg-2)); font-weight: 700; }
 .fut ol img { width: 22px; height: 22px; }
 .fut ol b { font-variant-numeric: tabular-nums; }
-.rank { display: grid; gap: 4px; }
-.rank a { display: grid; grid-template-columns: 26px 30px minmax(110px, 200px) 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; transition: background .2s; font-size: .9rem; }
+.rank { display: grid; grid-template-columns: 26px 30px minmax(110px, 200px) 1fr auto; gap: 4px 10px; }
+.rank a { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: center; padding: 8px 10px; border-radius: 10px; transition: background .2s; font-size: .9rem; }
 .rank a:hover { background: var(--bg-3); }
 .rank a.me { background: var(--bg-3); outline: 1px solid var(--team-ink); }
 .rank .rk { color: var(--ink-3); font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
 .rank img { width: 30px; height: 30px; }
 .rank .nm { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.rank .bar { height: 8px; border-radius: 8px; background: var(--bg-4); overflow: hidden; }
-.rank .bar i { display: block; height: 100%; width: var(--w); background: var(--team-ink); border-radius: inherit; transform-origin: left; }
+.rank .rbar { height: 8px; border-radius: 8px; background: var(--bg-4); overflow: hidden; }
+.rank .rbar i { display: block; height: 100%; width: var(--w); background: var(--team-ink); border-radius: inherit; transform-origin: left; }
 .rank .v { display: flex; gap: 8px; align-items: center; justify-content: end; font-variant-numeric: tabular-nums; font-weight: 700; }
-@media (max-width: 700px) { .rank a { grid-template-columns: 22px 26px 1fr auto; } .rank .bar { display: none; } .rank .v .chg { display: none; } }
+@media (max-width: 700px) { .rank { grid-template-columns: 22px 26px minmax(0, 1fr) auto; } .rank .rbar { display: none; } .rank .v .chg { display: none; } }
 .refs { columns: 2 260px; gap: 24px; font-size: .85rem; padding-left: 1.2em; }
 .refs li { break-inside: avoid; margin-bottom: 6px; color: var(--ink-3); }
 .refs a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
@@ -356,3 +356,7 @@
 .div-list .v b { font-family: var(--display); font-stretch: 70%; font-weight: 900; font-size: 1.35rem; font-variant-numeric: tabular-nums; }
 .pill { flex: none; padding: 3px 10px; border-radius: 999px; background: var(--bg-3); border: 1px solid var(--line); font-size: .74rem; font-weight: 700; color: var(--ink-2); }
 .explain > summary { font-size: .95rem; }
+
+/* Position archives */
+.more-row { display: flex; justify-content: center; margin-top: 20px; }
+.tcard img.tcard-av { border-radius: 50%; object-fit: cover; background: color-mix(in oklch, var(--team) 30%, var(--bg-3)); }

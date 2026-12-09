@@ -15,8 +15,8 @@ import Faqs from './Faqs.astro';
 import '../styles/directory.css';
 import { faqLd } from '../lib/schema';
 import { totals, playerList, teamList } from '../lib/data';
-import { SITE } from '../lib/site';
-import { usd } from '../lib/format';
+import { SITE, LEAGUE } from '../lib/site';
+import { usd, short } from '../lib/format';
 
 interface Props { page: any; mode: 'players' | 'teams'; og: string }
 const { page, mode, og } = Astro.props;
@@ -42,6 +42,14 @@ const lineups = teamMode ? [] : [
   { label: 'West', slugs: fiveOf(playerList.filter((p: any) => p.conference === 'Western')) },
   { label: '25 & under', slugs: fiveOf(playerList.filter((p: any) => Number(p.age) <= 25)) },
 ];
+const paidList = playerList.filter((p: any) => p.salary != null);
+const pulseStats: [string, string][] = teamMode ? [] : [
+  ...stats.map(([l, v]) => [l.replace(/ (Salary|Payroll)$/, ''), v] as [string, string]),
+  ['Top salary', short(paidList[0]?.salary || 0)],
+  ['Paid $40M or more', String(paidList.filter((p: any) => p.salary >= 40e6).length)],
+  ['Teams over the tax', `${teamList.filter((t: any) => t.payroll > LEAGUE.tax).length} of 30`],
+  ['Salary cap', short(LEAGUE.cap)],
+];
 const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString().slice(0, 10) : undefined;
 ---
 <Base meta={page.meta} ogImage={og} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
@@ -56,6 +64,12 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
           <a class="btn" href={teamMode ? '/compare/?type=teams' : '/compare/'}>{teamMode ? 'Compare teams' : 'Compare players'} <span class="arr" aria-hidden="true">→</span></a>
           {updated && <p class="updated">Updated <time datetime={updatedIso}>{updated.date}</time></p>}
         </div>
+        {!teamMode && (
+          <nav class="pos-sw" aria-label="Salaries by position">
+            <span>By position</span>
+            <a class="pill" href="/positions/guards/">Guards</a><a class="pill" href="/positions/forwards/">Forwards</a><a class="pill" href="/positions/centers/">Centers</a>
+          </nav>
+        )}
       </div>
       {teamMode ? (
         <div class="hs">
@@ -74,7 +88,22 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
         </div>
       )}
     </div>
-    {!teamMode && stats.length > 0 && <div class="wrap"><dl class="hs-grid hs-row">{stats.map(([l, v]) => <div><dt>{l.replace(/ (Salary|Payroll)$/, '')}</dt><dd>{v}</dd></div>)}</dl></div>}
+    {!teamMode && (
+      <div class="wrap">
+        <div class="pulse" data-live data-rate={(totals.salary / (365 * 86400)).toFixed(4)} data-cents="false">
+          <div class="pulse-c">
+            <span class="stat-l">Paid to NBA players since you arrived</span>
+            <output data-arrival>$0</output>
+            <small>{totals.players} salaries spread over 365 days: about {usd(totals.salary / (365 * 86400))} every second</small>
+          </div>
+          <div class="pulse-m" aria-label="League salary figures">
+            <ul class="pulse-track">
+              {[0, 1].map((k) => pulseStats.map(([l, v]) => <li aria-hidden={k ? 'true' : undefined}><span>{l}</span><b>{v}</b></li>))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    )}
   </section>
   {!teamMode && <Tape />}
   <div class="sec sec-tight"><div class="wrap"><Directory mode={mode} /></div></div>
@@ -106,3 +135,4 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
     );
   })}
 </Base>
+<script src="../scripts/live.ts"></script>

@@ -4,6 +4,8 @@ import { pages, playerList, teamList, teamBySlug, strip } from '../../lib/data';
 import { INFO_PAGES, SITE } from '../../lib/site';
 import { usd } from '../../lib/format';
 import { renderCard, type Card } from '../../lib/og';
+import { POSITIONS, positionData } from '../../lib/positions';
+import { short } from '../../lib/format';
 
 const season = SITE.season;
 const clip = (s: string, n = 150) => (s.length > n ? s.slice(0, s.lastIndexOf(' ', n)).replace(/[,;:]$/, '') + '…' : s);
@@ -21,6 +23,12 @@ export function getStaticPaths() {
   out.push({ params: { path: 'home.jpg' }, props: { card: pageCard('index', { kicker: `${season} season`, images: top.map((p) => `/img/p/${p.nba}-640.avif`) }) } });
   out.push({ params: { path: 'teams.jpg' }, props: { card: pageCard('teams', { kicker: `${season} season`, logos: teamList.map((t) => `/img/t/${t.nbaTeamId}.svg`) }) } });
   out.push({ params: { path: 'pages/compare.jpg' }, props: { card: { kind: 'page', kicker: 'Head to head', title: 'Compare NBA Salaries', text: 'Put any two players or teams side by side: salary, cap share, contract and career earnings.', season, images: top.slice(0, 2).map((p) => `/img/p/${p.nba}-640.avif`) } as Card } });
+  for (const pos of POSITIONS) {
+    const d = positionData(pos);
+    out.push({ params: { path: `pages/positions-${pos.slug}.jpg` }, props: { card: { kind: 'page', kicker: `${season} season`, title: `NBA ${pos.one[0].toUpperCase() + pos.one.slice(1)} Salaries`,
+      text: `${d.paid.length} ${pos.many.toLowerCase()} ranked by salary: ${short(d.total)} combined, led by ${d.paid[0]?.name} on ${short(d.paid[0]?.salary || 0)}.`, season,
+      images: d.paid.slice(0, 3).filter((p) => p.nba).map((p) => `/img/p/${p.nba}-640.avif`) } as Card } });
+  }
   for (const slug of [...INFO_PAGES, 'articles']) if (pages[slug]) out.push({ params: { path: `pages/${slug}.jpg` }, props: { card: pageCard(slug) } });
   for (const p of playerList) {
     const t = teamBySlug[p.team];

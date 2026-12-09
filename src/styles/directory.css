@@ -235,3 +235,18 @@
 .hero-court { min-width: 0; }
 .hs-row { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: clamp(24px, 3vw, 40px); border-top: 2px solid var(--ink); }
 @media (min-width: 760px) { .hs-row { grid-template-columns: repeat(4, minmax(0, 1fr)); } .hs-row div:nth-child(n) { padding: 12px 16px; border-right: 1px solid var(--line); } .hs-row div:first-child { padding-left: 0; } .hs-row div:last-child { border-right: 0; } }
+/* Live counter beside a slow carousel of league figures */
+.pulse { display: grid; margin-top: clamp(24px, 3vw, 40px); border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--bg-2); overflow: hidden; }
+@media (min-width: 900px) { .pulse { grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); } }
+.pulse-c { display: grid; gap: 4px; padding: 16px 20px; background: radial-gradient(120% 140% at 0% 0%, color-mix(in oklch, var(--accent) 18%, transparent), transparent 70%); border-bottom: 1px solid var(--line); }
+@media (min-width: 900px) { .pulse-c { border-bottom: 0; border-right: 1px solid var(--line); } }
+.pulse-c output { font-family: var(--display); font-stretch: 66%; font-weight: 900; font-size: clamp(2rem, 1.4rem + 2vw, 2.8rem); line-height: 1; color: var(--up); font-variant-numeric: tabular-nums; }
+.pulse-c small { font-size: .76rem; color: var(--ink-3); }
+.pulse-m { display: flex; align-items: center; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.pulse-track { list-style: none; margin: 0; padding: 14px 0; display: flex; width: max-content; }
+.pulse-track li { display: grid; gap: 2px; padding: 0 28px; border-right: 1px solid var(--line); }
+.pulse-track span { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
+.pulse-track b { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.1rem); line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) { .pulse-track { animation: pulse-run 48s linear infinite; } .pulse-m:hover .pulse-track { animation-play-state: paused; } }
+@media (prefers-reduced-motion: reduce) { .pulse-track { flex-wrap: wrap; width: auto; } .pulse-track li[aria-hidden] { display: none; } }
+@keyframes pulse-run { to { transform: translateX(-50%); } }

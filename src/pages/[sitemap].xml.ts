@@ -3,6 +3,7 @@
 import type { APIRoute } from 'astro';
 import { pages, players, teams, articles, playerList } from '../lib/data';
 import { INFO_PAGES, SITE } from '../lib/site';
+import { POSITIONS } from '../lib/positions';
 
 type Entry = { loc: string; lastmod?: string; image?: string };
 const abs = (p: string) => new URL(p, SITE.url).href;
@@ -15,7 +16,8 @@ const nba = Object.fromEntries(playerList.map((p) => [p.slug, p.nba]));
 const MAPS: Record<string, () => Entry[]> = {
   'page-sitemap': () => [...['index', ...INFO_PAGES, 'articles'].filter((s) => pages[s]).map((s) => ({
     loc: abs(s === 'index' ? '/' : `/${s}/`), lastmod: modified(pages[s].meta),
-  })), { loc: abs('/compare/'), lastmod: modified(pages.index?.meta) }],
+  })), { loc: abs('/compare/'), lastmod: modified(pages.index?.meta) },
+  ...POSITIONS.map((x) => ({ loc: abs(`/positions/${x.slug}/`), lastmod: modified(pages.index?.meta) }))],
   'post-sitemap': () => Object.values(articles).map((a: any) => ({
     loc: abs(`/${a.slug}/`), lastmod: a.modified || modified(a.meta), image: a.cover ? abs(`/img/a/${a.slug}-1600.avif`) : undefined,
   })),

@@ -298,7 +298,7 @@ const faqItems = t.faq?.items || [];
             <span class="rk">{i + 1}</span>
             <img src={`/img/t/${pt.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />
             <span class="nm">{pt.name}</span>
-            <span class="bar meter-rv"><i style={`--w:${r.bar}%`}></i></span>
+            <span class="rbar meter-rv"><i style={`--w:${r.bar}%`}></i></span>
             <span class="v">{r.value}<Fragment set:html={chip(r.change)} /></span>
           </a>
         ); })}

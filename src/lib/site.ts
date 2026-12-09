@@ -34,6 +34,9 @@ export const FOOTER = {
   explore: [
     { href: '/', label: 'Player salaries' },
     { href: '/teams/', label: 'Team payrolls' },
+    { href: '/positions/guards/', label: 'Guard salaries' },
+    { href: '/positions/forwards/', label: 'Forward salaries' },
+    { href: '/positions/centers/', label: 'Center salaries' },
     { href: '/articles/', label: 'Articles' },
     { href: '/methodology/', label: 'Methodology' },
     { href: '/contact/', label: 'Contact' },

@@ -47,7 +47,7 @@ export function playerRow(r: PlayerRow, opts: { lazy?: boolean; uid?: string } =
     + `<td class="rk">${r.rank}</td>`
     + `<th scope="row"><a class="who" href="${href}"><span class="av"><img src="${headshot(r.nba)}" width="44" height="44" alt=""${lazy} decoding="async"></span><span class="nm">${esc(r.name)}<small>${r.teamLogo ? `<span class="tm-m"><img src="${teamLogo(r.teamLogo)}" width="16" height="16" alt=""${lazy}><span class="sr">${esc(r.teamName)}, </span></span>` : ''}${esc(r.posShort)}${r.age ? ' · Age ' + esc(r.age) : ''}</small></span></a></th>`
     + `<td class="c-md"><a class="tm" href="/teams/${esc(r.team)}/" title="${esc(r.teamName)}"><img src="${teamLogo(r.teamLogo)}" width="24" height="24" alt=""${lazy}><span>${esc(r.teamName)}</span></a></td>`
-    + `<td class="n"><div class="money"><b>${r.salary != null ? '$' + r.salary.toLocaleString('en-US') : '—'}</b>${chip(r.changeChip)}</div></td>`
+    + `<td class="n"><div class="money"><b>${r.salary != null ? '$' + r.salary.toLocaleString('en-US') : '<span class="muted-cell">n/a</span>'}</b>${chip(r.changeChip)}</div></td>`
     + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${esc(r.cap)}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${pct(r.cap)}%"></i></div></div></td>`
     + `<td class="c-lg n">${esc(r.age)}</td>`
     + `<td class="c-lg">${esc(r.through)}${opt}</td>`

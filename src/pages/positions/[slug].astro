@@ -1,0 +1,125 @@
+---
+// Position archives: every guard, forward or center ranked by salary. The hero pages through the top 30 on the
+// court five at a time; the table below lists the whole position.
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Lineup from '../../components/Lineup.astro';
+import Carousel from '../../components/Carousel.astro';
+import '../../styles/profile.css';
+import '../../styles/directory.css';
+import { playerRows, teamBySlug } from '../../lib/data';
+import { POSITIONS, positionData, positionIntro, positionMeta, type Position } from '../../lib/positions';
+import { playerRow, PLAYER_HEAD } from '../../render/rows';
+import { short } from '../../lib/format';
+import { SITE } from '../../lib/site';
+
+export function getStaticPaths() {
+  return POSITIONS.map((pos) => ({ params: { slug: pos.slug }, props: { pos } }));
+}
+const { pos } = Astro.props as { pos: Position };
+const d = positionData(pos);
+const meta = positionMeta(pos);
+const intro = positionIntro(pos);
+const top = d.paid.slice(0, 30).map((p: any) => p.slug);
+const lineups = Array.from({ length: Math.ceil(top.length / 5) }, (_, i) => ({
+  label: `#${i * 5 + 1} to #${Math.min(i * 5 + 5, top.length)}`,
+  slugs: top.slice(i * 5, i * 5 + 5),
+  tags: top.slice(i * 5, i * 5 + 5).map((_: string, j: number) => `#${i * 5 + j + 1}`),
+}));
+// Table rows: league rows re-ranked within the position.
+const bySlug = Object.fromEntries(playerRows.map((r) => [r.slug, r]));
+const rows = d.all.map((p: any, i: number) => ({ ...bySlug[p.slug], rank: i + 1 })).filter((r: any) => r.slug);
+const SHOW = 50;
+const lead = d.paid[0];
+const accent = lead ? teamBySlug[lead.team]?.accent : undefined;
+const others = POSITIONS.filter((x) => x.slug !== pos.slug);
+const teamMax = d.teams[0]?.[1] || 1;
+---
+<Base meta={meta} ogImage={`/og/pages/positions-${pos.slug}.jpg`} ogAlt={`NBA ${pos.one} salaries card`} team={accent}>
+  <section class="phero thero">
+    <div class="wrap phero-grid">
+      <div class="phero-copy">
+        <Crumbs items={[{ href: '/', label: 'Players' }, { label: pos.many }]} />
+        <h1 class="h1"><span class="first">NBA {pos.one[0].toUpperCase() + pos.one.slice(1)}</span> Salaries {SITE.season}</h1>
+        <p class="pmeta"><span>{d.paid.length} {pos.many.toLowerCase()}</span><span>{d.share.toFixed(1)}% of player salaries</span></p>
+        <div class="phero-pay">
+          <p class="pay"><span class="pay-v">{short(d.total)}</span><span class="pay-tag">combined {SITE.season}</span></p>
+          <ul class="pay-facts">
+            <li><b>{short(d.avg)}</b><span>average</span></li>
+            <li><b>{short(d.median)}</b><span>median</span></li>
+            {lead && <li><b>{short(lead.salary)}</b><span>top salary</span></li>}
+          </ul>
+        </div>
+        <p class="intro" set:html={intro} />
+        <nav class="pos-sw" aria-label="Other positions">
+          <span>Also see</span>
+          {others.map((x) => <a class="pill" href={`/positions/${x.slug}/`}>{x.many}</a>)}
+        </nav>
+      </div>
+      <div class="thero-court">
+        <Lineup pager lineups={lineups} label={`Highest-paid ${pos.many.toLowerCase()}`} eager />
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ranked">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <h2 class="h2">Every NBA {pos.one} ranked by salary</h2>
+        <div class="prose"><p>All {d.all.length} {pos.many.toLowerCase()} on NBA rosters for {SITE.season}, highest paid first. Tap a row for the contract details.</p></div>
+      </div>
+      <div class="tbl" data-more-wrap><div class="tbl-x">
+        <table class="dt">
+          <caption class="sr">NBA {pos.one} salaries, {SITE.season}</caption>
+          <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}</th>)}</tr></thead>
+          <Fragment set:html={rows.slice(0, SHOW).map((r: any) => playerRow(r, { lazy: true })).join('')} />
+          {rows.length > SHOW && <Fragment set:html={rows.slice(SHOW).map((r: any) => playerRow(r, { lazy: true }).replace('<tbody', '<tbody hidden data-more')).join('')} />}
+        </table>
+      </div></div>
+      {rows.length > SHOW && <p class="more-row"><button class="btn" type="button" data-more-btn>Show all {rows.length} {pos.many.toLowerCase()}</button></p>}
+    </div>
+  </section>
+
+  <section class="sec" id="teams">
+    <div class="wrap">
+      <div class="sec-hd rv">
+        <h2 class="h2">Which teams spend most on {pos.many.toLowerCase()}</h2>
+        <div class="prose"><p>Combined {SITE.season} salary of each team's {pos.many.toLowerCase()}.</p></div>
+      </div>
+      <div class="rank">
+        {d.teams.map(([slug, v], i) => { const t = teamBySlug[slug]; return t && (
+          <a href={`/teams/${slug}/`} style={`--team:${t.accent}`}>
+            <span class="rk">{i + 1}</span>
+            <img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />
+            <span class="nm">{t.name}</span>
+            <span class="rbar meter-rv"><i style={`--w:${((v / teamMax) * 100).toFixed(1)}%`}></i></span>
+            <span class="v">{short(v)}</span>
+          </a>
+        ); })}
+      </div>
+    </div>
+  </section>
+
+  <Carousel id="positions" heading="Browse by position" cta={{ href: '/', text: 'All NBA salaries' }}>
+    {POSITIONS.map((x) => { const xd = positionData(x); const xl = xd.paid[0]; const xt = xl && teamBySlug[xl.team]; return (
+      <div class:list={['tcard', x.slug === pos.slug && 'is-current']} style={xt ? `--team:${xt.accent}` : undefined}>
+        {xl?.nba ? <img src={`/img/p/${xl.nba}-t.avif`} alt="" width="64" height="64" loading="lazy" class="tcard-av" /> : <img src="/img/player.svg" alt="" width="64" height="64" loading="lazy" />}
+        <b>{x.many}</b><span class="stat-v">{short(xd.total)}</span><small>{xd.paid.length} players · led by {xl?.name}</small>
+        <a class="go" href={`/positions/${x.slug}/`} aria-label={`NBA ${x.one} salaries`}></a>
+      </div>
+    ); })}
+  </Carousel>
+
+  <section class="sec sec-tight">
+    <div class="wrap-narrow">
+      <p class="small faint">Positions follow each player's listed position. Figures are {SITE.season} cap salaries; see <a href="/methodology/">how we count salaries</a>.</p>
+    </div>
+  </section>
+</Base>
+<script src="../../scripts/profile.ts"></script>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-more-btn]').forEach((b) => b.addEventListener('click', () => {
+    b.closest('.sec')?.querySelectorAll('[data-more]').forEach((x) => x.removeAttribute('hidden'));
+    b.parentElement?.remove();
+  }));
+</script>

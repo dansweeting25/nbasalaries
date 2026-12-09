@@ -652,3 +652,10 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tmap-z .tm-pin { background: #fff; }
 .tm-pin.hl { transform: scale(1.25); z-index: 5; box-shadow: 0 0 0 4px color-mix(in oklch, var(--accent) 60%, transparent); }
 .div-list li.hl a { border-color: var(--line-2); transform: translateX(4px); }
+
+/* Position links (home hero, position archives) */
+.pos-sw { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; }
+.pos-sw > span { color: var(--ink-3); font-size: .82rem; font-weight: 600; margin-right: 4px; }
+.pos-sw a.pill { transition: transform .3s var(--spring), border-color .2s; }
+.pos-sw a.pill:hover { transform: translateY(-2px); border-color: var(--team-ink); }
+@media (max-width: 520px) { .pos-sw { gap: 6px; } .pos-sw .pill { min-height: 36px; padding: 0 13px; font-size: .84rem; } }
