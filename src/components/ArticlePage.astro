@@ -24,7 +24,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const mark = (s: string) => esc(s).replace(/\$\d[\d,]*(?:\.\d+)?(?:\s?(?:million|billion)|[MB])?|\d+(?:\.\d+)?%|\b(?:a third|half|ten|\d{3})\b(?= players| of)/gi, (x) => `<b>${x}</b>`);
 // Tables scroll inside their own frame on small screens and fill the column on large ones.
 const body = String(a.body).replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>')
-  .replace(/<th([^>]*)>([^<]+)<\/th>/g, (_: string, at: string, t: string) => `<th${at}>${t}${vtFor(t)}</th>`);
+  .replace(/<td([^>]*)>(\$[\d.,]+[MBk]?|[\d.]+%)<\/td>/g, (_: string, at: string, v: string) => `<td${at}>${v}${vt(v.endsWith('%') ? 'C' : 'R')}</td>`);
 const toc = a.toc.items as { href: string; text: string }[];
 ---
 <Base meta={m} ogImage={`/og/articles/${a.slug}.jpg`} ogAlt={a.title} preload={[{ href: `/img/a/${a.slug}-800.avif`, as: 'image', type: 'image/avif' }]}>
@@ -77,14 +77,14 @@ const toc = a.toc.items as { href: string; text: string }[];
           <ol class="toc toc-n">{toc.map((t) => <li><a href={t.href}>{t.text}</a></li>)}</ol>
         </nav>
         <div class="rail">
-          <p class="side-t">Top salaries, 2026-27<Fragment set:html={vt('R')} /></p>
+          <p class="side-t">Top salaries, 2026-27</p>
           <ol class="rail-top">
             {top.map((p) => (
               <li><a href={`/players/${p.slug}/`} style={`--team:${p.accent}`}>
                 <span class="rk">{p.rank}</span>
                 <span class="av"><img src={`/img/p/${p.nba}-t.avif`} alt="" width="36" height="36" loading="lazy" /></span>
                 <span class="nm"><b>{p.name}</b><small>{shortTeam(p.teamName)}</small></span>
-                <span class="v">{short(p.salary || 0)}</span>
+                <span class="v">{short(p.salary || 0)}<Fragment set:html={vt('R')} /></span>
               </a></li>
             ))}
           </ol>

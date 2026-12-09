@@ -254,3 +254,70 @@ document.addEventListener('click', (e) => {
   b.setAttribute('aria-expanded', String(open));
   det.hidden = !open;
 });
+
+// ---------- Figure tags ----------
+// Every figure carries a V/R/C/E tag (src/render/tags.ts). Tap or hover one for a short note on what it means. The
+// tags can sit inside links, buttons and summaries, so the click is caught first and goes no further.
+{
+  const TAGS: Record<string, [string, string]> = {
+    V: ['Verified', 'An official league figure, such as the salary cap, the tax line or an apron.'],
+    R: ['Reported', 'A contract figure from team and league announcements and established salary trackers.'],
+    C: ['Calculated', 'Worked out by us from reported and verified figures: totals, shares, ranks, averages and changes.'],
+    E: ['Estimated', 'Our own modelled figure, such as net worth, lifetime earnings or a tax bill, shown with its context.'],
+  };
+  let pop: HTMLDivElement | null = null, cur: HTMLElement | null = null, pinned = false, hideT = 0;
+  const make = () => {
+    pop = document.createElement('div');
+    pop.className = 'vtp';
+    pop.id = 'vtp';
+    pop.setAttribute('role', 'tooltip');
+    pop.addEventListener('pointerenter', () => clearTimeout(hideT));
+    pop.addEventListener('pointerleave', () => { if (!pinned) hide(); });
+    document.body.append(pop);
+    return pop;
+  };
+  const hide = () => { if (!pop) return; pop.classList.remove('on'); cur = null; pinned = false; };
+  const show = (el: HTMLElement, pin: boolean) => {
+    const k = el.dataset.vt || '';
+    const t = TAGS[k];
+    if (!t) return;
+    clearTimeout(hideT);
+    const p = pop || make();
+    if (cur !== el) {
+      p.innerHTML = `<p class="vtp-h"><i class="vt" data-vt="${k}" aria-hidden="true"></i><b>${t[0]}</b></p><p>${t[1]}</p><a href="/methodology/">How we label figures <span aria-hidden="true">→</span></a>`;
+      p.dataset.vt = k;
+    }
+    cur = el;
+    pinned = pin;
+    p.classList.add('on');
+    const r = el.getBoundingClientRect(), w = p.offsetWidth, h = p.offsetHeight, m = 10;
+    const x = Math.max(m, Math.min(innerWidth - w - m, r.left + r.width / 2 - w / 2));
+    const below = r.top < h + 16;
+    p.classList.toggle('dn', below);
+    p.style.left = `${x + scrollX}px`;
+    p.style.top = `${(below ? r.bottom + 8 : r.top - h - 8) + scrollY}px`;
+    p.style.setProperty('--ax', `${r.left + r.width / 2 - x}px`);
+  };
+  document.addEventListener('click', (e) => {
+    const el = (e.target as Element).closest?.('.vt') as HTMLElement | null;
+    if (el && !el.closest('.vtp')) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (cur === el && pinned) hide(); else show(el, true);
+      return;
+    }
+    if (pop && !(e.target as Element).closest?.('.vtp')) hide();
+  }, true);
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
+  document.addEventListener('pointerover', (e) => {
+    if (!fine.matches || pinned) return;
+    const el = (e.target as Element).closest?.('.vt') as HTMLElement | null;
+    if (el && !el.closest('.vtp')) show(el, false);
+  });
+  document.addEventListener('pointerout', (e) => {
+    if (!fine.matches || pinned) return;
+    if ((e.target as Element).closest?.('.vt')) hideT = window.setTimeout(hide, 180);
+  });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
+  addEventListener('resize', hide);
+}

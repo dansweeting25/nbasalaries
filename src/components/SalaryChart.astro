@@ -51,6 +51,7 @@ const summary = `${name}'s salary rose from ${points[0]?.salary} in ${points[0]?
         {points.map((p, i) => (
           <circle class:list={['pt', p.status && 'future']} cx={x(i)} cy={y(vals[i])} r="5.5" tabindex="0" role="button" aria-label={`${p.season}: ${p.salary}${p.status ? ' (' + p.status + ')' : ''}, ${p.team}`} data-tip={tips[i]} style={`--i:${i}`} />
         ))}
+        {points.map((_, i) => <circle class="pt-hit" cx={x(i)} cy={y(vals[i])} r="20" data-i={i} aria-hidden="true" />)}
       </svg>
     </div>
   </div>

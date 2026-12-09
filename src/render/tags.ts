@@ -9,7 +9,10 @@ export const VT_ABOUT: Record<VT, string> = {
   C: 'Worked out by us from those figures: totals, cap shares, ranks, averages and changes.',
   E: 'Our own modelled figures, such as net worth and lifetime earnings, shown with context.',
 };
-export const vt = (k: VT) => `<i class="vt" data-vt="${k}" role="img" aria-label="${VT_NAME[k]}" title="${VT_NAME[k]}"></i>`;
+// The tag itself. Tapping or hovering it opens a short explainer (src/scripts/site.ts); screen readers get the name.
+export const vt = (k: VT) => `<i class="vt" data-vt="${k}" role="img" aria-label="${VT_NAME[k]} figure"></i>`;
+// A figure followed by its tag, for template strings.
+export const tv = (html: string, k: VT) => `${html}${vt(k)}`;
 
 // The tag a figure carries, read from its label. League lines are verified; modelled figures (net worth, career or
 // lifetime earnings, tax bills) estimated; shares, ranks, totals and changes calculated; contract money reported.
@@ -22,3 +25,16 @@ export const tagFor = (label = ''): VT | '' => {
   return '';
 };
 export const vtFor = (label = '') => { const k = tagFor(label); return k ? vt(k) : ''; };
+
+// The tag for a labelled value (directory details, fact lists): none when the value holds no figure, or the label is
+// a plain fact (age, height, a year).
+export const tagForPair = (k: string, v: string): VT | '' => {
+  if (!/\d/.test(v) || /^(age|height|founded|free agency|nationality|position|draft|drafted|born|jersey|no\.?)$/i.test(k.trim())) return '';
+  const l = k.toLowerCase();
+  if (/^vs (the )?(tax line|salary cap|cap|first apron|second apron)$/.test(l)) return 'V';
+  if (/net worth|tax bill|estimat/.test(l)) return 'E';
+  if (/vs |versus|share|%|payroll|career|average|rank|tax salary|total|change|space|room/.test(l)) return 'C';
+  if (/cap$|tax line|apron|minimum|maximum|exception/.test(l) && !/dead|holds/.test(l)) return 'V';
+  if (/salary|value|guarantee|through|option|dead cap|cap holds|bonus|contract|signing|pay/.test(l)) return 'R';
+  return /\$|%/.test(v) ? 'C' : '';
+};

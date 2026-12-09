@@ -77,10 +77,10 @@ const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries'
             <>
               <p class="lpanel-k">The league at a glance, 2026-27</p>
               <dl class="lstats">
-                <div><dt>Players tracked</dt><dd>{totals.players}</dd></div>
-                <div><dt>Team payrolls</dt><dd>{teamRows.length}</dd></div>
-                <div><dt>League payroll</dt><dd>{short(totals.payroll, 1)}</dd></div>
-                <div><dt>Top salary</dt><dd>{short(top1.salary || 0, 1)}</dd></div>
+                <div><dt>Players tracked</dt><dd>{totals.players}<Fragment set:html={vt('C')} /></dd></div>
+                <div><dt>Team payrolls</dt><dd>{teamRows.length}<Fragment set:html={vt('C')} /></dd></div>
+                <div><dt>League payroll</dt><dd>{short(totals.payroll, 1)}<Fragment set:html={vt('C')} /></dd></div>
+                <div><dt>Top salary</dt><dd>{short(top1.salary || 0, 1)}<Fragment set:html={vt('R')} /></dd></div>
               </dl>
               <figure class="lsky">
                 <div class="lsky-plot">
@@ -100,8 +100,8 @@ const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries'
               </div>
               <ul class="lchips"><li>Independent</li><li>Based in the UK</li><li>Started in 2026</li><li>Also runs F1 Salaries</li></ul>
               <dl class="lstats lstats-sm">
-                <div><dt>Players tracked</dt><dd>{totals.players}</dd></div>
-                <div><dt>Team payrolls</dt><dd>{teamRows.length}</dd></div>
+                <div><dt>Players tracked</dt><dd>{totals.players}<Fragment set:html={vt('C')} /></dd></div>
+                <div><dt>Team payrolls</dt><dd>{teamRows.length}<Fragment set:html={vt('C')} /></dd></div>
               </dl>
             </>
           )}

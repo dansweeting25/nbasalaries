@@ -22,9 +22,9 @@ document.querySelectorAll<HTMLElement>('[data-board]').forEach((root) => {
     card.style.setProperty('--team', t.a);
     root.style.setProperty('--team', t.a);
     card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap');
-    const sub = by === 'x' ? `Tax bill ${short(t.x)}` : `#${t.r} payroll · ${esc(t.cap)} of cap`;
-    card.innerHTML = `<img src="/img/t/${t.i}.svg" alt="" width="64" height="64"><span class="tb-who"><small>${sub}</small><b>${esc(t.n)}</b><span class="tb-top">${t.top ? `Top salary: ${esc(t.top.name)}, ${esc(t.top.value)}` : ''}</span></span>`
-      + `<span class="tb-pay"><b>${short(t.p)}${vt('C')}</b>${t.c ? `<span class="chg ${t.c.dir}">${esc(t.c.text)}</span>` : ''}</span>`;
+    const sub = by === 'x' ? `Tax bill ${short(t.x)}${vt('E')}` : `#${t.r}${vt('C')} payroll · ${esc(t.cap)}${vt('C')} of cap`;
+    card.innerHTML = `<img src="/img/t/${t.i}.svg" alt="" width="64" height="64"><span class="tb-who"><small>${sub}</small><b>${esc(t.n)}</b><span class="tb-top">${t.top ? `Top salary: ${esc(t.top.name)}, ${esc(t.top.value)}${vt('R')}` : ''}</span></span>`
+      + `<span class="tb-pay"><b>${short(t.p)}${vt('C')}</b>${t.c ? `<span class="chg ${t.c.dir}">${esc(t.c.text)}${vt('C')}</span>` : ''}</span>`;
     ol.querySelectorAll('li').forEach((li) => li.classList.toggle('on', li.dataset.s === t.s));
   };
   const show = (k: string) => {
@@ -48,7 +48,7 @@ document.querySelectorAll<HTMLElement>('[data-board]').forEach((root) => {
       }
       li.style.setProperty('--r', String(r));
       li.querySelector('.tb-rk')!.textContent = String(r + 1);
-      li.querySelector('.tb-v')!.textContent = V.v(t);
+      li.querySelector('.tb-v')!.innerHTML = V.v(t) + vt(k === 'x' ? 'E' : 'C');
       const w = `${((V.m(t) / max) * 100).toFixed(1)}%`;
       requestAnimationFrame(() => li!.style.setProperty('--w', w));
     });

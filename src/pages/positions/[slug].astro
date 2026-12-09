@@ -42,13 +42,13 @@ const teamMax = d.teams[0]?.[1] || 1;
       <div class="phero-copy">
         <Crumbs items={[{ href: '/', label: 'Players' }, { label: pos.many }]} />
         <h1 class="h1"><span class="first">NBA {pos.one[0].toUpperCase() + pos.one.slice(1)}</span> Salaries {SITE.season}</h1>
-        <p class="pmeta"><span>{d.paid.length} {pos.many.toLowerCase()}</span><span>{d.share.toFixed(1)}% of player salaries</span></p>
+        <p class="pmeta"><span>{d.paid.length}<Fragment set:html={vt('C')} /> {pos.many.toLowerCase()}</span><span>{d.share.toFixed(1)}%<Fragment set:html={vt('C')} /> of player salaries</span></p>
         <div class="phero-pay">
-          <p class="pay"><span class="pay-v">{short(d.total)}</span><span class="pay-tag">combined {SITE.season}</span></p>
+          <p class="pay"><span class="pay-v">{short(d.total)}</span><span class="pay-tag">combined {SITE.season}<Fragment set:html={vt('C')} /></span></p>
           <ul class="pay-facts">
-            <li><b>{short(d.avg)}</b><span>average</span></li>
-            <li><b>{short(d.median)}</b><span>median</span></li>
-            {lead && <li><b>{short(lead.salary)}</b><span>top salary</span></li>}
+            <li><b>{short(d.avg)}<Fragment set:html={vt('C')} /></b><span>average</span></li>
+            <li><b>{short(d.median)}<Fragment set:html={vt('C')} /></b><span>median</span></li>
+            {lead && <li><b>{short(lead.salary)}<Fragment set:html={vt('R')} /></b><span>top salary</span></li>}
           </ul>
         </div>
         <p class="intro" set:html={intro} />
@@ -93,7 +93,7 @@ const teamMax = d.teams[0]?.[1] || 1;
             <img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />
             <span class="nm">{t.name}</span>
             <span class="rbar meter-rv"><i style={`--w:${((v / teamMax) * 100).toFixed(1)}%`}></i></span>
-            <span class="v">{short(v)}</span>
+            <span class="v">{short(v)}<Fragment set:html={vt('C')} /></span>
           </a>
         ); })}
       </div>
@@ -104,7 +104,7 @@ const teamMax = d.teams[0]?.[1] || 1;
     {POSITIONS.map((x) => { const xd = positionData(x); const xl = xd.paid[0]; const xt = xl && teamBySlug[xl.team]; return (
       <div class:list={['tcard', x.slug === pos.slug && 'is-current']} style={xt ? `--team:${xt.accent}` : undefined}>
         {xl?.nba ? <img src={`/img/p/${xl.nba}-t.avif`} alt="" width="64" height="64" loading="lazy" class="tcard-av" /> : <img src="/img/player.svg" alt="" width="64" height="64" loading="lazy" />}
-        <b>{x.many}</b><span class="stat-v">{short(xd.total)}</span><small>{xd.paid.length} players · led by {xl?.name}</small>
+        <b>{x.many}</b><span class="stat-v">{short(xd.total)}<Fragment set:html={vt('C')} /></span><small>{xd.paid.length}<Fragment set:html={vt('C')} /> players · led by {xl?.name}</small>
         <a class="go" href={`/positions/${x.slug}/`} aria-label={`NBA ${x.one} salaries`}></a>
       </div>
     ); })}

@@ -1,7 +1,7 @@
 // Directory row markup, shared by the static pages (Astro), the browser (client-side filter/sort/load more)
 // and the Worker (query-string views). One renderer, so the three can never drift apart.
 import { esc } from '../lib/format';
-import { vt, type VT } from './tags';
+import { vt, tagForPair, type VT } from './tags';
 
 export type Chip = { text: string; dir: 'up' | 'down' | 'none'; title?: string } | null;
 export type Detail = { k: string; v: string; ch?: Chip };
@@ -22,18 +22,26 @@ export const headshot = (nba: string | null, size: 'thumb' | 360 | 640 = 'thumb'
   nba ? `/img/p/${nba}-${size === 'thumb' ? 't' : size}.avif` : '/img/player.svg';
 export const teamLogo = (id: string | null | undefined) => (id ? `/img/t/${id}.svg` : '/img/player.svg');
 
-export function chip(c: Chip | undefined, extraClass = ''): string {
-  // A dash means "no comparison": show nothing rather than an empty pill.
+export function chip(c: Chip | undefined, extraClass = '', tag: VT | '' = 'C'): string {
+  // A dash means "no comparison": show nothing rather than an empty pill. Every change is worked out by us, so the
+  // pill carries a C tag.
   if (!c || !c.text || /^[—–-]$/.test(c.text.trim())) return '';
   const sr = c.title && c.title.startsWith('vs') ? `<span class="sr"> ${esc(c.title)}</span>` : '';
   const title = c.title ? ` title="${esc(c.title)}"` : '';
-  return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}</span>`;
+  return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}${tag ? vt(tag) : ''}</span>`;
 }
+// A value with its tag, when it holds a figure.
+export const tagged = (v: string, k: VT | '') => {
+  if (!k || !/\d/.test(v)) return esc(v);
+  // The last word and the tag stay together, so a tag never wraps onto a line of its own.
+  const cut = v.lastIndexOf(' ') + 1;
+  return `${esc(v.slice(0, cut))}<span class="nobr">${esc(v.slice(cut))}${vt(k)}</span>`;
+};
 
 const PLUS = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
 function details(id: string, list: Detail[], href: string, label: string, cols: number) {
-  const dl = list.map((d) => `<div><dt>${esc(d.k)}</dt><dd>${esc(d.v)}${d.ch ? ' ' + chip(d.ch) : ''}</dd></div>`).join('');
+  const dl = list.map((d) => `<div><dt>${esc(d.k)}</dt><dd>${tagged(d.v, tagForPair(d.k, d.v))}${d.ch ? ' ' + chip(d.ch) : ''}</dd></div>`).join('');
   return `<tr class="det" id="${id}" hidden><td colspan="${cols}"><div class="det-in"><dl>${dl}</dl><div><a class="btn btn-ghost" href="${href}">${label} <span class="arr" aria-hidden="true">→</span></a></div></div></td></tr>`;
 }
 
@@ -48,11 +56,11 @@ export function playerRow(r: PlayerRow, opts: { lazy?: boolean; uid?: string } =
     + `<td class="rk">${r.rank}</td>`
     + `<th scope="row"><a class="who" href="${href}"><span class="av"><img src="${headshot(r.nba)}" width="44" height="44" alt=""${lazy} decoding="async"></span><span class="nm">${esc(r.name)}<small>${r.teamLogo ? `<span class="tm-m"><img src="${teamLogo(r.teamLogo)}" width="16" height="16" alt=""${lazy}><span class="sr">${esc(r.teamName)}, </span></span>` : ''}${esc(r.posShort)}${r.age ? ' · Age ' + esc(r.age) : ''}</small></span></a></th>`
     + `<td class="c-md"><a class="tm" href="/teams/${esc(r.team)}/" title="${esc(r.teamName)}"><img src="${teamLogo(r.teamLogo)}" width="24" height="24" alt=""${lazy}><span>${esc(r.teamName)}</span></a></td>`
-    + `<td class="n"><div class="money"><b>${r.salary != null ? '$' + r.salary.toLocaleString('en-US') : '<span class="muted-cell">n/a</span>'}</b>${chip(r.changeChip)}</div></td>`
-    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${esc(r.cap)}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${pct(r.cap)}%"></i></div></div></td>`
+    + `<td class="n"><div class="money"><b>${r.salary != null ? '$' + r.salary.toLocaleString('en-US') + vt('R') : '<span class="muted-cell">n/a</span>'}</b>${chip(r.changeChip)}</div></td>`
+    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${tagged(r.cap, 'C')}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${pct(r.cap)}%"></i></div></div></td>`
     + `<td class="c-lg n">${esc(r.age)}</td>`
-    + `<td class="c-lg">${esc(r.through)}${opt}</td>`
-    + `<td class="c-xl n">${esc(r.career)}</td>`
+    + `<td class="c-lg">${tagged(r.through, 'R')}${opt}</td>`
+    + `<td class="c-xl n">${tagged(r.career, 'C')}</td>`
     + `<td class="tg"><button class="tgl" type="button" aria-expanded="false" aria-controls="${id}" aria-label="Show details for ${esc(r.name)}">${PLUS}</button></td>`
     + `</tr>${details(id, r.details, href, 'View Player Profile', 9)}</tbody>`;
 }
@@ -66,11 +74,11 @@ export function teamRow(r: TeamRow, opts: { lazy?: boolean; uid?: string } = {})
     + `<td class="rk">${r.rank}</td>`
     + `<th scope="row"><a class="who" href="${href}"><span class="av" style="background:transparent;border-radius:10px"><img class="logo-img" src="${teamLogo(r.nbaTeamId)}" width="44" height="44" alt=""${lazy}></span><span class="nm">${esc(r.name)}<small>${esc(r.conference)} · ${esc(r.division)}</small></span></a></th>`
     + `<td class="c-md">${esc(r.division)}</td>`
-    + `<td class="n"><div class="money"><b>$${r.payroll.toLocaleString('en-US')}</b>${chip(r.changeChip)}</div></td>`
-    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${esc(r.cap)}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${capW}%"></i></div></div></td>`
-    + `<td class="c-lg n">${r.tax && r.tax !== 'None' ? esc(r.tax) : '<span class="muted-cell">None</span>'}</td>`
-    + `<td class="c-xl n">${r.dead && r.dead !== 'None' ? esc(r.dead) : '<span class="muted-cell">None</span>'}</td>`
-    + `<td class="c-xl top">${r.top ? `${esc(r.top.name)}<small>${esc(r.top.value)}</small>` : ''}</td>`
+    + `<td class="n"><div class="money"><b>$${r.payroll.toLocaleString('en-US')}${vt('C')}</b>${chip(r.changeChip)}</div></td>`
+    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${tagged(r.cap, 'C')}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${capW}%"></i></div></div></td>`
+    + `<td class="c-lg n">${r.tax && r.tax !== 'None' ? tagged(r.tax, 'E') : '<span class="muted-cell">None</span>'}</td>`
+    + `<td class="c-xl n">${r.dead && r.dead !== 'None' ? tagged(r.dead, 'R') : '<span class="muted-cell">None</span>'}</td>`
+    + `<td class="c-xl top">${r.top ? `${esc(r.top.name)}<small>${tagged(r.top.value, 'R')}</small>` : ''}</td>`
     + `<td class="tg"><button class="tgl" type="button" aria-expanded="false" aria-controls="${id}" aria-label="Show details for ${esc(r.name)}">${PLUS}</button></td>`
     + `</tr>${details(id, r.details, href, 'View Team Roster', 9)}</tbody>`;
 }
@@ -79,22 +87,22 @@ export const PLAYER_HEAD: { key: string; label: string; cls?: string; sr?: strin
   { key: 'rank', label: '#', cls: 'rk', sr: 'Rank' },
   { key: 'name', label: 'Player', sort: 'name' },
   { key: 'team', label: 'Team', cls: 'c-md' },
-  { key: 'salary', label: 'Salary', cls: 'n', sort: 'salary', tag: 'R' },
-  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary', tag: 'C' },
+  { key: 'salary', label: 'Salary', cls: 'n', sort: 'salary' },
+  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary' },
   { key: 'age', label: 'Age', cls: 'c-lg n' },
   { key: 'through', label: 'Contract Through', cls: 'c-lg' },
-  { key: 'career', label: 'Career Earnings', cls: 'c-xl n', tag: 'E' },
+  { key: 'career', label: 'Career Earnings', cls: 'c-xl n' },
   { key: 'tg', label: '', cls: 'tg', sr: 'Details' },
 ];
 export const TEAM_HEAD: { key: string; label: string; cls?: string; sr?: string; sort?: string; tag?: VT }[] = [
   { key: 'rank', label: '#', cls: 'rk', sr: 'Rank' },
   { key: 'name', label: 'Team', sort: 'name' },
   { key: 'division', label: 'Division', cls: 'c-md' },
-  { key: 'payroll', label: 'Cap Payroll', cls: 'n', sort: 'salary', tag: 'C' },
-  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary', tag: 'C' },
-  { key: 'tax', label: 'Est. Tax Bill', cls: 'c-lg n', tag: 'E' },
-  { key: 'dead', label: 'Dead Cap', cls: 'c-xl n', tag: 'R' },
-  { key: 'top', label: 'Top Salary', cls: 'c-xl', tag: 'R' },
+  { key: 'payroll', label: 'Cap Payroll', cls: 'n', sort: 'salary' },
+  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary' },
+  { key: 'tax', label: 'Est. Tax Bill', cls: 'c-lg n' },
+  { key: 'dead', label: 'Dead Cap', cls: 'c-xl n' },
+  { key: 'top', label: 'Top Salary', cls: 'c-xl' },
   { key: 'tg', label: '', cls: 'tg', sr: 'Details' },
 ];
 

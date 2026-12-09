@@ -2,6 +2,7 @@
 // and draws both seasons-lines on one chart with a choice of measure and a two-sided tooltip.
 import { compareHtml, chartHtml, type GP, type Metric } from '../render/compare';
 import { headshot, teamLogo } from '../render/rows';
+import { vt } from '../render/tags';
 import { fold, short } from '../lib/format';
 
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -70,7 +71,7 @@ if (box) {
     const who = (k: 'a' | 'b') => ({ n: meta?.dataset['n' + k] || '', c: meta?.dataset['c' + k] || '' });
     const row = (d: any, k: 'a' | 'b') => {
       const w = who(k);
-      return `<dt><i style="--team:${esc(w.c)}"></i>${esc(w.n)}</dt><dd>${d ? `${esc(d.v)}${!teamMode && d.l ? `<img src="/img/t/${esc(d.l)}.svg" alt="" width="18" height="18" title="${esc(d.t)}">` : ''}` : '<span class="faint">No figure</span>'}</dd>`;
+      return `<dt><i style="--team:${esc(w.c)}"></i>${esc(w.n)}</dt><dd>${d ? `${esc(d.v)}${vt(metric === 'pay' && !teamMode ? 'R' : 'C')}${!teamMode && d.l ? `<img src="/img/t/${esc(d.l)}.svg" alt="" width="18" height="18" title="${esc(d.t)}">` : ''}` : '<span class="faint">No figure</span>'}</dd>`;
     };
     const show = (h: SVGRectElement) => {
       const d = JSON.parse(h.dataset.tip || '{}');
@@ -79,7 +80,7 @@ if (box) {
       guide.setAttribute('x1', h.dataset.x!); guide.setAttribute('x2', h.dataset.x!);
       guide.classList.add('on');
       const fut = d.a?.f || d.b?.f;
-      tip.innerHTML = `${fut ? `<span class="fut">${esc(fut)}</span>` : ''}<b>${esc(d.s)}</b><dl class="cmpc-dl">${row(d.a, 'a')}${row(d.b, 'b')}</dl>${d.d ? `<p class="cmpc-d">${d.d === 'Level' ? 'Level' : `<span>Ahead:</span> ${esc(d.d)}`}</p>` : ''}`;
+      tip.innerHTML = `${fut ? `<span class="fut">${esc(fut)}</span>` : ''}<b>${esc(d.s)}</b><dl class="cmpc-dl">${row(d.a, 'a')}${row(d.b, 'b')}</dl>${d.d ? `<p class="cmpc-d">${d.d === 'Level' ? 'Level' : `<span>Ahead:</span> ${esc(d.d)}${vt('C')}`}</p>` : ''}`;
       if (!phone.matches) {
         const m = svg.getScreenCTM();
         if (m) {
@@ -98,6 +99,7 @@ if (box) {
       }
       tip.classList.add('on');
     };
+    // Hovering a season shows it; leaving shows nothing again, unless a season was tapped (pinned) to keep it open.
     const hide = () => {
       if (phone.matches) return;
       if (pinned) return show(pinned);
@@ -106,10 +108,14 @@ if (box) {
     };
     hits.forEach((h) => {
       h.addEventListener('pointerenter', () => show(h));
+      h.addEventListener('pointerleave', hide);
       h.addEventListener('focus', () => show(h));
-      h.addEventListener('click', () => { pinned = h; show(h); });
+      h.addEventListener('blur', hide);
+      h.addEventListener('click', () => { pinned = pinned === h ? null : h; show(h); });
     });
     svg.addEventListener('pointerleave', hide);
+    svg.addEventListener('pointermove', (e) => { if (!(e.target as Element).closest?.('.hit')) hide(); });
+    document.addEventListener('click', (e) => { if (pinned && !(e.target as Element).closest?.('.hit')) { pinned = null; hide(); } });
     fig.querySelectorAll<HTMLButtonElement>('[data-metric]').forEach((btn) => btn.addEventListener('click', () => {
       if (btn.dataset.metric === metric) return;
       metric = btn.dataset.metric as Metric;
@@ -119,7 +125,9 @@ if (box) {
     finish = () => {
       const sc = fig.querySelector<HTMLElement>('.chart-scroll');
       if (sc) sc.scrollLeft = sc.scrollWidth;
-      if (last) { pinned = last; show(last); }
+      // Open the latest season once, as a hint that the chart has details; the first move away closes it.
+      if (last && !phone.matches) show(last);
+      if (last && phone.matches) { pinned = last; show(last); }
     };
     if (seen && replay) {
       fig.classList.remove('in'); void fig.offsetWidth; fig.classList.add('in');

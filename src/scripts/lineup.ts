@@ -24,7 +24,7 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
   const vsChip = (x: P) => {
     if (!me || x.s === me.s || !me.v || !x.v) return '';
     const d = x.v - me.v;
-    return `<span class="lu-c-vs"><span class="chg ${d > 0 ? 'up' : d < 0 ? 'down' : 'none'}">${d >= 0 ? '+' : '−'}${short(Math.abs(d))}</span> vs ${esc(me.l)}</span>`;
+    return `<span class="lu-c-vs"><span class="chg ${d > 0 ? 'up' : d < 0 ? 'down' : 'none'}">${d >= 0 ? '+' : '−'}${short(Math.abs(d))}${vt('C')}</span> vs ${esc(me.l)}</span>`;
   };
   const xy = (i: number) => {
     const s = toks[i].style;
@@ -40,8 +40,8 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     replay(card, 'swap');
     card.innerHTML = `<span class="lu-c-av"><img src="${x.i ? `/img/p/${x.i}-360.avif` : '/img/player.svg'}" alt="" width="360" height="263"></span>`
       + `<span class="lu-c-who"><small>${x.ti ? `<img src="/img/t/${x.ti}.svg" alt="" width="18" height="18">` : ''}${[x.t, x.pn, x.a && `Age ${x.a}`].filter(Boolean).map((m) => `<span>${esc(String(m))}</span>`).join('')}</small><b>${esc(x.n)}</b></span>`
-      + `<span class="lu-c-pay"><b>${esc(x.vs)}</b>${/\$/.test(x.vs) ? vt('R') : ''}${x.c ? `<span class="chg ${x.c.dir}">${esc(x.c.text)}</span>` : ''}</span>`
-      + `<span class="lu-c-rk">${x.r ? `#${x.r} in the NBA` : ''}${x.cap ? ` · ${esc(x.cap)} of cap` : ''}${vsChip(x)}</span><span class="lu-c-go" aria-hidden="true">→</span>`;
+      + `<span class="lu-c-pay"><b>${esc(x.vs)}</b>${/\$/.test(x.vs) ? vt('R') : ''}${x.c ? `<span class="chg ${x.c.dir}">${esc(x.c.text)}${vt('C')}</span>` : ''}</span>`
+      + `<span class="lu-c-rk">${x.r ? `#${x.r}${vt('C')} in the NBA` : ''}${x.cap ? ` · ${esc(x.cap)}${vt('C')} of cap` : ''}${vsChip(x)}</span><span class="lu-c-go" aria-hidden="true">→</span>`;
   };
   const sum = () => {
     if (!total) return;
@@ -93,7 +93,7 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     t.classList.toggle('me', !!me && x.s === me.s);
     t.setAttribute('aria-label', `${x.n}, ${x.vs}`);
     (t.querySelector('.lu-av img') as HTMLImageElement).src = avatar(x);
-    t.querySelector('.lu-nm')!.innerHTML = `<b>${esc(x.l)}</b><small>${esc(x.vs)}</small>`;
+    t.querySelector('.lu-nm')!.innerHTML = `<b>${esc(x.l)}</b><small>${esc(x.vs)}${/\$/.test(x.vs) ? vt('R') : ''}</small>`;
     t.querySelector('.lu-k')!.textContent = tag || x.p;
   };
   // Swap the whole five: everyone jogs off, the new five jog on.
@@ -154,7 +154,7 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     b.style.setProperty('--team', ox.ac);
     b.setAttribute('aria-label', `Sub in ${ox.n}, ${ox.vs}`);
     (b.querySelector('img') as HTMLImageElement).src = avatar(ox);
-    b.querySelector('span')!.innerHTML = `<b>${esc(ox.l)}</b><small>${esc(ox.p)} · ${esc(ox.vs)}</small>`;
+    b.querySelector('span')!.innerHTML = `<b>${esc(ox.l)}</b><small>${esc(ox.p)} · ${esc(ox.vs)}${/\$/.test(ox.vs) ? vt('R') : ''}</small>`;
     replay(b, 'swap');
     const t = toks[i];
     t.classList.add('off');

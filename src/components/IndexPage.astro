@@ -92,13 +92,13 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
       <div class="wrap">
         <div class="pulse" data-live data-rate={((teamMode ? payrollTotal : totals.salary) / (365 * 86400)).toFixed(4)} data-cents="false">
           <div class="pulse-c">
-            <span class="stat-l">{teamMode ? 'Spent by NBA teams since you arrived' : 'Paid to NBA players since you arrived'}<Fragment set:html={vt('C')} /></span>
-            <output data-arrival>$0</output>
-            <small>{teamMode ? `30 payrolls spread over 365 days: about ${usd(payrollTotal / (365 * 86400))} every second` : `${totals.players} salaries spread over 365 days: about ${usd(totals.salary / (365 * 86400))} every second`}</small>
+            <span class="stat-l">{teamMode ? 'Spent by NBA teams since you arrived' : 'Paid to NBA players since you arrived'}</span>
+            <span class="stat-vr"><output data-arrival>$0</output><Fragment set:html={vt('C')} /></span>
+            <small>{teamMode ? `30 payrolls spread over 365 days: about ${usd(payrollTotal / (365 * 86400))}` : `${totals.players} salaries spread over 365 days: about ${usd(totals.salary / (365 * 86400))}`}<Fragment set:html={vt('C')} /> every second</small>
           </div>
           <div class="pulse-m" aria-label="League salary figures">
             <ul class="pulse-track">
-              {[0, 1].map((k) => pulseStats.map(([l, v]) => <li aria-hidden={k ? 'true' : undefined}><span>{l}<Fragment set:html={vt(pulseTag(l))} /></span><b>{v}</b></li>))}
+              {[0, 1].map((k) => pulseStats.map(([l, v]) => <li aria-hidden={k ? 'true' : undefined}><span>{l}</span><b>{v}<Fragment set:html={vt(pulseTag(l))} /></b></li>))}
             </ul>
           </div>
         </div>

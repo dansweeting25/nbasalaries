@@ -71,7 +71,7 @@ export function compareHtml(a: Row, b: Row, teamMode: boolean): string {
       if (l.higher && l.na !== l.nb) win = l.na > l.nb ? 'a' : 'b';
     }
     const bars = wa || wb ? `<span class="cmp-bar a" style="--w:${wa.toFixed(1)}%"></span><span class="cmp-bar b" style="--w:${wb.toFixed(1)}%"></span>` : '';
-    return `<div class="cmp-row${win ? ' w-' + win : ''}"><span class="cmp-v a">${esc(l.a || '·')}${l.ca || ''}</span><span class="cmp-k">${esc(l.k)}${l.tag ? vt(l.tag) : ''}</span><span class="cmp-v b">${esc(l.b || '·')}${l.cb || ''}</span>${bars}</div>`;
+    return `<div class="cmp-row${win ? ' w-' + win : ''}"><span class="cmp-v a">${esc(l.a || '·')}${l.tag && /\d/.test(l.a || '') ? vt(l.tag) : ''}${l.ca || ''}</span><span class="cmp-k">${esc(l.k)}</span><span class="cmp-v b">${esc(l.b || '·')}${l.tag && /\d/.test(l.b || '') ? vt(l.tag) : ''}${l.cb || ''}</span>${bars}</div>`;
   }).join('');
   const va = teamMode ? (a as TeamRow).payroll : (a as PlayerRow).salary || 0;
   const vb = teamMode ? (b as TeamRow).payroll : (b as PlayerRow).salary || 0;
@@ -79,7 +79,7 @@ export function compareHtml(a: Row, b: Row, teamMode: boolean): string {
   const pct = Math.min(va, vb) ? (Math.abs(diff) / Math.min(va, vb)) * 100 : 0;
   const what = teamMode ? 'payroll' : 'salary';
   const line = diff === 0 ? `${esc(a.name)} and ${esc(b.name)} have the same 2026-27 ${what}.`
-    : `${esc(more.name)}’s 2026-27 ${what} is <b>${short(Math.abs(diff))}</b> higher than ${esc(less.name)}’s${pct ? ` (${pct.toFixed(1)}% more)` : ''}.`;
+    : `${esc(more.name)}’s 2026-27 ${what} is <b>${short(Math.abs(diff))}${vt('C')}</b> higher than ${esc(less.name)}’s${pct ? ` (${pct.toFixed(1)}%${vt('C')} more)` : ''}.`;
   return `<div class="cmp-head">${side(a, teamMode, 'a')}<span class="cmp-vs" aria-hidden="true">VS</span>${side(b, teamMode, 'b')}</div>`
     + `<p class="cmp-line">${line}</p><div class="cmp-rows">${rows}</div>`;
 }
@@ -180,7 +180,10 @@ export function chartHtml(A: Side, B: Side, metric: Metric, teamMode: boolean): 
     const tip = JSON.stringify({ s, a: side(pa), b: side(pb), d, ya: pa ? y(pa.y) : null, yb: pb ? y(pb.y) : null });
     const x0 = i === 0 ? ML - 20 : (x(i - 1) + x(i)) / 2, x1 = i === n - 1 ? W - MR + 10 : (x(i) + x(i + 1)) / 2;
     const label = `${s}: ${A.name} ${pa ? fmt(pa.y) : 'no figure'}, ${B.name} ${pb ? fmt(pb.y) : 'no figure'}`;
-    return `<rect class="hit" x="${x0.toFixed(1)}" y="${MT}" width="${(x1 - x0).toFixed(1)}" height="${H - MT - MB}" data-i="${i}" data-x="${x(i).toFixed(1)}" data-tip="${esc(tip)}" tabindex="0" role="button" aria-label="${esc(label)}"/>`;
+    // The hover zone hugs the season's points (a band around them), not the full height of the plot.
+    const ys = [pa, pb].filter(Boolean).map((p) => y(p!.y));
+    const y0 = Math.max(MT - 8, Math.min(...ys) - 30), y1 = Math.min(H - MB, Math.max(...ys) + 30);
+    return `<rect class="hit" x="${x0.toFixed(1)}" y="${y0.toFixed(1)}" width="${(x1 - x0).toFixed(1)}" height="${(y1 - y0).toFixed(1)}" data-i="${i}" data-x="${x(i).toFixed(1)}" data-tip="${esc(tip)}" tabindex="0" role="button" aria-label="${esc(label)}"/>`;
   }).join('');
   const every = n > 20 ? 2 : 1;
   const cur = seasons.indexOf('2026-27');

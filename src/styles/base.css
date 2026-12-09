@@ -173,6 +173,8 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .card.glow:hover::before { opacity: 1; }
 .stat { display: grid; gap: 6px; align-content: start; }
 .stat-l { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.stat-vr { display: flex; align-items: flex-start; gap: 2px; min-width: 0; }
+.stat-vr > .vt { margin-top: .2em; }
 .stat-v { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: clamp(2.1rem, 1.4rem + 2vw, 3.1rem); line-height: .95; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 .stat-n { font-size: .85rem; color: var(--ink-2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .stats { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
@@ -744,4 +746,18 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .vkey a:hover { color: var(--ink); }
 .ftr-key { font-size: .76rem; gap: 6px 14px; }
 .ftr-key ul { gap: 6px 12px; }
-.nw { white-space: nowrap; }
+.nobr { white-space: nowrap; }
+
+/* Figure tags: a bigger hit area than the 15px circle, and the explainer that opens from one (src/scripts/site.ts). */
+.vt { position: relative; }
+.vt::after { content: ""; position: absolute; inset: -7px; }
+.chg .vt { --vt: currentColor; width: 13px; height: 13px; margin-left: 5px; border-width: 1.25px; font-size: 7.5px; opacity: .85; vertical-align: .05em; }
+.vtp { position: absolute; z-index: 90; width: min(280px, calc(100vw - 20px)); padding: 12px 14px; border-radius: 12px; background: var(--bg-4); border: 1px solid var(--line); box-shadow: 0 14px 40px rgb(0 0 0 / .4); font-size: .82rem; line-height: 1.45; color: var(--ink-2); opacity: 0; visibility: hidden; translate: 0 4px; transition: opacity .15s, translate .15s, visibility 0s .15s; }
+.vtp.on { opacity: 1; visibility: visible; translate: 0 0; transition: opacity .15s, translate .15s; }
+.vtp::before { content: ""; position: absolute; left: var(--ax, 50%); bottom: -6px; width: 10px; height: 10px; margin-left: -5px; background: inherit; border: solid var(--line); border-width: 0 1px 1px 0; rotate: 45deg; }
+.vtp.dn::before { bottom: auto; top: -6px; border-width: 1px 0 0 1px; }
+.vtp p { margin: 0; }
+.vtp-h { display: flex; align-items: center; gap: 8px; margin-bottom: 4px !important; color: var(--ink); font-size: .88rem; }
+.vtp-h .vt { margin: 0; cursor: default; }
+.vtp a { display: inline-block; margin-top: 8px; color: var(--accent-ink); font-weight: 700; font-size: .78rem; text-decoration: none; }
+.vtp a:hover { text-decoration: underline; }

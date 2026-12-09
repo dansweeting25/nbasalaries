@@ -10,13 +10,13 @@ import Crumbs from '../../components/Crumbs.astro';
 import Lineup from '../../components/Lineup.astro';
 import VT from '../../components/VT.astro';
 import FigureKey from '../../components/FigureKey.astro';
-import { vt, vtFor } from '../../render/tags';
+import { vt, vtFor, tagForPair } from '../../render/tags';
 import { fiveOf } from '../../lib/lineup';
 import '../../styles/profile.css';
 import '../../styles/chart.css';
 import { players, leagueBySlug, teamBySlug, teamList, playerList } from '../../lib/data';
 import { playerIntro, playerRank } from '../../lib/intro';
-import { chip } from '../../render/rows';
+import { tagged, chip } from '../../render/rows';
 import { short, parseMoney, usd } from '../../lib/format';
 import { SITE } from '../../lib/site';
 
@@ -124,8 +124,8 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
           <p class="pay"><span class="pay-v">{lp.salary != null ? usd(lp.salary) : salaryStat?.value}</span><span class="pay-tag">{SITE.season} salary<Fragment set:html={vt('R')} /></span></p>
           <ul class="pay-facts">
             {chip(lp.changeChip) && <li><Fragment set:html={chip(lp.changeChip)} /><span>vs 2025-26</span></li>}
-            {rank && <li><b>#{rank}</b><span>in the NBA</span></li>}
-            {lp.through && <li><span>Through</span><b>{lp.through}</b>{lp.option && <span class="opt">{lp.option}</span>}</li>}
+            {rank && <li><b>#{rank}<VT t="C" /></b><span>in the NBA</span></li>}
+            {lp.through && <li><span>Through</span><b>{lp.through}<VT t="R" /></b>{lp.option && <span class="opt">{lp.option}</span>}</li>}
           </ul>
         </div>
         {intro && <p class="intro" set:html={intro} />}
@@ -143,20 +143,20 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
       <div class="stats glance rv">{glance.map((s: any) => <Stat label={s.label} value={s.value} change={s.change} note={s.note} />)}</div>
       <div class="ticker rv" data-live data-rate={p.ticker.rate}>
         <div class="tk-main">
-          <span class="stat-l">Since this page loaded, {first} has earned<VT t="C" /></span>
-          <output class="arrival" data-arrival>$0.00</output>
+          <span class="stat-l">Since this page loaded, {first} has earned</span>
+          <span class="stat-vr"><output class="arrival" data-arrival>$0.00</output><VT t="C" /></span>
           <div class="tk-buy" data-buy>
             <p class="tk-next"><span>Next up</span><b data-buy-name>a coffee</b><small data-buy-left></small></p>
             <span class="tk-bar"><i data-buy-bar></i></span>
             <ul class="tk-got" data-buy-got aria-live="polite"></ul>
           </div>
-          <p class="tk-vs">A typical US worker earned <b data-worker>$0.00</b> in the same time.</p>
+          <p class="tk-vs">A typical US worker earned <b data-worker>$0.00</b><VT t="C" /> in the same time.</p>
         </div>
         <div class="tk-side">
-          <span class="stat-l">Estimated career earnings<VT t="E" /></span>
-          <output data-career data-base={p.ticker.base} data-annual={p.ticker.annual} data-start={p.ticker.start} data-end={p.ticker.end}>{p.ticker.career}</output>
-          <div class="tk-season"><p><span>{SITE.season} salary paid so far<VT t="C" /></span><b data-season-pct>0%</b></p><span class="tk-bar"><i data-season-bar></i></span></div>
-          <p class="small faint">At {short(p.ticker.annual)} a year, {first} earns ${p.ticker.rate.toFixed(2)} every second.</p>
+          <span class="stat-l">Estimated career earnings</span>
+          <span class="stat-vr"><output data-career data-base={p.ticker.base} data-annual={p.ticker.annual} data-start={p.ticker.start} data-end={p.ticker.end}>{p.ticker.career}</output><VT t="E" /></span>
+          <div class="tk-season"><p><span>{SITE.season} salary paid so far</span><span class="nobr"><b data-season-pct>0%</b><VT t="C" /></span></p><span class="tk-bar"><i data-season-bar></i></span></div>
+          <p class="small faint">At {short(p.ticker.annual)}<VT t="R" /> a year, {first} earns ${p.ticker.rate.toFixed(2)}<VT t="C" /> every second.</p>
         </div>
       </div>
       <Sources note={p.ticker.note} items={p.ticker.sources} class="mt" />
@@ -196,14 +196,14 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
                 </span>
               </summary>
               <div class="acc-b">
-                {s.facts?.length > 0 && <div class="facts">{s.facts.map(([k, v]: [string, string]) => <span class="fact"><b>{k}</b>{na(v)}</span>)}</div>}
+                {s.facts?.length > 0 && <div class="facts">{s.facts.map(([k, v]: [string, string]) => <span class="fact"><b>{k}</b><Fragment set:html={tagged(na(v), tagForPair(k, na(v)))} /></span>)}</div>}
                 {s.context && <div class="prose" set:html={s.context} />}
                 {s.rows?.length > 0 && (
                   <table class="mini">
-                    <thead><tr><th scope="col">Season</th><th scope="col">Age</th><th scope="col">Team</th><th scope="col">Salary<VT t="R" /></th><th scope="col">% of cap<VT t="C" /></th><th scope="col">% of payroll<VT t="C" /></th></tr></thead>
+                    <thead><tr><th scope="col">Season</th><th scope="col">Age</th><th scope="col">Team</th><th scope="col">Salary</th><th scope="col">% of cap</th><th scope="col">% of payroll</th></tr></thead>
                     <tbody>{s.rows.map((r: any) => { const rt = teamBySlug[r.team]; return (
                       <tr><th scope="row">{r.season}</th><td data-l="Age" class="m-hide">{na(r.age)}</td><td data-l="Team"><span class="tm">{rt && <img src={`/img/t/${rt.nbaTeamId}.svg`} alt="" width="20" height="20" loading="lazy" />}{r.short}</span>{na(r.age) !== 'n/a' && <span class="m-only">Age {r.age}</span>}</td>
-                        <td data-l="Salary">{na(r.salary.v)}<Fragment set:html={chip(r.salary.ch)} /></td><td data-l="% of cap"><span class="m-only">Cap </span>{na(r.cap.v)}<Fragment set:html={chip(r.cap.ch)} /></td><td data-l="% of payroll" class:list={[na(r.payroll.v) === 'n/a' && 'm-hide']}><span class="m-only">Payroll </span>{na(r.payroll.v)}<Fragment set:html={chip(r.payroll.ch)} /></td></tr>
+                        <td data-l="Salary"><Fragment set:html={tagged(na(r.salary.v), 'R')} /><Fragment set:html={chip(r.salary.ch)} /></td><td data-l="% of cap"><span class="m-only">Cap </span><Fragment set:html={tagged(na(r.cap.v), 'C')} /><Fragment set:html={chip(r.cap.ch)} /></td><td data-l="% of payroll" class:list={[na(r.payroll.v) === 'n/a' && 'm-hide']}><span class="m-only">Payroll </span><Fragment set:html={tagged(na(r.payroll.v), 'C')} /><Fragment set:html={chip(r.payroll.ch)} /></td></tr>
                     ); })}</tbody>
                   </table>
                 )}
@@ -224,12 +224,12 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
           <div class="calc-q">
             <label for="calc-in" class="calc-h">How long would it take {first} to earn your salary?</label>
             <div class="calc-in"><span aria-hidden="true">$</span><input id="calc-in" inputmode="numeric" autocomplete="off" value="63,000" aria-describedby="calc-note" /></div>
-            <div class="calc-pre" role="group" aria-label="Typical salaries">{PRESETS.map(([l, v], i) => <button type="button" data-v={v} aria-pressed={String(i === 0)}>{l}<small>{short(v, 0)}</small></button>)}</div>
+            <div class="calc-pre" role="group" aria-label="Typical salaries">{PRESETS.map(([l, v], i) => <button type="button" data-v={v} aria-pressed={String(i === 0)}>{l}<small>{short(v, 0)}<VT t="R" /></small></button>)}</div>
             <p class="small faint" id="calc-note">Presets are rounded US median pay (Bureau of Labor Statistics).</p>
           </div>
           <div class="calc-res" aria-live="polite">
-            <div><span class="stat-l">{first} earns it in<VT t="C" /></span><b data-r1>{calc0.a}</b><small>of his {SITE.season} salary</small></div>
-            <div><span class="stat-l">You would need<VT t="C" /></span><b data-r2>{calc0.b}</b><small>to earn what he makes this season</small></div>
+            <div><span class="stat-l">{first} earns it in</span><span class="stat-vr"><b data-r1>{calc0.a}</b><VT t="C" /></span><small>of his {SITE.season} salary</small></div>
+            <div><span class="stat-l">You would need</span><span class="stat-vr"><b data-r2>{calc0.b}</b><VT t="C" /></span><small>to earn what he makes this season</small></div>
             <div class="calc-race" aria-hidden="true"><span class="cr-l">{first}</span><span class="cr-t"><i data-race-a></i></span><span class="cr-l">You</span><span class="cr-t"><i data-race-b></i></span></div>
           </div>
         </form>
@@ -237,8 +237,8 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
       <ul class="time rv" data-in>
         {timeTiles.map((t: any, i: number) => (
           <li style={`--i:${i};--w:${(Math.max(0.04, Math.log10(Math.max(t.n, 1)) / logMax) * 100).toFixed(1)}%`}>
-            <span class="stat-l">{t.label}<VT t="C" /></span>
-            <b class="stat-v" data-count={t.n} data-fmt="usd" data-dec="0">{t.value}</b>
+            <span class="stat-l">{t.label}</span>
+            <span class="stat-vr"><b class="stat-v" data-count={t.n} data-fmt="usd" data-dec="0">{t.value}</b><VT t="C" /></span>
             <span class="time-bar"><i></i></span>
             <small>{t.buy}</small>
           </li>
@@ -266,7 +266,7 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
                 <div class="deal-part">
                   <p class="deal-t">{d.title}</p>
                   {d.value && <p class="stat-v">{d.value}{/\$/.test(d.value) && <VT t="R" />}</p>}
-                  <dl>{d.facts.map(([k, v]: [string, string]) => <div><dt>{k}{/^\$/.test(String(v)) && <Fragment set:html={vtFor(k) || vt('R')} />}</dt><dd>{na(v)}</dd></div>)}</dl>
+                  <dl>{d.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd><Fragment set:html={tagged(na(v), /^\$/.test(String(v)) ? (tagForPair(k, v) || 'R') : '')} /></dd></div>)}</dl>
                 </div>
               ))}
             </div>
@@ -288,8 +288,8 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
           <div class="donuts mt">
             {donuts.map((d: any) => (
               <figure class="donut">
-                <div class="ring-w"><div class="ring pre" style={`--p:${Math.min(100, d.share).toFixed(2)}`} data-ring></div><div class="ring-v"><b data-count={Number(d.share.toFixed(2))} data-fmt="pct" data-dec="2">{d.value}</b><Fragment set:html={chip(d.change)} /></div></div>
-                <figcaption>{d.label}<VT t="C" /></figcaption>
+                <div class="ring-w"><div class="ring pre" style={`--p:${Math.min(100, d.share).toFixed(2)}`} data-ring></div><div class="ring-v"><span class="stat-vr"><b data-count={Number(d.share.toFixed(2))} data-fmt="pct" data-dec="2">{d.value}</b><VT t="C" /></span><Fragment set:html={chip(d.change)} /></div></div>
+                <figcaption>{d.label}</figcaption>
               </figure>
             ))}
           </div>
@@ -312,13 +312,13 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
       <div class:list={['nw rv', !(worthN > 0) && 'solo']}>
         {worthN > 0 && (
           <div class="worth-card" data-worth>
-            <span class="stat-l">{p.worth.stat?.label || 'Estimated net worth'}<VT t="E" /></span>
-            <b class="worth-v" data-count={worthN} data-fmt="short" data-dec={worthN >= 1e9 ? 2 : 0}>{p.worth.stat?.value || short(worthN, 0)}</b>
+            <span class="stat-l">{p.worth.stat?.label || 'Estimated net worth'}</span>
+            <span class="stat-vr"><b class="worth-v" data-count={worthN} data-fmt="short" data-dec={worthN >= 1e9 ? 2 : 0}>{p.worth.stat?.value || short(worthN, 0)}</b><VT t="E" /></span>
             {careerN > 0 && (
               <div class="wbars">
-                <div class="wb" style={`--wb:${Math.min(100, (careerN / Math.max(worthN, careerN)) * 100).toFixed(1)}%`}><span>NBA salary to date</span><b>{short(careerN)}</b><i></i></div>
+                <div class="wb" style={`--wb:${Math.min(100, (careerN / Math.max(worthN, careerN)) * 100).toFixed(1)}%`}><span>NBA salary to date</span><b>{short(careerN)}<VT t="C" /></b><i></i></div>
                 {worthN > careerN
-                  ? <div class="wb alt" style={`--wb:${(((worthN - careerN) / worthN) * 100).toFixed(1)}%`}><span>Everything else</span><b>{short(worthN - careerN)}</b><i></i></div>
+                  ? <div class="wb alt" style={`--wb:${(((worthN - careerN) / worthN) * 100).toFixed(1)}%`}><span>Everything else</span><b>{short(worthN - careerN)}<VT t="E" /></b><i></i></div>
                   : <p class="small">NBA pay to date is larger than the estimate: taxes, agents' fees and spending take a big share.</p>}
               </div>
             )}

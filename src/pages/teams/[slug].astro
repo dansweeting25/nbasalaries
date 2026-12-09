@@ -41,13 +41,15 @@ const bench = mine.filter((p: any) => !five.includes(p.slug)).map((p: any) => p.
 
 // Payroll history bars: heights for both tabs, plus a tax-line tick per season.
 const seasons = t.history.seasons;
+// Contract-grid badges arrive run together ("NGEST"): each is shown on its own, with its meaning on hover.
+const BADGE: Record<string, string> = { PO: 'Player option', TO: 'Team option', MO: 'Mutual option', NG: 'Not fully guaranteed', EST: 'Estimated' };
 const changes = Object.fromEntries(t.history.changes.map(([s, c]: [string, any]) => [s, c]));
 const maxUsd = Math.max(...seasons.map((s: any) => Math.max(s.payroll, s.tax))) * 1.1;
 const maxPct = Math.max(...seasons.map((s: any) => Math.max(s.payroll / s.cap, s.tax / s.cap))) * 110;
 const bars = seasons.map((s: any, i: number) => {
   const pct = (s.payroll / s.cap) * 100;
   const ch = changes[s.season];
-  const tip = `<b>${s.season} · ${short(s.payroll)} cap payroll</b><span>${pct.toFixed(2)}% of the ${short(s.cap)} salary cap · tax line ${short(s.tax)}${s.cash ? ` · cash payroll ${short(s.cash)}` : ''}</span>`
+  const tip = `<b>${s.season} · ${short(s.payroll)}${vt('C')} cap payroll</b><span>${pct.toFixed(2)}%${vt('C')} of the ${short(s.cap)}${vt('V')} salary cap · tax line ${short(s.tax)}${vt('V')}${s.cash ? ` · cash payroll ${short(s.cash)}${vt('C')}` : ''}</span>`
     + `${typeof ch === 'object' && ch ? `<span>${chip(ch)} ${ch.title || ''}</span>` : ''}${s.source ? `<a href="${s.source}" rel="nofollow noopener" target="_blank">Source</a>` : ''}`;
   return { ...s, pct, hd: (s.payroll / maxUsd) * 100, hp: (pct / maxPct) * 100, td: (s.tax / maxUsd) * 100, tp: ((s.tax / s.cap) * 100 / maxPct) * 100, tip, cur: i === seasons.length - 1, ch };
 });
@@ -87,8 +89,8 @@ const faqItems = t.faq?.items || [];
           <p class="pay"><span class="pay-v">{short(payroll)}</span><span class="pay-tag">{SITE.season} cap payroll<Fragment set:html={vt('C')} /></span></p>
           <ul class="pay-facts">
             {chip(lt?.changeChip) && <li><Fragment set:html={chip(lt.changeChip)} /><span>vs 2025-26</span></li>}
-            <li><b>#{rank}</b><span>of 30 teams</span></li>
-            {lt?.cap && <li><b>{lt.cap}</b><span>of the cap</span></li>}
+            <li><b>#{rank}<Fragment set:html={vt('C')} /></b><span>of 30 teams</span></li>
+            {lt?.cap && <li><b>{lt.cap}<Fragment set:html={vt('C')} /></b><span>of the cap</span></li>}
           </ul>
         </div>
         {intro && <p class="intro" set:html={intro} />}
@@ -153,7 +155,7 @@ const faqItems = t.faq?.items || [];
             {t.roster.extra.note && <p class="small muted">{t.roster.extra.note}</p>}
             <div class="twoway">
               {t.roster.extra.players.map((x: any) => (
-                <a href={`/players/${x.slug}/`}><span class="av"><img src={x.nba ? `/img/p/${x.nba}-t.avif` : '/img/player.svg'} alt="" width="36" height="36" loading="lazy" /></span><span><b style="font-variant-numeric:normal">{x.name}</b> <small>{x.pos}</small></span><small>{x.type}</small><b>{x.salary}</b></a>
+                <a href={`/players/${x.slug}/`}><span class="av"><img src={x.nba ? `/img/p/${x.nba}-t.avif` : '/img/player.svg'} alt="" width="36" height="36" loading="lazy" /></span><span><b style="font-variant-numeric:normal">{x.name}</b> <small>{x.pos}</small></span><small>{x.type}</small><b>{x.salary}{/\d/.test(x.salary || '') && <Fragment set:html={vt('R')} />}</b></a>
               ))}
             </div>
           </div>
@@ -174,8 +176,8 @@ const faqItems = t.faq?.items || [];
               <a href={`/teams/${d.slug}/`}>
                 <span class="rk">{i + 1}</span>
                 <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="36" height="36" loading="lazy" />
-                <span class="nm"><b>{dt.name}</b><small>{d.label}<Fragment set:html={vtFor(d.label)} /></small></span>
-                <span class="v"><b>{d.value}</b><Fragment set:html={chip(d.change)} /></span>
+                <span class="nm"><b>{dt.name}</b><small>{d.label}</small></span>
+                <span class="v"><b>{d.value}<Fragment set:html={vtFor(d.label)} /></b><Fragment set:html={chip(d.change)} /></span>
               </a>
             </li>
           ); })}
@@ -190,16 +192,16 @@ const faqItems = t.faq?.items || [];
       <div class="card rv">
         <div class="prose small" set:html={t.cap.intro} />
         <div class="gauge" style={`--rows:${gRows};--rowsm:${gRowsM}`} role="img" aria-label={`${t.name} payroll ${short(payroll)} against the cap ${short(LEAGUE.cap)}, tax line ${short(LEAGUE.tax)}, first apron ${short(LEAGUE.apron1)} and second apron ${short(LEAGUE.apron2)}.`}>
-          <span class="gauge-you" style={`--w:${fillW.toFixed(2)}%`}>{short(payroll)}</span>
+          <span class="gauge-you" style={`--w:${fillW.toFixed(2)}%`}>{short(payroll)}<Fragment set:html={vt('C')} /></span>
           <div class="gauge-track"><div class="gauge-fill" style={`--w:${fillW.toFixed(2)}%;--bgw:${(10000 / Math.max(fillW, 1)).toFixed(1)}%`}></div></div>
-          {marks.map((m) => <span class:list={['gauge-mark', m.x > 84 && 'r']} style={`--x:${m.x.toFixed(2)}%;--rd:${m.row};--rm:${m.rowm}`}><span><b>{m.l}</b>{short(m.v)}</span></span>)}
+          {marks.map((m) => <span class:list={['gauge-mark', m.x > 84 && 'r']} style={`--x:${m.x.toFixed(2)}%;--rd:${m.row};--rm:${m.rowm}`}><span><b>{m.l}</b>{short(m.v)}<Fragment set:html={vt('V')} /></span></span>)}
           <span class="gauge-0">{short(g0, 0)}</span>
         </div>
         <div class="thr">
           {t.cap.thresholds.map((h: any) => (
             <div class="card">
-              <h3 class="stat-l">{h.label}<Fragment set:html={vt('V')} /></h3>
-              <span class="stat-v">{h.value}</span>
+              <h3 class="stat-l">{h.label}</h3>
+              <span class="stat-vr"><span class="stat-v">{h.value}</span><Fragment set:html={vt('V')} /></span>
               <span class={/above/i.test(h.status) ? 'is-above' : 'is-below'}>{h.status}<Fragment set:html={vt('C')} /></span>
               <div class="meter"><i style={`--w:${Math.min(100, h.fill)}%;background:${/above/i.test(h.status) ? 'var(--down)' : 'var(--up)'}`}></i></div>
               <small class="faint">{h.basis}</small>
@@ -210,8 +212,8 @@ const faqItems = t.faq?.items || [];
       {t.cap.tax && (
         <div class="tax">
           <div class="card rv">
-            <h3 class="stat-l">{t.cap.tax.heading}<Fragment set:html={vt('E')} /></h3>
-            <span class="stat-v">{t.cap.tax.bill}</span>
+            <h3 class="stat-l">{t.cap.tax.heading}</h3>
+            <span class="stat-vr"><span class="stat-v">{t.cap.tax.bill}</span><Fragment set:html={vt('E')} /></span>
             <span class="small muted">{t.cap.tax.rate}</span>
           </div>
           <div class="rv">
@@ -253,15 +255,15 @@ const faqItems = t.faq?.items || [];
       <div class="tbl"><div class="tbl-x">
         <table class="cgrid">
           <caption class="sr">{t.name} contracts by season. Select a cell for details.</caption>
-          <thead><tr><th scope="col">Player</th>{t.contracts.seasons.map((s: string, i: number) => <th scope="col">{s}{i === 0 && <Fragment set:html={vt('R')} />}</th>)}</tr></thead>
+          <thead><tr><th scope="col">Player</th>{t.contracts.seasons.map((s: string) => <th scope="col">{s}</th>)}</tr></thead>
           <tbody>
             {t.contracts.rows.map((r: any) => { const lp = leagueBySlug[r.slug]; return (
               <tr style={lp?.accent ? `--team:${lp.accent}` : undefined}>
                 <th scope="row"><a class="who" href={`/players/${r.slug}/`}><span class="av"><img src={lp?.nba ? `/img/p/${lp.nba}-t.avif` : '/img/player.svg'} alt="" width="34" height="34" loading="lazy" /></span><span>{r.name}<small>{r.pos}</small></span></a></th>
                 {r.cells.map((c: any) => c ? (
                   <td class:list={['cell', c.kind]}>
-                    <button type="button" aria-expanded="false">{c.value}{c.badge && <span class:list={['badge', c.badge === 'TO' && 'to']}>{c.badge}</span>}</button>
-                    <div class="pop" hidden>{c.detail.map((d: string) => <span>{d}</span>)}</div>
+                    <button type="button" aria-expanded="false">{c.value}{/\d/.test(c.value) && <Fragment set:html={vt(/EST/.test(c.badge || '') ? 'E' : 'R')} />}{(String(c.badge || '').match(/PO|TO|MO|NG|EST/g) || []).map((bd: string) => <span class:list={['badge', bd === 'TO' && 'to']} title={BADGE[bd]}>{bd}</span>)}</button>
+                    <div class="pop" hidden>{c.detail.map((d: string) => <span>{d}{/\$\d/.test(d) && <Fragment set:html={vt('R')} />}</span>)}</div>
                   </td>
                 ) : <td></td>)}
               </tr>
@@ -279,10 +281,10 @@ const faqItems = t.faq?.items || [];
       <div class="tl fut-list">
         {t.future.seasons.map((s: any) => (
           <details class="acc fut rv">
-            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary<Fragment set:html={vt('C')} /></span></span></summary>
+            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}<Fragment set:html={vt('C')} /></span><span class="fut-r">{s.rank}<Fragment set:html={vt('C')} /> in scheduled salary</span></span></summary>
             <div class="acc-b">
               <ol>{s.list.map(([slug, v]: [string, string]) => { const ft = teamBySlug[slug]; return ft && (
-                <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}</b></li>
+                <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}<Fragment set:html={vt('C')} /></b></li>
               ); })}</ol>
             </div>
           </details>
@@ -301,7 +303,7 @@ const faqItems = t.faq?.items || [];
             <img src={`/img/t/${pt.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />
             <span class="nm">{pt.name}</span>
             <span class="rbar meter-rv"><i style={`--w:${r.bar}%`}></i></span>
-            <span class="v">{r.value}<Fragment set:html={chip(r.change)} /></span>
+            <span class="v">{r.value}<Fragment set:html={vt('C')} /><Fragment set:html={chip(r.change)} /></span>
           </a>
         ); })}
       </div>
@@ -313,7 +315,7 @@ const faqItems = t.faq?.items || [];
       {t.topTeams.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
         <div class:list={['tcard', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
           <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
-          <b>{dt.name}</b><span class="stat-v">{d.value}</span><small>{d.label}<Fragment set:html={vtFor(d.label)} /></small><span><Fragment set:html={chip(d.change)} /></span>
+          <b>{dt.name}</b><span class="stat-v">{d.value}<Fragment set:html={vtFor(d.label)} /></span><small>{d.label}</small><span><Fragment set:html={chip(d.change)} /></span>
           <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
         </div>
       ); })}

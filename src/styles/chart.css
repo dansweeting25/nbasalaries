@@ -48,3 +48,4 @@
   .chart-hint { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: .78rem; color: var(--ink-3); }
 }
 @keyframes tip-open { from { opacity: 0; transform: translateY(-8px); } }
+.chart .pt-hit { fill: transparent; stroke: none; cursor: pointer; }

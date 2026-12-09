@@ -1,8 +1,10 @@
 // Player and team pages: scroll-spy sub navigation, chart drawing and tooltips, carousels, tabs, donuts,
 // the salary calculator, payroll history bars and contract-grid popovers. Each part checks its element exists.
+import { vt } from '../render/tags';
 const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)];
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-const chip = (c: { text: string; dir: string } | null) => (c ? `<span class="chg ${c.dir}">${esc(c.text)}</span>` : '');
+const chip = (c: { text: string; dir: string } | null) => (c ? `<span class="chg ${c.dir}">${esc(c.text)}${vt('C')}</span>` : '');
+const tagged = (v: string, k: 'V' | 'R' | 'C' | 'E') => `${esc(v)}${/\d/.test(v) ? vt(k) : ''}`;
 
 // ---------- When things come into view ----------
 const seen = new IntersectionObserver((entries) => {
@@ -44,7 +46,7 @@ $$('[data-chart]').forEach((fig) => {
     pts.forEach((x) => x.classList.toggle('on', x === pt));
     tip.innerHTML = `${d.f ? `<span class="fut">${esc(d.f)}</span>` : ''}<b>${esc(d.s)}</b>`
       + `<span class="tt">${d.l ? `<img src="/img/t/${d.l}.svg" alt="" width="22" height="22">` : ''}${esc(d.t)}</span>`
-      + `<dl><dt>Salary</dt><dd>${esc(d.v)} ${chip(d.ds)}</dd><dt>% of cap</dt><dd>${esc(d.c)} ${chip(d.dc)}</dd><dt>% of payroll</dt><dd>${esc(d.p)}</dd></dl>`
+      + `<dl><dt>Salary</dt><dd>${tagged(d.v, 'R')} ${chip(d.ds)}</dd><dt>% of cap</dt><dd>${tagged(d.c, 'C')} ${chip(d.dc)}</dd><dt>% of payroll</dt><dd>${tagged(d.p, 'C')}</dd></dl>`
       + (d.d ? `<small>Drafted ${esc(d.d)}</small>` : d.pv ? `<small>Change vs ${esc(d.pv)}</small>` : '');
     if (!phone.matches) {
       const fr = fig.getBoundingClientRect(), r = pt.getBoundingClientRect();
@@ -54,24 +56,38 @@ $$('[data-chart]').forEach((fig) => {
     }
     tip.classList.add('on');
   };
+  // Hovering a point shows its season; moving off shows nothing again, unless a point was tapped (pinned).
   const hide = () => {
     if (phone.matches) return;
     if (pinned) { show(pinned); return; }
     tip.classList.remove('on');
     pts.forEach((x) => x.classList.remove('on'));
   };
+  // Each point has a wider invisible ring for the pointer (.pt-hit), so it is easy to land on without a column.
+  $$<SVGCircleElement>('.pt-hit', fig).forEach((h) => {
+    const pt = pts[Number(h.dataset.i)];
+    if (!pt) return;
+    h.addEventListener('pointerenter', () => show(pt));
+    h.addEventListener('pointerleave', hide);
+    h.addEventListener('click', () => { pinned = pinned === pt ? null : pt; show(pt); });
+  });
   pts.forEach((pt) => {
     pt.addEventListener('pointerenter', () => show(pt));
+    pt.addEventListener('pointerleave', hide);
     pt.addEventListener('focus', () => show(pt));
-    pt.addEventListener('click', () => { pinned = pt; show(pt); });
+    pt.addEventListener('click', () => { pinned = pinned === pt ? null : pt; show(pt); });
     pt.addEventListener('blur', hide);
   });
   fig.querySelector('svg')?.addEventListener('pointerleave', hide);
+  // Empty chart space shows nothing: moving over it closes the opening hint.
+  fig.querySelector('svg')?.addEventListener('pointermove', (e) => { if (!(e.target as Element).closest?.('.pt, .pt-hit')) hide(); });
+  document.addEventListener('click', (e) => { const t = e.target as Element; if (pinned && !t.closest?.('.pt, .pt-hit')) { pinned = null; hide(); } });
   // After the line draws: pan across to the latest season (so it is clear the chart scrolls), then open its details.
   const cur = pts[Number(fig.dataset.cur)] || pts.at(-1);
   const intro = () => {
     if (!cur) return;
-    const end = () => { pinned = cur; show(cur); };
+    // Open the latest season once, as a hint; on phones the readout under the chart stays.
+    const end = () => { if (phone.matches) pinned = cur; show(cur); };
     if (!scroller || scroller.scrollWidth <= scroller.clientWidth + 4 || calm) {
       if (scroller) scroller.scrollLeft = scroller.scrollWidth;
       return end();
