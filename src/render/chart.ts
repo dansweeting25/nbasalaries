@@ -2,7 +2,7 @@
 // page (first view, so it works and paints without JS) and the browser (every later view, animated).
 import { esc } from '../lib/format';
 
-export interface Pt { s: string; n: string; tn: string; a: string; img: string; pos: string; c: string; v: number; d: number | null; x: number | null }
+export interface Pt { s: string; n: string; tn: string; a: string; img: string; tl?: string; pos: string; c: string; v: number; d: number | null; x: number | null }
 export interface State { by: 'v' | 'up' | 'down' | 'x'; pos: string; conf: string; top: number }
 export const DEFAULT = (teamMode: boolean): State => ({ by: 'v', pos: '', conf: '', top: teamMode ? 30 : 50 });
 

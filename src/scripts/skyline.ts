@@ -18,7 +18,6 @@ if (sky) {
   const meta = JSON.parse(document.getElementById('sky-data')?.textContent || '{"refs":[]}') as { refs: { v: number; l: string }[] };
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!fine) sky.querySelector('.sky-how')!.textContent = 'Tap a bar for details.';
 
   const st: State = DEFAULT(teamMode);
   let all: Pt[] | null = null;
@@ -104,13 +103,16 @@ if (sky) {
   const card = (p: Pt, i: number) => {
     const ch = p.d ? `<span class="chg ${p.d > 0 ? 'up' : 'down'}">${p.d > 0 ? '+' : ''}${money(p.d, 2)}<span class="sr"> vs 2025-26</span></span>` : '';
     const what = st.by === 'x' ? `Tax bill ${money(p.x || 0, 2)}` : `$${p.v.toLocaleString('en-US')}`;
-    return `<img src="${esc(p.img)}" alt="" width="44" height="44"${teamMode ? ' class="logo-img"' : ''}><span class="sk-t"><b>#${i + 1} ${esc(p.n)}</b><small>${esc(p.tn)}</small></span><span class="sk-v"><b>${what}</b>${ch}</span>`;
+    const av = teamMode
+      ? `<span class="sk-av logo"><img src="${esc(p.img)}" alt="" width="44" height="44"></span>`
+      : `<span class="sk-av"><img src="${esc(p.img || '/img/player.svg')}" alt="" width="44" height="44">${p.tl ? `<img class="sk-tl" src="${esc(p.tl)}" alt="" width="20" height="20">` : ''}</span>`;
+    return `${av}<span class="sk-t"><b>#${i + 1} ${esc(p.n)}</b><small>${esc(p.tn)}</small></span><span class="sk-v"><b>${what}</b>${ch}</span>`;
   };
   function hideTip() { tip.classList.remove('on'); ol.querySelector('.bar.on')?.classList.remove('on'); }
   function showRead(p: Pt | undefined, i: number) {
     if (!p) { read.hidden = true; return; }
     read.hidden = false;
-    read.innerHTML = `${card(p, i)}<a class="btn btn-ghost" href="/${teamMode ? 'teams' : 'players'}/${p.s}/">Open <span class="arr" aria-hidden="true">→</span></a>`;
+    read.innerHTML = `<a class="sk-card" href="/${teamMode ? 'teams' : 'players'}/${p.s}/" style="--team:${esc(p.a || '#ff6a1f')}">${card(p, i)}<span class="sk-go" aria-hidden="true">→</span></a>`;
     ol.querySelector('.bar.on')?.classList.remove('on');
     ol.querySelector(`[data-s="${CSS.escape(p.s)}"]`)?.classList.add('on');
     sel = p.s;
@@ -128,6 +130,7 @@ if (sky) {
       ol.querySelector('.bar.on')?.classList.remove('on');
       h.li.classList.add('on');
       tip.innerHTML = card(h.p, h.i);
+      tip.style.setProperty('--team', h.p.a || '#ff6a1f');
       // Beside the bar, at its top: to the right in the left part of the chart, to the left otherwise.
       const r = sky.getBoundingClientRect(), a = area.getBoundingClientRect(), b = h.li.getBoundingClientRect();
       const k = Number(h.li.style.getPropertyValue('--k')) || 0;

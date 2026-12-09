@@ -32,7 +32,6 @@ const rows = d.all.map((p: any, i: number) => ({ ...bySlug[p.slug], rank: i + 1 
 const SHOW = 50;
 const lead = d.paid[0];
 const accent = lead ? teamBySlug[lead.team]?.accent : undefined;
-const others = POSITIONS.filter((x) => x.slug !== pos.slug);
 const teamMax = d.teams[0]?.[1] || 1;
 ---
 <Base meta={meta} ogImage={`/og/pages/positions-${pos.slug}.jpg`} ogAlt={`NBA ${pos.one} salaries card`} team={accent}>
@@ -51,9 +50,8 @@ const teamMax = d.teams[0]?.[1] || 1;
           </ul>
         </div>
         <p class="intro" set:html={intro} />
-        <nav class="pos-sw" aria-label="Other positions">
-          <span>Also see</span>
-          {others.map((x) => <a class="pill" href={`/positions/${x.slug}/`}>{x.many}</a>)}
+        <nav class="tabs pos-sw" aria-label="Positions">
+          {POSITIONS.map((x) => <a href={`/positions/${x.slug}/`} aria-current={x.slug === pos.slug ? 'page' : undefined}>{x.many}</a>)}
         </nav>
       </div>
       <div class="thero-court">

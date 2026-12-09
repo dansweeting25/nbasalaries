@@ -12,14 +12,7 @@ export const SITE = {
   turnstileKey: (import.meta.env.PUBLIC_TURNSTILE_SITE_KEY as string | undefined) || '',
 };
 
-export const LEAGUE = {
-  cap: 164_961_000,
-  tax: 200_428_000,
-  apron1: 209_015_000,
-  apron2: 221_686_000,
-  rookieMin: 1_357_763,
-  twoWay: 678_882,
-};
+export { LEAGUE } from './league-figures';
 
 export const NAV = [
   { href: '/', label: 'Players' },

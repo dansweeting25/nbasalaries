@@ -9,8 +9,6 @@ const path = Astro.url.pathname;
 const current = (href: string) =>
   href === '/' ? path === '/' || path.startsWith('/players/') : path === href || path.startsWith(href);
 const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
-// Nickname for the band: "Portland Trail Blazers" → "Trail Blazers", everything else the last word.
-const nick = (n: string) => (/Trail Blazers$/.test(n) ? 'Trail Blazers' : n.split(' ').pop());
 ---
 <a class="skip" href="#main">Skip to content</a>
 <header class="hdr">
@@ -35,7 +33,7 @@ const nick = (n: string) => (/Trail Blazers$/.test(n) ? 'Trail Blazers' : n.spli
     {[0, 1].map((copy) => (
       <ul aria-hidden={copy === 1 ? 'true' : undefined}>
         {teamList.map((t) => (
-          <li><a href={`/teams/${t.slug}/`} tabindex={copy === 1 ? -1 : undefined}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="22" height="22" decoding="async" fetchpriority="low" />{nick(t.name)}<b>{short(t.payroll, 1)}</b></a></li>
+          <li><a href={`/teams/${t.slug}/`} tabindex={copy === 1 ? -1 : undefined} title={`${t.name}: ${short(t.payroll, 1)} payroll`} aria-label={`${t.name}, ${short(t.payroll, 1)} payroll`}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="24" height="24" decoding="async" fetchpriority="low" /></a></li>
         ))}
       </ul>
     ))}

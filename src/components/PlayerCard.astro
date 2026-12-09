@@ -8,14 +8,15 @@ const { slug, vs, current, eager } = Astro.props;
 const p = leagueBySlug[slug];
 const t = p && teamBySlug[p.team];
 const diff = p && vs && p.salary != null ? p.salary - vs.salary : null;
-const vsFirst = vs?.name.split(' ').slice(-1)[0];
+// Surname for the comparison line, skipping suffixes ("Wendell Carter Jr." → Carter).
+const vsFirst = vs?.name.split(' ').filter((w, i, a) => i === 0 || !/^(Jr\.?|Sr\.?|II|III|IV)$/.test(w)).slice(-1)[0];
 ---
 {p && (
   <article class:list={['pcard', current && 'is-current']} style={`--team:${p.accent || t?.accent}`}>
     <figure>
       <img src={p.nba ? `/img/p/${p.nba}-360.avif` : '/img/player.svg'} alt="" width="360" height="263" loading={eager ? undefined : 'lazy'} decoding="async" />
       {t && <span class="pc-logo"><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="28" height="28" loading="lazy" /></span>}
-      {p.cap && <span class="cap">{p.cap} of cap</span>}
+      {p.cap && <span class="cap"><b>{p.cap}</b><small>Cap</small></span>}
     </figure>
     <div class="pcard-b">
       <h3 class="pcard-n"><a href={`/players/${slug}/`}>{p.name}</a></h3>

@@ -6,16 +6,15 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
 ---
 <footer class="ftr">
   <div class="wrap">
-    <div class="ftr-grid">
-      <div>
-        <Logo />
-        <nav class="teams-strip" aria-label="Teams">
-          {teamsAZ.map((t) => <a href={`/teams/${t.slug}/`} title={t.name} aria-label={t.name}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="24" height="24" loading="lazy" /></a>)}
-        </nav>
-      </div>
-      <nav aria-labelledby="f-explore"><h2 id="f-explore">Explore</h2><ul>{FOOTER.explore.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></nav>
-      <nav aria-labelledby="f-info"><h2 id="f-info">Information</h2><ul>{FOOTER.info.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></nav>
+    <div class="ftr-top">
+      <Logo />
+      <nav class="ftr-links" aria-label="Footer">
+        <ul>{[...FOOTER.explore, ...FOOTER.info].map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </nav>
     </div>
+    <nav class="teams-strip" aria-label="Teams">
+      {teamsAZ.map((t) => <a href={`/teams/${t.slug}/`} title={t.name} aria-label={t.name}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="24" height="24" loading="lazy" /></a>)}
+    </nav>
     <div class="ftr-base">
       <span>© {new Date().getFullYear()} {SITE.name}. {FOOTER.notes[0]}</span>
       <span>{FOOTER.notes[1]}</span>

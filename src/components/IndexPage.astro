@@ -3,12 +3,13 @@
 // sections from WordPress (each starts at an anchor) with charts beside the copy.
 import Base from '../layouts/Base.astro';
 import Court from './Court.astro';
-import Tape from './Tape.astro';
+import Icon from './Icon.astro';
 import Directory from './Directory.astro';
 import Skyline from './Skyline.astro';
 import Bars from './Bars.astro';
 import TeamGroups from './TeamGroups.astro';
 import TeamMap from './TeamMap.astro';
+import TeamBoard from './TeamBoard.astro';
 import Lineup from './Lineup.astro';
 import { fiveOf } from '../lib/lineup';
 import Faqs from './Faqs.astro';
@@ -35,15 +36,26 @@ for (const b of page.blocks.slice(di + 1)) {
   else (sections.at(-1) || sections[sections.push({ id: '', blocks: [] }) - 1]).blocks.push(b);
 }
 const faqs = page.blocks.find((b: any) => b.type === 'faqs')?.items || [];
-const leader: any = teamMode ? teamList[0] : playerList[0];
 const lineups = teamMode ? [] : [
   { label: 'League', slugs: fiveOf(playerList) },
   { label: 'East', slugs: fiveOf(playerList.filter((p: any) => p.conference === 'Eastern')) },
   { label: 'West', slugs: fiveOf(playerList.filter((p: any) => p.conference === 'Western')) },
   { label: '25 & under', slugs: fiveOf(playerList.filter((p: any) => Number(p.age) <= 25)) },
+  ...([['G', 'Guards', 'guards'], ['F', 'Forwards', 'forwards'], ['C', 'Centers', 'centers']] as const).map(([pos, label, slug]) => ({
+    label, group: 1, slugs: fiveOf(playerList.filter((p: any) => p.pos === pos)), tags: ['#1', '#2', '#3', '#4', '#5'],
+    more: { href: `/positions/${slug}/`, text: `All ${label.toLowerCase()}` },
+  })),
 ];
 const paidList = playerList.filter((p: any) => p.salary != null);
-const pulseStats: [string, string][] = teamMode ? [] : [
+const payrollTotal = teamList.reduce((n: number, t: any) => n + t.payroll, 0);
+const pulseStats: [string, string][] = teamMode ? [
+  ...stats.map(([l, v]) => [l.replace(/ (Salary|Payroll)$/, ''), v] as [string, string]),
+  ['Highest payroll', short(teamList[0].payroll)],
+  ['Lowest payroll', short(teamList[teamList.length - 1].payroll)],
+  ['Over the tax line', `${teamList.filter((t: any) => t.payroll > LEAGUE.tax).length} of 30`],
+  ['Salary cap', short(LEAGUE.cap)],
+  ['Tax line', short(LEAGUE.tax)],
+] : [
   ...stats.map(([l, v]) => [l.replace(/ (Salary|Payroll)$/, ''), v] as [string, string]),
   ['Top salary', short(paidList[0]?.salary || 0)],
   ['Paid $40M or more', String(paidList.filter((p: any) => p.salary >= 40e6).length)],
@@ -62,39 +74,24 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
         {lede && <div class="lede" set:html={lede} />}
         <div class="hero-act">
           <a class="btn" href={teamMode ? '/compare/?type=teams' : '/compare/'}>{teamMode ? 'Compare teams' : 'Compare players'} <span class="arr" aria-hidden="true">→</span></a>
-          {updated && <p class="updated">Updated <time datetime={updatedIso}>{updated.date}</time></p>}
+          {updated && <p class="updated"><Icon name="clock" />Updated <time datetime={updatedIso}>{updated.date}</time></p>}
         </div>
-        {!teamMode && (
-          <nav class="pos-sw" aria-label="Salaries by position">
-            <span>By position</span>
-            <a class="pill" href="/positions/guards/">Guards</a><a class="pill" href="/positions/forwards/">Forwards</a><a class="pill" href="/positions/centers/">Centers</a>
-          </nav>
-        )}
       </div>
       {teamMode ? (
-        <div class="hs">
-          <a class="hs-top" href={`/teams/${leader.slug}/`} style={`--team:${leader.accent}`}>
-            <img src={`/img/t/${leader.nbaTeamId}.svg`} alt="" width="44" height="44" class="logo-img" />
-            <span><small>Highest payroll</small><b>{leader.name}</b></span>
-            <strong>{usd(leader.payroll)}</strong>
-          </a>
-          <dl class="hs-grid">
-            {stats.map(([l, v]) => <div><dt>{l.replace(/ (Salary|Payroll)$/, '')}</dt><dd>{v}</dd></div>)}
-          </dl>
-        </div>
+        <TeamBoard />
       ) : (
         <div class="hero-court">
           <Lineup lineups={lineups} label="Show the highest-paid five" eager />
         </div>
       )}
     </div>
-    {!teamMode && (
+    {(
       <div class="wrap">
-        <div class="pulse" data-live data-rate={(totals.salary / (365 * 86400)).toFixed(4)} data-cents="false">
+        <div class="pulse" data-live data-rate={((teamMode ? payrollTotal : totals.salary) / (365 * 86400)).toFixed(4)} data-cents="false">
           <div class="pulse-c">
-            <span class="stat-l">Paid to NBA players since you arrived</span>
+            <span class="stat-l">{teamMode ? 'Spent by NBA teams since you arrived' : 'Paid to NBA players since you arrived'}</span>
             <output data-arrival>$0</output>
-            <small>{totals.players} salaries spread over 365 days: about {usd(totals.salary / (365 * 86400))} every second</small>
+            <small>{teamMode ? `30 payrolls spread over 365 days: about ${usd(payrollTotal / (365 * 86400))} every second` : `${totals.players} salaries spread over 365 days: about ${usd(totals.salary / (365 * 86400))} every second`}</small>
           </div>
           <div class="pulse-m" aria-label="League salary figures">
             <ul class="pulse-track">
@@ -105,8 +102,15 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
       </div>
     )}
   </section>
-  {!teamMode && <Tape />}
   <div class="sec sec-tight"><div class="wrap"><Directory mode={mode} /></div></div>
+  {teamMode && (
+    <section class="sec" id="map">
+      <div class="wrap">
+        <div class="sec-hd rv"><h2 class="h2">Every NBA payroll on the map</h2><div class="prose"><p>All 30 teams at their home arenas. Hover or tap a logo for its {SITE.season} payroll and how it changed from last season, then open the team for the full roster.</p></div></div>
+        <TeamMap filters id="teams-map" />
+      </div>
+    </section>
+  )}
 
   {sections.map((s, si) => {
     const h2 = s.blocks.find((b) => b.type === 'h2');

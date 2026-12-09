@@ -7,8 +7,10 @@ import Carousel from '../../components/Carousel.astro';
 import PlayerCard from '../../components/PlayerCard.astro';
 import Sources from '../../components/Sources.astro';
 import Crumbs from '../../components/Crumbs.astro';
+import Lineup from '../../components/Lineup.astro';
+import { fiveOf } from '../../lib/lineup';
 import '../../styles/profile.css';
-import { players, leagueBySlug, teamBySlug, teamList } from '../../lib/data';
+import { players, leagueBySlug, teamBySlug, teamList, playerList } from '../../lib/data';
 import { playerIntro, playerRank } from '../../lib/intro';
 import { chip } from '../../render/rows';
 import { short, parseMoney, usd } from '../../lib/format';
@@ -31,14 +33,12 @@ const intro = playerIntro(p.slug);
 const dash = (c: any) => !c || /^[—–-]$/.test(String(c.text || '').trim());
 const salaryStat = p.metrics.stats[0];
 const nba = p.nbaId || lp.nba;
-const img640 = nba ? `/img/p/${nba}-640.avif` : '/img/player.svg';
-const img360 = nba ? `/img/p/${nba}-360.avif` : null;
 const vs = lp.salary != null ? { name: p.name, salary: lp.salary } : null;
 const pageUrl = `/players/${p.slug}/`;
 const plain = (s: string) => s.replace(/’/g, "'");
 const nav = [
-  ['glance', 'At a glance'], ['trajectory', 'Trajectory'], ['career', 'Career'], ['salary', 'Salary'],
-  ['over-time', 'Over time'], ['contract', 'Contract'], ['net-worth', 'Net worth'], ['why', 'Why'], ['teammates', 'Teammates'],
+  ['glance', 'At a glance'], ['trajectory', 'Trajectory'], ['career', 'Career'], ['over-time', 'Over time'],
+  ['salary', 'Salary'], ['contract', 'Contract'], ['net-worth', 'Net worth'], ['why', 'Why'], ['teammates', 'Teammates'],
 ];
 const cards = p.cards || [];
 // Glance tiles: season label and deltas from the league row where the page data has none.
@@ -64,12 +64,31 @@ const calc0 = annual ? { a: dur(63000 / (annual / (365 * 86400))), b: yrs(annual
 const worthN = parseMoney(p.worth?.stat?.value) || parseMoney(detail('Net Worth')) || 0;
 const careerN = p.ticker.base || parseMoney(detail('Career Earnings')) || 0;
 const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
+// Court hero: him at the front with four teammates, then the players either side of him in the league and at his
+// position. Tap anyone to compare their pay with his.
+const paidAll = playerList.filter((x: any) => x.salary != null);
+const around = (list: any[]) => {
+  const i = list.findIndex((x: any) => x.slug === p.slug);
+  if (i < 0) return null;
+  const s0 = Math.max(0, Math.min(list.length - 5, i - 2));
+  const win = list.slice(s0, s0 + 5);
+  const order = [win.find((x: any) => x.slug === p.slug), ...win.filter((x: any) => x.slug !== p.slug)];
+  return { slugs: order.map((x: any) => x.slug), tags: order.map((x: any) => `#${list.indexOf(x) + 1}`) };
+};
+const mates = paidAll.filter((x: any) => x.team === p.team.slug && x.slug !== p.slug);
+const POS_MANY: Record<string, [string, string]> = { G: ['Guards', 'guards'], F: ['Forwards', 'forwards'], C: ['Centers', 'centers'] };
+const posKey = lp.pos as string;
+const lineups: any[] = [{ label: 'Teammates', slugs: [p.slug, ...fiveOf(mates).slice(0, 4)], more: team ? { href: `/teams/${team.slug}/`, text: `All ${team.name.split(' ').pop()} salaries` } : undefined }];
+const lgWin = lp.salary != null ? around(paidAll) : null;
+if (lgWin) lineups.push({ label: 'NBA rank', ...lgWin, more: { href: '/', text: 'All NBA salaries' } });
+const posWin = lp.salary != null && POS_MANY[posKey] ? around(paidAll.filter((x: any) => x.pos === posKey)) : null;
+if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ...posWin, more: { href: `/positions/${POS_MANY[posKey][1]}/`, text: `All ${POS_MANY[posKey][1]}` } });
 ---
-<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent} preload={[{ href: img640, as: 'image', type: nba ? 'image/avif' : 'image/svg+xml' }]}>
-  <section class="phero">
+<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent}>
+  <section class="phero thero">
     <div class="wrap phero-grid">
       <div class="phero-copy">
-        <Crumbs items={[{ href: '/', label: 'Players' }, ...(team ? [{ href: `/teams/${team.slug}/`, label: team.name, img: `/img/t/${team.nbaTeamId}.svg` }] : []), { label: p.name }]} />
+        <Crumbs items={[{ href: '/', label: 'Players' }, ...(team ? [{ href: `/teams/${team.slug}/`, label: team.name }] : []), { label: p.name }]} />
         {team && <a class="team-chip" href={`/teams/${team.slug}/`}><img src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="30" height="30" />{team.name}</a>}
         <h1 class="h1"><span class="first">{first}</span> {last}</h1>
         {meta.length > 0 && <p class="pmeta">{meta.map((m) => <span>{m}</span>)}</p>}
@@ -83,10 +102,8 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
         </div>
         {intro && <p class="intro" set:html={intro} />}
       </div>
-      <div class="phero-shot">
-        {team && <img class="phero-logo" src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="560" height="560" />}
-        {number && <span class="phero-num" aria-hidden="true">{number.slice(1)}</span>}
-        <img class="phero-img" src={img640} srcset={img360 ? `${img360} 360w, ${img640} 640w` : undefined} sizes="(min-width: 900px) 620px, 100vw" width="640" height="468" alt={`${p.name} headshot`} fetchpriority="high" />
+      <div class="thero-court">
+        <Lineup lineups={lineups} vs={p.slug} label={`${p.name} and the players around him`} eager />
       </div>
     </div>
   </section>
@@ -105,7 +122,7 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
             <span class="tk-bar"><i data-buy-bar></i></span>
             <ul class="tk-got" data-buy-got aria-live="polite"></ul>
           </div>
-          <p class="tk-vs"><span class="tk-dot"></span>A typical US worker earned <b data-worker>$0.00</b> in the same time.</p>
+          <p class="tk-vs">A typical US worker earned <b data-worker>$0.00</b> in the same time.</p>
         </div>
         <div class="tk-side">
           <span class="stat-l">Estimated career earnings</span>
@@ -157,8 +174,8 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
                   <table class="mini">
                     <thead><tr><th scope="col">Season</th><th scope="col">Age</th><th scope="col">Team</th><th scope="col">Salary</th><th scope="col">% of cap</th><th scope="col">% of payroll</th></tr></thead>
                     <tbody>{s.rows.map((r: any) => { const rt = teamBySlug[r.team]; return (
-                      <tr><th scope="row">{r.season}</th><td data-l="Age">{na(r.age)}</td><td data-l="Team"><span class="tm">{rt && <img src={`/img/t/${rt.nbaTeamId}.svg`} alt="" width="20" height="20" loading="lazy" />}{r.short}</span></td>
-                        <td data-l="Salary">{na(r.salary.v)}<Fragment set:html={chip(r.salary.ch)} /></td><td data-l="% of cap">{na(r.cap.v)}<Fragment set:html={chip(r.cap.ch)} /></td><td data-l="% of payroll">{na(r.payroll.v)}<Fragment set:html={chip(r.payroll.ch)} /></td></tr>
+                      <tr><th scope="row">{r.season}</th><td data-l="Age" class="m-hide">{na(r.age)}</td><td data-l="Team"><span class="tm">{rt && <img src={`/img/t/${rt.nbaTeamId}.svg`} alt="" width="20" height="20" loading="lazy" />}{r.short}</span>{na(r.age) !== 'n/a' && <span class="m-only">Age {r.age}</span>}</td>
+                        <td data-l="Salary">{na(r.salary.v)}<Fragment set:html={chip(r.salary.ch)} /></td><td data-l="% of cap"><span class="m-only">Cap </span>{na(r.cap.v)}<Fragment set:html={chip(r.cap.ch)} /></td><td data-l="% of payroll" class:list={[na(r.payroll.v) === 'n/a' && 'm-hide']}><span class="m-only">Payroll </span>{na(r.payroll.v)}<Fragment set:html={chip(r.payroll.ch)} /></td></tr>
                     ); })}</tbody>
                   </table>
                 )}
@@ -168,31 +185,6 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
         })}
       </div>
       <Sources html={p.history.sources} class="mt" />
-    </div>
-  </section>
-
-  <section class="sec" id="salary">
-    <div class="wrap split" style="align-items:start">
-      <div class="rv">
-        <h2 class="h2">{p.salary.heading}</h2>
-        <div class="prose mt-l" set:html={p.salary.html} />
-        <Sources html={p.salary.sources} class="mt" />
-        {has(p.whatsNext) && <><h3 class="h3d" style="margin-top:40px">{p.whatsNext.heading}</h3><div class="prose mt" set:html={p.whatsNext.html} /></>}
-      </div>
-      {cards.length > 0 && (
-        <div class="card rv deal-card" data-tabs>
-          <div class="tabs" role="tablist" aria-label="Contract details">
-            {cards.map((c: any, i: number) => <button type="button" role="tab" id={`tab-${i}`} aria-controls={`panel-${i}`} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>{c.label}</button>)}
-          </div>
-          {cards.map((c: any, i: number) => (
-            <div class:list={['deal', i === 0 && 'on']} role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} data-tabpanel>
-              <p class="deal-t">{c.title}</p>
-              <p class="stat-v">{c.value}</p>
-              <dl>{c.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd>{na(v)}</dd></div>)}</dl>
-            </div>
-          ))}
-        </div>
-      )}
     </div>
   </section>
 
@@ -224,6 +216,31 @@ const has = (o: any) => o && (o.html || o.stats?.length || o.donuts?.length);
           </li>
         ))}
       </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="salary">
+    <div class="wrap split" style="align-items:start">
+      <div class="rv">
+        <h2 class="h2">{p.salary.heading}</h2>
+        <div class="prose mt-l" set:html={p.salary.html} />
+        <Sources html={p.salary.sources} class="mt" />
+        {has(p.whatsNext) && <><h3 class="h3d" style="margin-top:40px">{p.whatsNext.heading}</h3><div class="prose mt" set:html={p.whatsNext.html} /></>}
+      </div>
+      {cards.length > 0 && (
+        <div class="card rv deal-card" data-tabs>
+          <div class="tabs" role="tablist" aria-label="Contract details">
+            {cards.map((c: any, i: number) => <button type="button" role="tab" id={`tab-${i}`} aria-controls={`panel-${i}`} aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>{c.label}</button>)}
+          </div>
+          {cards.map((c: any, i: number) => (
+            <div class:list={['deal', i === 0 && 'on']} role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} data-tabpanel>
+              <p class="deal-t">{c.title}</p>
+              <p class="stat-v">{c.value}</p>
+              <dl>{c.facts.map(([k, v]: [string, string]) => <div><dt>{k}</dt><dd>{na(v)}</dd></div>)}</dl>
+            </div>
+          ))}
+        </div>
+      )}
     </div>
   </section>
 

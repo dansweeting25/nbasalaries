@@ -55,12 +55,28 @@ const sw = 1.2 * zoom;
             <b>{t.name}</b>
             <span>{short(t.payroll)} · #{rankOf[s]} of 30</span>
             {t.changeChip?.text && <span class:list={['chg', t.changeChip.dir]}>{t.changeChip.text}</span>}
+            <span class="tm-go">Tap again to open →</span>
           </span>
         </a>
       );
     })}
   </div>
 </figure>
+<script is:inline define:vars={{ id }}>
+  // Touch: the first tap on a logo shows its payroll, a second tap opens the team page.
+  (function () {
+    var map = document.getElementById(id);
+    if (!map || matchMedia('(hover: hover)').matches) return;
+    map.addEventListener('click', function (e) {
+      var pin = e.target.closest('.tm-pin');
+      map.querySelectorAll('.tm-pin.tap').forEach(function (p) { if (p !== pin) p.classList.remove('tap'); });
+      if (!pin || pin.classList.contains('tap')) return;
+      e.preventDefault();
+      pin.classList.add('tap');
+    });
+    document.addEventListener('click', function (e) { if (!map.contains(e.target)) map.querySelectorAll('.tm-pin.tap').forEach(function (p) { p.classList.remove('tap'); }); });
+  })();
+</script>
 {filters && (
   <script is:inline>
     document.querySelectorAll('.tmap-f').forEach(function (g) {

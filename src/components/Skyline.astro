@@ -57,7 +57,6 @@ const label = teamMode
   </div>
   <div class="sky-read" aria-live="polite" hidden></div>
   <div class="sky-tip" aria-hidden="true"></div>
-  <p class="sky-key">{teamMode ? 'Each bar is one team, in its colours.' : 'Each bar is one player, in his team’s colours.'} <span class="sky-how">Hover a bar for details, click to open it.</span></p>
 </div>
 <script is:inline type="application/json" id="sky-data" set:html={JSON.stringify({ refs, avg })}></script>
 <script src="../scripts/skyline.ts"></script>

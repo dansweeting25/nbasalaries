@@ -200,7 +200,7 @@ $$('[data-hist]').forEach((h) => {
       b.style.setProperty('--h', (pct ? b.dataset.hp : b.dataset.hd) + '%');
       b.querySelector('.hbar-col span')!.textContent = (pct ? b.dataset.pct : b.dataset.usd) || '';
       const tk = b.querySelector<HTMLElement>('.tick');
-      if (tk) tk.style.setProperty('--t', (pct ? tk.dataset.tp : tk.dataset.td) + '%');
+      if (tk) { const v = (pct ? tk.dataset.tp : tk.dataset.td) + '%'; tk.style.setProperty('--t', v); b.style.setProperty('--t', v); }
     });
   });
   bars.forEach((b) => ['click', 'pointerenter', 'focus'].forEach((ev) => b.addEventListener(ev, () => pick(b))));
