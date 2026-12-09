@@ -97,36 +97,58 @@ $$('.carousel').forEach((c) => {
   const track = c.querySelector<HTMLElement>('.car-track')!;
   const dots = c.querySelector<HTMLElement>('.car-dots');
   const [back, fwd] = $$<HTMLButtonElement>('[data-car]', c);
-  const pages = () => Math.max(1, Math.ceil((track.scrollWidth - 4) / track.clientWidth));
-  const page = () => Math.round(track.scrollLeft / Math.max(1, track.scrollWidth - track.clientWidth) * (pages() - 1));
+  // Stops: where the rail can rest, a whole screen of cards apart (one card on a phone), the last one being the
+  // end of the rail. Each stop has a dot, and the arrows and dots move between the same stops.
+  const cards = () => Array.from(track.children) as HTMLElement[];
+  const end = () => Math.max(0, track.scrollWidth - track.clientWidth);
+  const stops = () => {
+    const cs = cards(), m = end();
+    if (cs.length < 2 || m < 4) return [0];
+    const step = cs[1].offsetLeft - cs[0].offsetLeft;
+    const gap = step - cs[0].offsetWidth;
+    const view = track.clientWidth - parseFloat(getComputedStyle(track).paddingLeft) - parseFloat(getComputedStyle(track).paddingRight);
+    const per = Math.max(1, Math.floor((view + gap) / step));
+    const out: number[] = [];
+    for (let i = 0; i < cs.length; i += per) {
+      const x = Math.min(m, cs[i].offsetLeft - cs[0].offsetLeft);
+      if (!out.length || x - out[out.length - 1] > 4) out.push(x);
+      if (x >= m) break;
+    }
+    if (m - out[out.length - 1] > 4) out.push(m);
+    return out;
+  };
+  const near = (s: number[]) => s.reduce((k, x, i) => (Math.abs(x - track.scrollLeft) < Math.abs(s[k] - track.scrollLeft) ? i : k), 0);
   const draw = () => {
     if (!dots) return;
-    const n = pages();
+    const s = stops(), n = s.length;
     if (dots.childElementCount !== n + 1) {
       dots.innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" tabindex="-1" data-p="${i}"></button>`).join('') + '<span></span>';
     }
-    const k = page();
+    const k = near(s);
     $$<HTMLButtonElement>('button', dots).forEach((b, i) => b.setAttribute('aria-current', String(i === k)));
     dots.querySelector('span')!.textContent = `${k + 1} / ${n}`;
     dots.hidden = n < 2;
   };
   const edges = () => {
     if (back) back.disabled = track.scrollLeft < 4;
-    if (fwd) fwd.disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 4;
+    if (fwd) fwd.disabled = track.scrollLeft > end() - 4;
     draw();
   };
-  [back, fwd].forEach((b) => b?.addEventListener('click', () => {
-    track.scrollBy({ left: Number(b.dataset.car) * track.clientWidth * 0.9, behavior: 'smooth' });
-  }));
+  const go = (k: number) => {
+    const s = stops();
+    track.scrollTo({ left: s[Math.max(0, Math.min(s.length - 1, k))], behavior: 'smooth' });
+  };
+  [back, fwd].forEach((b) => b?.addEventListener('click', () => go(near(stops()) + Number(b.dataset.car))));
   dots?.addEventListener('click', (e) => {
     const b = (e.target as Element).closest<HTMLElement>('[data-p]');
-    if (b) track.scrollTo({ left: Number(b.dataset.p) / Math.max(1, pages() - 1) * (track.scrollWidth - track.clientWidth), behavior: 'smooth' });
+    if (b) go(Number(b.dataset.p));
   });
   let raf = 0;
   track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(edges); }, { passive: true });
   addEventListener('resize', edges);
   const cur = track.querySelector<HTMLElement>('.is-current');
-  if (cur) track.scrollLeft = Math.max(0, cur.offsetLeft - track.offsetLeft - 8);
+  const first = cards()[0];
+  if (cur && first) track.scrollLeft = Math.max(0, cur.offsetLeft - first.offsetLeft);
   edges();
 });
 

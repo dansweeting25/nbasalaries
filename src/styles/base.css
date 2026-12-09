@@ -250,9 +250,9 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 /* Sized from the container (100cqi = the page width inside the gutters) so the two words always fill it exactly:
    the pair measures 5.22em in Archivo at 62% width, so 100cqi / 5.3 leaves a small gap between them. */
 .ftr-big { container-type: inline-size; margin: 18px 0 0; padding-inline: max(var(--gut), calc((100% - var(--wrap)) / 2)); user-select: none; }
-.ftr-big-in { display: flex; justify-content: space-between; gap: .06em; font-family: var(--display); font-stretch: 62%; font-weight: 900; text-transform: uppercase; line-height: .74; letter-spacing: -.01em; white-space: nowrap; height: .5em; overflow: hidden; font-size: calc(100cqi / 5.3); }
-.ftr-big-in > span { background: linear-gradient(180deg, color-mix(in oklch, var(--ink) 16%, transparent), transparent 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.ftr-big-in > span + span { background-image: linear-gradient(180deg, color-mix(in oklch, var(--accent) 75%, transparent), transparent 80%); }
+.ftr-big-in { display: flex; justify-content: space-between; gap: .06em; font-family: var(--display); font-stretch: 62%; font-weight: 900; text-transform: uppercase; line-height: .74; letter-spacing: -.01em; white-space: nowrap; height: .6em; overflow: hidden; font-size: calc(100cqi / 5.3); }
+.ftr-big-in > span { background: linear-gradient(180deg, color-mix(in oklch, var(--ink) 20%, transparent) 20%, color-mix(in oklch, var(--ink) 4%, transparent) 72%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ftr-big-in > span + span { background-image: linear-gradient(180deg, color-mix(in oklch, var(--accent) 80%, transparent) 20%, color-mix(in oklch, var(--accent) 12%, transparent) 72%); }
 @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .ftr-big-in > span { animation: big-in linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; } } }
 @keyframes big-in { from { translate: 0 40%; opacity: 0; } }
 .ftr-base { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .8rem; color: var(--ink-3); }
@@ -363,7 +363,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .acc > summary > .sum { flex: 1; min-width: 0; }
 .acc > summary::-webkit-details-marker { display: none; }
 .acc > summary::after { content: ""; flex: none; margin-left: auto; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line-2); background: linear-gradient(currentColor, currentColor) center / 10px 2px no-repeat, linear-gradient(currentColor, currentColor) center / 2px 10px no-repeat; color: var(--ink-2); transition: transform .35s var(--spring), background-color .2s; }
-.acc > summary:hover::after { background-color: var(--bg-4); }
+@media (hover: hover) { .acc > summary:hover::after { background-color: var(--bg-4); } }
 .acc[open] > summary::after { transform: rotate(135deg); }
 .acc-b { padding: 0 20px 20px; }
 .acc::details-content { block-size: 0; overflow: clip; transition: block-size .35s var(--ease), content-visibility .35s allow-discrete; }
@@ -399,13 +399,15 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .car-ctl .team-chip, .car-ctl .btn { min-height: 46px; }
 .team-chip .arr { margin-left: 2px; transition: transform .3s var(--spring); }
 .team-chip:hover .arr { transform: translateX(3px); }
-.car-track { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(240px, 270px); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 2px; padding: 4px 2px 8px; scrollbar-width: none; overscroll-behavior-x: contain; }
+.car-track { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(240px, 270px); gap: 14px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-padding-inline: 2px; padding: 6px 2px 40px; margin-bottom: -30px; scrollbar-width: none; overscroll-behavior-x: contain; }
+/* Phones: the rail runs to the screen edges, so cards slide off the edge instead of being cut inside the gutter. */
+@media (max-width: 899px) { .car-track { margin-inline: calc(var(--gut) * -1); padding-inline: var(--gut); scroll-padding-inline: var(--gut); } }
 .car-track::-webkit-scrollbar { display: none; }
 .car-track > * { scroll-snap-align: start; }
-.car-dots { display: flex; justify-content: center; align-items: center; gap: 6px; min-height: 24px; margin-top: 12px; }
+.car-dots { position: relative; display: flex; justify-content: center; align-items: center; gap: 6px; min-height: 24px; margin-top: 12px; }
 .car-dots button { width: 8px; height: 8px; padding: 0; border-radius: 999px; background: var(--line-2); transition: width .35s var(--spring), background .25s; }
 .car-dots button[aria-current="true"] { width: 26px; background: var(--team-ink, var(--accent)); }
-.car-dots span { margin-left: 10px; font-size: .78rem; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.car-dots span { position: absolute; right: 0; top: 50%; translate: 0 -50%; font-size: .78rem; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .pcard { --team: var(--accent); position: relative; display: grid; border-radius: var(--r-lg); background: var(--bg-2); border: 1px solid var(--line); overflow: hidden; isolation: isolate; transition: transform .35s var(--spring), border-color .25s, box-shadow .3s; }
 .pcard:hover { transform: translateY(-4px); border-color: color-mix(in oklch, var(--team) 55%, var(--line)); box-shadow: 0 24px 40px -24px color-mix(in oklch, var(--team) 80%, transparent); }
 .pcard figure { position: relative; aspect-ratio: 520 / 380; background: radial-gradient(70% 80% at 50% 100%, color-mix(in oklch, var(--team) 80%, var(--bg-3)), transparent 75%), linear-gradient(180deg, color-mix(in oklch, var(--team) 35%, var(--bg-2)), color-mix(in oklch, var(--team) 15%, var(--bg-2))); overflow: hidden; }
@@ -532,6 +534,10 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tmap-z .tmap-box svg { overflow: hidden; clip-path: inset(0 round var(--r-lg)); }
 .tm-land { fill: color-mix(in oklch, var(--ink) 5%, var(--bg-2)); }
 .tm-bord { fill: none; stroke: var(--line-2); stroke-linejoin: round; }
+:root[data-theme="light"] .tm-land { fill: #e3dbcb; stroke: rgb(18 16 12 / .16); stroke-width: 1; vector-effect: non-scaling-stroke; }
+:root[data-theme="light"] .tm-bord { stroke: rgb(255 253 249 / .95); }
+:root[data-theme="light"] .tm-dot { fill: var(--ink-2); }
+:root[data-theme="light"] .tm-pin { background: #fff; border-color: rgb(18 16 12 / .1); box-shadow: 0 4px 10px -4px rgb(18 16 12 / .3); }
 .tm-ld { stroke: color-mix(in oklch, var(--ink) 40%, transparent); }
 .tm-dot { fill: var(--ink-3); }
 .tm-m { display: none; }
@@ -606,6 +612,11 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tl > * { position: relative; }
 .tl > *::before { content: ""; position: absolute; left: -27px; top: 24px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 2px solid var(--team-ink, var(--accent)); transition: background .25s, scale .3s var(--spring); }
 .tl > [open]::before { background: var(--team-ink, var(--accent)); scale: 1.15; }
+/* Accordion stints: the dot is centred on the summary row (logo, team, years), not pinned to the top. */
+.tl > .acc::before { content: none; }
+.tl > .acc > summary { position: relative; }
+.tl > .acc > summary::before { content: ""; position: absolute; left: -28px; top: 50%; width: 14px; height: 14px; translate: 0 -50%; border-radius: 50%; background: var(--bg); border: 2px solid var(--team-ink, var(--accent)); transition: background .25s, scale .3s var(--spring); }
+.tl > .acc[open] > summary::before { background: var(--team-ink, var(--accent)); scale: 1.15; }
 
 /* ---------- Sources & notes: an obvious dropdown ---------- */
 .note-box { border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-2); font-size: .86rem; color: var(--ink-3); }
