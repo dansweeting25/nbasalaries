@@ -162,6 +162,44 @@ if (!reduce && 'IntersectionObserver' in window) {
   document.querySelectorAll<HTMLElement>('[data-count]').forEach((el) => first.observe(el));
 }
 
+// ---------- Reveal on scroll ----------
+// Blocks further down the page rise in as they reach the screen, neighbours one after another, and section headings
+// wipe up. Only what starts below the fold is touched (nothing already on screen flashes), the classes come off once
+// the move is done (so each block's own hover transitions work again), and without JS everything is simply there.
+if (!reduce && 'IntersectionObserver' in window) {
+  const SEL = '.sec-hd > *, .stats > *, .bars > li, .car-track > *, .tiles > *, .faq > *, .divs > *, .tbl, .ap, .chart, .sky, .tmap, .lu, .ticker, .deal, .calc, .hist, .worth-card, .rank > *, .prose > h2, .prose > h3, .prose > p, .prose > ul, .prose > ol, .prose > table, .prose > figure, .ed-card, .sec > .wrap > .h2';
+  // Blocks marked .rv count too; a block whose children are themselves revealed steps aside so they can stagger.
+  const ALL = SEL + ', .rv';
+  const els = Array.from(document.querySelectorAll<HTMLElement>(ALL)).filter((el) =>
+    !el.closest('.phero, .hero, .hdr, .band, .menu, .palette, dialog, [hidden]') && !el.querySelector(ALL));
+  const set = new Set(els);
+  const done = (el: HTMLElement) => { el.classList.remove('rvx', 'rv-h', 'in'); el.style.removeProperty('--rv-i'); };
+  const show = new IntersectionObserver((entries) => {
+    for (const en of entries) {
+      if (!en.isIntersecting) continue;
+      show.unobserve(en.target);
+      const el = en.target as HTMLElement;
+      el.classList.add('in');
+      setTimeout(() => done(el), 1400);
+    }
+  }, { rootMargin: '0px 0px -6% 0px' });
+  const first = new IntersectionObserver((entries) => {
+    for (const en of entries) {
+      first.unobserve(en.target);
+      if (en.isIntersecting) continue;
+      const el = en.target as HTMLElement;
+      // Stagger: position among the revealed siblings before it, capped so long lists do not drag.
+      let i = 0, prev = el.previousElementSibling;
+      while (prev && i < 6) { if (set.has(prev as HTMLElement)) i++; prev = prev.previousElementSibling; }
+      el.style.setProperty('--rv-i', String(i));
+      el.classList.add('rvx');
+      if (/^H[1-3]$/.test(el.tagName)) el.classList.add('rv-h');
+      show.observe(el);
+    }
+  });
+  els.forEach((el) => first.observe(el));
+}
+
 // ---------- Expandable table rows (directory, team rosters) ----------
 document.addEventListener('click', (e) => {
   const b = (e.target as Element).closest?.('.tgl') as HTMLButtonElement | null;

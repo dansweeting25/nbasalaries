@@ -89,9 +89,16 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
     <div class="wrap phero-grid">
       <div class="phero-copy">
         <Crumbs items={[{ href: '/', label: 'Players' }, ...(team ? [{ href: `/teams/${team.slug}/`, label: team.name }] : []), { label: p.name }]} />
-        {team && <a class="team-chip" href={`/teams/${team.slug}/`}><img src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="30" height="30" />{team.name}</a>}
-        <h1 class="h1"><span class="first">{first}</span> {last}</h1>
-        {meta.length > 0 && <p class="pmeta">{meta.map((m) => <span>{m}</span>)}</p>}
+        <div class:list={['pid', nba && 'has-shot']}>
+          {team && <a class="team-chip" href={`/teams/${team.slug}/`}><img src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="30" height="30" />{team.name}</a>}
+          <h1 class="h1"><span class="first">{first}</span> {last}</h1>
+          {meta.length > 0 && <p class="pmeta">{meta.map((m) => <span>{m}</span>)}</p>}
+          {nba && (
+            <figure class="pid-shot">
+              <img src={`/img/p/${nba}-640.avif`} srcset={`/img/p/${nba}-360.avif 360w, /img/p/${nba}-640.avif 640w`} sizes="(min-width: 900px) 260px, 44vw" alt={p.name} width="640" height="468" fetchpriority="high" decoding="async" />
+            </figure>
+          )}
+        </div>
         <div class="phero-pay">
           <p class="pay"><span class="pay-v">{lp.salary != null ? usd(lp.salary) : salaryStat?.value}</span><span class="pay-tag">{SITE.season} salary</span></p>
           <ul class="pay-facts">

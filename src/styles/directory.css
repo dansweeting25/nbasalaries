@@ -81,7 +81,8 @@
 .dir-reset { color: var(--accent-ink); font-weight: 700; }
 .tbl { border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--bg-2); overflow: hidden; box-shadow: var(--shadow); }
 .tbl-x { overflow-x: auto; overscroll-behavior-x: contain; }
-.dt { font-size: .95rem; }
+.dt { font-size: .95rem; border-collapse: separate; border-spacing: 0; }
+.dt thead th { border-bottom: 0; box-shadow: inset 0 -1px 0 var(--line); }
 .dt thead th { position: sticky; top: 0; z-index: 2; background: var(--bg-3); padding: 12px 14px; text-align: left; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; border-bottom: 1px solid var(--line); }
 .dt thead th button { display: inline-flex; align-items: center; gap: 6px; font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; }
 .dt thead th button::after { content: "↕"; opacity: .45; font-size: 1.1em; }
@@ -118,6 +119,12 @@
 .dt .det > td { padding: 0; background: color-mix(in oklch, var(--team, var(--bg-3)) 6%, var(--bg)); }
 .det-in { padding: 18px 20px 22px; display: grid; gap: 18px; }
 .det dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px 20px; }
+@media (max-width: 639px) {
+  .det-in { padding: 16px 14px 20px; }
+  .det dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px; }
+  .det dd { font-size: .92rem; }
+  .det dd .chg { font-size: .72rem; }
+}
 .det dt { font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
 .det dd { margin: 2px 0 0; font-weight: 600; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 @media (prefers-reduced-motion: no-preference) { .det:not([hidden]) .det-in { animation: rise .4s var(--ease); } }
@@ -174,7 +181,7 @@
 .sky-plot[data-d="l"] { --pt: 40px; }
 .sky-area { position: absolute; inset: var(--pt) 0 var(--pb) 0; container-type: size; transition: inset .5s var(--ease); }
 .sky-area::after { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: var(--line-2); }
-.sky-grid > span, .sky-refs > span { position: absolute; left: 0; right: 0; top: 0; transform: translateY(calc((1 - var(--k, 0)) * 100cqh)); transition: transform .7s var(--ease), opacity .5s; }
+.sky-grid > span, .sky-refs > span { position: absolute; left: 0; right: 0; top: 0; transform: translateY(calc((1 - var(--k, 0)) * 100cqh)); transition: transform .5s var(--ease), opacity .4s; }
 .sky-grid > span { left: 100%; right: auto; padding-left: 10px; font-size: .72rem; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums; line-height: 0; white-space: nowrap; }
 .sky-grid > span.new, .sky-grid > span.gone { opacity: 0; }
 .sky-refs > span { z-index: 2; border-top: 1px dashed color-mix(in oklch, var(--ink) 22%, transparent); pointer-events: none; }
@@ -182,12 +189,12 @@
 .sky-refs > span[hidden] { display: block; opacity: 0; }
 .sky-refs b { color: var(--ink-2); }
 .sky-bars { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; z-index: 1; }
-.bar { position: absolute; left: 0; top: 0; bottom: 0; width: calc(100% / var(--n)); transform: translateX(calc(var(--i) * 100%)); transition: transform .8s var(--ease), width .8s var(--ease), opacity .5s; transition-delay: calc(min(var(--i), 60) * 7ms); }
+.bar { position: absolute; left: 0; top: 0; bottom: 0; width: calc(100% / var(--n)); transform: translateX(calc(var(--i) * 100%)); transition: transform .55s var(--ease), width .55s var(--ease), opacity .4s; transition-delay: calc(min(var(--i), 60) * 4ms); }
 .bar.out { opacity: 0; transition-delay: 0s; }
 .bar a { position: absolute; inset: 0; display: block; outline-offset: -2px; }
-.bar a::before { content: ""; position: absolute; left: 0; right: max(1px, 16%); bottom: 0; height: 100%; border-radius: 3px 3px 0 0; background: linear-gradient(to top, color-mix(in oklch, var(--team) 80%, var(--bg)), var(--team-ink)); transform-origin: bottom; transform: scaleY(var(--k)); transition: transform .8s var(--ease), opacity .3s; transition-delay: inherit; }
+.bar a::before { content: ""; position: absolute; left: 0; right: max(1px, 16%); bottom: 0; height: 100%; border-radius: 3px 3px 0 0; background: linear-gradient(to top, color-mix(in oklch, var(--team) 80%, var(--bg)), var(--team-ink)); transform-origin: bottom; transform: scaleY(var(--k)); transition: transform .55s var(--ease), opacity .3s; transition-delay: inherit; }
 .sky-plot[data-d="s"] .bar a::before { right: 0; border-radius: 0; box-shadow: inset -1px 0 0 color-mix(in oklch, var(--bg) 35%, transparent); }
-.bt { position: absolute; left: 0; right: max(1px, 16%); top: 0; display: grid; justify-items: center; gap: 4px; transform: translateY(calc((1 - var(--k)) * 100cqh)) translateY(-100%); transition: transform .8s var(--ease), opacity .3s; transition-delay: inherit; padding-bottom: 6px; pointer-events: none; }
+.bt { position: absolute; left: 0; right: max(1px, 16%); top: 0; display: grid; justify-items: center; gap: 4px; transform: translateY(calc((1 - var(--k)) * 100cqh)) translateY(-100%); transition: transform .55s var(--ease), opacity .3s; transition-delay: inherit; padding-bottom: 6px; pointer-events: none; }
 .bt img { width: min(40px, 100%); aspect-ratio: 1; height: auto; border-radius: 50%; object-fit: cover; background: color-mix(in oklch, var(--team) 40%, var(--bg-3)); box-shadow: 0 0 0 2px var(--bg); }
 .bt img.logo-img { border-radius: 0; background: none; box-shadow: none; object-fit: contain; }
 .bv { font-size: .72rem; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); display: none; }

@@ -75,6 +75,13 @@ table { border-collapse: collapse; width: 100%; }
 /* Sections render when they near the viewport: far less layout work on long pages. */
 .sec { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 .sec + .sec { border-top: 1px solid var(--line); }
+/* The hero's glow carries on down the page: each section picks up the accent (the team colour on team and player
+   pages), alternating sides. */
+.sec { isolation: isolate; }
+.sec::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(55% 70% at 100% 0%, color-mix(in oklch, var(--team-ink, var(--team)) 24%, transparent), transparent 72%); }
+.sec:nth-of-type(even)::before { background: radial-gradient(55% 75% at 0% 40%, color-mix(in oklch, var(--team-ink, var(--team)) 20%, transparent), transparent 72%); }
+.sec:nth-of-type(3n)::before { background: radial-gradient(75% 60% at 50% 100%, color-mix(in oklch, var(--team-ink, var(--team)) 20%, transparent), transparent 72%); }
+:root[data-theme="light"] .sec::before { opacity: .75; }
 .sec-tight { padding-block: clamp(36px, 5vw, 64px); }
 .sec-hd { display: grid; gap: 14px; margin-bottom: clamp(24px, 3vw, 40px); max-width: 860px; }
 .sec-hd.center { margin-inline: auto; text-align: center; justify-items: center; }
@@ -291,7 +298,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 
 /* ---------- Bars (top/bottom 5 etc.) ---------- */
 .bars { list-style: none; padding: 0; display: grid; gap: 10px; counter-reset: b; }
-.bars li { display: grid; grid-template-columns: 26px 48px 1fr; align-items: center; gap: 12px; padding: 12px 14px; border-radius: var(--r); background: var(--bg-2); border: 1px solid var(--line); transition: transform .3s var(--spring), border-color .2s; }
+.bars li { display: grid; grid-template-columns: 26px 48px 1fr; align-items: center; gap: 14px; padding: 16px 18px 16px 14px; border-radius: var(--r); background: var(--bg-2); border: 1px solid var(--line); transition: transform .3s var(--spring), border-color .2s; }
 .bars li:hover { transform: translateX(4px); border-color: var(--team-ink); }
 .bars .rk { font-family: var(--display); font-stretch: 66%; font-weight: 900; font-size: 1.5rem; color: var(--ink-3); text-align: center; }
 .bars .av { position: relative; overflow: visible; width: 48px; height: 48px; background: color-mix(in oklch, var(--team) 45%, var(--bg-3)); }
@@ -305,7 +312,8 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .bars .top a:hover { color: var(--accent-ink); }
 .bars .top b { font-variant-numeric: tabular-nums; font-weight: 800; }
 .bars small { color: var(--ink-3); font-size: .8rem; }
-.bars .track { height: 6px; border-radius: 6px; background: var(--bg-4); margin: 6px 0 4px; overflow: hidden; }
+.bars .track { height: 6px; border-radius: 6px; background: var(--bg-4); margin: 8px 0 10px; overflow: hidden; }
+.bars .bot .chg { padding: 4px 10px; }
 .bars .track i { display: block; height: 100%; width: var(--w); background: linear-gradient(90deg, var(--team), var(--team-ink)); border-radius: inherit; transform-origin: left; }
 .chart-title { font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 14px; }
 .chart-note { font-size: .82rem; color: var(--ink-3); margin-top: 12px; }
@@ -313,11 +321,16 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 /* Scroll reveal: content is always visible without JS or without support. */
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .rv { animation: rv linear both; animation-timeline: view(); animation-range: entry 0% entry 40%; }
     .bars .track i, .meter-rv i { animation: bar linear both; animation-timeline: view(); animation-range: entry 10% cover 35%; }
   }
 }
 @keyframes rv { from { opacity: 0; transform: translateY(28px); } }
+/* Reveal on scroll (src/scripts/site.ts): set only on blocks that start below the fold. */
+@media (prefers-reduced-motion: no-preference) {
+  .rvx { opacity: 0; translate: 0 28px; }
+  .rvx.rv-h { translate: 0 .35em; clip-path: inset(0 0 100% 0); }
+  .rvx.in { opacity: 1; translate: none; clip-path: inset(-20% -5% -20% -5%); transition: opacity .55s var(--ease), translate .65s var(--ease), clip-path .7s var(--ease); transition-delay: calc(var(--rv-i, 0) * 70ms); }
+}
 @keyframes bar { from { transform: scaleX(0); } }
 
 /* ---------- Team tiles ---------- */
@@ -521,10 +534,10 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tm-pin img { width: 74%; height: 74%; object-fit: contain; }
 .tm-pin:hover, .tm-pin:focus-visible { transform: scale(1.3); z-index: 4; border-color: var(--team-ink); }
 .tm-pin.is-me { z-index: 3; border: 2px solid var(--team-ink); box-shadow: 0 0 0 4px color-mix(in oklch, var(--team) 30%, transparent), 0 8px 18px -6px rgb(0 0 0 / .5); }
-.tm-tip { position: absolute; bottom: calc(100% + 8px); left: 50%; display: grid; justify-items: start; gap: 2px; padding: 8px 12px; border-radius: 12px; background: var(--bg-2); border: 1px solid var(--line-2); box-shadow: 0 16px 30px -14px rgb(0 0 0 / .5); font-size: .78rem; white-space: nowrap; color: var(--ink-2); pointer-events: none; opacity: 0; translate: -50% 4px; scale: .77; transform-origin: bottom center; transition: opacity .2s, translate .2s; }
+.tm-tip { position: absolute; bottom: calc(100% + 8px); left: 50%; display: grid; justify-items: start; gap: 2px; padding: 8px 12px; border-radius: 12px; background: var(--bg-2); border: 1px solid var(--line-2); box-shadow: 0 16px 30px -14px rgb(0 0 0 / .5); font-size: .78rem; white-space: nowrap; color: var(--ink-2); pointer-events: none; opacity: 0; translate: calc(-50% + var(--tx, 0px)) 4px; scale: .77; transform-origin: bottom center; transition: opacity .2s, translate .2s; }
 .tm-tip b { color: var(--ink); font-size: .9rem; }
 .tm-tip .chg { margin-top: 2px; }
-.tm-pin:hover .tm-tip, .tm-pin:focus-visible .tm-tip, .tm-pin.tap .tm-tip { opacity: 1; translate: -50% 0; }
+.tm-pin:hover .tm-tip, .tm-pin:focus-visible .tm-tip, .tm-pin.tap .tm-tip { opacity: 1; translate: calc(-50% + var(--tx, 0px)) 0; }
 .tm-pin.tap { transform: scale(1.3); z-index: 6; border-color: var(--team-ink); }
 .tm-go { display: none; margin-top: 4px; font-weight: 700; color: var(--team-ink); }
 .tm-pin.tap .tm-go { display: block; }
@@ -541,16 +554,25 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 
 /* ---------- About this page ---------- */
 .about-page { padding-block: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
-.ap { display: grid; gap: 18px 28px; align-items: center; padding: clamp(18px, 2.4vw, 26px); border-radius: var(--r-lg); border: 1px solid var(--line); background: color-mix(in oklch, var(--team, var(--accent)) 7%, var(--bg-2)); }
-@media (min-width: 980px) { .ap { grid-template-columns: auto 1fr auto; } }
+.ap { display: grid; gap: 18px; padding: clamp(18px, 2.4vw, 26px); border-radius: var(--r-lg); border: 1px solid var(--line); background: radial-gradient(70% 140% at 0% 0%, color-mix(in oklch, var(--team, var(--accent)) 22%, transparent), transparent 70%), color-mix(in oklch, var(--team, var(--accent)) 6%, var(--bg-2)); }
+.ap-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .ap-h { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: 1.35rem; text-transform: uppercase; line-height: 1; }
+.ap-body { display: grid; gap: 18px 32px; align-items: center; }
+@media (max-width: 699px) { .ap-top { display: contents; } .ap-fix { order: 3; justify-self: start; } }
+@media (min-width: 900px) { .ap-body { grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); } }
+.ap-who { display: flex; align-items: center; gap: 14px; padding: 12px 16px 12px 12px; border-radius: var(--r); background: color-mix(in oklch, var(--bg) 55%, transparent); border: 1px solid var(--line); transition: border-color .2s, transform .35s var(--spring); }
+.ap-who:hover { border-color: var(--team-ink, var(--accent)); transform: translateY(-2px); }
+.ap-who img { flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--bg-2), 0 0 0 5px var(--team-ink, var(--accent)); transition: transform .5s var(--spring); }
+.ap-who:hover img { transform: rotate(-4deg) scale(1.05); }
+.ap-who-t { display: grid; gap: 1px; min-width: 0; }
+.ap-who-t small { font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.ap-who-t b { font-size: 1.1rem; font-weight: 800; }
+.ap-who-t span { font-size: .84rem; line-height: 1.45; color: var(--ink-2); }
 .ap-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; margin: 0; }
-@media (min-width: 700px) { .ap-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 1180px) { .ap-grid { grid-template-columns: repeat(6, auto); justify-content: start; } }
+@media (min-width: 700px) { .ap-grid { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); } }
 .ap-grid dt { font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
 .ap-grid dd { margin: 3px 0 0; font-size: .9rem; font-weight: 600; }
 .ap-grid a { text-decoration: underline; text-decoration-color: var(--team-ink, var(--accent)); text-underline-offset: 3px; }
-.ap-fix { justify-self: start; }
 
 /* ---------- Timeline (eras, contracts, future seasons): a line down the left with a dot per item ---------- */
 .tl { position: relative; display: grid; gap: 12px; padding-left: 30px; }

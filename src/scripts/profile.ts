@@ -76,7 +76,7 @@ $$('[data-chart]').forEach((fig) => {
       if (scroller) scroller.scrollLeft = scroller.scrollWidth;
       return end();
     }
-    const to = scroller.scrollWidth - scroller.clientWidth, t0 = performance.now(), dur = 1600;
+    const to = scroller.scrollWidth - scroller.clientWidth, t0 = performance.now(), dur = 1000;
     const step = (t: number) => {
       const k = Math.min(1, (t - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
       scroller.scrollLeft = to * e;
@@ -87,7 +87,7 @@ $$('[data-chart]').forEach((fig) => {
   const once = new IntersectionObserver(([e]) => {
     if (!e.isIntersecting) return;
     once.disconnect();
-    setTimeout(intro, calm ? 0 : 1500);
+    setTimeout(intro, calm ? 0 : 950);
   }, { rootMargin: '0px 0px -25% 0px' });
   once.observe(fig);
 });

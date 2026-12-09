@@ -59,7 +59,7 @@ if (sky) {
       const el = e;
       requestAnimationFrame(() => { el.classList.remove('new'); el.style.setProperty('--k', (v / top).toFixed(4)); });
     }
-    old.forEach((e) => { e.classList.add('gone'); e.style.setProperty('--k', '1.2'); setTimeout(() => e.remove(), 700); });
+    old.forEach((e) => { e.classList.add('gone'); e.style.setProperty('--k', '1.2'); setTimeout(() => e.remove(), 500); });
 
     // Reference lines only make sense against salary itself.
     refsEl.querySelectorAll<HTMLElement>('span').forEach((s, i) => {
@@ -89,11 +89,11 @@ if (sky) {
         fresh.push(next);
       }
     });
-    have.forEach((e) => { e.classList.add('out'); e.style.setProperty('--k', '0'); setTimeout(() => e.remove(), 900); });
+    have.forEach((e) => { e.classList.add('out'); e.style.setProperty('--k', '0'); setTimeout(() => e.remove(), 600); });
     ol.style.setProperty('--n', String(Math.max(rows.length, 1)));
     requestAnimationFrame(() => requestAnimationFrame(() => fresh.forEach((e) => { e.style.setProperty('--k', e.style.getPropertyValue('--k0')); e.classList.remove('in'); })));
     // Once things settle, put the DOM back in rank order so tabbing follows the chart.
-    setTimeout(() => { if (cur === rows) rows.forEach((p) => { const e = ol.querySelector<HTMLElement>(`[data-s="${CSS.escape(p.s)}"]:not(.out)`); if (e) ol.append(e); }); }, first || reduce ? 0 : 1100);
+    setTimeout(() => { if (cur === rows) rows.forEach((p) => { const e = ol.querySelector<HTMLElement>(`[data-s="${CSS.escape(p.s)}"]:not(.out)`); if (e) ol.append(e); }); }, first || reduce ? 0 : 750);
     hideTip();
     if (!fine) showRead(rows[0], 0);
   }
