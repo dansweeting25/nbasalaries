@@ -411,7 +411,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .car-dots button { width: 8px; height: 8px; padding: 0; border-radius: 999px; background: var(--line-2); transition: width .35s var(--spring), background .25s; }
 .car-dots button[aria-current="true"] { width: 26px; background: var(--team-ink, var(--accent)); }
 .car-dots span { position: absolute; right: 0; top: 50%; translate: 0 -50%; font-size: .78rem; font-weight: 700; color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.pcard { --team: var(--accent); position: relative; display: grid; border-radius: var(--r-lg); background: var(--bg-2); border: 1px solid var(--line); overflow: hidden; isolation: isolate; transition: transform .35s var(--spring), border-color .25s, box-shadow .3s; }
+.pcard { --team: var(--accent); position: relative; display: grid; grid-template-columns: minmax(0, 1fr); border-radius: var(--r-lg); background: var(--bg-2); border: 1px solid var(--line); overflow: hidden; isolation: isolate; transition: transform .35s var(--spring), border-color .25s, box-shadow .3s; }
 .pcard:hover { transform: translateY(-4px); border-color: color-mix(in oklch, var(--team) 55%, var(--line)); box-shadow: 0 24px 40px -24px color-mix(in oklch, var(--team) 80%, transparent); }
 .pcard figure { position: relative; aspect-ratio: 520 / 380; background: radial-gradient(70% 80% at 50% 100%, color-mix(in oklch, var(--team) 80%, var(--bg-3)), transparent 75%), linear-gradient(180deg, color-mix(in oklch, var(--team) 35%, var(--bg-2)), color-mix(in oklch, var(--team) 15%, var(--bg-2))); overflow: hidden; }
 .pcard figure > img { position: absolute; inset: auto 0 0; width: 100%; height: auto; transition: transform .5s var(--ease); transform-origin: bottom; }
@@ -420,6 +420,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .pcard .pc-logo img { width: 26px; height: 26px; }
 /* Share of the salary cap: a line under the salary (not on the photo, where it covered heads). */
 .pcard-cap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; font-size: .78rem; color: var(--ink-2); }
+.pcard-cap-t { white-space: nowrap; }
 .pcard-cap b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .pcard-cap-bar { height: 4px; border-radius: 4px; background: var(--line); overflow: hidden; }
 .pcard-cap-bar i { display: block; height: 100%; border-radius: inherit; background: var(--team-ink); }
@@ -427,12 +428,18 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .pcard-n { font-weight: 800; font-size: 1.12rem; line-height: 1.2; }
 .pcard-n a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .pcard-id { font-size: .84rem; color: var(--ink-2); }
-.pcard-pay { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; }
-.pcard-pay b { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: 1.7rem; font-variant-numeric: tabular-nums; }
-.pcard-cmp { display: flex; align-items: center; gap: 6px; font-size: .84rem; font-weight: 600; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 10px; margin-top: 6px; }
-.pcard-cmp span { font-size: .62rem; }
-.pcard-cmp.more span { color: var(--up); }
-.pcard-cmp.less span { color: var(--down); }
+.pcard-pay { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 6px; margin-top: 6px; }
+.pcard-sal { display: inline-flex; align-items: center; white-space: nowrap; }
+.pcard-pay .chg { margin-left: auto; padding: 2px 7px; font-size: .72rem; }
+.pcard-pay .chg::before { content: none; }
+.pcard-pay .chg .vt { margin-left: 4px; }
+.pcard-pay b { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: 1.55rem; font-variant-numeric: tabular-nums; }
+.pcard-cmp { display: block; font-size: .84rem; font-weight: 600; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 10px; margin-top: 6px; }
+.pcard-cmp .arr { font-size: .62rem; margin-right: 6px; vertical-align: .12em; }
+.pcard-cmp.more .arr { color: var(--up); }
+.pcard-cmp.less .arr { color: var(--down); }
+.pcard-cmp .vt, .pcard-cap .vt { vertical-align: -.2em; }
+.pcard .vt { z-index: 2; }
 .pcard-cmp.here { color: var(--team-ink); }
 .pcard.is-current { border-color: var(--team-ink); }
 .tcard { --team: var(--accent); position: relative; display: grid; gap: 12px; padding: 18px; border-radius: var(--r-lg); border: 1px solid var(--line); background: color-mix(in oklch, var(--team) 13%, var(--bg-2)); overflow: hidden; isolation: isolate; transition: transform .35s var(--spring), border-color .25s; min-height: 210px; }

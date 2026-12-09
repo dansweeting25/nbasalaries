@@ -23,12 +23,12 @@ export const headshot = (nba: string | null, size: 'thumb' | 360 | 640 = 'thumb'
 export const teamLogo = (id: string | null | undefined) => (id ? `/img/t/${id}.svg` : '/img/player.svg');
 
 export function chip(c: Chip | undefined, extraClass = '', tag: VT | '' = 'C'): string {
-  // A dash means "no comparison": show nothing rather than an empty pill. Every change is worked out by us, so the
-  // pill carries a C tag.
+  // A dash means "no comparison": show nothing rather than an empty pill. Every change is worked out by us, so a
+  // pill with a figure carries a C tag ("No Change" has no figure, so no tag).
   if (!c || !c.text || /^[—–-]$/.test(c.text.trim())) return '';
   const sr = c.title && c.title.startsWith('vs') ? `<span class="sr"> ${esc(c.title)}</span>` : '';
   const title = c.title ? ` title="${esc(c.title)}"` : '';
-  return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}${tag ? vt(tag) : ''}</span>`;
+  return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}${tag && /\d/.test(c.text) ? vt(tag) : ''}</span>`;
 }
 // A value with its tag, when it holds a figure.
 export const tagged = (v: string, k: VT | '') => {
