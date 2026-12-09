@@ -38,7 +38,6 @@ const rank = playerRank(p.slug);
 const intro = playerIntro(p.slug);
 const dash = (c: any) => !c || /^[—–-]$/.test(String(c.text || '').trim());
 const salaryStat = p.metrics.stats[0];
-const nba = p.nbaId || lp.nba;
 const vs = lp.salary != null ? { name: p.name, salary: lp.salary } : null;
 const pageUrl = `/players/${p.slug}/`;
 const plain = (s: string) => s.replace(/’/g, "'");
@@ -109,18 +108,13 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
 ---
 <Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent}>
   <section class="phero thero">
-    <div class="wrap phero-grid">
+    <div class="wrap phero-grid pl-grid">
       <div class="phero-copy">
         <Crumbs items={[{ href: '/', label: 'Players' }, ...(team ? [{ href: `/teams/${team.slug}/`, label: team.name }] : []), { label: p.name }]} />
-        <div class:list={['pid', nba && 'has-shot']}>
+        <div class="pid">
           {team && <a class="team-chip" href={`/teams/${team.slug}/`}><img src={`/img/t/${team.nbaTeamId}.svg`} alt="" width="30" height="30" />{team.name}</a>}
           <h1 class="h1" style={`--nl:${nameLen}`}><span class="first">{first}</span> {last}</h1>
           {meta.length > 0 && <p class="pmeta">{meta.map((m) => <span>{m}</span>)}</p>}
-          {nba && (
-            <figure class="pid-shot">
-              <img src={`/img/p/${nba}-640.avif`} srcset={`/img/p/${nba}-360.avif 360w, /img/p/${nba}-640.avif 640w`} sizes="(min-width: 900px) 260px, 44vw" alt={p.name} width="640" height="468" fetchpriority="high" decoding="async" />
-            </figure>
-          )}
         </div>
         <div class="phero-pay">
           <p class="pay"><span class="pay-v">{lp.salary != null ? usd(lp.salary) : salaryStat?.value}</span><span class="pay-tag">{SITE.season} salary<Fragment set:html={vt('R')} /></span></p>
@@ -130,11 +124,11 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
             {lp.through && <li><span>Through</span><b>{lp.through}<VT t="R" /></b>{lp.option && <span class="opt">{lp.option}</span>}</li>}
           </ul>
         </div>
-        {intro && <p class="intro" set:html={intro} />}
       </div>
       <div class="thero-court">
         <Lineup lineups={lineups} vs={p.slug} label={`${p.name} and the players around him`} eager />
       </div>
+      {intro && <p class="intro" set:html={intro} />}
     </div>
   </section>
   <nav class="subnav" aria-label="On this page"><div class="wrap subnav-in">{nav.map(([id, l]) => <a href={`#${id}`}>{l}</a>)}</div></nav>

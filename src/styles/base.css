@@ -647,7 +647,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-pager { display: flex; align-items: center; gap: 10px; }
 .lu-pager output { min-width: 9ch; text-align: center; font-weight: 800; font-variant-numeric: tabular-nums; }
 .lu-pager .icon-btn:disabled { opacity: .35; cursor: default; }
-.lu-court { position: relative; width: 100%; }
+.lu-court { position: relative; width: 100%; container-type: inline-size; }
 .lu-floor { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .lu-lines path { fill: none; stroke: var(--line-c); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
 .lu-paint { fill: color-mix(in oklch, var(--team) 50%, transparent); transition: fill .6s var(--ease); }
@@ -656,11 +656,11 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-rim { fill: none; stroke: var(--accent); stroke-width: 3; }
 .lu-pass { fill: none; stroke: rgb(255 255 255 / .55); stroke-width: 2.5; stroke-linecap: round; }
 .lu-ball { fill: var(--accent); stroke: #2a1205; stroke-width: 1.5; filter: drop-shadow(0 4px 4px rgb(0 0 0 / .45)); }
-.lu-p { --D: calc(clamp(50px, 8vw, 92px) * var(--s)); position: absolute; left: var(--x); top: var(--y); width: var(--D); height: var(--D); translate: -50% -100%; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; transition: transform .45s var(--spring), opacity .35s var(--ease); transition-delay: var(--d, 0ms); -webkit-tap-highlight-color: transparent; }
+.lu-p { --D: calc(clamp(46px, 15cqi, 96px) * var(--s)); position: absolute; left: var(--x); top: var(--y); width: var(--D); height: var(--D); translate: -50% -100%; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; transition: transform .45s var(--spring), opacity .35s var(--ease); transition-delay: var(--d, 0ms); -webkit-tap-highlight-color: transparent; }
 .lu-av { display: block; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 28%, color-mix(in oklch, var(--team) 80%, #fff 12%), color-mix(in oklch, var(--team) 55%, #000)); border: 3px solid color-mix(in oklch, var(--team) 60%, #fff 30%); box-shadow: 0 12px 22px -8px rgb(0 0 0 / .7); transition: transform .4s var(--spring), box-shadow .3s; }
 .lu-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
 .lu-sh { position: absolute; left: 50%; top: 100%; width: 96%; height: 24%; translate: -50% -45%; border-radius: 50%; background: radial-gradient(rgb(0 0 0 / .6), transparent 70%); z-index: -1; transition: scale .4s var(--spring); }
-.lu-nm { position: absolute; top: calc(100% + 5px); left: 50%; translate: -50% 0; display: grid; justify-items: center; padding: 3px 9px 4px; border-radius: 8px; background: rgb(8 10 14 / .84); color: #fff; white-space: nowrap; font-size: clamp(.76rem, .62rem + .38vw, .96rem); line-height: 1.12; transition: background .25s, color .25s; }
+.lu-nm { position: absolute; top: calc(100% + 5px); left: 50%; translate: -50% 0; display: grid; justify-items: center; padding: 3px 9px 4px; border-radius: 8px; background: rgb(8 10 14 / .84); color: #fff; white-space: nowrap; font-size: clamp(.7rem, 2.6cqi, .96rem); line-height: 1.12; transition: background .25s, color .25s; }
 .lu-nm b { font-weight: 800; }
 .lu-nm small { font-family: var(--display); font-stretch: 72%; font-weight: 800; font-size: 1.12em; letter-spacing: .01em; font-variant-numeric: tabular-nums; color: rgb(255 255 255 / .86); }
 .lu-k { position: absolute; top: 0; right: 0; translate: 52% -48%; display: grid; place-items: center; min-width: 26px; height: 26px; padding: 0 6px; border-radius: 999px; background: #0b0d12; color: #fff; border: 2px solid var(--team); font-size: .66rem; font-weight: 800; scale: max(var(--s), .75); }

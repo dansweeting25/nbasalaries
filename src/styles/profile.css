@@ -12,7 +12,7 @@
 .team-chip img { width: 30px; height: 30px; padding: 3px; border-radius: 50%; background: rgb(255 255 255 / .92); }
 .pmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; font-size: .95rem; font-weight: 600; color: var(--ink-2); margin-top: -6px; }
 .pmeta span + span::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 10px; border-radius: 50%; background: var(--team-ink); vertical-align: middle; translate: 0 -1px; }
-.phero-pay { display: grid; gap: 14px; padding: 18px 0 4px; border-top: 1px solid color-mix(in oklch, var(--team-ink) 35%, var(--line)); }
+.phero-pay { display: grid; gap: 14px; padding: 18px 0 4px; border-top: 1px solid var(--line); }
 .pay { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
 .pay-v { font-family: var(--display); font-stretch: 66%; font-weight: 900; font-size: clamp(2.8rem, 1.6rem + 3.6vw, 4.8rem); line-height: .9; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
 .pay-tag { font-size: .76rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--team-ink); }
@@ -328,23 +328,21 @@
 .tcard img.tcard-av { border-radius: 50%; object-fit: cover; background: color-mix(in oklch, var(--team) 30%, var(--bg-3)); }
 
 /* Player hero: the name runs the full width, sized so its longest word always fits (--nl is that word's length,
-   100cqi the column width), with the headshot and the player's facts in a row beneath it. */
+   100cqi the column width). The court beside it carries his picture. On phones the court follows the pay, so his
+   face is on the first screen, and the intro comes after it; on desktop the intro sits under the pay. */
 .pid { display: grid; gap: 14px; justify-items: start; container-type: inline-size; }
 .pid .h1 { font-size: min(clamp(2.6rem, 1rem + 7vw, 6rem), 100cqi / (var(--nl, 8) * .58)); }
 .pid .pmeta { margin-top: -4px; }
-.pid.has-shot { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "chip chip" "name name" "meta shot"; column-gap: 20px; }
-.pid.has-shot > .team-chip { grid-area: chip; }
-.pid.has-shot > .h1 { grid-area: name; }
-.pid.has-shot > .pmeta { grid-area: meta; align-self: center; display: grid; gap: 0; margin: 0; width: 100%; }
-.pid.has-shot .pmeta span { padding: 9px 0; border-top: 1px solid color-mix(in oklch, var(--team-ink) 25%, var(--line)); }
-.pid.has-shot .pmeta span:first-child { border-top: 0; padding-top: 0; }
-.pid.has-shot .pmeta span:last-child { padding-bottom: 0; }
-.pid.has-shot .pmeta span + span::before { content: none; }
-/* The headshot in a rounded panel like the player cards' photos: team colour behind, shoulders on the bottom edge. */
-.pid-shot { grid-area: shot; align-self: end; position: relative; margin: 0; width: clamp(160px, 52cqi, 280px); aspect-ratio: 640 / 468; border-radius: var(--r-lg); overflow: hidden; isolation: isolate; border: 1px solid color-mix(in oklch, var(--team-ink) 35%, var(--line)); background: radial-gradient(70% 80% at 50% 100%, color-mix(in oklch, var(--team) 80%, var(--bg-3)), transparent 75%), linear-gradient(180deg, color-mix(in oklch, var(--team) 35%, var(--bg-2)), color-mix(in oklch, var(--team) 15%, var(--bg-2))); box-shadow: 0 24px 40px -26px color-mix(in oklch, var(--team) 80%, #000); }
-.pid-shot img { position: absolute; inset: auto 0 0; display: block; width: 100%; height: auto; }
 @media (max-width: 520px) { .pid .team-chip { font-size: .86rem; } }
-@media (prefers-reduced-motion: no-preference) { .pid-shot img { animation: shot-in .9s var(--ease) both; } }
+.pl-grid { grid-template-areas: "copy" "court" "intro"; row-gap: 22px; }
+.pl-grid > .phero-copy { grid-area: copy; padding-bottom: 0; }
+.pl-grid > .thero-court { grid-area: court; }
+.pl-grid > .intro { grid-area: intro; position: relative; z-index: 2; }
+@media (min-width: 900px) {
+  .pl-grid { grid-template-areas: "copy court" "intro court"; row-gap: 18px; }
+  .pl-grid > .phero-copy { align-self: end; }
+  .pl-grid > .intro { align-self: start; }
+}
 
 /* Net worth: the estimate card and the explanation joined in one panel. */
 .nw { display: grid; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--line); background: var(--bg-2); box-shadow: var(--shadow); }

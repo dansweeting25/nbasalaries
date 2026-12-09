@@ -35,6 +35,8 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
 
   const fillCard = (x: P) => {
     if (!card) return;
+    // On a player page the hero already shows the player, so the card only appears for the others.
+    card.hidden = !!me && x.s === me.s;
     card.href = `/players/${x.s}/`;
     card.style.setProperty('--team', x.ac);
     replay(card, 'swap');

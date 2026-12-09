@@ -33,12 +33,13 @@ export const LINES = {
   rim: poly(arc(HOOP[0], HOOP[1], 0.75, 0, 360, 24), true),
   ticks: [7, 8, 11, 14].map((v) => poly([[17, v], [16.4, v]]) + poly([[33, v], [33.6, v]])).join(''),
 };
-// Five spots: a center on the block, forwards at the elbow and the left wing, guards on the right wing and up top.
+// Five spots: a center on the baseline, a forward on the right block, wings wide on both sides and the point guard
+// up top. They are spread so no name label sits under another player from a 360px phone to a wide desktop.
 export const SPOTS: { key: string; u: number; v: number }[] = [
-  { key: 'PG', u: 25, v: 37 },
-  { key: 'SG', u: 44, v: 28 },
-  { key: 'SF', u: 6, v: 25 },
-  { key: 'PF', u: 36.5, v: 14 },
-  { key: 'C', u: 17, v: 8 },
+  { key: 'PG', u: 25, v: 41 },
+  { key: 'SG', u: 47, v: 36 },
+  { key: 'SF', u: 3, v: 27 },
+  { key: 'PF', u: 38.5, v: 10 },
+  { key: 'C', u: 15, v: 4 },
 ];
 export const spotXY = SPOTS.map((s) => { const p = project(s.u, s.v); return { key: s.key, x: (p.x / W) * 100, y: (p.y / H) * 100, s: p.s }; });
