@@ -3,7 +3,6 @@
 // build time; hover or focus a logo for its payroll. Two placements (desktop and phone) since logos are a fixed
 // share of the map's width.
 import { teamList, teamBySlug } from '../lib/data';
-import { vt } from '../render/tags';
 import { short } from '../lib/format';
 import { LAND, BORDERS, W, H, place, project } from '../lib/usmap';
 
@@ -54,9 +53,9 @@ const sw = 1.2 * zoom;
           <img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="48" height="48" loading="lazy" decoding="async" />
           <span class="tm-tip" aria-hidden="true">
             <b>{t.name}</b>
-            <span>{short(t.payroll)}<Fragment set:html={vt('C')} /> · #{rankOf[s]}<Fragment set:html={vt('C')} /> of 30</span>
-            {t.changeChip?.text && <span class:list={['chg', t.changeChip.dir]}>{t.changeChip.text}<Fragment set:html={vt('C')} /></span>}
-            <span class="tm-go">Tap again to open →</span>
+            <span>{short(t.payroll)} · #{rankOf[s]} of 30</span>
+            {t.changeChip?.text && <span class:list={['chg', t.changeChip.dir]}>{t.changeChip.text}</span>}
+            <span class="tm-go">Tap again to open</span>
           </span>
         </a>
       );

@@ -17,11 +17,11 @@ function lines(a: Row, b: Row, teamMode: boolean): Line[] {
   if (teamMode) {
     const A = a as TeamRow, B = b as TeamRow;
     return [
-      { k: 'Cap payroll 2026-27', tag: 'C', a: '$' + A.payroll.toLocaleString('en-US'), b: '$' + B.payroll.toLocaleString('en-US'), na: A.payroll, nb: B.payroll, higher: true, ca: chip(A.changeChip), cb: chip(B.changeChip) },
-      { k: 'Share of salary cap', tag: 'C', a: A.cap, b: B.cap, na: pctNum(A.cap), nb: pctNum(B.cap), higher: true, ca: chip(A.capChip), cb: chip(B.capChip) },
+      { k: 'Cap payroll 2026-27', a: '$' + A.payroll.toLocaleString('en-US'), b: '$' + B.payroll.toLocaleString('en-US'), na: A.payroll, nb: B.payroll, higher: true, ca: chip(A.changeChip), cb: chip(B.changeChip) },
+      { k: 'Share of salary cap', a: A.cap, b: B.cap, na: pctNum(A.cap), nb: pctNum(B.cap), higher: true, ca: chip(A.capChip), cb: chip(B.capChip) },
       { k: 'Est. luxury-tax bill', tag: 'E', a: A.tax || 'None', b: B.tax || 'None', na: num(A.tax || '') || 0, nb: num(B.tax || '') || 0, higher: true },
       { k: 'Dead cap', tag: 'R', a: A.dead || 'None', b: B.dead || 'None', na: num(A.dead || '') || 0, nb: num(B.dead || '') || 0, higher: true },
-      { k: 'Versus tax line', tag: 'C', a: det(A, 'Versus Tax Line'), b: det(B, 'Versus Tax Line') },
+      { k: 'Versus tax line', a: det(A, 'Versus Tax Line'), b: det(B, 'Versus Tax Line') },
       { k: 'Top salary', tag: 'R', a: A.top ? `${A.top.name} · ${A.top.value}` : '', b: B.top ? `${B.top.name} · ${B.top.value}` : '' },
       { k: 'Division', a: `${A.conference} · ${A.division}`, b: `${B.conference} · ${B.division}` },
       { k: 'Arena', a: det(A, 'Arena'), b: det(B, 'Arena') },
@@ -31,7 +31,7 @@ function lines(a: Row, b: Row, teamMode: boolean): Line[] {
   const money = (r: PlayerRow) => (r.salary != null ? '$' + r.salary.toLocaleString('en-US') : 'Not set');
   return [
     { k: 'Salary 2026-27', tag: 'R', a: money(A), b: money(B), na: A.salary, nb: B.salary, higher: true, ca: chip(A.changeChip), cb: chip(B.changeChip) },
-    { k: 'Share of salary cap', tag: 'C', a: A.cap, b: B.cap, na: pctNum(A.cap), nb: pctNum(B.cap), higher: true, ca: chip(A.capChip), cb: chip(B.capChip) },
+    { k: 'Share of salary cap', a: A.cap, b: B.cap, na: pctNum(A.cap), nb: pctNum(B.cap), higher: true, ca: chip(A.capChip), cb: chip(B.capChip) },
     { k: 'Career earnings', tag: 'E', a: A.career, b: B.career, na: num(A.career || ''), nb: num(B.career || ''), higher: true },
     { k: 'Contract value', tag: 'R', a: det(A, 'Contract Value'), b: det(B, 'Contract Value'), na: num(det(A, 'Contract Value')), nb: num(det(B, 'Contract Value')), higher: true },
     { k: 'Guaranteed', tag: 'R', a: det(A, 'Guaranteed'), b: det(B, 'Guaranteed'), na: num(det(A, 'Guaranteed')), nb: num(det(B, 'Guaranteed')), higher: true },
@@ -59,7 +59,7 @@ function side(r: Row, teamMode: boolean, which: 'a' | 'b'): string {
     + `<div class="cmp-stage">${stage}<button type="button" class="cmp-pick" data-pick="${which}" aria-label="Change ${esc(r.name)}">${SWAP}<span>Change</span></button></div>`
     + `<div class="cmp-id"><p class="cmp-sub">${!teamMode && logo ? `<img src="${logo}" alt="" width="20" height="20">` : ''}${sub}</p>`
     + `<a class="cmp-n" href="/${teamMode ? 'teams' : 'players'}/${esc(r.slug)}/">${esc(r.name)}</a>`
-    + `<p class="cmp-val"><span>2026-27 ${teamMode ? 'payroll' : 'salary'}${vt(teamMode ? 'C' : 'R')}</span><b>${value}</b></p></div></div>`;
+    + `<p class="cmp-val"><span>2026-27 ${teamMode ? 'payroll' : 'salary'}${teamMode ? '' : vt('R')}</span><b>${value}</b></p></div></div>`;
 }
 
 export function compareHtml(a: Row, b: Row, teamMode: boolean): string {
@@ -79,7 +79,7 @@ export function compareHtml(a: Row, b: Row, teamMode: boolean): string {
   const pct = Math.min(va, vb) ? (Math.abs(diff) / Math.min(va, vb)) * 100 : 0;
   const what = teamMode ? 'payroll' : 'salary';
   const line = diff === 0 ? `${esc(a.name)} and ${esc(b.name)} have the same 2026-27 ${what}.`
-    : `${esc(more.name)}’s 2026-27 ${what} is <b>${short(Math.abs(diff))}${vt('C')}</b> higher than ${esc(less.name)}’s${pct ? ` (${pct.toFixed(1)}%${vt('C')} more)` : ''}.`;
+    : `${esc(more.name)}’s 2026-27 ${what} is <b>${short(Math.abs(diff))}</b> higher than ${esc(less.name)}’s${pct ? ` (${pct.toFixed(1)}% more)` : ''}.`;
   return `<div class="cmp-head">${side(a, teamMode, 'a')}<span class="cmp-vs" aria-hidden="true">VS</span>${side(b, teamMode, 'b')}</div>`
     + `<p class="cmp-line">${line}</p><div class="cmp-rows">${rows}</div>`;
 }
@@ -195,7 +195,7 @@ export function chartHtml(A: Side, B: Side, metric: Metric, teamMode: boolean): 
     + series(va, 'a') + series(vb, 'b') + hits + `</svg>`;
   const legend = `<ul class="legend cmpc-legend"><li style="--team:${esc(colour.a)}"><i></i>${esc(A.name)}</li><li style="--team:${esc(colour.b)}"><i></i>${esc(B.name)}</li>${dashed ? `<li><i class="dot"></i>${teamMode ? 'Committed so far' : 'Upcoming'}</li>` : ''}</ul>`;
   const tabs = `<div class="cmpc-m" role="group" aria-label="Measure">${ms.map(([m, label]) => `<button type="button" data-metric="${m}" aria-pressed="${m === metric}">${label}</button>`).join('')}</div>`;
-  const tag = metric === 'career' ? vt('C') : metric === 'cap' ? vt('C') : vt(teamMode ? 'C' : 'R');
+  const tag = metric === 'pay' && !teamMode ? vt('R') : '';
   const last = [...seasons].reverse().find((s) => byA.has(s) && byB.has(s)) || seasons[n - 1];
   return `<div class="chart-box"><div class="chart-top"><p class="chart-title" style="margin:0">${TITLE[metric][teamMode ? 1 : 0]}${tag}</p>${tabs}</div>${legend}`
     + `<div class="chart-scroll">${svg}</div></div>`

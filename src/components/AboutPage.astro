@@ -24,13 +24,13 @@ const what = kind || (path.startsWith('/players/') ? 'Player salary profile' : p
           <p class="ap-k">Written and checked by</p>
           <p class="ap-name"><a href="/who-runs-nba-salaries/">Dan Sweeting</a></p>
           <p class="ap-role">Founder and editor of NBA Salaries and its sister site, F1 Salaries. Independent, with no ties to the NBA, the players' union or any team.</p>
-          <p class="ap-links"><a href="/who-runs-nba-salaries/">About Dan <span aria-hidden="true">→</span></a><a href="/methodology/">How we research <span aria-hidden="true">→</span></a></p>
+          <p class="ap-links"><a href="/who-runs-nba-salaries/">About Dan</a><a href="/methodology/">How we research</a></p>
         </div>
       </div>
       <div class="ap-side">
         <div class="ap-top">
           <h2 id="about-page-h" class="ap-h">About this page</h2>
-          <a class="btn btn-ghost ap-fix" href={`/contact/?page=${encodeURIComponent(path)}`}>Report a correction <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost ap-fix" href={`/contact/?page=${encodeURIComponent(path)}`}>Report a correction</a>
         </div>
         <dl class="ap-grid">
           {published && <div><dt>Created</dt><dd><time datetime={published}>{fmt(published)}</time></dd></div>}

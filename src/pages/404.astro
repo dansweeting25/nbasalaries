@@ -12,7 +12,7 @@ const copy = page.blocks.filter((b: any) => b.type === 'html').at(-1)?.html;
       <h1 class="h2" style="margin-top:12px">{h1}</h1>
       <div class="lede" set:html={copy} />
       <div class="btns" style="margin-top:28px">
-        <a class="btn" href="/">Player salaries <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn" href="/">Player salaries</a>
         <a class="btn btn-ghost" href="/teams/">Team payrolls</a>
         <a class="btn btn-ghost" href="/search/" data-palette>Search</a>
       </div>

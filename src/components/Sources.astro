@@ -6,7 +6,8 @@ const { html, items, note, label = 'Sources & methodology', class: cls } = Astro
 let title = label, body = html?.trim() || '';
 const m = body.match(/^<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>([\s\S]*)<\/details>$/);
 if (m) { title = m[1].replace(/Sources &amp; Methodology/i, 'Sources &amp; methodology'); body = m[2]; }
-body = body.replace(/ — /g, ': ');
+// No dashes: a source with no description loses its trailing dash, and one with a description reads "Title: note".
+body = body.replace(/\s*—\s*(?=<\/li>)/g, '').replace(/\s+—\s+/g, ': ').replace(/—/g, ', ');
 const count = items?.length || (body.match(/<li[\s>]/g) || []).length;
 const has = body || items?.length || note;
 ---

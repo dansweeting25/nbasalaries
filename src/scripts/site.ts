@@ -256,13 +256,12 @@ document.addEventListener('click', (e) => {
 });
 
 // ---------- Figure tags ----------
-// Every figure carries a V/R/C/E tag (src/render/tags.ts). Tap or hover one for a short note on what it means. The
+// Sourced figures carry a V/R/E tag (src/render/tags.ts). Tap or hover one for a short note on what it means. The
 // tags can sit inside links, buttons and summaries, so the click is caught first and goes no further.
 {
   const TAGS: Record<string, [string, string]> = {
     V: ['Verified', 'An official league figure, such as the salary cap, the tax line or an apron.'],
     R: ['Reported', 'A contract figure from team and league announcements and established salary trackers.'],
-    C: ['Calculated', 'Worked out by us from reported and verified figures: totals, shares, ranks, averages and changes.'],
     E: ['Estimated', 'Our own modelled figure, such as net worth, lifetime earnings or a tax bill, shown with its context.'],
   };
   let pop: HTMLDivElement | null = null, cur: HTMLElement | null = null, pinned = false, hideT = 0;
@@ -284,7 +283,7 @@ document.addEventListener('click', (e) => {
     clearTimeout(hideT);
     const p = pop || make();
     if (cur !== el) {
-      p.innerHTML = `<p class="vtp-h"><i class="vt" data-vt="${k}" aria-hidden="true"></i><b>${t[0]}</b></p><p>${t[1]}</p><a href="/methodology/">How we label figures <span aria-hidden="true">→</span></a>`;
+      p.innerHTML = `<p class="vtp-h"><i class="vt" data-vt="${k}" aria-hidden="true"></i><b>${t[0]}</b></p><p>${t[1]}</p><a href="/methodology/">How we label figures</a>`;
       p.dataset.vt = k;
     }
     cur = el;

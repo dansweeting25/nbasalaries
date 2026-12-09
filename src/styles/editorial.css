@@ -60,7 +60,6 @@
 .lways { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .lways a { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 14px; border-radius: var(--r); background: var(--bg-2); border: 1px solid var(--line); transition: border-color .2s, transform .25s var(--spring); }
 .lways a:hover { border-color: var(--ink-3); transform: translateX(3px); }
-.lways .arr { color: var(--accent-ink); }
 
 /* Sections: number and heading on the left (sticky), the text on the right; cards across the full width. */
 .lsplit { display: grid; gap: clamp(20px, 3vw, 32px); }

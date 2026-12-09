@@ -29,7 +29,7 @@ const info = (href: string) => {
           {im?.team && <img class="av-tm" src={im.team} alt="" width="22" height="22" loading="lazy" decoding="async" />}
         </span>
         <div>
-          <div class="top"><a href={it.href}>{it.name}</a><b>{it.value}{/\d/.test(it.value) && <Fragment set:html={vt(it.href.startsWith('/teams/') ? 'C' : 'R')} />}</b></div>
+          <div class="top"><a href={it.href}>{it.name}</a><b>{it.value}{/\d/.test(it.value) && !it.href.startsWith('/teams/') && <Fragment set:html={vt('R')} />}</b></div>
           <div class="track"><i></i></div>
           <div class="bot"><small>{it.sub}</small>{im?.chg?.text && <Fragment set:html={chip(im.chg)} />}</div>
         </div>

@@ -21,8 +21,8 @@ const tabs = [['p', 'Payroll'], ['up', 'Biggest rise'], ['down', 'Biggest drop']
   </div>
   <a class="tb-card" href={`/teams/${lead.s}/`} data-tb-card style={`--team:${lead.a}`}>
     <img src={`/img/t/${lead.i}.svg`} alt="" width="64" height="64" />
-    <span class="tb-who"><small>#{lead.r}<Fragment set:html={vt('C')} /> payroll · {lead.cap}<Fragment set:html={vt('C')} /> of cap</small><b>{lead.n}</b><span class="tb-top">{lead.top && <>Top salary: {lead.top.name}, {lead.top.value}<Fragment set:html={vt('R')} /></>}</span></span>
-    <span class="tb-pay"><b>{short(lead.p)}<Fragment set:html={vt('C')} /></b><Fragment set:html={chip(lead.c)} /></span>
+    <span class="tb-who"><small>#{lead.r} payroll · {lead.cap} of cap</small><b>{lead.n}</b><span class="tb-top">{lead.top && <>Top salary: {lead.top.name}, {lead.top.value}<Fragment set:html={vt('R')} /></>}</span></span>
+    <span class="tb-pay"><b>{short(lead.p)}</b><Fragment set:html={chip(lead.c)} /></span>
   </a>
   <ol class="tb-list" style={`--n:${SHOW}`}>
     {first.map((t, k) => (
@@ -32,7 +32,7 @@ const tabs = [['p', 'Payroll'], ['up', 'Biggest rise'], ['down', 'Biggest drop']
           <img src={`/img/t/${t.i}.svg`} alt="" width="30" height="30" />
           <span class="tb-nm">{t.n}</span>
           <span class="tb-bar"><i></i></span>
-          <span class="tb-v">{short(t.p)}<Fragment set:html={vt('C')} /></span>
+          <span class="tb-v">{short(t.p)}</span>
         </a>
       </li>
     ))}

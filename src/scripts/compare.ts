@@ -71,7 +71,7 @@ if (box) {
     const who = (k: 'a' | 'b') => ({ n: meta?.dataset['n' + k] || '', c: meta?.dataset['c' + k] || '' });
     const row = (d: any, k: 'a' | 'b') => {
       const w = who(k);
-      return `<dt><i style="--team:${esc(w.c)}"></i>${esc(w.n)}</dt><dd>${d ? `${esc(d.v)}${vt(metric === 'pay' && !teamMode ? 'R' : 'C')}${!teamMode && d.l ? `<img src="/img/t/${esc(d.l)}.svg" alt="" width="18" height="18" title="${esc(d.t)}">` : ''}` : '<span class="faint">No figure</span>'}</dd>`;
+      return `<dt><i style="--team:${esc(w.c)}"></i>${esc(w.n)}</dt><dd>${d ? `${esc(d.v)}${metric === 'pay' && !teamMode ? vt('R') : ''}${!teamMode && d.l ? `<img src="/img/t/${esc(d.l)}.svg" alt="" width="18" height="18" title="${esc(d.t)}">` : ''}` : '<span class="faint">No figure</span>'}</dd>`;
     };
     const show = (h: SVGRectElement) => {
       const d = JSON.parse(h.dataset.tip || '{}');
@@ -80,7 +80,7 @@ if (box) {
       guide.setAttribute('x1', h.dataset.x!); guide.setAttribute('x2', h.dataset.x!);
       guide.classList.add('on');
       const fut = d.a?.f || d.b?.f;
-      tip.innerHTML = `${fut ? `<span class="fut">${esc(fut)}</span>` : ''}<b>${esc(d.s)}</b><dl class="cmpc-dl">${row(d.a, 'a')}${row(d.b, 'b')}</dl>${d.d ? `<p class="cmpc-d">${d.d === 'Level' ? 'Level' : `<span>Ahead:</span> ${esc(d.d)}${vt('C')}`}</p>` : ''}`;
+      tip.innerHTML = `${fut ? `<span class="fut">${esc(fut)}</span>` : ''}<b>${esc(d.s)}</b><dl class="cmpc-dl">${row(d.a, 'a')}${row(d.b, 'b')}</dl>${d.d ? `<p class="cmpc-d">${d.d === 'Level' ? 'Level' : `<span>Ahead:</span> ${esc(d.d)}`}</p>` : ''}`;
       if (!phone.matches) {
         const m = svg.getScreenCTM();
         if (m) {

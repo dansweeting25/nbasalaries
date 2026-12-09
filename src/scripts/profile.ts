@@ -3,8 +3,8 @@
 import { vt } from '../render/tags';
 const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)];
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-const chip = (c: { text: string; dir: string } | null) => (c ? `<span class="chg ${c.dir}">${esc(c.text)}${vt('C')}</span>` : '');
-const tagged = (v: string, k: 'V' | 'R' | 'C' | 'E') => `${esc(v)}${/\d/.test(v) ? vt(k) : ''}`;
+const chip = (c: { text: string; dir: string } | null) => (c ? `<span class="chg ${c.dir}">${esc(c.text)}</span>` : '');
+const tagged = (v: string, k: 'V' | 'R' | 'E') => `${esc(v)}${/\d/.test(v) ? vt(k) : ''}`;
 
 // ---------- When things come into view ----------
 const seen = new IntersectionObserver((entries) => {
@@ -46,7 +46,7 @@ $$('[data-chart]').forEach((fig) => {
     pts.forEach((x) => x.classList.toggle('on', x === pt));
     tip.innerHTML = `${d.f ? `<span class="fut">${esc(d.f)}</span>` : ''}<b>${esc(d.s)}</b>`
       + `<span class="tt">${d.l ? `<img src="/img/t/${d.l}.svg" alt="" width="22" height="22">` : ''}${esc(d.t)}</span>`
-      + `<dl><dt>Salary</dt><dd>${tagged(d.v, 'R')} ${chip(d.ds)}</dd><dt>% of cap</dt><dd>${tagged(d.c, 'C')} ${chip(d.dc)}</dd><dt>% of payroll</dt><dd>${tagged(d.p, 'C')}</dd></dl>`
+      + `<dl><dt>Salary</dt><dd>${tagged(d.v, 'R')} ${chip(d.ds)}</dd><dt>% of cap</dt><dd>${esc(d.c)} ${chip(d.dc)}</dd><dt>% of payroll</dt><dd>${esc(d.p)}</dd></dl>`
       + (d.d ? `<small>Drafted ${esc(d.d)}</small>` : d.pv ? `<small>Change vs ${esc(d.pv)}</small>` : '');
     if (!phone.matches) {
       const fr = fig.getBoundingClientRect(), r = pt.getBoundingClientRect();

@@ -102,18 +102,18 @@ if (sky) {
   // ---------- Readout ----------
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const card = (p: Pt, i: number) => {
-    const ch = p.d ? `<span class="chg ${p.d > 0 ? 'up' : 'down'}">${p.d > 0 ? '+' : ''}${money(p.d, 2)}<span class="sr"> vs 2025-26</span>${vt('C')}</span>` : '';
-    const what = st.by === 'x' ? `Tax bill ${money(p.x || 0, 2)}${vt('E')}` : `$${p.v.toLocaleString('en-US')}${vt(teamMode ? 'C' : 'R')}`;
+    const ch = p.d ? `<span class="chg ${p.d > 0 ? 'up' : 'down'}">${p.d > 0 ? '+' : ''}${money(p.d, 2)}<span class="sr"> vs 2025-26</span></span>` : '';
+    const what = st.by === 'x' ? `Tax bill ${money(p.x || 0, 2)}${vt('E')}` : `$${p.v.toLocaleString('en-US')}${teamMode ? '' : vt('R')}`;
     const av = teamMode
       ? `<span class="sk-av logo"><img src="${esc(p.img)}" alt="" width="44" height="44"></span>`
       : `<span class="sk-av"><img src="${esc(p.img || '/img/player.svg')}" alt="" width="44" height="44">${p.tl ? `<img class="sk-tl" src="${esc(p.tl)}" alt="" width="20" height="20">` : ''}</span>`;
-    return `${av}<span class="sk-t"><b>#${i + 1}${vt('C')} ${esc(p.n)}</b><small>${esc(p.tn)}</small></span><span class="sk-v"><b>${what}</b>${ch}</span>`;
+    return `${av}<span class="sk-t"><b>#${i + 1} ${esc(p.n)}</b><small>${esc(p.tn)}</small></span><span class="sk-v"><b>${what}</b>${ch}</span>`;
   };
   function hideTip() { tip.classList.remove('on'); ol.querySelector('.bar.on')?.classList.remove('on'); }
   function showRead(p: Pt | undefined, i: number) {
     if (!p) { read.hidden = true; return; }
     read.hidden = false;
-    read.innerHTML = `<a class="sk-card" href="/${teamMode ? 'teams' : 'players'}/${p.s}/" style="--team:${esc(p.a || '#ff6a1f')}">${card(p, i)}<span class="sk-go" aria-hidden="true">→</span></a>`;
+    read.innerHTML = `<a class="sk-card" href="/${teamMode ? 'teams' : 'players'}/${p.s}/" style="--team:${esc(p.a || '#ff6a1f')}">${card(p, i)}</a>`;
     ol.querySelector('.bar.on')?.classList.remove('on');
     ol.querySelector(`[data-s="${CSS.escape(p.s)}"]`)?.classList.add('on');
     sel = p.s;

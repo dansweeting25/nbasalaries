@@ -22,13 +22,13 @@ export const headshot = (nba: string | null, size: 'thumb' | 360 | 640 = 'thumb'
   nba ? `/img/p/${nba}-${size === 'thumb' ? 't' : size}.avif` : '/img/player.svg';
 export const teamLogo = (id: string | null | undefined) => (id ? `/img/t/${id}.svg` : '/img/player.svg');
 
-export function chip(c: Chip | undefined, extraClass = '', tag: VT | '' = 'C'): string {
-  // A dash means "no comparison": show nothing rather than an empty pill. Every change is worked out by us, so a
-  // pill with a figure carries a C tag ("No Change" has no figure, so no tag).
+export function chip(c: Chip | undefined, extraClass = ''): string {
+  // A dash means "no comparison": show nothing rather than an empty pill. A change is worked out by us, so it
+  // carries no tag.
   if (!c || !c.text || /^[—–-]$/.test(c.text.trim())) return '';
   const sr = c.title && c.title.startsWith('vs') ? `<span class="sr"> ${esc(c.title)}</span>` : '';
   const title = c.title ? ` title="${esc(c.title)}"` : '';
-  return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}${tag && /\d/.test(c.text) ? vt(tag) : ''}</span>`;
+  return `<span class="chg ${c.dir}${extraClass ? ' ' + extraClass : ''}"${title}>${esc(c.text)}${sr}</span>`;
 }
 // A value with its tag, when it holds a figure.
 export const tagged = (v: string, k: VT | '') => {
@@ -42,7 +42,7 @@ const PLUS = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h1
 
 function details(id: string, list: Detail[], href: string, label: string, cols: number) {
   const dl = list.map((d) => `<div><dt>${esc(d.k)}</dt><dd>${tagged(d.v, tagForPair(d.k, d.v))}${d.ch ? ' ' + chip(d.ch) : ''}</dd></div>`).join('');
-  return `<tr class="det" id="${id}" hidden><td colspan="${cols}"><div class="det-in"><dl>${dl}</dl><div><a class="btn btn-ghost" href="${href}">${label} <span class="arr" aria-hidden="true">→</span></a></div></div></td></tr>`;
+  return `<tr class="det" id="${id}" hidden><td colspan="${cols}"><div class="det-in"><dl>${dl}</dl><div><a class="btn btn-ghost" href="${href}">${label}</a></div></div></td></tr>`;
 }
 
 const pct = (s: string) => Math.max(0, Math.min(100, parseFloat(s) || 0));
@@ -57,10 +57,10 @@ export function playerRow(r: PlayerRow, opts: { lazy?: boolean; uid?: string } =
     + `<th scope="row"><a class="who" href="${href}"><span class="av"><img src="${headshot(r.nba)}" width="44" height="44" alt=""${lazy} decoding="async"></span><span class="nm">${esc(r.name)}<small>${r.teamLogo ? `<span class="tm-m"><img src="${teamLogo(r.teamLogo)}" width="16" height="16" alt=""${lazy}><span class="sr">${esc(r.teamName)}, </span></span>` : ''}${esc(r.posShort)}${r.age ? ' · Age ' + esc(r.age) : ''}</small></span></a></th>`
     + `<td class="c-md"><a class="tm" href="/teams/${esc(r.team)}/" title="${esc(r.teamName)}"><img src="${teamLogo(r.teamLogo)}" width="24" height="24" alt=""${lazy}><span>${esc(r.teamName)}</span></a></td>`
     + `<td class="n"><div class="money"><b>${r.salary != null ? '$' + r.salary.toLocaleString('en-US') + vt('R') : '<span class="muted-cell">n/a</span>'}</b>${chip(r.changeChip)}</div></td>`
-    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${tagged(r.cap, 'C')}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${pct(r.cap)}%"></i></div></div></td>`
+    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${esc(r.cap)}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${pct(r.cap)}%"></i></div></div></td>`
     + `<td class="c-lg n">${esc(r.age)}</td>`
     + `<td class="c-lg">${tagged(r.through, 'R')}${opt}</td>`
-    + `<td class="c-xl n">${tagged(r.career, 'C')}</td>`
+    + `<td class="c-xl n">${esc(r.career)}</td>`
     + `<td class="tg"><button class="tgl" type="button" aria-expanded="false" aria-controls="${id}" aria-label="Show details for ${esc(r.name)}">${PLUS}</button></td>`
     + `</tr>${details(id, r.details, href, 'View Player Profile', 9)}</tbody>`;
 }
@@ -74,8 +74,8 @@ export function teamRow(r: TeamRow, opts: { lazy?: boolean; uid?: string } = {})
     + `<td class="rk">${r.rank}</td>`
     + `<th scope="row"><a class="who" href="${href}"><span class="av" style="background:transparent;border-radius:10px"><img class="logo-img" src="${teamLogo(r.nbaTeamId)}" width="44" height="44" alt=""${lazy}></span><span class="nm">${esc(r.name)}<small>${esc(r.conference)} · ${esc(r.division)}</small></span></a></th>`
     + `<td class="c-md">${esc(r.division)}</td>`
-    + `<td class="n"><div class="money"><b>$${r.payroll.toLocaleString('en-US')}${vt('C')}</b>${chip(r.changeChip)}</div></td>`
-    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${tagged(r.cap, 'C')}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${capW}%"></i></div></div></td>`
+    + `<td class="n"><div class="money"><b>$${r.payroll.toLocaleString('en-US')}</b>${chip(r.changeChip)}</div></td>`
+    + `<td class="c-md"><div class="pct"><div class="pct-top"><span>${esc(r.cap)}</span>${chip(r.capChip)}</div><div class="meter"><i style="--w:${capW}%"></i></div></div></td>`
     + `<td class="c-lg n">${r.tax && r.tax !== 'None' ? tagged(r.tax, 'E') : '<span class="muted-cell">None</span>'}</td>`
     + `<td class="c-xl n">${r.dead && r.dead !== 'None' ? tagged(r.dead, 'R') : '<span class="muted-cell">None</span>'}</td>`
     + `<td class="c-xl top">${r.top ? `${esc(r.top.name)}<small>${tagged(r.top.value, 'R')}</small>` : ''}</td>`

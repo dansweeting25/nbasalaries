@@ -23,7 +23,7 @@ if (me && !P[me.s]) P[me.s] = me;
 const vsChip = (x: LuPlayer) => {
   if (!me || x.s === me.s || !me.v || !x.v) return '';
   const d = x.v - me.v;
-  return `<span class="lu-c-vs"><span class="chg ${d > 0 ? 'up' : d < 0 ? 'down' : 'none'}">${d >= 0 ? '+' : '−'}${short(Math.abs(d))}${vt('C')}</span> vs ${me.l}</span>`;
+  return `<span class="lu-c-vs"><span class="chg ${d > 0 ? 'up' : d < 0 ? 'down' : 'none'}">${d >= 0 ? '+' : '−'}${short(Math.abs(d))}</span> vs ${me.l}</span>`;
 };
 const onFloor = first.slugs.reduce((s, x) => s + (P[x]?.v || 0), 0);
 const data = JSON.stringify({ p: P, l: lineups, payroll: payroll || 0, vs: vs || '' }).replace(/</g, '\\u003c');
@@ -66,8 +66,8 @@ const av = (x: LuPlayer) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
       <span class="lu-c-av"><img src={lead.i ? `/img/p/${lead.i}-360.avif` : '/img/player.svg'} alt="" width="360" height="263" loading={eager ? undefined : 'lazy'} decoding="async" /></span>
       <span class="lu-c-who"><small>{lead.ti && <img src={`/img/t/${lead.ti}.svg`} alt="" width="18" height="18" />}{[lead.t, lead.pn, lead.a && `Age ${lead.a}`].filter(Boolean).map((m) => <span>{m}</span>)}</small><b>{lead.n}</b></span>
       <span class="lu-c-pay"><b>{lead.vs}</b>{/\$/.test(lead.vs) && <Fragment set:html={vt('R')} />}<Fragment set:html={chip(lead.c || undefined)} /></span>
-      <span class="lu-c-rk">{lead.r ? <>#{lead.r}<Fragment set:html={vt('C')} /> in the NBA</> : ''}{lead.cap ? <> · {lead.cap}<Fragment set:html={vt('C')} /> of cap</> : ''}<Fragment set:html={vsChip(lead)} /></span>
-      <span class="lu-c-go" aria-hidden="true">→</span>
+      <span class="lu-c-rk">{lead.r ? <>#{lead.r} in the NBA</> : ''}{lead.cap ? <> · {lead.cap} of cap</> : ''}<Fragment set:html={vsChip(lead)} /></span>
+      
     </a>
   )}
   <div class="lu-hd">
@@ -86,8 +86,8 @@ const av = (x: LuPlayer) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
         ))}
       </div>
     ) : <span class="lu-title">{first.label}</span>}
-    {lineups.some((l) => l.more) && <a class="lu-more" data-lu-more href={first.more?.href || '#'} hidden={!first.more}><span data-t>{first.more?.text}</span><span aria-hidden="true">→</span></a>}
-    {payroll ? <p class="lu-total"><span>On the floor</span><span class="nobr"><b data-lu-total>{short(onFloor)}</b><Fragment set:html={vt('C')} /></span><small><span data-lu-share>{((onFloor / payroll) * 100).toFixed(1)}% of payroll</span><Fragment set:html={vt('C')} /></small></p> : null}
+    {lineups.some((l) => l.more) && <a class="lu-more" data-lu-more href={first.more?.href || '#'} hidden={!first.more}><span data-t>{first.more?.text}</span></a>}
+    {payroll ? <p class="lu-total"><span>On the floor</span><span class="nobr"><b data-lu-total>{short(onFloor)}</b></span><small><span data-lu-share>{((onFloor / payroll) * 100).toFixed(1)}% of payroll</span></small></p> : null}
   </div>
   {bench.length > 0 && (
     <div class="lu-bench">

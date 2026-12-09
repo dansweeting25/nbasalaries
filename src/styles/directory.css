@@ -225,15 +225,13 @@
 .sk-v b { font-variant-numeric: tabular-nums; font-size: .95rem; }
 .sky-read { margin-top: 14px; }
 .sky-read[hidden] { display: none; }
-.sk-card { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto auto; grid-template-areas: "av t v go"; align-items: center; gap: 4px 16px; padding: 12px 18px 12px 12px; border-radius: var(--r); background: color-mix(in oklch, var(--team) 13%, var(--bg-2)); border: 1px solid color-mix(in oklch, var(--team) 38%, var(--line)); transition: border-color .2s; }
+.sk-card { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; grid-template-areas: "av t v"; align-items: center; gap: 4px 16px; padding: 12px 18px 12px 12px; border-radius: var(--r); background: color-mix(in oklch, var(--team) 13%, var(--bg-2)); border: 1px solid color-mix(in oklch, var(--team) 38%, var(--line)); transition: border-color .2s; }
 .sk-card:hover { border-color: var(--team-ink); }
 .sk-card .sk-av { grid-area: av; }
 .sk-card .sk-t { grid-area: t; min-width: 0; }
 .sk-card .sk-t b, .sk-card .sk-t small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sk-card .sk-v { grid-area: v; display: flex; align-items: center; gap: 8px; margin: 0; }
-.sk-go { grid-area: go; font-size: 1.35rem; line-height: 1; color: var(--ink-2); transition: transform .3s var(--spring), color .2s; }
-.sk-card:hover .sk-go { transform: translateX(4px); color: var(--ink); }
-@media (max-width: 639px) { .sk-card { grid-template-columns: 48px minmax(0, 1fr) auto; grid-template-areas: "av t go" "av v go"; } }
+@media (max-width: 639px) { .sk-card { grid-template-columns: 48px minmax(0, 1fr); grid-template-areas: "av t" "av v"; } }
 @media (prefers-reduced-motion: no-preference) { .sky-read:not([hidden]) { animation: rise .35s var(--ease); } }
 @media (max-width: 639px) {
   .chip .lg { display: none; }

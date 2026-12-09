@@ -24,7 +24,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const mark = (s: string) => esc(s).replace(/\$\d[\d,]*(?:\.\d+)?(?:\s?(?:million|billion)|[MB])?|\d+(?:\.\d+)?%|\b(?:a third|half|ten|\d{3})\b(?= players| of)/gi, (x) => `<b>${x}</b>`);
 // Tables scroll inside their own frame on small screens and fill the column on large ones.
 const body = String(a.body).replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>')
-  .replace(/<td([^>]*)>(\$[\d.,]+[MBk]?|[\d.]+%)<\/td>/g, (_: string, at: string, v: string) => `<td${at}>${v}${vt(v.endsWith('%') ? 'C' : 'R')}</td>`);
+  .replace(/<td([^>]*)>(\$[\d.,]+[MBk]?|[\d.]+%)<\/td>/g, (_: string, at: string, v: string) => `<td${at}>${v}${v.endsWith('%') ? '' : vt('R')}</td>`);
 const toc = a.toc.items as { href: string; text: string }[];
 ---
 <Base meta={m} ogImage={`/og/articles/${a.slug}.jpg`} ogAlt={a.title} preload={[{ href: `/img/a/${a.slug}-800.avif`, as: 'image', type: 'image/avif' }]}>
@@ -88,7 +88,7 @@ const toc = a.toc.items as { href: string; text: string }[];
               </a></li>
             ))}
           </ol>
-          <a class="side-more" href="/">All {totals.players} salaries <span class="arr" aria-hidden="true">→</span></a>
+          <a class="side-more" href="/">All {totals.players} salaries</a>
         </div>
       </aside>
     </div>
@@ -97,7 +97,7 @@ const toc = a.toc.items as { href: string; text: string }[];
         <div class="cta-band">
           <h2 class="h2">{a.cta.heading}</h2>
           <p>{a.cta.text}</p>
-          <div><a class="btn" href={a.cta.href}>{a.cta.label} <span class="arr" aria-hidden="true">→</span></a></div>
+          <div><a class="btn" href={a.cta.href}>{a.cta.label}</a></div>
         </div>
       </div>
     </section>

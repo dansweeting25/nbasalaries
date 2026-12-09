@@ -151,7 +151,7 @@ function resultCard(i: Item): string {
     img = i.image?.src || '';
   }
   if (sub.length > 200) sub = sub.slice(0, 200).replace(/\s+\S*$/, '') + '…';
-  return `<li><a class="sres${i.type === 'teams' ? ' is-team' : ''}" href="${esc(i.url)}">${img ? `<img src="${esc(img)}" alt="" width="56" height="56" loading="lazy">` : '<span class="sres-i" aria-hidden="true">→</span>'}`
+  return `<li><a class="sres${i.type === 'teams' ? ' is-team' : ''}" href="${esc(i.url)}">${img ? `<img src="${esc(img)}" alt="" width="56" height="56" loading="lazy">` : '<span class="sres-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>'}`
     + `<span><small>${kind}</small><b>${esc(i.title)}</b><span>${esc(sub)}</span></span></a></li>`;
 }
 
@@ -161,7 +161,7 @@ async function renderSearch(assets: Fetcher, url: URL, term: string, page: numbe
   if (all.length && page > pages) return new Response('Not found', { status: 404 });
   const visible = all.slice((page - 1) * SEARCH_PER_PAGE, page * SEARCH_PER_PAGE);
   const link = (n: number) => esc(`${n > 1 ? `/page/${n}/` : '/'}?s=${enc(term)}`);
-  const nav = pages > 1 ? `<nav class="pager" style="margin-top:24px" aria-label="Search pages">${page > 1 ? `<a href="${link(page - 1)}" style="padding:0 16px">← Previous</a>` : ''}<span>Page ${page} of ${pages}</span>${page < pages ? `<a href="${link(page + 1)}" style="padding:0 16px">Next →</a>` : ''}</nav>` : '';
+  const nav = pages > 1 ? `<nav class="pager" style="margin-top:24px" aria-label="Search pages">${page > 1 ? `<a href="${link(page - 1)}" style="padding:0 16px">Previous</a>` : ''}<span>Page ${page} of ${pages}</span>${page < pages ? `<a href="${link(page + 1)}" style="padding:0 16px">Next</a>` : ''}</nav>` : '';
   const body = term.trim()
     ? all.length
       ? `<p class="muted">${all.length} result${all.length === 1 ? '' : 's'} for “${esc(term)}”</p><ol class="sres-list">${visible.map(resultCard).join('')}</ol>${nav}`

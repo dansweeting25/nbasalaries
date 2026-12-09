@@ -49,7 +49,7 @@ const maxPct = Math.max(...seasons.map((s: any) => Math.max(s.payroll / s.cap, s
 const bars = seasons.map((s: any, i: number) => {
   const pct = (s.payroll / s.cap) * 100;
   const ch = changes[s.season];
-  const tip = `<b>${s.season} · ${short(s.payroll)}${vt('C')} cap payroll</b><span>${pct.toFixed(2)}%${vt('C')} of the ${short(s.cap)}${vt('V')} salary cap · tax line ${short(s.tax)}${vt('V')}${s.cash ? ` · cash payroll ${short(s.cash)}${vt('C')}` : ''}</span>`
+  const tip = `<b>${s.season} · ${short(s.payroll)} cap payroll</b><span>${pct.toFixed(2)}% of the ${short(s.cap)}${vt('V')} salary cap · tax line ${short(s.tax)}${vt('V')}${s.cash ? ` · cash payroll ${short(s.cash)}` : ''}</span>`
     + `${typeof ch === 'object' && ch ? `<span>${chip(ch)} ${ch.title || ''}</span>` : ''}${s.source ? `<a href="${s.source}" rel="nofollow noopener" target="_blank">Source</a>` : ''}`;
   return { ...s, pct, hd: (s.payroll / maxUsd) * 100, hp: (pct / maxPct) * 100, td: (s.tax / maxUsd) * 100, tp: ((s.tax / s.cap) * 100 / maxPct) * 100, tip, cur: i === seasons.length - 1, ch };
 });
@@ -86,11 +86,11 @@ const faqItems = t.faq?.items || [];
         <h1 class="h1"><span class="first">{city}</span> {t.h1.slice(city.length).trim()}</h1>
         <p class="pmeta">{t.group.split(' · ').map((g: string) => <span>{g}</span>)}</p>
         <div class="phero-pay">
-          <p class="pay"><span class="pay-v">{short(payroll)}</span><span class="pay-tag">{SITE.season} cap payroll<Fragment set:html={vt('C')} /></span></p>
+          <p class="pay"><span class="pay-v">{short(payroll)}</span><span class="pay-tag">{SITE.season} cap payroll</span></p>
           <ul class="pay-facts">
             {chip(lt?.changeChip) && <li><Fragment set:html={chip(lt.changeChip)} /><span>vs 2025-26</span></li>}
-            <li><b>#{rank}<Fragment set:html={vt('C')} /></b><span>of 30 teams</span></li>
-            {lt?.cap && <li><b>{lt.cap}<Fragment set:html={vt('C')} /></b><span>of the cap</span></li>}
+            <li><b>#{rank}</b><span>of 30 teams</span></li>
+            {lt?.cap && <li><b>{lt.cap}</b><span>of the cap</span></li>}
           </ul>
         </div>
         {intro && <p class="intro" set:html={intro} />}
@@ -110,7 +110,7 @@ const faqItems = t.faq?.items || [];
           <div class="tabs" role="tablist" aria-label="Show payroll as">
             {t.history.tabs.map((l: string, i: number) => <button type="button" role="tab" aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>{l}</button>)}
           </div>
-          <ul class="legend"><li><i></i>Cap payroll<Fragment set:html={vt('C')} /></li><li><i class="dot" style="background:repeating-linear-gradient(90deg,var(--ink-3) 0 4px,transparent 4px 7px)"></i>Tax line<Fragment set:html={vt('V')} /></li><li class="tap-hint"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 14a1.5 1.5 0 0 1 2.5-1.7L9 15" /></svg>Tap a season</li></ul>
+          <ul class="legend"><li><i></i>Cap payroll</li><li><i class="dot" style="background:repeating-linear-gradient(90deg,var(--ink-3) 0 4px,transparent 4px 7px)"></i>Tax line<Fragment set:html={vt('V')} /></li><li class="tap-hint"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 14a1.5 1.5 0 0 1 2.5-1.7L9 15" /></svg>Tap a season</li></ul>
         </div>
         <div class="hist" data-hist>
           <div class="hist-bars">
@@ -192,7 +192,7 @@ const faqItems = t.faq?.items || [];
       <div class="card rv">
         <div class="prose small" set:html={t.cap.intro} />
         <div class="gauge" style={`--rows:${gRows};--rowsm:${gRowsM}`} role="img" aria-label={`${t.name} payroll ${short(payroll)} against the cap ${short(LEAGUE.cap)}, tax line ${short(LEAGUE.tax)}, first apron ${short(LEAGUE.apron1)} and second apron ${short(LEAGUE.apron2)}.`}>
-          <span class="gauge-you" style={`--w:${fillW.toFixed(2)}%`}>{short(payroll)}<Fragment set:html={vt('C')} /></span>
+          <span class="gauge-you" style={`--w:${fillW.toFixed(2)}%`}>{short(payroll)}</span>
           <div class="gauge-track"><div class="gauge-fill" style={`--w:${fillW.toFixed(2)}%;--bgw:${(10000 / Math.max(fillW, 1)).toFixed(1)}%`}></div></div>
           {marks.map((m) => <span class:list={['gauge-mark', m.x > 84 && 'r']} style={`--x:${m.x.toFixed(2)}%;--rd:${m.row};--rm:${m.rowm}`}><span><b>{m.l}</b>{short(m.v)}<Fragment set:html={vt('V')} /></span></span>)}
           <span class="gauge-0">{short(g0, 0)}</span>
@@ -202,7 +202,7 @@ const faqItems = t.faq?.items || [];
             <div class="card">
               <h3 class="stat-l">{h.label}</h3>
               <span class="stat-vr"><span class="stat-v">{h.value}</span><Fragment set:html={vt('V')} /></span>
-              <span class={/above/i.test(h.status) ? 'is-above' : 'is-below'}>{h.status}<Fragment set:html={vt('C')} /></span>
+              <span class={/above/i.test(h.status) ? 'is-above' : 'is-below'}>{h.status}</span>
               <div class="meter"><i style={`--w:${Math.min(100, h.fill)}%;background:${/above/i.test(h.status) ? 'var(--down)' : 'var(--up)'}`}></i></div>
               <small class="faint">{h.basis}</small>
             </div>
@@ -223,7 +223,7 @@ const faqItems = t.faq?.items || [];
             {t.cap.tax.bands?.length > 0 && (
               <details class="acc" style="margin-top:14px">
                 <summary><span class="sum">{t.cap.tax.bandsTitle}</span></summary>
-                <div class="acc-b"><div class="bands">{t.cap.tax.bands.map((r: string[]) => <div><span>{r[0]}</span><span class="muted">{r[1]}</span><b>{r[2]}</b></div>)}</div></div>
+                <div class="acc-b"><div class="bands">{t.cap.tax.bands.map((r: string[]) => <div><span>{r[0].replace(/\s*[–—]\s*/g, ' to ')}</span><span class="muted">{r[1]}</span><b>{r[2]}</b></div>)}</div></div>
               </details>
             )}
           </div>
@@ -281,10 +281,10 @@ const faqItems = t.faq?.items || [];
       <div class="tl fut-list">
         {t.future.seasons.map((s: any) => (
           <details class="acc fut rv">
-            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}<Fragment set:html={vt('C')} /></span><span class="fut-r">{s.rank}<Fragment set:html={vt('C')} /> in scheduled salary</span></span></summary>
+            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary</span></span></summary>
             <div class="acc-b">
               <ol>{s.list.map(([slug, v]: [string, string]) => { const ft = teamBySlug[slug]; return ft && (
-                <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}<Fragment set:html={vt('C')} /></b></li>
+                <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}</b></li>
               ); })}</ol>
             </div>
           </details>
@@ -303,7 +303,7 @@ const faqItems = t.faq?.items || [];
             <img src={`/img/t/${pt.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />
             <span class="nm">{pt.name}</span>
             <span class="rbar meter-rv"><i style={`--w:${r.bar}%`}></i></span>
-            <span class="v">{r.value}<Fragment set:html={vt('C')} /><Fragment set:html={chip(r.change)} /></span>
+            <span class="v">{r.value}<Fragment set:html={chip(r.change)} /></span>
           </a>
         ); })}
       </div>

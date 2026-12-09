@@ -14,8 +14,8 @@ const t = team ? teamBySlug[team] : null;
     <H class="h2 rv" id={`${id}-h`}>{heading}</H>
     <div class="car-ctl">
       {cta && (t
-        ? <a class="team-chip" href={cta.href} style={`--team:${t.accent}`}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />{cta.text}<span class="arr" aria-hidden="true">→</span></a>
-        : <a class="btn btn-ghost" href={cta.href}>{cta.text} <span class="arr" aria-hidden="true">→</span></a>)}
+        ? <a class="team-chip" href={cta.href} style={`--team:${t.accent}`}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="30" height="30" loading="lazy" />{cta.text}</a>
+        : <a class="btn btn-ghost" href={cta.href}>{cta.text}</a>)}
       <div class="car-arrows">
         <button class="icon-btn" type="button" data-car="-1" aria-label="Scroll back"><Icon name="arrow" class="mirror" /></button>
         <button class="icon-btn" type="button" data-car="1" aria-label="Scroll forward"><Icon name="arrow" /></button>

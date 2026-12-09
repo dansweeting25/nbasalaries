@@ -43,7 +43,7 @@ export function getStaticPaths() {
     out.push({ params: { path: `players/${p.slug}.jpg` }, props: { card: {
       kind: 'player', name: p.name, team: t?.name || 'Free agent', pos, accent: p.accent || t?.accent || '#ff6a1f',
       salary: p.salary ? usd(p.salary) : 'Not set', season,
-      stats: [['Through', p.through || '—'], ['Cap share', p.cap || '—'], ['Career', p.career || '—']],
+      stats: [['Through', p.through || 'n/a'], ['Cap share', p.cap || 'n/a'], ['Career', p.career || 'n/a']],
       headshot: p.nba ? `/img/p/${p.nba}-640.avif` : null, logo: t ? `/img/t/${t.nbaTeamId}.svg` : null,
     } } });
   }

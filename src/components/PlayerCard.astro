@@ -22,8 +22,8 @@ const vsFirst = vs?.name.split(' ').filter((w, i, a) => i === 0 || !/^(Jr\.?|Sr\
       <h3 class="pcard-n"><a href={`/players/${slug}/`}>{p.name}</a></h3>
       <p class="pcard-id">{[p.posShort, p.age && `Age ${p.age}`, t?.name].filter(Boolean).join(' · ')}</p>
       <div class="pcard-pay"><span class="pcard-sal"><b>{p.salary != null ? short(p.salary) : 'Not set'}</b>{p.salary != null && <Fragment set:html={vt('R')} />}</span><Fragment set:html={chip(p.changeChip)} /></div>
-      {p.cap && <p class="pcard-cap"><span class="pcard-cap-bar" aria-hidden="true"><i style={`width:${Math.min(100, parseFloat(p.cap) || 0)}%`}></i></span><span class="pcard-cap-t"><b>{p.cap}</b><Fragment set:html={vt('C')} /> of the cap</span></p>}
-      {diff != null && vs && !current && diff !== 0 && <p class:list={['pcard-cmp', diff < 0 ? 'less' : 'more']}><span class="arr" aria-hidden="true">{diff < 0 ? '▼' : '▲'}</span><span class="nobr">{short(Math.abs(diff))}<Fragment set:html={vt('C')} /></span> {diff < 0 ? 'less' : 'more'} than {vsFirst}</p>}
+      {p.cap && <p class="pcard-cap"><span class="pcard-cap-bar" aria-hidden="true"><i style={`width:${Math.min(100, parseFloat(p.cap) || 0)}%`}></i></span><span class="pcard-cap-t"><b>{p.cap}</b> of the cap</span></p>}
+      {diff != null && vs && !current && diff !== 0 && <p class:list={['pcard-cmp', diff < 0 ? 'less' : 'more']}><span class="arr" aria-hidden="true">{diff < 0 ? '▼' : '▲'}</span><span class="nobr">{short(Math.abs(diff))}</span> {diff < 0 ? 'less' : 'more'} than {vsFirst}</p>}
       {current && <p class="pcard-cmp here">This player</p>}
     </div>
   </article>

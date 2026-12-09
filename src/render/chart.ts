@@ -1,7 +1,6 @@
 // The salary explorer chart: one bar per player (or team), filtered and sorted by chips. Shared by the static
 // page (first view, so it works and paints without JS) and the browser (every later view, animated).
 import { esc } from '../lib/format';
-import { vt } from './tags';
 
 export interface Pt { s: string; n: string; tn: string; a: string; img: string; tl?: string; pos: string; c: string; v: number; d: number | null; x: number | null }
 export interface State { by: 'v' | 'up' | 'down' | 'x'; pos: string; conf: string; top: number }
@@ -52,5 +51,5 @@ export function summary(rows: Pt[], total: number, st: State, m: (p: Pt) => numb
   const noun = teamMode ? 'teams' : 'players';
   const what = st.by === 'up' ? 'in raises' : st.by === 'down' ? 'in pay cuts' : st.by === 'x' ? 'in tax bills' : 'combined';
   const shown = rows.length < total ? `Top ${rows.length} of ${total} ${noun}` : `All ${total} ${noun}`;
-  return `${shown} · <b>${money(sum, 2)}${vt('C')}</b> ${what} · <b>${money(sum / rows.length)}${vt('C')}</b> average`;
+  return `${shown} · <b>${money(sum, 2)}</b> ${what} · <b>${money(sum / rows.length)}</b> average`;
 }

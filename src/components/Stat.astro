@@ -19,5 +19,5 @@ const c = chip(change);
 <div class:list={['stat', cls]}>
   <span class="stat-l">{label}</span>
   <span class="stat-vr"><span class="stat-v" data-count={count?.n} data-fmt={count?.fmt} data-dec={count?.dec}>{value}</span>{/\d/.test(value) && <Fragment set:html={t} />}</span>
-  {(c || note) && <span class="stat-n"><Fragment set:html={c} />{note && <span>{note}{/#\d|\$\d|\d%/.test(note) && <Fragment set:html={vt('C')} />}</span>}</span>}
+  {(c || note) && <span class="stat-n"><Fragment set:html={c} />{note && <span>{note}</span>}</span>}
 </div>

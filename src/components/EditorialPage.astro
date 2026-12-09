@@ -11,7 +11,7 @@ import { faqLd } from '../lib/schema';
 import { defs, slugify, short } from '../lib/format';
 import { totals, teamRows, playerRows } from '../lib/data';
 import { LEAGUE } from '../lib/league-figures';
-import { vt, VT_NAME, VT_ABOUT, type VT } from '../render/tags';
+import { vt, VT_NAME, VT_ABOUT, VT_UNTAGGED, type VT } from '../render/tags';
 import '../styles/editorial.css';
 
 interface Props { page: any; slug: string }
@@ -48,8 +48,8 @@ const payrolls = [...teamRows].sort((a, b) => b.payroll - a.payroll);
 const pmax = Math.max(...payrolls.map((t) => t.payroll), LEAGUE.apron2) * 1.04;
 const lineY = (v: number) => (100 - (v / pmax) * 100).toFixed(2);
 const top1 = playerRows[0];
-const vtOrder: VT[] = ['V', 'R', 'C', 'E'];
-const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries', C: 'Payrolls and cap shares', E: 'Net worth' };
+const vtOrder: VT[] = ['V', 'R', 'E'];
+const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries', E: 'Net worth' };
 ---
 <Base meta={page.meta} ogImage={`/og/pages/${slug}.jpg`} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
   <section class:list={['ehero', !legal && 'lhero']}>
@@ -70,16 +70,16 @@ const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries'
                   <li><Fragment set:html={vt(k)} /><div><p class="lkey-t">{VT_NAME[k]}<span>{vtFor[k]}</span></p><p class="lkey-d">{VT_ABOUT[k]}</p></div></li>
                 ))}
               </ul>
-              <p class="lpanel-f">You will find these tags beside figures across the site.</p>
+              <p class="lpanel-f">You will find these tags beside figures across the site. {VT_UNTAGGED}</p>
             </>
           )}
           {panel === 'league' && (
             <>
               <p class="lpanel-k">The league at a glance, 2026-27</p>
               <dl class="lstats">
-                <div><dt>Players tracked</dt><dd>{totals.players}<Fragment set:html={vt('C')} /></dd></div>
-                <div><dt>Team payrolls</dt><dd>{teamRows.length}<Fragment set:html={vt('C')} /></dd></div>
-                <div><dt>League payroll</dt><dd>{short(totals.payroll, 1)}<Fragment set:html={vt('C')} /></dd></div>
+                <div><dt>Players tracked</dt><dd>{totals.players}</dd></div>
+                <div><dt>Team payrolls</dt><dd>{teamRows.length}</dd></div>
+                <div><dt>League payroll</dt><dd>{short(totals.payroll, 1)}</dd></div>
                 <div><dt>Top salary</dt><dd>{short(top1.salary || 0, 1)}<Fragment set:html={vt('R')} /></dd></div>
               </dl>
               <figure class="lsky">
@@ -100,8 +100,8 @@ const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries'
               </div>
               <ul class="lchips"><li>Independent</li><li>Based in the UK</li><li>Started in 2026</li><li>Also runs F1 Salaries</li></ul>
               <dl class="lstats lstats-sm">
-                <div><dt>Players tracked</dt><dd>{totals.players}<Fragment set:html={vt('C')} /></dd></div>
-                <div><dt>Team payrolls</dt><dd>{teamRows.length}<Fragment set:html={vt('C')} /></dd></div>
+                <div><dt>Players tracked</dt><dd>{totals.players}</dd></div>
+                <div><dt>Team payrolls</dt><dd>{teamRows.length}</dd></div>
               </dl>
             </>
           )}
@@ -116,8 +116,8 @@ const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries'
           {panel === 'contact' && (
             <>
               <p class="lpanel-k">{sec('helpful')?.title || 'We can help with'}</p>
-              <ul class="lways">{cardsOf('helpful').map((c, n) => <li><a href="#contact-message"><span class="jump-n">{String(n + 1).padStart(2, '0')}</span><b>{c.title}</b><span class="arr" aria-hidden="true">→</span></a></li>)}</ul>
-              <a class="btn" href="#contact-message" style="margin-top:18px;width:100%">Send a message <span class="arr" aria-hidden="true">→</span></a>
+              <ul class="lways">{cardsOf('helpful').map((c, n) => <li><a href="#contact-message"><span class="jump-n">{String(n + 1).padStart(2, '0')}</span><b>{c.title}</b></a></li>)}</ul>
+              <a class="btn" href="#contact-message" style="margin-top:18px;width:100%">Send a message</a>
             </>
           )}
         </aside>
@@ -154,7 +154,7 @@ const vtFor: Record<VT, string> = { V: 'Cap and tax lines', R: 'Player salaries'
         ))}</div>
       )
       : b.type === 'faqs' ? <Faqs items={b.items} />
-      : b.type === 'buttons' ? <div class="btns rv">{b.items.map((x: any, k: number) => <a class:list={['btn', k > 0 && 'btn-ghost']} href={x.href}>{x.text} <span class="arr" aria-hidden="true">→</span></a>)}</div>
+      : b.type === 'buttons' ? <div class="btns rv">{b.items.map((x: any, k: number) => <a class:list={['btn', k > 0 && 'btn-ghost']} href={x.href}>{x.text}</a>)}</div>
       : b.type === 'form' ? <div class="eform"><ContactForm id={b.id} /></div>
       : b.type === 'bars' ? <Bars title={b.title} items={b.items} note={b.note} />
       : null;
