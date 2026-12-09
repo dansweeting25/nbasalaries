@@ -1,5 +1,6 @@
 // Teams hero leaderboard (src/components/TeamBoard.astro). Rows are keyed by team, so a re-rank moves each row to its
 // new place (transform only) instead of redrawing the list; hover or tap a row to put that team in the card.
+import { vt } from '../render/tags';
 type T = { s: string; n: string; i: string; a: string; p: number; d: number; x: number; cap: string; c: { text: string; dir: string } | null; r: number; top: { name: string; value: string } | null };
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const short = (n: number) => { const a = Math.abs(n); return a >= 1e9 ? `$${(a / 1e9).toFixed(2)}B` : a >= 1e6 ? `$${(a / 1e6).toFixed(2)}M` : `$${Math.round(a / 1e3)}k`; };
@@ -23,7 +24,7 @@ document.querySelectorAll<HTMLElement>('[data-board]').forEach((root) => {
     card.classList.remove('swap'); void card.offsetWidth; card.classList.add('swap');
     const sub = by === 'x' ? `Tax bill ${short(t.x)}` : `#${t.r} payroll · ${esc(t.cap)} of cap`;
     card.innerHTML = `<img src="/img/t/${t.i}.svg" alt="" width="64" height="64"><span class="tb-who"><small>${sub}</small><b>${esc(t.n)}</b><span class="tb-top">${t.top ? `Top salary: ${esc(t.top.name)}, ${esc(t.top.value)}` : ''}</span></span>`
-      + `<span class="tb-pay"><b>${short(t.p)}</b>${t.c ? `<span class="chg ${t.c.dir}">${esc(t.c.text)}</span>` : ''}</span>`;
+      + `<span class="tb-pay"><b>${short(t.p)}${vt('C')}</b>${t.c ? `<span class="chg ${t.c.dir}">${esc(t.c.text)}</span>` : ''}</span>`;
     ol.querySelectorAll('li').forEach((li) => li.classList.toggle('on', li.dataset.s === t.s));
   };
   const show = (k: string) => {

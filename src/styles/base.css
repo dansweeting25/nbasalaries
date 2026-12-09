@@ -742,3 +742,6 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .vkey li .vt { margin: 0; }
 .vkey a { color: var(--ink-3); text-decoration: underline; text-underline-offset: 3px; }
 .vkey a:hover { color: var(--ink); }
+.ftr-key { font-size: .76rem; gap: 6px 14px; }
+.ftr-key ul { gap: 6px 12px; }
+.nw { white-space: nowrap; }

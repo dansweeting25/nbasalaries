@@ -3,6 +3,7 @@
 // teams get their logo and payroll change.
 import { leagueBySlug, teamBySlug } from '../lib/data';
 import { chip } from '../render/rows';
+import { vt } from '../render/tags';
 interface Item { href: string; name: string; value: string; bar: number; sub: string; color: string }
 interface Props { title?: string; items: Item[]; note?: string }
 const { title, items, note } = Astro.props;
@@ -18,7 +19,7 @@ const info = (href: string) => {
 };
 ---
 <figure class="rv">
-  {title && <figcaption class="chart-title">{title}</figcaption>}
+  {title && <figcaption class="chart-title">{title}<Fragment set:html={vt(items.some((it) => it.href.startsWith('/teams/')) ? 'C' : 'R')} /></figcaption>}
   <ol class="bars">
     {items.map((it, i) => { const im = info(it.href); return (
       <li style={`--team:${it.color};--w:${it.bar}%`}>

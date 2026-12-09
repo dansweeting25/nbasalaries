@@ -2,6 +2,8 @@
 // Team payroll page. Content and order follow the WordPress page; history bars, the threshold gauge, the
 // contract grid and the rankings are interactive versions of the same figures.
 import Base from '../../layouts/Base.astro';
+import { vt, vtFor } from '../../render/tags';
+import FigureKey from '../../components/FigureKey.astro';
 import Stat from '../../components/Stat.astro';
 import Faqs from '../../components/Faqs.astro';
 import Crumbs from '../../components/Crumbs.astro';
@@ -10,6 +12,7 @@ import TeamMap from '../../components/TeamMap.astro';
 import Carousel from '../../components/Carousel.astro';
 import Sources from '../../components/Sources.astro';
 import '../../styles/profile.css';
+import '../../styles/chart.css';
 import '../../styles/directory.css';
 import { teams, teamBySlug, leagueBySlug, playerRows, playerList, teamList } from '../../lib/data';
 import { teamIntro } from '../../lib/intro';
@@ -81,7 +84,7 @@ const faqItems = t.faq?.items || [];
         <h1 class="h1"><span class="first">{city}</span> {t.h1.slice(city.length).trim()}</h1>
         <p class="pmeta">{t.group.split(' · ').map((g: string) => <span>{g}</span>)}</p>
         <div class="phero-pay">
-          <p class="pay"><span class="pay-v">{short(payroll)}</span><span class="pay-tag">{SITE.season} cap payroll</span></p>
+          <p class="pay"><span class="pay-v">{short(payroll)}</span><span class="pay-tag">{SITE.season} cap payroll<Fragment set:html={vt('C')} /></span></p>
           <ul class="pay-facts">
             {chip(lt?.changeChip) && <li><Fragment set:html={chip(lt.changeChip)} /><span>vs 2025-26</span></li>}
             <li><b>#{rank}</b><span>of 30 teams</span></li>
@@ -105,7 +108,7 @@ const faqItems = t.faq?.items || [];
           <div class="tabs" role="tablist" aria-label="Show payroll as">
             {t.history.tabs.map((l: string, i: number) => <button type="button" role="tab" aria-selected={String(i === 0)} tabindex={i === 0 ? 0 : -1}>{l}</button>)}
           </div>
-          <ul class="legend"><li><i></i>Cap payroll</li><li><i class="dot" style="background:repeating-linear-gradient(90deg,var(--ink-3) 0 4px,transparent 4px 7px)"></i>Tax line</li><li class="tap-hint"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 14a1.5 1.5 0 0 1 2.5-1.7L9 15" /></svg>Tap a season</li></ul>
+          <ul class="legend"><li><i></i>Cap payroll<Fragment set:html={vt('C')} /></li><li><i class="dot" style="background:repeating-linear-gradient(90deg,var(--ink-3) 0 4px,transparent 4px 7px)"></i>Tax line<Fragment set:html={vt('V')} /></li><li class="tap-hint"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 14a1.5 1.5 0 0 1 2.5-1.7L9 15" /></svg>Tap a season</li></ul>
         </div>
         <div class="hist" data-hist>
           <div class="hist-bars">
@@ -127,6 +130,7 @@ const faqItems = t.faq?.items || [];
           <p><strong>The salary cap</strong> ({short(LEAGUE.cap)} in {SITE.season}) is the league's spending benchmark. Teams can go over it to keep their own players, so many payrolls sit above 100%.</p>
           <p><strong>% of the salary cap</strong> divides payroll by that season's cap. The cap rises most years, so this view compares seasons fairly: 120% means the payroll is a fifth bigger than the cap.</p>
           <p>Above the <strong>tax line</strong> ({short(LEAGUE.tax)}) a team pays luxury tax on every extra dollar, and past the two <strong>aprons</strong> it loses trade and signing tools. <a href="https://www.nba.com/news/free-agency-explained" rel="noopener" target="_blank">Read the NBA's explainer</a> or <a href="/methodology/">how we count payroll</a>.</p>
+          <FigureKey class="mt" />
         </div>
       </details>
     </div>
@@ -138,7 +142,7 @@ const faqItems = t.faq?.items || [];
       <div class="tbl"><div class="tbl-x">
         <table class="dt">
           <caption class="sr">{t.name} player salaries, 2026-27</caption>
-          <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}</th>)}</tr></thead>
+          <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}{h.tag && <Fragment set:html={vt(h.tag)} />}</th>)}</tr></thead>
           <Fragment set:html={rosterRows.map((r: any) => playerRow(r)).join('')} />
         </table>
       </div></div>
@@ -170,7 +174,7 @@ const faqItems = t.faq?.items || [];
               <a href={`/teams/${d.slug}/`}>
                 <span class="rk">{i + 1}</span>
                 <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="36" height="36" loading="lazy" />
-                <span class="nm"><b>{dt.name}</b><small>{d.label}</small></span>
+                <span class="nm"><b>{dt.name}</b><small>{d.label}<Fragment set:html={vtFor(d.label)} /></small></span>
                 <span class="v"><b>{d.value}</b><Fragment set:html={chip(d.change)} /></span>
               </a>
             </li>
@@ -194,9 +198,9 @@ const faqItems = t.faq?.items || [];
         <div class="thr">
           {t.cap.thresholds.map((h: any) => (
             <div class="card">
-              <h3 class="stat-l">{h.label}</h3>
+              <h3 class="stat-l">{h.label}<Fragment set:html={vt('V')} /></h3>
               <span class="stat-v">{h.value}</span>
-              <span class={/above/i.test(h.status) ? 'is-above' : 'is-below'}>{h.status}</span>
+              <span class={/above/i.test(h.status) ? 'is-above' : 'is-below'}>{h.status}<Fragment set:html={vt('C')} /></span>
               <div class="meter"><i style={`--w:${Math.min(100, h.fill)}%;background:${/above/i.test(h.status) ? 'var(--down)' : 'var(--up)'}`}></i></div>
               <small class="faint">{h.basis}</small>
             </div>
@@ -206,7 +210,7 @@ const faqItems = t.faq?.items || [];
       {t.cap.tax && (
         <div class="tax">
           <div class="card rv">
-            <h3 class="stat-l">{t.cap.tax.heading}</h3>
+            <h3 class="stat-l">{t.cap.tax.heading}<Fragment set:html={vt('E')} /></h3>
             <span class="stat-v">{t.cap.tax.bill}</span>
             <span class="small muted">{t.cap.tax.rate}</span>
           </div>
@@ -249,7 +253,7 @@ const faqItems = t.faq?.items || [];
       <div class="tbl"><div class="tbl-x">
         <table class="cgrid">
           <caption class="sr">{t.name} contracts by season. Select a cell for details.</caption>
-          <thead><tr><th scope="col">Player</th>{t.contracts.seasons.map((s: string) => <th scope="col">{s}</th>)}</tr></thead>
+          <thead><tr><th scope="col">Player</th>{t.contracts.seasons.map((s: string, i: number) => <th scope="col">{s}{i === 0 && <Fragment set:html={vt('R')} />}</th>)}</tr></thead>
           <tbody>
             {t.contracts.rows.map((r: any) => { const lp = leagueBySlug[r.slug]; return (
               <tr style={lp?.accent ? `--team:${lp.accent}` : undefined}>
@@ -275,7 +279,7 @@ const faqItems = t.faq?.items || [];
       <div class="tl fut-list">
         {t.future.seasons.map((s: any) => (
           <details class="acc fut rv">
-            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary</span></span></summary>
+            <summary><span class="sum fut-sum"><span class="fut-s">{s.season}</span><span class="stat-v">{s.value}</span><span class="fut-r">{s.rank} in scheduled salary<Fragment set:html={vt('C')} /></span></span></summary>
             <div class="acc-b">
               <ol>{s.list.map(([slug, v]: [string, string]) => { const ft = teamBySlug[slug]; return ft && (
                 <li class:list={[slug === t.slug && 'me']}><img src={`/img/t/${ft.nbaTeamId}.svg`} alt="" width="22" height="22" loading="lazy" /><a href={`/teams/${slug}/`}>{ft.name}</a><b>{v}</b></li>
@@ -309,7 +313,7 @@ const faqItems = t.faq?.items || [];
       {t.topTeams.teams.map((d: any) => { const dt = teamBySlug[d.slug]; return dt && (
         <div class:list={['tcard', d.slug === t.slug && 'is-current']} style={`--team:${dt.accent}`}>
           <img src={`/img/t/${dt.nbaTeamId}.svg`} alt="" width="64" height="64" loading="lazy" />
-          <b>{dt.name}</b><span class="stat-v">{d.value}</span><small>{d.label}</small><span><Fragment set:html={chip(d.change)} /></span>
+          <b>{dt.name}</b><span class="stat-v">{d.value}</span><small>{d.label}<Fragment set:html={vtFor(d.label)} /></small><span><Fragment set:html={chip(d.change)} /></span>
           <a class="go" href={`/teams/${d.slug}/`} aria-label={dt.name}></a>
         </div>
       ); })}

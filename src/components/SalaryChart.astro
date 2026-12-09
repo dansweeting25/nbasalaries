@@ -3,6 +3,7 @@
 // each point's data-tip (see src/scripts/profile.ts). Upcoming seasons are dashed.
 import { parseMoney, short } from '../lib/format';
 import { teamBySlug } from '../lib/data';
+import { vt } from '../render/tags';
 
 interface Point { season: string; team: string; teamSlug: string; salary: string; cap: string; payroll: string; draft?: string; status?: string; delta: { salary: number | null; cap: number | null; previous: string } }
 interface Props { points: Point[]; title: string; name: string }
@@ -33,7 +34,7 @@ const summary = `${name}'s salary rose from ${points[0]?.salary} in ${points[0]?
 <figure class:list={['chart draw', points.length > 14 && 'dense']} data-chart data-cur={past - 1} style={`--len:${len}`}>
   <div class="chart-box">
     <div class="chart-top">
-      <figcaption class="chart-title" style="margin:0">{title}</figcaption>
+      <figcaption class="chart-title" style="margin:0">{title}<Fragment set:html={vt('R')} /></figcaption>
       <ul class="legend">
         <li><i></i>Salary</li>
         {dashed && <li><i class="dot"></i>Upcoming</li>}

@@ -1,5 +1,6 @@
 // Court hero (src/components/Lineup.astro). Selecting a player passes the ball along an arc on the floor and fills
 // the card; tabs or the pager swap the whole five; bench players sub in for the matching position.
+import { vt } from '../render/tags';
 type P = { s: string; n: string; l: string; p: string; pn: string; a: string; i: string; t: string; ti: string; ac: string; v: number; vs: string; c: { text: string; dir: string } | null; cap: string; r: number | null };
 type L = { label: string; slugs: string[]; tags?: string[]; focus?: number; more?: { href: string; text: string } };
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -39,7 +40,7 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     replay(card, 'swap');
     card.innerHTML = `<span class="lu-c-av"><img src="${x.i ? `/img/p/${x.i}-360.avif` : '/img/player.svg'}" alt="" width="360" height="263"></span>`
       + `<span class="lu-c-who"><small>${x.ti ? `<img src="/img/t/${x.ti}.svg" alt="" width="18" height="18">` : ''}${[x.t, x.pn, x.a && `Age ${x.a}`].filter(Boolean).map((m) => `<span>${esc(String(m))}</span>`).join('')}</small><b>${esc(x.n)}</b></span>`
-      + `<span class="lu-c-pay"><b>${esc(x.vs)}</b>${x.c ? `<span class="chg ${x.c.dir}">${esc(x.c.text)}</span>` : ''}</span>`
+      + `<span class="lu-c-pay"><b>${esc(x.vs)}</b>${/\$/.test(x.vs) ? vt('R') : ''}${x.c ? `<span class="chg ${x.c.dir}">${esc(x.c.text)}</span>` : ''}</span>`
       + `<span class="lu-c-rk">${x.r ? `#${x.r} in the NBA` : ''}${x.cap ? ` · ${esc(x.cap)} of cap` : ''}${vsChip(x)}</span><span class="lu-c-go" aria-hidden="true">→</span>`;
   };
   const sum = () => {

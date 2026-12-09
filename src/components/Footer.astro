@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import FigureKey from './FigureKey.astro';
 import { FOOTER, SITE } from '../lib/site';
 import { teamList } from '../lib/data';
 const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
@@ -16,8 +17,8 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
       {teamsAZ.map((t) => <a href={`/teams/${t.slug}/`} title={t.name} aria-label={t.name}><img src={`/img/t/${t.nbaTeamId}.svg`} alt="" width="24" height="24" loading="lazy" /></a>)}
     </nav>
     <div class="ftr-base">
-      <span>© {new Date().getFullYear()} {SITE.name}. {FOOTER.notes[0]}</span>
-      <span>{FOOTER.notes[1]}</span>
+      <span>© {new Date().getFullYear()} {SITE.name}. {FOOTER.notes[0]} {FOOTER.notes[1]}</span>
+      <FigureKey class="ftr-key" />
     </div>
   </div>
   <p class="ftr-big" aria-hidden="true"><span class="ftr-big-in"><span>NBA</span><span>Salaries</span></span></p>

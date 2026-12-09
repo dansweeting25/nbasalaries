@@ -1,5 +1,6 @@
 ---
 import Crumbs from './Crumbs.astro';
+import { vt, vtFor } from '../render/tags';
 // A long-form article: a centred masthead over the scorecard cover, then the story with a sticky rail on the right
 // (contents with reading progress, and the top salaries). Key takeaways open the story as a numbered brief.
 import Base from '../layouts/Base.astro';
@@ -22,7 +23,8 @@ const mins = String(a.readTime).match(/\d+/)?.[0];
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const mark = (s: string) => esc(s).replace(/\$\d[\d,]*(?:\.\d+)?(?:\s?(?:million|billion)|[MB])?|\d+(?:\.\d+)?%|\b(?:a third|half|ten|\d{3})\b(?= players| of)/gi, (x) => `<b>${x}</b>`);
 // Tables scroll inside their own frame on small screens and fill the column on large ones.
-const body = String(a.body).replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>');
+const body = String(a.body).replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>')
+  .replace(/<th([^>]*)>([^<]+)<\/th>/g, (_: string, at: string, t: string) => `<th${at}>${t}${vtFor(t)}</th>`);
 const toc = a.toc.items as { href: string; text: string }[];
 ---
 <Base meta={m} ogImage={`/og/articles/${a.slug}.jpg`} ogAlt={a.title} preload={[{ href: `/img/a/${a.slug}-800.avif`, as: 'image', type: 'image/avif' }]}>
@@ -75,7 +77,7 @@ const toc = a.toc.items as { href: string; text: string }[];
           <ol class="toc toc-n">{toc.map((t) => <li><a href={t.href}>{t.text}</a></li>)}</ol>
         </nav>
         <div class="rail">
-          <p class="side-t">Top salaries, 2026-27</p>
+          <p class="side-t">Top salaries, 2026-27<Fragment set:html={vt('R')} /></p>
           <ol class="rail-top">
             {top.map((p) => (
               <li><a href={`/players/${p.slug}/`} style={`--team:${p.accent}`}>

@@ -10,3 +10,15 @@ export const VT_ABOUT: Record<VT, string> = {
   E: 'Our own modelled figures, such as net worth and lifetime earnings, shown with context.',
 };
 export const vt = (k: VT) => `<i class="vt" data-vt="${k}" role="img" aria-label="${VT_NAME[k]}" title="${VT_NAME[k]}"></i>`;
+
+// The tag a figure carries, read from its label. League lines are verified; modelled figures (net worth, career or
+// lifetime earnings, tax bills) estimated; shares, ranks, totals and changes calculated; contract money reported.
+export const tagFor = (label = ''): VT | '' => {
+  const l = label.toLowerCase();
+  if (/net worth|career earn|lifetime|estimat|tax bill|tax-bill/.test(l)) return 'E';
+  if (/share|%|rank|change|vs |average|avg|median|total|payroll|space|room|above|below|career|per (day|hour|minute|second|game)|since|earns it|would need/.test(l)) return 'C';
+  if (/salary cap|^cap$|tax line|luxury-tax line|apron|minimum|maximum|exception/.test(l)) return 'V';
+  if (/salary|pay|contract|guarantee|base|value|option|bonus|signing/.test(l)) return 'R';
+  return '';
+};
+export const vtFor = (label = '') => { const k = tagFor(label); return k ? vt(k) : ''; };

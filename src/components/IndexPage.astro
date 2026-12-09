@@ -2,6 +2,7 @@
 // Home ("/", players) and "/teams/" share one shape: hero with the headline numbers, the directory, then the editorial
 // sections from WordPress (each starts at an anchor) with charts beside the copy.
 import Base from '../layouts/Base.astro';
+import { vt, type VT } from '../render/tags';
 import Court from './Court.astro';
 import Icon from './Icon.astro';
 import Directory from './Directory.astro';
@@ -47,6 +48,8 @@ const lineups = teamMode ? [] : [
   })),
 ];
 const paidList = playerList.filter((p: any) => p.salary != null);
+// League lines are verified, the top salary and payrolls as reported, everything worked out (counts, averages) calculated.
+const pulseTag = (l: string): VT => /^(salary cap|tax line)$/i.test(l) ? 'V' : /^top salary$/i.test(l) ? 'R' : 'C';
 const payrollTotal = teamList.reduce((n: number, t: any) => n + t.payroll, 0);
 const pulseStats: [string, string][] = teamMode ? [
   ...stats.map(([l, v]) => [l.replace(/ (Salary|Payroll)$/, ''), v] as [string, string]),
@@ -89,13 +92,13 @@ const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString()
       <div class="wrap">
         <div class="pulse" data-live data-rate={((teamMode ? payrollTotal : totals.salary) / (365 * 86400)).toFixed(4)} data-cents="false">
           <div class="pulse-c">
-            <span class="stat-l">{teamMode ? 'Spent by NBA teams since you arrived' : 'Paid to NBA players since you arrived'}</span>
+            <span class="stat-l">{teamMode ? 'Spent by NBA teams since you arrived' : 'Paid to NBA players since you arrived'}<Fragment set:html={vt('C')} /></span>
             <output data-arrival>$0</output>
             <small>{teamMode ? `30 payrolls spread over 365 days: about ${usd(payrollTotal / (365 * 86400))} every second` : `${totals.players} salaries spread over 365 days: about ${usd(totals.salary / (365 * 86400))} every second`}</small>
           </div>
           <div class="pulse-m" aria-label="League salary figures">
             <ul class="pulse-track">
-              {[0, 1].map((k) => pulseStats.map(([l, v]) => <li aria-hidden={k ? 'true' : undefined}><span>{l}</span><b>{v}</b></li>))}
+              {[0, 1].map((k) => pulseStats.map(([l, v]) => <li aria-hidden={k ? 'true' : undefined}><span>{l}<Fragment set:html={vt(pulseTag(l))} /></span><b>{v}</b></li>))}
             </ul>
           </div>
         </div>

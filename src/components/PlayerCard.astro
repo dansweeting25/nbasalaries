@@ -2,6 +2,7 @@
 // Player card for carousels and team rosters. `vs` compares the card's salary with another player's.
 import { leagueBySlug, teamBySlug } from '../lib/data';
 import { short } from '../lib/format';
+import { vt } from '../render/tags';
 import { chip } from '../render/rows';
 interface Props { slug: string; vs?: { name: string; salary: number } | null; current?: boolean; eager?: boolean }
 const { slug, vs, current, eager } = Astro.props;
@@ -20,8 +21,8 @@ const vsFirst = vs?.name.split(' ').filter((w, i, a) => i === 0 || !/^(Jr\.?|Sr\
     <div class="pcard-b">
       <h3 class="pcard-n"><a href={`/players/${slug}/`}>{p.name}</a></h3>
       <p class="pcard-id">{[p.posShort, p.age && `Age ${p.age}`, t?.name].filter(Boolean).join(' · ')}</p>
-      <div class="pcard-pay"><b>{p.salary != null ? short(p.salary) : 'Not set'}</b><Fragment set:html={chip(p.changeChip)} /></div>
-      {p.cap && <p class="pcard-cap"><span class="pcard-cap-bar" aria-hidden="true"><i style={`width:${Math.min(100, parseFloat(p.cap) || 0)}%`}></i></span><span><b>{p.cap}</b> of the salary cap</span></p>}
+      <div class="pcard-pay"><b>{p.salary != null ? short(p.salary) : 'Not set'}</b>{p.salary != null && <Fragment set:html={vt('R')} />}<Fragment set:html={chip(p.changeChip)} /></div>
+      {p.cap && <p class="pcard-cap"><span class="pcard-cap-bar" aria-hidden="true"><i style={`width:${Math.min(100, parseFloat(p.cap) || 0)}%`}></i></span><span><b>{p.cap}</b> of the salary cap<Fragment set:html={vt('C')} /></span></p>}
       {diff != null && vs && !current && diff !== 0 && <p class:list={['pcard-cmp', diff < 0 ? 'less' : 'more']}><span>{diff < 0 ? '▼' : '▲'}</span>{short(Math.abs(diff))} {diff < 0 ? 'less' : 'more'} than {vsFirst}</p>}
       {current && <p class="pcard-cmp here">This player</p>}
     </div>

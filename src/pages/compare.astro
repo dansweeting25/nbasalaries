@@ -4,12 +4,16 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Crumbs from '../components/Crumbs.astro';
+import '../styles/chart.css';
 import '../styles/compare.css';
 import { playerRows, teamRows } from '../lib/data';
-import { compareHtml } from '../render/compare';
+import { compareHtml, chartHtml } from '../render/compare';
+import { playerSeries } from '../lib/seasons';
 import { SITE } from '../lib/site';
 
 const url = `${SITE.url}/compare/`;
+const [pa, pb] = [playerRows[0], playerRows[1]];
+const sideOf = (r: any) => ({ name: r.name, slug: r.slug, accent: r.accent || '#ff6a1f', series: playerSeries(r.slug) });
 const meta = {
   title: `Compare NBA Player Salaries & Team Payrolls ${SITE.season} | NBA Salaries`,
   description: `Compare any two NBA players or teams side by side for ${SITE.season}: salary, share of the cap, contract length, guaranteed money and career earnings.`,
@@ -34,7 +38,8 @@ const meta = {
   </section>
   <section class="sec sec-tight">
     <div class="wrap">
-      <div class="cmp" id="cmp" data-type="players" set:html={compareHtml(playerRows[0], playerRows[1], false)} />
+      <div class="cmp" id="cmp" data-type="players" set:html={compareHtml(pa, pb, false)} />
+      <figure class="chart cmpc draw" id="cmp-chart" set:html={chartHtml(sideOf(pa), sideOf(pb), 'pay', false)} />
       <div class="cmp-share"><button type="button" class="btn btn-ghost" id="cmp-copy"><Icon name="external" />Copy link to this comparison</button></div>
     </div>
   </section>

@@ -301,3 +301,4 @@
   .tb-top { display: none; }
   .tb-pay b { font-size: 1.4rem; }
 }
+.dt thead th.n button .vt { order: -1; margin-left: 0; }

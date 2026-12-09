@@ -3,6 +3,7 @@
 // rows glide to their new places and the card shows whichever team is hovered or tapped.
 // Static HTML shows the payroll view; src/scripts/board.ts adds the interaction.
 import { teamRows } from '../lib/data';
+import { vt } from '../render/tags';
 import { parseMoney, short } from '../lib/format';
 import { chip } from '../render/rows';
 
@@ -21,7 +22,7 @@ const tabs = [['p', 'Payroll'], ['up', 'Biggest rise'], ['down', 'Biggest drop']
   <a class="tb-card" href={`/teams/${lead.s}/`} data-tb-card style={`--team:${lead.a}`}>
     <img src={`/img/t/${lead.i}.svg`} alt="" width="64" height="64" />
     <span class="tb-who"><small>#{lead.r} payroll · {lead.cap} of cap</small><b>{lead.n}</b><span class="tb-top">{lead.top && `Top salary: ${lead.top.name}, ${lead.top.value}`}</span></span>
-    <span class="tb-pay"><b>{short(lead.p)}</b><Fragment set:html={chip(lead.c)} /></span>
+    <span class="tb-pay"><b>{short(lead.p)}<Fragment set:html={vt('C')} /></b><Fragment set:html={chip(lead.c)} /></span>
   </a>
   <ol class="tb-list" style={`--n:${SHOW}`}>
     {first.map((t, k) => (

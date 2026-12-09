@@ -3,6 +3,7 @@
 // who is in them; the whole chart re-sorts and rescales with motion (src/scripts/skyline.ts). The first view is
 // rendered here, so the chart reads and links work before (or without) any script.
 import Icon from './Icon.astro';
+import { vt } from '../render/tags';
 import { chartData } from '../lib/chartdata';
 import { LEAGUE } from '../lib/site';
 import { DEFAULT, pick, ticks, bar, summary, money } from '../render/chart';
@@ -51,7 +52,7 @@ const label = teamMode
   <div class="sky-plot" data-d="l" role="figure" aria-label={label}>
     <div class="sky-area">
       <div class="sky-grid" aria-hidden="true">{tk.map((v) => <span data-v={v} style={`--k:${k(v)}`}>{money(v, 0)}</span>)}</div>
-      <div class="sky-refs" aria-hidden="true">{refs.map((r) => <span style={`--k:${k(r.v)}`} hidden={!teamMode && r.v > top}><em><b>{r.l}</b> {money(r.v)}</em></span>)}</div>
+      <div class="sky-refs" aria-hidden="true">{refs.map((r) => <span style={`--k:${k(r.v)}`} hidden={!teamMode && r.v > top}><em><b>{r.l}</b> {money(r.v)}<Fragment set:html={vt(/average/i.test(r.l) ? 'C' : 'V')} /></em></span>)}</div>
       <ol class="sky-bars" style={`--n:${rows.length}`} set:html={rows.map((p, i) => bar(p, i, m(p) / top, st, teamMode, 'l')).join('')} />
     </div>
   </div>

@@ -1,0 +1,50 @@
+/* Season line charts: the player salary chart and the compare chart share these. */
+.chart { position: relative; }
+.chart-box { border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--bg-2); padding: clamp(14px, 2vw, 24px); }
+.chart-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 20px; align-items: center; margin-bottom: 10px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: .8rem; color: var(--ink-3); list-style: none; padding: 0; }
+.legend li { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 18px; height: 3px; border-radius: 3px; background: var(--team-ink); }
+.legend i.dot { background: repeating-linear-gradient(90deg, var(--team-ink) 0 4px, transparent 4px 7px); }
+.legend i.g { background: var(--up); } .legend i.po { background: var(--accent); } .legend i.to { background: #7f97ff; } .legend i.ng { background: var(--ink-3); }
+.chart-scroll { overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; }
+.chart svg { min-width: 760px; width: 100%; height: auto; overflow: visible; }
+.chart .grid-l { stroke: var(--line); }
+.chart .axis { fill: var(--ink-3); font: 600 17px var(--font); font-variant-numeric: tabular-nums; }
+.chart.dense .axis { font-size: 14px; }
+.chart .axis.cur { fill: var(--team-ink); font-weight: 800; }
+.chart .area { fill: url(#areaGrad); }
+.chart .line { fill: none; stroke: var(--team-ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.chart .line.future { stroke-dasharray: 2 7; }
+.chart .pt { fill: var(--bg-2); stroke: var(--team-ink); stroke-width: 2.5; cursor: pointer; transition: r .2s; }
+.chart .pt:hover, .chart .pt:focus, .chart .pt.on { r: 8; fill: var(--team-ink); outline: none; }
+.chart .pt.future { stroke-dasharray: 2 2; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .chart.draw .line { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); }
+  .js .chart.draw.in .line { transition: stroke-dashoffset 1s var(--ease); stroke-dashoffset: 0; }
+  .js .chart.draw.in .line.future { stroke-dasharray: 2 7; }
+  .js .chart.draw:not(.in) .area, .js .chart.draw:not(.in) .pt { opacity: 0; }
+  .js .chart.draw.in .area { opacity: 1; transition: opacity .7s .35s; }
+  .js .chart.draw.in .pt { opacity: 1; transition: opacity .3s calc(.25s + var(--i) * 45ms); }
+}
+.tip { position: absolute; z-index: 5; min-width: 230px; padding: 14px 16px; border-radius: 14px; background: var(--bg-3); border: 1px solid var(--line-2); box-shadow: 0 24px 50px -20px rgb(0 0 0 / .6); font-size: .85rem; pointer-events: none; opacity: 0; translate: -50% calc(-100% - 14px); transition: opacity .15s; }
+.tip.on { opacity: 1; }
+.tip b { display: block; font-size: 1rem; margin-bottom: 4px; }
+.tip .tt { display: flex; align-items: center; gap: 8px; color: var(--ink-2); margin-bottom: 8px; }
+.tip .tt img { width: 22px; height: 22px; }
+.tip dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: center; }
+.tip dt { color: var(--ink-3); font-size: .78rem; }
+.tip dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tip .fut { display: inline-block; margin-bottom: 6px; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-ink); }
+.tip small { display: block; margin-top: 8px; color: var(--ink-3); }
+.tip.l { translate: 0 calc(-100% - 14px); }
+.chart-hint { display: none; }
+@media (max-width: 700px) {
+  .chart .tip { position: static; translate: none; min-width: 0; margin-top: 10px; pointer-events: auto; box-shadow: none; display: none; }
+  .chart .tip.on { display: block; animation: tip-open .4s var(--ease); }
+  .chart .tip dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 10px; }
+  .chart .tip dt { grid-row: 1; }
+  .chart .tip dd { grid-row: 2; font-size: .9rem; }
+  .chart-hint { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: .78rem; color: var(--ink-3); }
+}
+@keyframes tip-open { from { opacity: 0; transform: translateY(-8px); } }

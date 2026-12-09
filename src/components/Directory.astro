@@ -5,6 +5,7 @@
 import Icon from './Icon.astro';
 import { playerRow, teamRow, PLAYER_HEAD, TEAM_HEAD, PER_PAGE } from '../render/rows';
 import { GROUPS, POSITIONS, SORTS, countText } from '../render/filters';
+import { vt } from '../render/tags';
 import { playerRows, teamRows, teamList } from '../lib/data';
 
 interface Props { mode: 'players' | 'teams' }
@@ -78,7 +79,7 @@ const teamsAZ = [...teamList].sort((a, b) => a.name.localeCompare(b.name));
         <thead><tr>
           {head.map((h) => (
             <th scope="col" class={h.cls} aria-sort={h.key === (teamMode ? 'payroll' : 'salary') ? 'descending' : undefined}>
-              {h.sort ? <button type="button" data-sort={h.sort}>{h.label}</button> : h.sr ? <span class="sr">{h.sr}</span> : h.label}
+              {h.sort ? <button type="button" data-sort={h.sort}>{h.label}{h.tag && <Fragment set:html={vt(h.tag)} />}</button> : h.sr ? <span class="sr">{h.sr}</span> : <>{h.label}{h.tag && <Fragment set:html={vt(h.tag)} />}</>}
               {h.sr && h.label && <span aria-hidden="true">{h.label}</span>}
             </th>
           ))}

@@ -1,6 +1,7 @@
 // Directory row markup, shared by the static pages (Astro), the browser (client-side filter/sort/load more)
 // and the Worker (query-string views). One renderer, so the three can never drift apart.
 import { esc } from '../lib/format';
+import { vt, type VT } from './tags';
 
 export type Chip = { text: string; dir: 'up' | 'down' | 'none'; title?: string } | null;
 export type Detail = { k: string; v: string; ch?: Chip };
@@ -74,26 +75,26 @@ export function teamRow(r: TeamRow, opts: { lazy?: boolean; uid?: string } = {})
     + `</tr>${details(id, r.details, href, 'View Team Roster', 9)}</tbody>`;
 }
 
-export const PLAYER_HEAD = [
+export const PLAYER_HEAD: { key: string; label: string; cls?: string; sr?: string; sort?: string; tag?: VT }[] = [
   { key: 'rank', label: '#', cls: 'rk', sr: 'Rank' },
   { key: 'name', label: 'Player', sort: 'name' },
   { key: 'team', label: 'Team', cls: 'c-md' },
-  { key: 'salary', label: 'Salary', cls: 'n', sort: 'salary' },
-  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary' },
+  { key: 'salary', label: 'Salary', cls: 'n', sort: 'salary', tag: 'R' },
+  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary', tag: 'C' },
   { key: 'age', label: 'Age', cls: 'c-lg n' },
   { key: 'through', label: 'Contract Through', cls: 'c-lg' },
-  { key: 'career', label: 'Career Earnings', cls: 'c-xl n' },
+  { key: 'career', label: 'Career Earnings', cls: 'c-xl n', tag: 'E' },
   { key: 'tg', label: '', cls: 'tg', sr: 'Details' },
 ];
-export const TEAM_HEAD = [
+export const TEAM_HEAD: { key: string; label: string; cls?: string; sr?: string; sort?: string; tag?: VT }[] = [
   { key: 'rank', label: '#', cls: 'rk', sr: 'Rank' },
   { key: 'name', label: 'Team', sort: 'name' },
   { key: 'division', label: 'Division', cls: 'c-md' },
-  { key: 'payroll', label: 'Cap Payroll', cls: 'n', sort: 'salary' },
-  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary' },
-  { key: 'tax', label: 'Est. Tax Bill', cls: 'c-lg n' },
-  { key: 'dead', label: 'Dead Cap', cls: 'c-xl n' },
-  { key: 'top', label: 'Top Salary', cls: 'c-xl' },
+  { key: 'payroll', label: 'Cap Payroll', cls: 'n', sort: 'salary', tag: 'C' },
+  { key: 'cap', label: '% of Cap', cls: 'c-md', sort: 'salary', tag: 'C' },
+  { key: 'tax', label: 'Est. Tax Bill', cls: 'c-lg n', tag: 'E' },
+  { key: 'dead', label: 'Dead Cap', cls: 'c-xl n', tag: 'R' },
+  { key: 'top', label: 'Top Salary', cls: 'c-xl', tag: 'R' },
   { key: 'tg', label: '', cls: 'tg', sr: 'Details' },
 ];
 

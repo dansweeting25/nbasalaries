@@ -2,10 +2,12 @@
 // Position archives: every guard, forward or center ranked by salary. The hero pages through the top 30 on the
 // court five at a time; the table below lists the whole position.
 import Base from '../../layouts/Base.astro';
+import { vt } from '../../render/tags';
 import Crumbs from '../../components/Crumbs.astro';
 import Lineup from '../../components/Lineup.astro';
 import Carousel from '../../components/Carousel.astro';
 import '../../styles/profile.css';
+import '../../styles/chart.css';
 import '../../styles/directory.css';
 import { playerRows, teamBySlug } from '../../lib/data';
 import { POSITIONS, positionData, positionIntro, positionMeta, type Position } from '../../lib/positions';
@@ -69,7 +71,7 @@ const teamMax = d.teams[0]?.[1] || 1;
       <div class="tbl" data-more-wrap><div class="tbl-x">
         <table class="dt">
           <caption class="sr">NBA {pos.one} salaries, {SITE.season}</caption>
-          <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}</th>)}</tr></thead>
+          <thead><tr>{PLAYER_HEAD.map((h) => <th scope="col" class={h.cls}>{h.sr ? <span class="sr">{h.sr}</span> : h.label}{h.sr && h.label && <span aria-hidden="true">{h.label}</span>}{h.tag && <Fragment set:html={vt(h.tag)} />}</th>)}</tr></thead>
           <Fragment set:html={rows.slice(0, SHOW).map((r: any) => playerRow(r, { lazy: true })).join('')} />
           {rows.length > SHOW && <Fragment set:html={rows.slice(SHOW).map((r: any) => playerRow(r, { lazy: true }).replace('<tbody', '<tbody hidden data-more')).join('')} />}
         </table>
