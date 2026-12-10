@@ -30,6 +30,7 @@ export const FOOTER = {
     { href: '/positions/guards/', label: 'Guard salaries' },
     { href: '/positions/forwards/', label: 'Forward salaries' },
     { href: '/positions/centers/', label: 'Center salaries' },
+    { href: '/highest-paid-nba-players-2026-27/', label: 'Highest-paid players' },
     { href: '/articles/', label: 'Articles' },
     { href: '/methodology/', label: 'Methodology' },
     { href: '/contact/', label: 'Contact' },
