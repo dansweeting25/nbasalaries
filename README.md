@@ -66,9 +66,9 @@ npx wrangler d1 execute nbasalaries --remote --command "select * from submission
 
 ## Analytics
 
-Google Analytics 4 (`G-QPK9L46XZ6`) loads on every page. Microsoft Clarity loads too once `PUBLIC_CLARITY_ID` is
-set, as a GitHub Actions variable or in `.env`. Both wait for the first scroll, tap or keypress, or 6 seconds, so
-they never slow down the first paint.
+No Google Analytics. Cloudflare Web Analytics (cookieless, added by Cloudflare at the edge) counts visits. Microsoft
+Clarity loads only once `PUBLIC_CLARITY_ID` is set, as a GitHub Actions variable or in `.env`, and waits for the first
+scroll, tap or keypress, or 6 seconds, so it never slows down the first paint.
 
 ## Updating content
 

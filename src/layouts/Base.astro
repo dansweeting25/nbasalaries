@@ -30,7 +30,7 @@ if (ld.length) {
 }
 const ldJson = graph ? JSON.stringify(graph).replace(/</g, '\\u003c') : '';
 const teamStyle = team ? `--team:${team}` : undefined;
-const analytics = { ga: SITE.gaId, clarity: SITE.clarityId };
+const clarity = SITE.clarityId;
 // Prerender same-site pages on hover/press so most clicks open instantly (not API, admin or query URLs).
 const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/wp-admin/*', '/wp-json/*', '/*\\?*'] } }] }, eagerness: 'moderate' }] };
 ---
@@ -65,28 +65,25 @@ const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not
   <Palette />
   <script src="../scripts/site.ts"></script>
   <slot name="scripts" />
-  {/* Analytics wait for the visitor: first scroll, tap, key or pointer move, or 6s after load, and never while a page
-      is only prerendered. Google Analytics 4 always; Microsoft Clarity when PUBLIC_CLARITY_ID is set. */}
-  <script is:inline define:vars={{ analytics }}>
-    (function () {
-      var done = false, ev = ['scroll', 'pointerdown', 'pointermove', 'keydown', 'touchstart'];
-      function load() {
-        if (done) return; done = true;
-        ev.forEach(function (e) { removeEventListener(e, load); });
-        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + analytics.ga; document.head.appendChild(s);
-        window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
-        gtag('js', new Date()); gtag('config', analytics.ga);
-        if (analytics.clarity) {
+  {/* No Google Analytics. Microsoft Clarity loads only when PUBLIC_CLARITY_ID is set, and waits for the visitor: first
+      scroll, tap, key or pointer move, or 6s after load, and never while a page is only prerendered. */}
+  {clarity && (
+    <script is:inline define:vars={{ clarity }}>
+      (function () {
+        var done = false, ev = ['scroll', 'pointerdown', 'pointermove', 'keydown', 'touchstart'];
+        function load() {
+          if (done) return; done = true;
+          ev.forEach(function (e) { removeEventListener(e, load); });
           window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-          var c = document.createElement('script'); c.async = true; c.src = 'https://www.clarity.ms/tag/' + analytics.clarity; document.head.appendChild(c);
+          var c = document.createElement('script'); c.async = true; c.src = 'https://www.clarity.ms/tag/' + clarity; document.head.appendChild(c);
         }
-      }
-      function arm() {
-        ev.forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
-        if (document.readyState === 'complete') setTimeout(load, 6000); else addEventListener('load', function () { setTimeout(load, 6000); });
-      }
-      if (document.prerendering) document.addEventListener('prerenderingchange', arm, { once: true }); else arm();
-    })();
-  </script>
+        function arm() {
+          ev.forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
+          if (document.readyState === 'complete') setTimeout(load, 6000); else addEventListener('load', function () { setTimeout(load, 6000); });
+        }
+        if (document.prerendering) document.addEventListener('prerenderingchange', arm, { once: true }); else arm();
+      })();
+    </script>
+  )}
 </body>
 </html>

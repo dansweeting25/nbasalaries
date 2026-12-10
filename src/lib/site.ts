@@ -5,7 +5,6 @@ export const SITE = {
   tagline: 'A clearer view of the business of basketball.',
   season: '2026-27',
   seasonShort: '2026-27',
-  gaId: 'G-QPK9L46XZ6',
   // Microsoft Clarity project id. Leave empty to disable; Clarity then never loads.
   clarityId: (import.meta.env.PUBLIC_CLARITY_ID as string | undefined) || '',
   // Optional Cloudflare Turnstile site key for the contact form (the Worker needs TURNSTILE_SECRET as well).
