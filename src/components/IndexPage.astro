@@ -15,7 +15,7 @@ import Lineup from './Lineup.astro';
 import { fiveOf } from '../lib/lineup';
 import Faqs from './Faqs.astro';
 import '../styles/directory.css';
-import { faqLd } from '../lib/schema';
+import { faqLd, faqFrom, faqQs } from '../lib/schema';
 import { totals, playerList, teamList } from '../lib/data';
 import { SITE, LEAGUE } from '../lib/site';
 import { usd, short } from '../lib/format';
@@ -37,6 +37,11 @@ for (const b of page.blocks.slice(di + 1)) {
   else (sections.at(-1) || sections[sections.push({ id: '', blocks: [] }) - 1]).blocks.push(b);
 }
 const faqs = page.blocks.find((b: any) => b.type === 'faqs')?.items || [];
+// Schema: the accordion's questions, then each question h2 answered by the html block after it (as WordPress did).
+const faqLdItems = [
+  ...faqQs(faqs),
+  ...faqFrom(page.blocks.flatMap((b: any, i: number) => (b.type === 'h2' ? [{ q: b.text, a: [page.blocks[i + 1]?.type === 'html' ? page.blocks[i + 1].html : ''] }] : []))),
+];
 const lineups = teamMode ? [] : [
   { label: 'League', slugs: fiveOf(playerList) },
   { label: 'East', slugs: fiveOf(playerList.filter((p: any) => p.conference === 'Eastern')) },
@@ -74,7 +79,7 @@ const pulseStats: [string, string][] = teamMode ? [
 ];
 const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString().slice(0, 10) : undefined;
 ---
-<Base meta={page.meta} ogImage={og} ogAlt={h1} ld={faqs.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqs)] : []}>
+<Base meta={page.meta} ogImage={og} ogAlt={h1} ld={faqLdItems.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqLdItems)] : []}>
   <section class:list={['hero', !teamMode && 'hero-lu']}>
     {teamMode && <Court />}
     <div class="wrap hero-grid">

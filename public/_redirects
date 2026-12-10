@@ -1,2 +1,4 @@
+# Pattern redirects for old WordPress URLs (?p= ids, feeds, archives, /player/, uppercase paths) are in legacy() in
+# src/worker.ts: they need the query string or a case change, which this file cannot express.
 /players/ / 301
 /players / 301

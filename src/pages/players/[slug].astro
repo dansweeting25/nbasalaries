@@ -19,6 +19,7 @@ import { playerIntro, playerRank } from '../../lib/intro';
 import { tagged, chip } from '../../render/rows';
 import { short, parseMoney, usd } from '../../lib/format';
 import { SITE } from '../../lib/site';
+import { faqLd, faqFrom } from '../../lib/schema';
 
 export function getStaticPaths() {
   return Object.keys(players).map((slug) => ({ params: { slug } }));
@@ -111,8 +112,17 @@ const posWin = lp.salary != null && POS_MANY[posKey] ? around(paidAll.filter((x:
 if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ...posWin, more: { href: `/positions/${POS_MANY[posKey][1]}/`, text: `All ${POS_MANY[posKey][1]}` } });
 // He stands first in every five; start on the player next to him so the block opens on a comparison.
 lineups.forEach((l) => { if (l.slugs.length > 1) l.focus = 1; });
+// Schema questions in page order, as WordPress built them from the question headings and the text under them.
+const faqLdItems = faqFrom([
+  { q: p.time?.heading, a: [p.time?.intro] },
+  { q: p.salary?.heading, a: [p.salary?.html] },
+  has(p.whatsNext) ? { q: p.whatsNext.heading, a: [p.whatsNext.html] } : {},
+  { q: p.contract?.heading, a: [p.contract?.html] },
+  { q: p.worth?.heading, a: [p.worth?.html] },
+  { q: p.why?.heading, a: [whyHtml] },
+]);
 ---
-<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent}>
+<Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent} ld={faqLdItems.length ? [faqLd(p.meta.canonical || Astro.url.pathname, faqLdItems)] : []}>
   <section class="phero thero">
     <div class="wrap phero-grid pl-grid">
       <div class="phero-copy">

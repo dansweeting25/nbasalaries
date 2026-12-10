@@ -50,7 +50,9 @@ const avgPay = mean(teamRows.map((t) => t.payroll));
 const divAvg: Record<string, number> = {};
 for (const t of teamRows) divAvg[t.division] ??= mean(teamRows.filter((x) => x.division === t.division).map((x) => x.payroll));
 for (const t of teamRows) {
-  t.details = t.details.map((d) => (d.k === 'Versus Tax Line' ? { k: 'vs tax line', v: `${short(LEAGUE.tax)} line`, ch: delta(t.payroll - LEAGUE.tax) } : d));
+  // The tax line is measured against tax salary, not cap payroll (as WordPress showed it).
+  const taxSalary = Number(t.details.find((d) => d.k === 'Tax Salary')?.v.replace(/[^\d]/g, '')) || t.payroll;
+  t.details = t.details.map((d) => (d.k === 'Versus Tax Line' ? { k: 'vs tax line', v: `${short(LEAGUE.tax)} line`, ch: delta(taxSalary - LEAGUE.tax) } : d));
   insertAfter(t.details, /^Share of Salary Cap/, [
     { k: 'vs NBA average', v: `${short(avgPay)} average`, ch: delta(t.payroll - avgPay) },
     { k: `vs ${t.division} average`, v: `${short(divAvg[t.division])} average`, ch: delta(t.payroll - divAvg[t.division]) },

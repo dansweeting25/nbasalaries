@@ -45,7 +45,7 @@ const label = teamMode
     </div>
     <div class="sel sky-top">
       <label for={`sky-top-${mode}`}>Show</label>
-      <select id={`sky-top-${mode}`}>{tops.map((n) => <option value={n} selected={n === st.top}>{n && n < all.length ? `Top ${n}` : `All ${all.length}`}</option>)}</select>
+      <select id={`sky-top-${mode}`} aria-label={`How many ${mode} to show`}>{tops.map((n) => <option value={n} selected={n === st.top}>{n && n < all.length ? `Top ${n}` : `All ${all.length}`}</option>)}</select>
     </div>
   </div>
   <p class="sky-sum" aria-live="polite" set:html={summary(rows, total, st, m, teamMode)} />

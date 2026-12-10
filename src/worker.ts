@@ -4,6 +4,7 @@
 //   /?s=, /page/N/?s=, /search/term/           search results page
 //   /wp-json/wp/v2/search                      WordPress-style live search JSON (kept for old integrations)
 //   /api/forms, /wp-admin/admin-ajax.php       contact form: D1 + email, optional Turnstile
+//   /feed/ and old WordPress URLs              RSS feed, 301s for archives, ?p= ids, /player/, uppercase paths
 // On staging (STAGING=1) every response is noindex and robots.txt disallows everything.
 import { playerRow, teamRow, view, PER_PAGE, type Params } from './render/rows';
 import { PARAMS, countText } from './render/filters';
@@ -42,13 +43,58 @@ async function route(request: Request, env: Env, ctx: ExecutionContext): Promise
   if (path.startsWith('/wp-admin/')) return Response.json({ success: true, data: {} });
 
   if (request.method === 'GET' || request.method === 'HEAD') {
+    if (path === '/feed/' || path === '/feed') {
+      const feed = await env.ASSETS.fetch(new URL('/feed.xml', url));
+      return new Response(feed.body, { status: feed.status, headers: { 'content-type': 'application/rss+xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+    }
+    const to = legacy(url);
+    if (to) return Response.redirect(new URL(to, url).href, 301);
     const s = searchRequest(url);
     if (s) return renderSearch(env.ASSETS, url, s.term, s.page);
     const mode = path === '/' ? 'players' : path === '/teams/' ? 'teams' : null;
     const keys = [...PARAMS, 'q', 'directory_page'];
     if (mode && keys.some((k) => url.searchParams.has(k))) return renderDirectory(await env.ASSETS.fetch(new URL(path, url)), mode, url);
   }
-  return env.ASSETS.fetch(request);
+  const res = await env.ASSETS.fetch(request);
+  return res.status === 404 ? notFound(env.ASSETS, url, request.method === 'HEAD') : res;
+}
+
+// The site's 404 page (dist/404.html, served at /404 by the assets' HTML handling) with a 404 status.
+async function notFound(assets: Fetcher, url: URL, head = false): Promise<Response> {
+  const nf = await assets.fetch(new URL('/404', url));
+  return new Response(head ? null : nf.body, { status: 404, headers: nf.headers });
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Old WordPress URLs that have no page of their own now. In production the Worker only sees paths that match no
+// file (plus run_worker_first), so none of this runs for ordinary page views.
+const byId = new Map((items as { id: number; url: string }[]).map((i) => [String(i.id), i.url]));
+const ATTACHMENTS: Record<string, string> = { '2243': '/wp-content/uploads/2026/10/highest-paid-nba-players-2026-27.jpg' };
+
+function legacy(url: URL): string | null {
+  const p = url.pathname;
+  const q = url.searchParams;
+  if (p === '/') {
+    const id = q.get('p') || q.get('page_id');
+    if (id) return byId.get(id) || '/';
+    const a = q.get('attachment_id');
+    if (a) return ATTACHMENTS[a] || '/';
+    return null;
+  }
+  if (p === '/index.php') return '/';
+  if (p === '/wp-sitemap.xml' || /^\/wp-sitemap-[\w-]+\.xml$/.test(p)) return '/sitemap_index.xml';
+  if (/^\/comments\/feed\/?$/.test(p)) return '/feed/';
+  if (/^\/(author|category|tag)\/[^/]+\/(feed\/|page\/\d+\/)?$/.test(p)) return '/articles/';
+  if (/^\/\d{4}\/(\d{2}\/){0,2}(page\/\d+\/)?$/.test(p)) return '/articles/';
+  if (/^\/page\/\d+\/?$/.test(p) && !q.has('s')) return '/';
+  if (/^\/teams\/page\/\d+\/?$/.test(p)) return '/teams/';
+  let m = p.match(/^\/player\/([a-z0-9-]+)\/?$/i);
+  if (m) return `/players/${m[1].toLowerCase()}/`;
+  m = p.match(/^(\/.+?\/)(feed|embed|amp|trackback)\/?$/);
+  if (m) return m[1];
+  // WordPress matched slugs in any case; files keep theirs.
+  if (/[A-Z]/.test(p) && !/\.[a-z0-9]+$/i.test(p) && !p.startsWith('/search/')) return p.toLowerCase().replace(/\/?$/, '/') + url.search;
+  return null;
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -158,7 +204,7 @@ function resultCard(i: Item): string {
 async function renderSearch(assets: Fetcher, url: URL, term: string, page: number): Promise<Response> {
   const all = find(term);
   const pages = Math.max(1, Math.ceil(all.length / SEARCH_PER_PAGE));
-  if (all.length && page > pages) return new Response('Not found', { status: 404 });
+  if (all.length && page > pages) return notFound(assets, url);
   const visible = all.slice((page - 1) * SEARCH_PER_PAGE, page * SEARCH_PER_PAGE);
   const link = (n: number) => esc(`${n > 1 ? `/page/${n}/` : '/'}?s=${enc(term)}`);
   const nav = pages > 1 ? `<nav class="pager" style="margin-top:24px" aria-label="Search pages">${page > 1 ? `<a href="${link(page - 1)}" style="padding:0 16px">Previous</a>` : ''}<span>Page ${page} of ${pages}</span>${page < pages ? `<a href="${link(page + 1)}" style="padding:0 16px">Next</a>` : ''}</nav>` : '';

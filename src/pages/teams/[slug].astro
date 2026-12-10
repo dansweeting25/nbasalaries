@@ -20,7 +20,7 @@ import { fiveOf } from '../../lib/lineup';
 import { playerRow, chip, PLAYER_HEAD } from '../../render/rows';
 import { short } from '../../lib/format';
 import { LEAGUE, SITE } from '../../lib/site';
-import { faqLd } from '../../lib/schema';
+import { faqLd, faqFrom, faqQs } from '../../lib/schema';
 
 export function getStaticPaths() {
   return Object.keys(teams).map((slug) => ({ params: { slug } }));
@@ -76,8 +76,22 @@ const contractsAfter = (t.contracts.after || '').replace(/<p>\s*Swipe Left or Ri
   .split(/(?=<p>)/).filter((para: string) => !(t.contracts.lead || '').includes(para.trim())).join('');
 const nav = [['history', 'History'], ['roster', 'Roster'], ['division', 'Division'], ['cap', 'Cap & tax'], ['eras', 'Eras'], ['contracts', 'Contracts'], ['future', 'Future'], ['rankings', 'Rankings'], ['faq', 'FAQ']];
 const faqItems = t.faq?.items || [];
+// Schema questions in page order, as WordPress built them: the accordion's questions, then each question heading.
+const faqLdItems = [
+  ...faqQs(faqItems),
+  ...faqFrom([
+    { q: t.history.heading, a: [t.history.intro] },
+    { q: t.roster.heading, a: [t.roster.intro], more: [t.roster.after] },
+    { q: t.division.heading, a: [t.division.intro] },
+    { q: t.cap.heading, a: [t.cap.prose || t.cap.intro], more: [t.cap.after] },
+    ...(t.eras?.items?.length ? [{ q: t.eras.heading, a: [t.eras.items.map((e: any) => `<p>${e.title}. ${e.html}</p>`).join('')], more: [t.eras.after] }] : []),
+    { q: t.contracts.heading, a: [t.contracts.prose || t.contracts.lead], more: [contractsAfter] },
+    { q: t.future.heading, a: [t.future.intro] },
+    { q: t.peers.heading, a: [t.peers.intro] },
+  ]),
+];
 ---
-<Base meta={t.meta} ogImage={`/og/teams/${t.slug}.jpg`} ogAlt={`${t.name} payroll card`} team={t.accent} ld={faqItems.length ? [faqLd(t.meta.canonical || Astro.url.pathname, faqItems)] : []}>
+<Base meta={t.meta} ogImage={`/og/teams/${t.slug}.jpg`} ogAlt={`${t.name} payroll card`} team={t.accent} ld={faqLdItems.length ? [faqLd(t.meta.canonical || Astro.url.pathname, faqLdItems)] : []}>
   <section class="phero thero">
     <img class="thero-logo" src={logo} alt="" width="420" height="420" />
     <div class="wrap phero-grid">

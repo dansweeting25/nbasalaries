@@ -2,6 +2,7 @@
 // stable hash of the slug and by where the player or team sits in the league, so pages don't read as one template.
 import { playerList, teamList, teamBySlug } from '../render/league';
 import { short } from './format';
+import { teams } from './data';
 import { LEAGUE, SITE } from './site';
 
 const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
@@ -76,10 +77,16 @@ export function teamIntro(slug: string): string {
   const top = roster[0];
   const pay = b(short(t.payroll));
   const s: string[] = [];
+  // The tax line and aprons are measured with tax and apron salary; the team data records which side it falls.
+  const th = teams[slug]?.cap?.thresholds as { label: string; status: string }[] | undefined;
+  const over = (label: string, v: number) => {
+    const st = th?.find((x) => x.label === label)?.status;
+    return st ? /above/i.test(st) : t.payroll > v;
+  };
   const line =
-    t.payroll > LEAGUE.apron2 ? 'above the second apron, the most restrictive spot in the cap system'
-    : t.payroll > LEAGUE.apron1 ? 'above the first apron'
-    : t.payroll > LEAGUE.tax ? 'over the luxury tax line'
+    over('Second Apron', LEAGUE.apron2) ? 'above the second apron, the most restrictive spot in the cap system'
+    : over('First Apron', LEAGUE.apron1) ? 'above the first apron'
+    : over('Luxury-Tax Line', LEAGUE.tax) ? 'over the luxury tax line'
     : t.payroll > LEAGUE.cap ? 'over the cap but under the tax'
     : 'under the salary cap';
   s.push(pick(slug, [
