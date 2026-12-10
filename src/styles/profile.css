@@ -328,20 +328,26 @@
 .tcard img.tcard-av { border-radius: 50%; object-fit: cover; background: color-mix(in oklch, var(--team) 30%, var(--bg-3)); }
 
 /* Player hero: the name runs the full width, sized so its longest word always fits (--nl is that word's length,
-   100cqi the column width). The court beside it carries his picture. On phones the court follows the pay, so his
-   face is on the first screen, and the intro comes after it; on desktop the intro sits under the pay. */
+   100cqi the column width). Beside it the player himself: the cut-out headshot standing on the hero's bottom edge,
+   his number behind him. On phones the picture follows the pay, fading out at the shoulders, then the intro. */
 .pid { display: grid; gap: 14px; justify-items: start; container-type: inline-size; }
 .pid .h1 { font-size: min(clamp(2.6rem, 1rem + 7vw, 6rem), 100cqi / (var(--nl, 8) * .58)); }
 .pid .pmeta { margin-top: -4px; }
 @media (max-width: 520px) { .pid .team-chip { font-size: .86rem; } }
-.pl-grid { grid-template-areas: "copy" "court" "intro"; row-gap: 22px; }
+.pl-grid { grid-template-areas: "copy" "shot" "intro"; row-gap: 22px; }
 .pl-grid > .phero-copy { grid-area: copy; padding-bottom: 0; }
-.pl-grid > .thero-court { grid-area: court; }
+.pl-grid > .pl-shot { grid-area: shot; }
 .pl-grid > .intro { grid-area: intro; position: relative; z-index: 2; }
+.pl-shot { position: relative; margin: 0; justify-self: center; width: min(100%, 440px); container-type: inline-size; }
+.pl-shot .phero-num { top: -12%; font-size: 84cqi; }
+.pl-img { position: relative; display: block; width: 100%; height: auto; filter: drop-shadow(0 24px 34px rgb(0 0 0 / .42)); }
+@media (max-width: 899px) { .pl-img { mask-image: linear-gradient(#000 72%, transparent 98%); } }
+@media (prefers-reduced-motion: no-preference) { .pl-img { animation: shot-in .9s var(--ease) both; } .pl-shot .phero-num { animation: num-in 1.2s .15s var(--ease) both; } }
 @media (min-width: 900px) {
-  .pl-grid { grid-template-areas: "copy court" "intro court"; row-gap: 18px; }
+  .pl-grid { grid-template-areas: "copy shot" "intro shot"; row-gap: 18px; }
   .pl-grid > .phero-copy { align-self: end; }
   .pl-grid > .intro { align-self: start; }
+  .pl-shot { align-self: end; width: min(100%, 540px); margin-bottom: calc(-1 * clamp(24px, 4vw, 48px)); }
 }
 
 /* Net worth: the estimate card and the explanation joined in one panel. */

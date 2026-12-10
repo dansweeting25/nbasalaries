@@ -38,12 +38,16 @@ const rank = playerRank(p.slug);
 const intro = playerIntro(p.slug);
 const dash = (c: any) => !c || /^[—–-]$/.test(String(c.text || '').trim());
 const salaryStat = p.metrics.stats[0];
+const nba = p.nbaId || lp.nba;
+// Possessive for headings: Mamukelashvili’s, Brooks’.
+const poss = (s: string) => s + (/s$/i.test(s) ? '’' : '’s');
 const vs = lp.salary != null ? { name: p.name, salary: lp.salary } : null;
 const pageUrl = `/players/${p.slug}/`;
 const plain = (s: string) => s.replace(/’/g, "'");
 const nav = [
   ['glance', 'At a glance'], ['trajectory', 'Trajectory'], ['career', 'Career'], ['over-time', 'Over time'],
   ['salary', 'Salary'], ['contract', 'Contract'], ['net-worth', 'Net worth'], ['why', 'Why'], ['teammates', 'Teammates'],
+  ...(lp.salary != null ? [['compare', 'Compare']] : []),
 ];
 const cards = p.cards || [];
 // Some cards hold two contracts run together (the current deal and the extension after it): split them back apart.
@@ -105,6 +109,8 @@ const lgWin = lp.salary != null ? around(paidAll) : null;
 if (lgWin) lineups.push({ label: 'NBA rank', ...lgWin, more: { href: '/', text: 'All NBA salaries' } });
 const posWin = lp.salary != null && POS_MANY[posKey] ? around(paidAll.filter((x: any) => x.pos === posKey)) : null;
 if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ...posWin, more: { href: `/positions/${POS_MANY[posKey][1]}/`, text: `All ${POS_MANY[posKey][1]}` } });
+// He stands first in every five; start on the player next to him so the block opens on a comparison.
+lineups.forEach((l) => { if (l.slugs.length > 1) l.focus = 1; });
 ---
 <Base meta={p.meta} ogImage={`/og/players/${p.slug}.jpg`} ogAlt={`${p.name} salary card`} team={p.accent}>
   <section class="phero thero">
@@ -125,9 +131,12 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
           </ul>
         </div>
       </div>
-      <div class="thero-court">
-        <Lineup lineups={lineups} vs={p.slug} label={`${p.name} and the players around him`} eager />
-      </div>
+      {nba && (
+        <figure class="pl-shot">
+          {number && <span class="phero-num" aria-hidden="true">{number.slice(1)}</span>}
+          <img class="pl-img" src={`/img/p/${nba}-1040.avif`} srcset={`/img/p/${nba}-640.avif 640w, /img/p/${nba}-1040.avif 1040w`} sizes="(min-width: 900px) 540px, min(92vw, 440px)" alt={p.name} width="1040" height="760" fetchpriority="high" decoding="async" />
+        </figure>
+      )}
       {intro && <p class="intro" set:html={intro} />}
     </div>
   </section>
@@ -170,6 +179,18 @@ if (posWin) lineups.push({ label: `${POS_MANY[posKey][0].slice(0, -1)} rank`, ..
     <Carousel id="teammates" heading={p.teamCarousel.heading} cta={p.teamCarousel.cta}>
       {p.teamCarousel.players.map((s: string) => <PlayerCard slug={s} vs={vs} current={s === p.slug} />)}
     </Carousel>
+  )}
+
+  {lp.salary != null && (
+    <section class="sec" id="compare">
+      <div class="wrap">
+        <div class="sec-hd rv">
+          <h2 class="h2">How {poss(last)} Salary Compares</h2>
+          <div class="prose"><p>Pick a player on the court to set their {SITE.season} salary against {poss(first)}. Switch between his teammates{lgWin ? ', the players ranked either side of him in the NBA' : ''}{posWin ? ` and the ${POS_MANY[posKey][1]} paid closest to him` : ''}.</p></div>
+        </div>
+        <Lineup lineups={lineups} vs={p.slug} label={`${p.name} and the players around him`} split />
+      </div>
+    </section>
   )}
 
   <section class="sec" id="career">

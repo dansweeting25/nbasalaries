@@ -668,8 +668,6 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-p.on .lu-av { transform: translateY(-10px) scale(1.08); box-shadow: 0 0 0 4px color-mix(in oklch, var(--team) 65%, transparent), 0 22px 30px -10px rgb(0 0 0 / .75); }
 .lu-p.on .lu-sh { scale: 1.2; }
 .lu-p.me .lu-av { border-color: #fff; }
-.lu-c-vs { display: inline-flex; align-items: center; gap: 6px; margin-left: 10px; }
-.lu-c-vs .chg { margin: 0; }
 .lu-p.on .lu-nm { background: #fff; color: #0b0d12; translate: -50% -6px; }
 .lu-p.on .lu-nm small { color: #4a4f5c; }
 .lu-p:focus-visible { outline: none; }
@@ -691,6 +689,37 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-c-pay b { font-family: var(--display); font-stretch: 70%; font-weight: 900; font-size: 1.7rem; font-variant-numeric: tabular-nums; }
 .lu-c-rk { grid-column: 2 / 4; grid-row: 2; justify-self: end; font-size: .76rem; color: var(--ink-3); }
 @media (max-width: 560px) { .lu-c-pay { grid-column: 2 / 4; grid-row: 2; justify-self: start; } .lu-c-rk { display: none; } .lu-c-pay b { font-size: 1.4rem; } }
+/* Player pages: the selected player's pay against the page's player, as two bars and the difference. The page's
+   player is the white bar, as he wears the white ring on the court. */
+.lu-c-cmp { grid-column: 1 / -1; display: grid; gap: 8px; margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .84rem; }
+.lu-c-bar { display: grid; grid-template-columns: minmax(0, 8em) minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+.lu-c-bn { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lu-c-bt { height: 10px; border-radius: 999px; background: color-mix(in oklch, var(--ink) 9%, transparent); overflow: hidden; }
+.lu-c-bt i { display: block; width: var(--w); height: 100%; border-radius: inherit; background: color-mix(in oklch, var(--team) 72%, var(--ink) 28%); }
+.lu-c-bar.me .lu-c-bt i { background: color-mix(in oklch, var(--ink) 82%, transparent); }
+.lu-c-bv { display: inline-flex; align-items: center; gap: 4px; justify-self: end; }
+.lu-c-bv b { font-family: var(--display); font-stretch: 72%; font-weight: 900; font-size: 1.12rem; font-variant-numeric: tabular-nums; }
+.lu-c-diff { color: var(--ink-2); }
+.lu-c-diff .chg { margin: 0 4px 0 0; }
+.lu-c-hint { display: block; color: var(--ink-3); }
+@media (prefers-reduced-motion: no-preference) { .lu-c-bt i { animation: lu-bar .7s var(--ease) both; } }
+@keyframes lu-bar { from { width: 0; } }
+/* Comparison block: court on the left, the card and tabs beside it on wide screens. */
+.lu-split { padding-top: 28px; }
+@media (min-width: 900px) {
+  .lu-split { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: clamp(28px, 4vw, 56px); align-items: center; }
+  .lu-split > .lu-court { grid-row: 1 / span 2; }
+  .lu-split > .lu-card { grid-column: 2; align-self: end; }
+  .lu-split > .lu-hd { grid-column: 2; align-self: start; margin-top: 0; }
+}
+/* Beside the court the card is narrow: pay goes under the name, rank and cap share under that. */
+.lu-split .lu-card { grid-template-columns: 64px minmax(0, 1fr); padding: 14px 16px 14px 14px; }
+.lu-split .lu-c-av { width: 64px; height: 64px; }
+.lu-split .lu-c-who { grid-column: 2; grid-row: 1; }
+.lu-split .lu-c-pay { grid-column: 2; grid-row: 2; justify-self: start; }
+.lu-split .lu-c-rk { grid-column: 1 / -1; grid-row: 3; justify-self: start; display: block; margin-top: 6px; }
+.lu-split .lu-c-pay b { font-size: 1.5rem; }
+.lu-split .lu-c-who small { flex-wrap: wrap; white-space: normal; row-gap: 0; }
 .lu-bench-hd { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
 .lu-bench-hd p { margin: 0 !important; }
 .lu-bench-nav { display: flex; gap: 6px; }

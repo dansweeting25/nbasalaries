@@ -5,14 +5,15 @@
 import { W, H, LINES, spotXY } from '../lib/halfcourt';
 import { vt } from '../render/tags';
 import { luPlayer, type LuPlayer } from '../lib/lineup';
-import { chip } from '../render/rows';
+import { luCard } from '../render/lucard';
 import { short } from '../lib/format';
 
 // `group` splits the tabs into rows (e.g. lineups, then positions); `more` is a link shown while that lineup is up.
 // `focus` is the spot selected first; `vs` (a player page) adds each player's pay against that player to the card.
+// `split` puts the card and tabs beside the court on wide screens (the comparison block on player pages).
 interface Lineup { label: string; slugs: string[]; tags?: string[]; group?: number; focus?: number; more?: { href: string; text: string } }
-interface Props { lineups: Lineup[]; bench?: string[]; payroll?: number; pager?: boolean; label: string; eager?: boolean; vs?: string }
-const { lineups, bench = [], payroll, pager, label, eager, vs } = Astro.props;
+interface Props { lineups: Lineup[]; bench?: string[]; payroll?: number; pager?: boolean; label: string; eager?: boolean; vs?: string; split?: boolean }
+const { lineups, bench = [], payroll, pager, label, eager, vs, split } = Astro.props;
 const all = [...new Set([...lineups.flatMap((l) => l.slugs), ...bench])];
 const P: Record<string, LuPlayer> = Object.fromEntries(all.map((s) => [s, luPlayer(s)]));
 const first = lineups[0];
@@ -20,16 +21,11 @@ const f0 = first.focus || 0;
 const lead = P[first.slugs[f0]];
 const me = vs ? P[vs] || luPlayer(vs) : null;
 if (me && !P[me.s]) P[me.s] = me;
-const vsChip = (x: LuPlayer) => {
-  if (!me || x.s === me.s || !me.v || !x.v) return '';
-  const d = x.v - me.v;
-  return `<span class="lu-c-vs"><span class="chg ${d > 0 ? 'up' : d < 0 ? 'down' : 'none'}">${d >= 0 ? '+' : '−'}${short(Math.abs(d))}</span> vs ${me.l}</span>`;
-};
 const onFloor = first.slugs.reduce((s, x) => s + (P[x]?.v || 0), 0);
 const data = JSON.stringify({ p: P, l: lineups, payroll: payroll || 0, vs: vs || '' }).replace(/</g, '\\u003c');
 const av = (x: LuPlayer) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
 ---
-<div class="lu" data-lineup style={`--team:${lead?.ac}`}>
+<div class:list={['lu', split && 'lu-split']} data-lineup style={`--team:${lead?.ac}`}>
   <div class="lu-court" style={`aspect-ratio:${W}/${H}`}>
     <svg class="lu-floor" viewBox={`0 0 ${W} ${H}`} aria-hidden="true" preserveAspectRatio="none">
       <defs>
@@ -62,12 +58,7 @@ const av = (x: LuPlayer) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
     })}
   </div>
   {lead && (
-    <a class="lu-card" href={`/players/${lead.s}/`} style={`--team:${lead.ac}`} data-lu-card hidden={!!me && lead.s === me.s}>
-      <span class="lu-c-av"><img src={lead.i ? `/img/p/${lead.i}-360.avif` : '/img/player.svg'} alt="" width="360" height="263" loading={eager ? undefined : 'lazy'} decoding="async" /></span>
-      <span class="lu-c-who"><small>{lead.ti && <img src={`/img/t/${lead.ti}.svg`} alt="" width="18" height="18" />}{[lead.t, lead.pn, lead.a && `Age ${lead.a}`].filter(Boolean).map((m) => <span>{m}</span>)}</small><b>{lead.n}</b></span>
-      <span class="lu-c-pay"><b>{lead.vs}</b>{/\$/.test(lead.vs) && <Fragment set:html={vt('R')} />}<Fragment set:html={chip(lead.c || undefined)} /></span>
-      <span class="lu-c-rk">{lead.r ? <>#{lead.r} in the NBA</> : ''}{lead.cap ? <> · {lead.cap} of cap</> : ''}<Fragment set:html={vsChip(lead)} /></span>
-    </a>
+    <a class="lu-card" href={`/players/${lead.s}/`} style={`--team:${lead.ac}`} data-lu-card><Fragment set:html={luCard(lead, me, !eager)} /></a>
   )}
   <div class="lu-hd">
     {pager ? (

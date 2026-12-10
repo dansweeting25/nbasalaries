@@ -1,5 +1,6 @@
 // Builds the optimised image set the site serves, from NBA.com originals:
-//   public/img/p/<nbaId>-640.avif, -360.avif   player headshot (transparent cut-out, 1040x760 source)
+//   public/img/p/<nbaId>-1040.avif, -640.avif, -360.avif   player headshot (transparent cut-out, 1040x760 source;
+//                                               1040 is the sharp one for the player page hero)
 //   public/img/p/<nbaId>-t.avif                 120px square face crop for tables, cards and search
 //   public/img/t/<nbaTeamId>.svg                team logo
 //   public/img/a/<slug>-800.avif, -1600.avif    article covers (from the JPEG in public/wp-content/uploads)
@@ -36,14 +37,16 @@ async function get(url, file) {
 }
 
 async function player(id) {
-  const out = [`${P}/${id}-640.avif`, `${P}/${id}-360.avif`, `${P}/${id}-t.avif`];
+  const out = [`${P}/${id}-640.avif`, `${P}/${id}-360.avif`, `${P}/${id}-t.avif`, `${P}/${id}-1040.avif`];
   if (out.every((f) => fs.existsSync(f))) return 'skip';
   const src = `${CACHE}/${id}.png`;
   if (!(await get(`https://cdn.nba.com/headshots/nba/latest/1040x760/${id}.png`, src))) return 'missing';
   const img = sharp(src);
-  await img.clone().resize(640).avif({ quality: 50, effort: 6 }).toFile(out[0]);
-  await img.clone().resize(360).avif({ quality: 50, effort: 6 }).toFile(out[1]);
-  await img.clone().extract({ left: 245, top: 0, width: 550, height: 550 }).resize(120, 120).avif({ quality: 55, effort: 6 }).toFile(out[2]);
+  const make = (f, fn) => (fs.existsSync(f) ? null : fn().toFile(f));
+  await make(out[0], () => img.clone().resize(640).avif({ quality: 50, effort: 6 }));
+  await make(out[1], () => img.clone().resize(360).avif({ quality: 50, effort: 6 }));
+  await make(out[2], () => img.clone().extract({ left: 245, top: 0, width: 550, height: 550 }).resize(120, 120).avif({ quality: 55, effort: 6 }));
+  await make(out[3], () => img.clone().avif({ quality: 50, effort: 6 }));
   return 'done';
 }
 

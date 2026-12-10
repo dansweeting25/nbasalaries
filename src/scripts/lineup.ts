@@ -1,6 +1,7 @@
 // Court hero (src/components/Lineup.astro). Selecting a player passes the ball along an arc on the floor and fills
 // the card; tabs or the pager swap the whole five; bench players sub in for the matching position.
 import { vt } from '../render/tags';
+import { luCard } from '../render/lucard';
 type P = { s: string; n: string; l: string; p: string; pn: string; a: string; i: string; t: string; ti: string; ac: string; v: number; vs: string; c: { text: string; dir: string } | null; cap: string; r: number | null };
 type L = { label: string; slugs: string[]; tags?: string[]; focus?: number; more?: { href: string; text: string } };
 const esc = (s: string) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -21,11 +22,6 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
   let li = 0;
   let floor = [...D.l[0].slugs];
   let sel = D.l[0].focus || 0;
-  const vsChip = (x: P) => {
-    if (!me || x.s === me.s || !me.v || !x.v) return '';
-    const d = x.v - me.v;
-    return `<span class="lu-c-vs"><span class="chg ${d > 0 ? 'up' : d < 0 ? 'down' : 'none'}">${d >= 0 ? '+' : '−'}${short(Math.abs(d))}</span> vs ${esc(me.l)}</span>`;
-  };
   const xy = (i: number) => {
     const s = toks[i].style;
     return { x: (parseFloat(s.getPropertyValue('--x')) / 100) * vb.width, y: (parseFloat(s.getPropertyValue('--y')) / 100) * vb.height };
@@ -35,16 +31,12 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
 
   const fillCard = (x: P) => {
     if (!card) return;
-    // On a player page the hero already shows the player, so the card only appears for the others.
-    card.hidden = !!me && x.s === me.s;
     card.href = `/players/${x.s}/`;
     card.style.setProperty('--team', x.ac);
     replay(card, 'swap');
-    card.innerHTML = `<span class="lu-c-av"><img src="${x.i ? `/img/p/${x.i}-360.avif` : '/img/player.svg'}" alt="" width="360" height="263"></span>`
-      + `<span class="lu-c-who"><small>${x.ti ? `<img src="/img/t/${x.ti}.svg" alt="" width="18" height="18">` : ''}${[x.t, x.pn, x.a && `Age ${x.a}`].filter(Boolean).map((m) => `<span>${esc(String(m))}</span>`).join('')}</small><b>${esc(x.n)}</b></span>`
-      + `<span class="lu-c-pay"><b>${esc(x.vs)}</b>${/\$/.test(x.vs) ? vt('R') : ''}${x.c ? `<span class="chg ${x.c.dir}">${esc(x.c.text)}</span>` : ''}</span>`
-      + `<span class="lu-c-rk">${x.r ? `#${x.r} in the NBA` : ''}${x.cap ? ` · ${esc(x.cap)} of cap` : ''}${vsChip(x)}</span>`;
+    card.innerHTML = luCard(x, me);
   };
+
   const sum = () => {
     if (!total) return;
     const v = floor.reduce((s, k) => s + (D.p[k]?.v || 0), 0);
