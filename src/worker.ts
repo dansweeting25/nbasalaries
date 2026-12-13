@@ -6,13 +6,14 @@
 //   /api/forms, /wp-admin/admin-ajax.php       contact form: D1 + email, optional Turnstile
 //   /feed/ and old WordPress URLs              RSS feed, 301s for archives, ?p= ids, /player/, uppercase paths
 //   /mcp                                       MCP server for AI assistants (src/mcp.ts)
+//   /.well-known/api-catalog, mcp server card  discovery for agents: RFC 9727 catalog and the MCP server card
 //   Accept: text/markdown                      the page's markdown copy (/x/ → /x.md), where the Worker runs
 // On staging (STAGING=1) every response is noindex and robots.txt disallows everything.
 import { playerRow, teamRow, view, PER_PAGE, type Params } from './render/rows';
 import { PARAMS, countText } from './render/filters';
 import { playerRows, teamRows, leagueBySlug, teamBySlug } from './render/league';
 import { esc, mdPath, hasMd } from './lib/format';
-import { handleMcp } from './mcp';
+import { handleMcp, serverCard, apiCatalog, CARD_PATHS } from './mcp';
 import items from './data/search.json';
 
 interface Env {
@@ -45,6 +46,8 @@ async function route(request: Request, env: Env, ctx: ExecutionContext): Promise
   if (path.startsWith('/wp-json/')) return Response.json([], { status: 404 });
   if (path.startsWith('/wp-admin/')) return Response.json({ success: true, data: {} });
   if (path === '/mcp' || path === '/mcp/') return handleMcp(request, env.ASSETS, find);
+  if (CARD_PATHS.includes(path)) return discovery(request, JSON.stringify(serverCard(), null, 2), 'application/json');
+  if (path === '/.well-known/api-catalog') return discovery(request, JSON.stringify(apiCatalog(), null, 2), 'application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"');
 
   if (request.method === 'GET' || request.method === 'HEAD') {
     if (path === '/feed/' || path === '/feed') {
@@ -231,6 +234,13 @@ async function renderSearch(assets: Fetcher, url: URL, term: string, page: numbe
     .replace('Search NBA Salaries</h1>', `Results for “${esc(term)}”</h1>`)
     .replace('name="s" placeholder', `name="s" value="${esc(term)}" placeholder`);
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
+// Discovery documents: readable from any origin, cached for an hour; HEAD answers with the catalog link (RFC 9727).
+function discovery(request: Request, body: string, type: string): Response {
+  const headers = { 'content-type': type, 'access-control-allow-origin': '*', 'cache-control': 'public, max-age=3600', link: '</.well-known/api-catalog>; rel="api-catalog"' };
+  if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405, headers: { allow: 'GET, HEAD', ...headers } });
+  return new Response(request.method === 'HEAD' ? null : body, { headers });
 }
 
 // Agents that ask for markdown (Accept: text/markdown ahead of, or instead of, text/html) get the page's .md copy.

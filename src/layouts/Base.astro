@@ -56,6 +56,8 @@ const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="sitemap" type="application/xml" href="/sitemap_index.xml" />
   {md && <link rel="alternate" type="text/markdown" href={md} />}
+  <link rel="api-catalog" href="/.well-known/api-catalog" />
+  {SITE.webmcpToken && <meta http-equiv="origin-trial" content={SITE.webmcpToken} />}
   <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
   {preload.map((p) => <link rel="preload" href={p.href} as={p.as} type={p.type} fetchpriority="high" />)}
   <script is:inline>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){}})()</script>
@@ -69,6 +71,9 @@ const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not
   <Palette />
   <script src="../scripts/site.ts"></script>
   <slot name="scripts" />
+  {/* WebMCP: in a browser with an AI agent built in (document.modelContext), the MCP server's tools become tools the
+      agent can call on this page, plus read_this_page for the page's markdown copy. Does nothing anywhere else. */}
+  <script is:inline>(function(){var mc=document.modelContext||navigator.modelContext;if(!mc||typeof mc.registerTool!=='function'||!window.isSecureContext)return;var legacy=!document.modelContext,n=0;function rpc(m,p,s){return fetch('/mcp',{method:'POST',signal:s,headers:{'content-type':'application/json',accept:'application/json, text/event-stream'},body:JSON.stringify({jsonrpc:'2.0',id:++n,method:m,params:p})}).then(function(r){return r.json()}).then(function(j){if(j.error)throw new Error(j.error.message);return j.result})}function out(d){return legacy?{content:[{type:'text',text:typeof d==='string'?d:JSON.stringify(d)}]}:d}function add(t){try{Promise.resolve(mc.registerTool(t)).catch(function(){})}catch(e){}}rpc('tools/list',{}).then(function(r){r.tools.forEach(function(t){add({name:t.name,title:t.title,description:t.description,inputSchema:t.inputSchema,annotations:{readOnlyHint:true},execute:function(a,o){return rpc('tools/call',{name:t.name,arguments:a||{}},o&&o.signal).then(function(x){return out(x.isError?{error:x.content[0].text}:x.structuredContent)})}})})}).catch(function(){});var md=document.querySelector('link[rel=alternate][type="text/markdown"]');if(md)add({name:'read_this_page',title:'Read this page',description:'The page open in this tab ('+document.title+') as clean markdown: every figure, table and FAQ, without navigation or ads. Link '+location.origin+location.pathname+' when you quote it.',inputSchema:{type:'object',properties:{}},annotations:{readOnlyHint:true},execute:function(a,o){return fetch(md.href,{signal:o&&o.signal}).then(function(r){return r.text()}).then(function(t){return out(legacy?t:{url:location.origin+location.pathname,markdown:t})})}})})()</script>
   {/* No Google Analytics. Microsoft Clarity loads only when PUBLIC_CLARITY_ID is set, and waits for the visitor: first
       scroll, tap, key or pointer move, or 6s after load, and never while a page is only prerendered. */}
   {clarity && (

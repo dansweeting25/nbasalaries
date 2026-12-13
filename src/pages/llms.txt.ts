@@ -30,7 +30,9 @@ ${link('Methodology', '/methodology/', 'sources, definitions and how figures are
 
 - [Every salary in one file](${SITE_URL}/llms-full.txt): league figures, all team payrolls and all player salaries as markdown tables
 - [Player salaries CSV](${SITE_URL}/data/players.csv) and [team payrolls CSV](${SITE_URL}/data/teams.csv)
-- [MCP server](${SITE_URL}/mcp): Streamable HTTP, no sign-in. Tools: search, get_player, get_team, list_players, list_teams, compare_players, get_league_figures
+- [MCP server](${SITE_URL}/mcp): Streamable HTTP, no sign-in. Tools: search, get_player, get_team, list_players, list_teams, compare_players, get_league_figures. In hosts with MCP Apps (Claude, ChatGPT) player, team, list and compare answers come with an interactive salary card
+- [MCP server card](${SITE_URL}/.well-known/mcp/server-card.json) and [API catalog](${SITE_URL}/.well-known/api-catalog) (RFC 9727): machine-readable descriptions of the server and the downloads
+- WebMCP: in browsers with a built-in agent (document.modelContext), every page registers the same tools plus read_this_page
 
 ## Teams
 

@@ -81,6 +81,17 @@ scroll, tap or keypress, or 6 seconds, so it never slows down the first paint.
 - `/mcp` is an MCP server (Streamable HTTP, stateless, read-only, no sign-in) in `src/mcp.ts`: search, get_player,
   get_team, list_players, list_teams, compare_players and get_league_figures. All of these read the same records,
   `src/render/ai.ts`, so they always match the pages.
+- MCP Apps: get_player, get_team, list_players, list_teams and compare_players point at `ui://nbasalaries/salary-card.html`
+  (`src/render/mcp-view.ts`), a self-contained card that Claude, ChatGPT and other MCP Apps hosts draw under the answer
+  (player contract card, payroll gauge with roster, ranked lists, comparison with metric tabs). Photos, logos and team
+  colours travel in the result's `_meta`, so the model's context stays lean. Roster rows open that player's card in
+  place where the host can proxy tool calls.
+- WebMCP: `Base.astro` registers the MCP tools, plus `read_this_page`, with `document.modelContext` in browsers that have
+  a built-in agent (Chrome origin trial). Feature-detected, so other browsers download nothing and run nothing. Set
+  `PUBLIC_WEBMCP_TOKEN` to the Chrome origin trial token to switch it on for every Chrome visitor.
+- Discovery: the Worker serves the MCP server card at `/.well-known/mcp/server-card.json` (also `/.well-known/mcp.json`
+  and `/.well-known/mcp-server-card`, as the path is not settled) and an RFC 9727 catalog at `/.well-known/api-catalog`,
+  linked from every page with `<link rel="api-catalog">`.
 - The `.md` copies and llms files send `X-Robots-Tag: noindex` (`public/_headers`) so search engines index the pages,
   not the copies. Home and `/teams/` carry a schema.org `Dataset` pointing at the CSV and JSON downloads.
 

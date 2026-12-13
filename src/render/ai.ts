@@ -143,5 +143,13 @@ export function findPlayers(q: string, limit = 5): PlayerRecord[] {
   return players.filter((p) => last.length > 2 && norm(p.name).includes(last)).slice(0, limit);
 }
 
+// Photos, logos and team colours for the MCP App cards, keyed by page URL. Kept out of the records so the data
+// assistants read stays lean; the card gets them in the tool result's _meta.
+export const looks: Record<string, { photo?: string; logo?: string; color?: string }> = {};
+for (const r of playerRows as any[]) {
+  looks[`${SITE_URL}/players/${r.slug}/`] = { photo: r.nba ? `/img/p/${r.nba}` : undefined, logo: r.teamLogo ? `/img/t/${r.teamLogo}.svg` : undefined, color: teamBySlug[r.team]?.accent };
+}
+for (const t of teamRows as any[]) looks[`${SITE_URL}/teams/${t.slug}/`] = { logo: `/img/t/${t.nbaTeamId}.svg`, color: t.accent };
+
 // Players on a team, highest paid first.
 export const roster = (slug: string) => players.filter((p) => p.team_slug === slug);

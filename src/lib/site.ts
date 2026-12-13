@@ -9,6 +9,9 @@ export const SITE = {
   clarityId: (import.meta.env.PUBLIC_CLARITY_ID as string | undefined) || '',
   // Optional Cloudflare Turnstile site key for the contact form (the Worker needs TURNSTILE_SECRET as well).
   turnstileKey: (import.meta.env.PUBLIC_TURNSTILE_SITE_KEY as string | undefined) || '',
+  // Chrome origin trial token for WebMCP (developer.chrome.com/origintrials, origin https://nbasalaries.com). It is
+  // public, not a secret. Without it the page tools still work for agents and browsers that have WebMCP switched on.
+  webmcpToken: (import.meta.env.PUBLIC_WEBMCP_TOKEN as string | undefined) || '',
 };
 
 export { LEAGUE } from './league-figures';

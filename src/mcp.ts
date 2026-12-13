@@ -3,8 +3,12 @@
 // batch) and gets a JSON reply; there is no session and no server-sent stream. Read-only and public, so no sign-in.
 // Data comes from src/render/ai.ts, the same records as the CSV downloads and llms-full.txt. Every result carries
 // the page URL so assistants can cite it.
-import { players, teams, league, roster, findPlayers, findTeam, norm, SITE_URL, SEASON, type PlayerRecord, type TeamRecord } from './render/ai';
+// MCP Apps (io.modelcontextprotocol/ui): five tools point at an HTML view (src/render/mcp-view.ts) that hosts such as
+// Claude and ChatGPT draw under the answer: a salary card, payroll gauge, ranked list or comparison. Hosts without
+// MCP Apps ignore it and use the JSON text as before. Discovery files (server card, api-catalog) are served here too.
+import { players, teams, league, roster, findPlayers, findTeam, norm, looks, SITE_URL, SEASON, type PlayerRecord, type TeamRecord } from './render/ai';
 import { mdPath } from './lib/format';
+import { VIEW_URI, VIEW_MIME, viewHtml } from './render/mcp-view';
 
 type Json = Record<string, any>;
 interface Hit { type: string; title: string; url: string; excerpt: string }
@@ -23,6 +27,9 @@ const INSTRUCTIONS = `Exact ${SEASON} NBA player salaries, contracts and team pa
 const str = { type: 'string' };
 const int = (min: number, max: number, def: number, description: string) => ({ type: 'integer', minimum: min, maximum: max, default: def, description });
 const readOnly = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+// Tools whose answers come with the salary card. Both spellings of the key: hosts read ui.resourceUri, older ones the flat key.
+const WITH_VIEW = new Set(['get_player', 'get_team', 'list_players', 'list_teams', 'compare_players']);
+const VIEW_KEY = 'com.nbasalaries/view';
 const TOOLS = [
   {
     name: 'search',
@@ -79,7 +86,70 @@ const TOOLS = [
     description: '2026-27 salary cap, luxury-tax line, first and second aprons, rookie minimum, and league-wide salary totals, average and median.',
     inputSchema: { type: 'object', properties: {} },
   },
-].map((t) => ({ ...t, annotations: { title: t.title, ...readOnly } }));
+].map((t) => ({
+  ...t,
+  annotations: { title: t.title, ...readOnly },
+  ...(WITH_VIEW.has(t.name) && { _meta: { ui: { resourceUri: VIEW_URI }, 'ui/resourceUri': VIEW_URI } }),
+}));
+
+const RESOURCE = {
+  uri: VIEW_URI,
+  name: 'salary-card',
+  title: 'NBA salary card',
+  description: 'Interactive card for salary answers: player contract card, team payroll gauge with roster, ranked lists and comparisons.',
+  mimeType: VIEW_MIME,
+};
+const viewMeta = (origin: string) => ({ ui: { csp: { resourceDomains: [origin] }, prefersBorder: true } });
+
+// Pictures, colours and league thresholds for the card, only for the rows in this answer.
+function forView(data: Json): Json {
+  const urls = new Set<string>();
+  const add = (x: any) => x?.url && urls.add(x.url);
+  add(data.player); add(data.team);
+  for (const k of ['roster', 'players', 'teams']) (data[k] || []).forEach(add);
+  return {
+    season: SEASON,
+    looks: Object.fromEntries([...urls].filter((u) => looks[u]).map((u) => [u, looks[u]])),
+    thresholds: { salary_cap: league.salary_cap, luxury_tax_line: league.luxury_tax_line, first_apron: league.first_apron, second_apron: league.second_apron, players: league.players },
+  };
+}
+
+// MCP server card: what the server is and where it lives, for clients that look before they connect. The path is not
+// settled yet (SEP-2127 and IETF drafts), so the Worker serves the same card at each one in use.
+export const CARD_PATHS = ['/.well-known/mcp/server-card.json', '/.well-known/mcp.json', '/.well-known/mcp-server-card'];
+export function serverCard() {
+  return {
+    name: 'com.nbasalaries/nba-salaries',
+    title: 'NBA Salaries',
+    description: INSTRUCTIONS,
+    version: '1.1.0',
+    websiteUrl: `${SITE_URL}/`,
+    documentationUrl: `${SITE_URL}/llms.txt`,
+    icons: [{ src: `${SITE_URL}/icon-512.png`, mimeType: 'image/png', sizes: ['512x512'] }],
+    remotes: [{ type: 'streamable-http', url: `${SITE_URL}/mcp`, supportedProtocolVersions: VERSIONS }],
+    serverInfo: { name: 'nbasalaries', title: 'NBA Salaries', version: '1.1.0' },
+    protocolVersion: VERSIONS[0],
+    transport: { type: 'streamable-http', endpoint: '/mcp' },
+    capabilities: CAPABILITIES,
+    authentication: { required: false, schemes: [] },
+    tools: TOOLS.map(({ name, title, description, inputSchema, annotations }) => ({ name, title, description, inputSchema, annotations })),
+    resources: [RESOURCE],
+    prompts: [],
+  };
+}
+
+// RFC 9727 API catalog: one linkset naming the MCP server and the data downloads.
+export function apiCatalog() {
+  const at = (p: string) => `${SITE_URL}${p}`;
+  return {
+    linkset: [
+      { anchor: at('/.well-known/api-catalog'), item: [{ href: at('/mcp') }, { href: at('/data/players.csv') }, { href: at('/data/teams.csv') }, { href: at('/llms-full.txt') }] },
+      { anchor: at('/mcp'), 'service-desc': [{ href: at(CARD_PATHS[0]), type: 'application/json' }], 'service-doc': [{ href: at('/llms.txt'), type: 'text/plain' }] },
+      { anchor: at('/data/players.csv'), 'service-doc': [{ href: at('/methodology/'), type: 'text/html' }], describedby: [{ href: at('/players/'), type: 'text/html' }] },
+      { anchor: at('/data/teams.csv'), 'service-doc': [{ href: at('/methodology/'), type: 'text/html' }], describedby: [{ href: at('/teams/'), type: 'text/html' }] },
+    ],
+  };
+}
 
 class ToolError extends Error {}
 
@@ -217,7 +287,9 @@ class RpcError extends Error {
   constructor(public code: number, message: string) { super(message); }
 }
 
-async function handle(msg: Json, assets: Fetcher, search: (q: string) => Hit[]): Promise<Json | null> {
+const CAPABILITIES = { tools: { listChanged: false }, resources: { listChanged: false }, extensions: { 'io.modelcontextprotocol/ui': {} } };
+
+async function handle(msg: Json, assets: Fetcher, search: (q: string) => Hit[], origin: string): Promise<Json | null> {
   const isRequest = msg && typeof msg === 'object' && typeof msg.method === 'string' && 'id' in msg;
   if (!isRequest) return null; // notifications and client responses need no reply
   const reply = (result: Json) => ({ jsonrpc: '2.0', id: msg.id, result });
@@ -228,8 +300,8 @@ async function handle(msg: Json, assets: Fetcher, search: (q: string) => Hit[]):
         const asked = String(params.protocolVersion || '');
         return reply({
           protocolVersion: VERSIONS.includes(asked) ? asked : VERSIONS[0],
-          capabilities: { tools: { listChanged: false } },
-          serverInfo: { name: 'nbasalaries', title: 'NBA Salaries', version: '1.0.0', websiteUrl: SITE_URL },
+          capabilities: CAPABILITIES,
+          serverInfo: { name: 'nbasalaries', title: 'NBA Salaries', version: '1.1.0', websiteUrl: SITE_URL },
           instructions: INSTRUCTIONS,
         });
       }
@@ -245,14 +317,18 @@ async function handle(msg: Json, assets: Fetcher, search: (q: string) => Hit[]):
           const { page_markdown, ...rest } = data;
           const content = [{ type: 'text', text: JSON.stringify(rest) }];
           if (page_markdown) content.push({ type: 'text', text: page_markdown });
-          return reply({ content, structuredContent: rest });
+          return reply({ content, structuredContent: rest, ...(WITH_VIEW.has(name) && { _meta: { [VIEW_KEY]: forView(rest) } }) });
         } catch (e) {
           if (e instanceof ToolError) return reply({ content: [{ type: 'text', text: e.message }], isError: true });
           throw e;
         }
       }
       case 'resources/list':
-        return reply({ resources: [] });
+        return reply({ resources: [{ ...RESOURCE, _meta: viewMeta(origin) }] });
+      case 'resources/read': {
+        if (params.uri !== VIEW_URI) throw new RpcError(-32002, `Resource not found: ${params.uri ?? ''}`);
+        return reply({ contents: [{ uri: VIEW_URI, mimeType: VIEW_MIME, text: viewHtml(origin), _meta: viewMeta(origin) }] });
+      }
       case 'resources/templates/list':
         return reply({ resourceTemplates: [] });
       case 'prompts/list':
@@ -268,6 +344,7 @@ async function handle(msg: Json, assets: Fetcher, search: (q: string) => Hit[]):
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', ...CORS } });
 
 export async function handleMcp(request: Request, assets: Fetcher, search: (q: string) => Hit[]): Promise<Response> {
+  const origin = new URL(request.url).origin;
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
   if (request.method !== 'POST') {
     // No server-sent stream (stateless server); browsers get a short explanation.
@@ -281,10 +358,10 @@ export async function handleMcp(request: Request, assets: Fetcher, search: (q: s
   let body: unknown;
   try { body = JSON.parse(raw); } catch { return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400); }
   if (Array.isArray(body)) {
-    const out = (await Promise.all(body.slice(0, 20).map((m) => handle(m, assets, search)))).filter(Boolean);
+    const out = (await Promise.all(body.slice(0, 20).map((m) => handle(m, assets, search, origin)))).filter(Boolean);
     return out.length ? json(out) : new Response(null, { status: 202, headers: CORS });
   }
   if (!body || typeof body !== 'object') return json({ jsonrpc: '2.0', id: null, error: { code: -32600, message: 'Invalid request' } }, 400);
-  const out = await handle(body as Json, assets, search);
+  const out = await handle(body as Json, assets, search, origin);
   return out ? json(out) : new Response(null, { status: 202, headers: CORS });
 }
