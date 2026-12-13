@@ -32,11 +32,8 @@ const av = (x: LuPlayer) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
         <linearGradient id="lu-wood" x1="0" x2="0" y1="0" y2="1"><stop offset="0" class="lu-fa" /><stop offset="1" class="lu-fb" /></linearGradient>
         <radialGradient id="lu-glow" cx=".5" cy=".15" r=".75"><stop offset="0" class="lu-ga" /><stop offset="1" class="lu-gb" /></radialGradient>
         <radialGradient id="lu-shine" cx=".5" cy=".5" r=".55" fx=".5" fy=".42"><stop offset="0" class="lu-sa" /><stop offset="1" class="lu-sb" /></radialGradient>
-        <linearGradient id="lu-fade" x1="0" x2="0" y1="0" y2="1"><stop offset=".05" stop-color="#fff" stop-opacity="0" /><stop offset=".2" stop-color="#fff" /></linearGradient>
-        <mask id="lu-mask" maskUnits="userSpaceOnUse" x="0" y="0" width={W} height={H}><rect width={W} height={H} fill="url(#lu-fade)" /></mask>
-        <clipPath id="lu-clip"><rect width={W} height={H} /></clipPath>
       </defs>
-      <g mask="url(#lu-mask)" clip-path="url(#lu-clip)">
+      <g>
         <path d={LINES.apron} class="lu-apron" />
         <path d={LINES.floor} fill="url(#lu-wood)" />
         <path d={LINES.planks} class="lu-planks" />

@@ -1,13 +1,14 @@
 // A half court (50 × 47 ft) seen from behind the half-court line, projected at build time so the SVG lines and the
 // player spots share one perspective. u runs across the court (0-50 ft), v from the baseline (0) to half court (47).
 export const W = 1000;
-const F = 1200, Z0 = 60, CAM = 62;
+// K narrows the court a touch so the painted border fits inside the frame on both sides.
+const F = 1200, Z0 = 60, CAM = 62, K = 0.88, NEAR = 48.6;
 const zOf = (v: number) => Z0 + (47 - v);
 const horizon = 84 - (CAM * F) / zOf(0);
-export const H = Math.round(horizon + (CAM * F) / zOf(47)) + 6;
+export const H = Math.round(horizon + (CAM * F) / zOf(NEAR)) + 2;
 export const project = (u: number, v: number) => {
   const z = zOf(v);
-  return { x: W / 2 + ((u - 25) * F) / z, y: horizon + (CAM * F) / z, s: 0.7 + 0.3 * (Z0 / z) };
+  return { x: W / 2 + (K * (u - 25) * F) / z, y: horizon + (CAM * F) / z, s: 0.7 + 0.3 * (Z0 / z) };
 };
 const pt = (u: number, v: number) => { const p = project(u, v); return `${p.x.toFixed(1)} ${p.y.toFixed(1)}`; };
 const poly = (pts: [number, number][], close = false) => 'M' + pts.map(([u, v]) => pt(u, v)).join('L') + (close ? 'Z' : '');
@@ -32,8 +33,8 @@ export const LINES = {
   board: poly([[22, 4], [28, 4]]),
   rim: poly(arc(HOOP[0], HOOP[1], 0.75, 0, 360, 24), true),
   ticks: [7, 8, 11, 14].map((v) => poly([[17, v], [16.4, v]]) + poly([[33, v], [33.6, v]])).join(''),
-  // Painted border outside the lines (behind the baseline and down both sidelines), clipped by the frame.
-  apron: poly([[-3, -5], [53, -5], [53, 47], [-3, 47]], true),
+  // Painted border round the whole half court: behind the baseline, down both sidelines and a lip past half court.
+  apron: poly([[-3, -4], [53, -4], [53, NEAR], [-3, NEAR]], true),
   // Floorboards: a seam every 9 inches along the length of the court, and one staggered end joint per board.
   planks: Array.from({ length: 66 }, (_, i) => {
     const u = (i + 1) * 0.75, j = ((i * 37) % 41) + 3;
@@ -45,8 +46,8 @@ export const LINES = {
 export const SPOTS: { key: string; u: number; v: number }[] = [
   { key: 'PG', u: 25, v: 41 },
   { key: 'SG', u: 47, v: 36 },
-  { key: 'SF', u: 3, v: 27 },
-  { key: 'PF', u: 38.5, v: 10 },
-  { key: 'C', u: 15, v: 4 },
+  { key: 'SF', u: 3, v: 34.5 },
+  { key: 'PF', u: 41.5, v: 10 },
+  { key: 'C', u: 16, v: 4 },
 ];
 export const spotXY = SPOTS.map((s) => { const p = project(s.u, s.v); return { key: s.key, x: (p.x / W) * 100, y: (p.y / H) * 100, s: p.s }; });

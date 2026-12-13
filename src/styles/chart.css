@@ -42,7 +42,7 @@
 @media (max-width: 700px) {
   .chart .tip { position: static; translate: none; min-width: 0; margin-top: 10px; pointer-events: auto; box-shadow: none; display: none; }
   .chart .tip.on { display: block; animation: tip-open .4s var(--ease); }
-  .chart .tip dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 10px; }
+  .chart .tip dl { grid-auto-flow: column; grid-template-columns: minmax(0, 1.35fr); grid-auto-columns: minmax(0, 1fr); gap: 4px 12px; align-items: start; }
   .chart .tip dt { grid-row: 1; }
   .chart .tip dd { grid-row: 2; font-size: .9rem; }
   .chart-hint { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: .78rem; color: var(--ink-3); }

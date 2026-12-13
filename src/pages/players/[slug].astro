@@ -143,7 +143,7 @@ const faqLdItems = faqFrom([
       </div>
       {nba && (
         <figure class="pl-shot">
-          {number && <span class="phero-num" aria-hidden="true">{number.slice(1)}</span>}
+          {number && <span class="phero-num" data-d={number.slice(1).length} aria-hidden="true">{number.slice(1)}</span>}
           <img class="pl-img" src={`/img/p/${nba}-1040.avif`} srcset={`/img/p/${nba}-640.avif 640w, /img/p/${nba}-1040.avif 1040w`} sizes="(min-width: 900px) 540px, min(92vw, 440px)" alt={p.name} width="1040" height="760" fetchpriority="high" decoding="async" />
         </figure>
       )}

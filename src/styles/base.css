@@ -57,7 +57,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-to
 :root[data-theme="light"] { --glow: var(--team); --glow: oklch(from var(--team) clamp(.5, l, .62) max(c, .15) h); --glow-2: var(--glow); --glow-2: oklch(from var(--team) clamp(.5, l, .62) max(c, .14) calc(h - 38)); --wash: .45; }
 [style*="--team:"] { --glow: color-mix(in oklch, var(--team) 80%, #fff); --glow: oklch(from var(--team) clamp(.64, l, .76) max(c, .16) h); --glow-2: oklch(from var(--team) clamp(.56, l, .68) max(c, .15) calc(h - 38)); }
 :root[data-theme="light"] [style*="--team:"], :root[data-theme="light"][style*="--team:"] { --glow: var(--team); --glow: oklch(from var(--team) clamp(.5, l, .62) max(c, .15) h); --glow-2: oklch(from var(--team) clamp(.5, l, .62) max(c, .14) calc(h - 38)); }
-body::before { content: ""; position: absolute; inset: 0 0 auto; height: clamp(900px, 150vh, 1700px); z-index: -1; pointer-events: none; opacity: var(--wash); background: radial-gradient(70% 50% at 92% 0%, color-mix(in oklch, var(--glow) 26%, transparent), color-mix(in oklch, var(--glow) 9%, transparent) 45%, transparent 75%), radial-gradient(55% 40% at 0% 18%, color-mix(in oklch, var(--glow-2) 13%, transparent), transparent 72%); -webkit-mask-image: linear-gradient(#000 40%, transparent); mask-image: linear-gradient(#000 40%, transparent); }
+body::before { content: ""; position: absolute; inset: 0 0 auto; height: clamp(900px, 150vh, 1700px); z-index: -1; pointer-events: none; opacity: var(--wash); background: radial-gradient(65% 32% at 82% 24%, color-mix(in oklch, var(--glow) 17%, transparent), color-mix(in oklch, var(--glow) 6%, transparent) 50%, transparent 78%), radial-gradient(50% 26% at 8% 34%, color-mix(in oklch, var(--glow-2) 8%, transparent), transparent 72%); -webkit-mask-image: linear-gradient(transparent 4%, #000 16%, #000 45%, transparent); mask-image: linear-gradient(transparent 4%, #000 16%, #000 45%, transparent); }
 body { position: relative; isolation: isolate; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.6 var(--font); font-stretch: 100%; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; min-height: 100svh; display: flex; flex-direction: column; overflow-x: clip; }
 main { flex: 1; }
 img, svg, video, canvas, picture { display: block; max-width: 100%; }
@@ -177,7 +177,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .stat { display: grid; gap: 6px; align-content: start; }
 .stat-l { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
 .stat-vr { display: flex; align-items: flex-start; gap: 2px; min-width: 0; }
-.stat-vr > .vt { margin-top: .2em; }
+.stat-vr > .vt { margin-top: calc(.2em + 4px); }
 .stat-v { font-family: var(--display); font-stretch: 70%; font-weight: 800; font-size: clamp(2.1rem, 1.4rem + 2vw, 3.1rem); line-height: .95; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 .stat-n { font-size: .85rem; color: var(--ink-2); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .stats { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
@@ -635,9 +635,9 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 /* ---------- Court hero (Lineup.astro) ---------- */
 /* The floor: dark arena boards in the dark theme, pale grey boards in the light one; the key, centre circle and the
    border outside the lines are painted in the selected player's team colour. */
-.lu { --floor-a: #0b0d11; --floor-b: #1b1f27; --plank: rgb(255 255 255 / .05); --apron: color-mix(in oklch, var(--team) 34%, #06070a); --paint: color-mix(in oklch, var(--team) 58%, transparent); --shine: rgb(255 255 255 / .11); --tint: .32; --line-c: rgb(255 255 255 / .86); position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.lu { --floor-a: #0b0d11; --floor-b: #1b1f27; --plank: rgb(255 255 255 / .05); --apron: color-mix(in oklch, var(--team) 34%, #06070a); --paint: color-mix(in oklch, var(--team) 30%, transparent); --shine: rgb(255 255 255 / .11); --tint: .32; --line-c: rgb(255 255 255 / .86); position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .lu > * { min-width: 0; }
-:root[data-theme="light"] .lu { --floor-a: #d3d6dc; --floor-b: #eef0f3; --plank: rgb(10 10 12 / .055); --apron: color-mix(in oklch, var(--team) 78%, #fff); --paint: color-mix(in oklch, var(--team) 62%, transparent); --shine: rgb(255 255 255 / .75); --tint: .18; --line-c: #fff; }
+:root[data-theme="light"] .lu { --floor-a: #d3d6dc; --floor-b: #eef0f3; --plank: rgb(10 10 12 / .055); --apron: color-mix(in oklch, var(--team) 78%, #fff); --paint: color-mix(in oklch, var(--team) 30%, transparent); --shine: rgb(255 255 255 / .75); --tint: .18; --line-c: #fff; }
 .lu-hd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; position: relative; z-index: 2; margin-top: 14px; }
 .lu-sets { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
 .lu-more { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-2); font-size: .86rem; font-weight: 700; color: var(--ink); transition: border-color .2s, transform .3s var(--spring); }
@@ -666,7 +666,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-paint { fill: var(--paint); transition: fill .6s var(--ease); }
 .lu-tint { transition: opacity .6s; }
 .lu-board { stroke: var(--line-c); stroke-width: 6; stroke-linecap: round; }
-.lu-rim { fill: none; stroke: var(--accent); stroke-width: 3.5; }
+.lu-rim { fill: none; stroke: var(--line-c); stroke-width: 2.6; }
 .lu-p { --D: calc(clamp(46px, 15cqi, 96px) * var(--s)); position: absolute; left: var(--x); top: var(--y); width: var(--D); height: var(--D); translate: -50% -100%; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; transition: transform .45s var(--spring), opacity .35s var(--ease); transition-delay: var(--d, 0ms); -webkit-tap-highlight-color: transparent; }
 .lu-av { display: block; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 28%, color-mix(in oklch, var(--team) 80%, #fff 12%), color-mix(in oklch, var(--team) 55%, #000)); border: 3px solid color-mix(in oklch, var(--team) 60%, #fff 30%); box-shadow: 0 12px 22px -8px rgb(0 0 0 / .7); transition: transform .4s var(--spring), box-shadow .3s; }
 .lu-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
@@ -681,6 +681,9 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-p.me .lu-av { border-color: #fff; }
 .lu-p.on .lu-nm { background: #fff; color: #0b0d12; translate: -50% -6px; }
 .lu-p.on .lu-nm small { color: #4a4f5c; }
+/* The labels are dark in both themes, so their tags keep the dark theme colours (the picked label is white). */
+.lu-p:not(.on) .lu-nm .vt[data-vt="R"] { --vt: #60a5fa; }
+.lu-p.on .lu-nm .vt[data-vt="R"] { --vt: #1d4ed8; }
 .lu-p:focus-visible { outline: none; }
 .lu-p:focus-visible .lu-av { outline: 3px solid var(--accent); outline-offset: 3px; }
 .lu-p.off { opacity: 0; transform: translateY(22px) scale(.9); }
@@ -761,9 +764,15 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tabs a { flex: none; padding: 8px 16px; border-radius: 999px; font-size: .88rem; font-weight: 700; color: var(--ink-3); transition: color .2s, background .25s; }
 .tabs a:hover { color: var(--ink); }
 .tabs a[aria-current="page"] { background: var(--bg-2); color: var(--ink); box-shadow: 0 2px 8px -2px rgb(0 0 0 / .4); }
-/* Figure tags: V verified, R reported, E estimated, C calculated (src/render/tags.ts). */
-.vt { --vt: #94a3b8; display: inline-grid; place-items: center; flex: none; width: 15px; height: 15px; margin-left: 6px; border-radius: 50%; border: 1.5px solid var(--vt); color: var(--vt); font: 800 8.5px/1 var(--font); font-style: normal; font-stretch: 100%; letter-spacing: 0; text-transform: none; vertical-align: .14em; cursor: help; }
-.vt::before { content: attr(data-vt); translate: .02em .02em; }
+/* Figure tags: V verified, R reported, E estimated (src/render/tags.ts). The tag and its letter are plain inline
+   boxes and the ring is the letter's own border, so there is never a place to break a line between a figure and its
+   tag (an inline-block or a positioned layer would give the browser one). The ring is sized from Archivo's metrics:
+   1.09em from ascent to descent, letters --adv wide. --vs is the ring's size, --vb its border, --vf the letter size,
+   --vg the gap before it. The tag is lifted so the ring's middle meets the middle of the figure's digits. */
+.vt { --vt: #94a3b8; --vg: 6px; --vs: 15px; --vb: 1.5px; --vf: 8.5px; --adv: .75em; position: relative; display: inline; flex: none; padding-left: var(--vg); vertical-align: calc(.345em - var(--vf) * .335); line-height: 0; font-style: normal; white-space: nowrap; cursor: help; }
+.vt::before { content: attr(data-vt); padding: calc((var(--vs) - 2 * var(--vb) - 1.09em) / 2) calc((var(--vs) - 2 * var(--vb) - var(--adv)) / 2); border: var(--vb) solid var(--vt); border-radius: 999px; color: var(--vt); font: 800 var(--vf)/1 var(--font); font-style: normal; font-stretch: 100%; letter-spacing: 0; text-transform: none; text-decoration: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.vt[data-vt="V"] { --adv: .729em; }
+.vt[data-vt="E"] { --adv: .699em; }
 .vt[data-vt="V"] { --vt: #34d399; }
 .vt[data-vt="R"] { --vt: #60a5fa; }
 .vt[data-vt="E"] { --vt: #fbbf24; }
@@ -774,7 +783,7 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .vkey-t { font-size: .68rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
 .vkey ul { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; margin: 0; padding: 0; }
 .vkey li { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-2); }
-.vkey li .vt { margin: 0; }
+.vkey li .vt { --vg: 0px; }
 .vkey li.vkey-u { color: var(--ink-3); font-weight: 500; }
 .vkey a { color: var(--ink-3); text-decoration: underline; text-underline-offset: 3px; }
 .vkey a:hover { color: var(--ink); }
@@ -783,14 +792,14 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .nobr { white-space: nowrap; }
 
 /* Figure tags: a bigger hit area than the 15px circle, and the explainer that opens from one (src/scripts/site.ts). */
-.vt { position: relative; }
-.vt::after { content: ""; position: absolute; inset: -7px; }
+/* A bigger hit area than the ring. It comes after the letter, so the line can only break after the tag. */
+.vt::after { content: ""; position: absolute; top: 50%; right: -7px; width: calc(var(--vs) + 14px); height: calc(var(--vs) + 14px); translate: 0 -50%; }
 .vtp { position: absolute; z-index: 90; width: min(280px, calc(100vw - 20px)); padding: 12px 14px; border-radius: 12px; background: var(--bg-4); border: 1px solid var(--line); box-shadow: 0 14px 40px rgb(0 0 0 / .4); font-size: .82rem; line-height: 1.45; color: var(--ink-2); opacity: 0; visibility: hidden; translate: 0 4px; transition: opacity .15s, translate .15s, visibility 0s .15s; }
 .vtp.on { opacity: 1; visibility: visible; translate: 0 0; transition: opacity .15s, translate .15s; }
 .vtp::before { content: ""; position: absolute; left: var(--ax, 50%); bottom: -6px; width: 10px; height: 10px; margin-left: -5px; background: inherit; border: solid var(--line); border-width: 0 1px 1px 0; rotate: 45deg; }
 .vtp.dn::before { bottom: auto; top: -6px; border-width: 1px 0 0 1px; }
 .vtp p { margin: 0; }
 .vtp-h { display: flex; align-items: center; gap: 8px; margin-bottom: 4px !important; color: var(--ink); font-size: .88rem; }
-.vtp-h .vt { margin: 0; cursor: default; }
+.vtp-h .vt { --vg: 0px; cursor: default; }
 .vtp a { display: inline-block; margin-top: 8px; color: var(--accent-ink); font-weight: 700; font-size: .78rem; text-decoration: none; }
 .vtp a:hover { text-decoration: underline; }

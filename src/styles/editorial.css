@@ -37,7 +37,7 @@
 .lkey { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
 .lkey li { display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start; padding: 12px; border-radius: var(--r); transition: background .2s; }
 .lkey li:hover { background: color-mix(in oklch, var(--bg-4) 60%, transparent); }
-.lkey .vt { width: 26px; height: 26px; margin: 0; border-width: 2px; font-size: 12px; }
+.lkey .vt { --vs: 26px; --vb: 2px; --vf: 12px; --vg: 0px; }
 .lkey-t { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; font-weight: 800; font-size: 1.02rem; }
 .lkey-t span { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .lkey-d { margin-top: 3px; font-size: .88rem; line-height: 1.45; color: var(--ink-2); }
