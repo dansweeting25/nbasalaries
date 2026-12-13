@@ -32,12 +32,18 @@ https://:version.:worker.:subdomain.workers.dev/*
 /apple-touch-icon.png
   Cache-Control: public, max-age=604800
 # Markdown copies of pages and the llms.txt files are for AI assistants; search engines should index the pages.
+# Cloudflare sends these without a charset; names like Jokić need UTF-8.
 /*.md
+  Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 /llms.txt
+  Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=3600
 /llms-full.txt
+  Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=3600
+/data/*.csv
+  Content-Type: text/csv; charset=utf-8
