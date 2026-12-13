@@ -5,11 +5,14 @@
 //   /wp-json/wp/v2/search                      WordPress-style live search JSON (kept for old integrations)
 //   /api/forms, /wp-admin/admin-ajax.php       contact form: D1 + email, optional Turnstile
 //   /feed/ and old WordPress URLs              RSS feed, 301s for archives, ?p= ids, /player/, uppercase paths
+//   /mcp                                       MCP server for AI assistants (src/mcp.ts)
+//   Accept: text/markdown                      the page's markdown copy (/x/ → /x.md), where the Worker runs
 // On staging (STAGING=1) every response is noindex and robots.txt disallows everything.
 import { playerRow, teamRow, view, PER_PAGE, type Params } from './render/rows';
 import { PARAMS, countText } from './render/filters';
 import { playerRows, teamRows, leagueBySlug, teamBySlug } from './render/league';
-import { esc } from './lib/format';
+import { esc, mdPath, hasMd } from './lib/format';
+import { handleMcp } from './mcp';
 import items from './data/search.json';
 
 interface Env {
@@ -41,6 +44,7 @@ async function route(request: Request, env: Env, ctx: ExecutionContext): Promise
   if (path === '/wp-json/wp/v2/search') return liveSearch(url);
   if (path.startsWith('/wp-json/')) return Response.json([], { status: 404 });
   if (path.startsWith('/wp-admin/')) return Response.json({ success: true, data: {} });
+  if (path === '/mcp' || path === '/mcp/') return handleMcp(request, env.ASSETS, find);
 
   if (request.method === 'GET' || request.method === 'HEAD') {
     if (path === '/feed/' || path === '/feed') {
@@ -49,6 +53,10 @@ async function route(request: Request, env: Env, ctx: ExecutionContext): Promise
     }
     const to = legacy(url);
     if (to) return Response.redirect(new URL(to, url).href, 301);
+    if (path.endsWith('/') && hasMd(path) && wantsMarkdown(request)) {
+      const md = await env.ASSETS.fetch(new URL(mdPath(path), url));
+      if (md.ok) return new Response(request.method === 'HEAD' ? null : md.body, { headers: { 'content-type': 'text/markdown; charset=utf-8', vary: 'accept', 'cache-control': 'public, max-age=3600', 'x-robots-tag': 'noindex' } });
+    }
     const s = searchRequest(url);
     if (s) return renderSearch(env.ASSETS, url, s.term, s.page);
     const mode = path === '/' ? 'players' : path === '/teams/' ? 'teams' : null;
@@ -223,6 +231,14 @@ async function renderSearch(assets: Fetcher, url: URL, term: string, page: numbe
     .replace('Search NBA Salaries</h1>', `Results for “${esc(term)}”</h1>`)
     .replace('name="s" placeholder', `name="s" value="${esc(term)}" placeholder`);
   return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
+// Agents that ask for markdown (Accept: text/markdown ahead of, or instead of, text/html) get the page's .md copy.
+function wantsMarkdown(request: Request): boolean {
+  const accept = (request.headers.get('accept') || '').toLowerCase();
+  const md = accept.indexOf('text/markdown');
+  const html = accept.indexOf('text/html');
+  return md >= 0 && (html < 0 || md < html);
 }
 
 function liveSearch(url: URL): Response {

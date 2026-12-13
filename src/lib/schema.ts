@@ -43,3 +43,28 @@ export function dropComments(ld: any) {
   for (const n of g['@graph']) if (Array.isArray(n.potentialAction)) n.potentialAction = n.potentialAction.filter((a: any) => a['@type'] !== 'CommentAction');
   return g;
 }
+
+// The salary database as a schema.org Dataset (Google Dataset Search, AI crawlers), pointing at the downloads.
+export function datasetLd(kind: 'players' | 'teams', url: string, count: number) {
+  const players = kind === 'players';
+  const name = players ? `NBA player salaries ${SITE.season}` : `NBA team payrolls ${SITE.season}`;
+  return {
+    '@type': 'Dataset',
+    '@id': new URL(url, SITE.url).href + '#dataset',
+    name,
+    description: players
+      ? `Scheduled base salary for all ${count} NBA players in the ${SITE.season} season, with team, position, age, share of the salary cap, contract type, value, guaranteed amount, final season, options, free agency year and career earnings. US dollars.`
+      : `Cap payroll for all ${count} NBA teams in the ${SITE.season} season, with the previous season's payroll, share of the salary cap, tax salary, estimated luxury tax, dead cap, cap holds and top salary. US dollars.`,
+    url: new URL(url, SITE.url).href,
+    isAccessibleForFree: true,
+    inLanguage: 'en-US',
+    temporalCoverage: '2026-07-01/2027-06-30',
+    keywords: players ? ['NBA salaries', 'NBA contracts', 'player salary', 'salary cap'] : ['NBA payrolls', 'luxury tax', 'salary cap', 'NBA teams'],
+    creator: { '@id': `${SITE.url}/#organization` },
+    publisher: { '@id': `${SITE.url}/#organization` },
+    distribution: [
+      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE.url}/data/${kind}.csv` },
+      { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE.url}/data/${kind}.json` },
+    ],
+  };
+}

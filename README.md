@@ -70,6 +70,20 @@ No Google Analytics. Cloudflare Web Analytics (cookieless, added by Cloudflare a
 Clarity loads only once `PUBLIC_CLARITY_ID` is set, as a GitHub Actions variable or in `.env`, and waits for the first
 scroll, tap or keypress, or 6 seconds, so it never slows down the first paint.
 
+## For AI assistants
+
+- Every page has a markdown copy at the same path ending in `.md` (`/players/stephen-curry/` → `/players/stephen-curry.md`,
+  `/` → `/index.md`), written at the end of `astro build` from the finished HTML by `scripts/markdown.mjs`. Pages link
+  it with `<link rel="alternate" type="text/markdown">`. Where the Worker runs (every request on staging; `/`,
+  `/teams/` and the other `run_worker_first` paths in production), `Accept: text/markdown` also gets the copy.
+- `/llms.txt` (site map for assistants) and `/llms-full.txt` (every salary and payroll as markdown tables) are built
+  from `src/pages/llms*.txt.ts`; `/data/players.csv` and `/data/teams.csv` from `src/pages/data/`.
+- `/mcp` is an MCP server (Streamable HTTP, stateless, read-only, no sign-in) in `src/mcp.ts`: search, get_player,
+  get_team, list_players, list_teams, compare_players and get_league_figures. All of these read the same records,
+  `src/render/ai.ts`, so they always match the pages.
+- The `.md` copies and llms files send `X-Robots-Tag: noindex` (`public/_headers`) so search engines index the pages,
+  not the copies. Home and `/teams/` carry a schema.org `Dataset` pointing at the CSV and JSON downloads.
+
 ## Updating content
 
 While WordPress is still live, `npm run sync` refreshes all content from it:

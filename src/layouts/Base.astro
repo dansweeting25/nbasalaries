@@ -7,6 +7,7 @@ import Footer from '../components/Footer.astro';
 import Palette from '../components/Palette.astro';
 import AboutPage from '../components/AboutPage.astro';
 import { SITE } from '../lib/site';
+import { mdPath, hasMd } from '../lib/format';
 
 interface Meta { title: string; description?: string; robots?: string; canonical?: string; og?: Record<string, string>; twitter?: Record<string, string>; ld?: unknown }
 interface Props { meta: Meta; ogImage?: string; ogAlt?: string; team?: string | null; ld?: Record<string, unknown>[]; preload?: { href: string; as: string; type?: string }[]; about?: false | string }
@@ -31,6 +32,8 @@ if (ld.length) {
 const ldJson = graph ? JSON.stringify(graph).replace(/</g, '\\u003c') : '';
 const teamStyle = team ? `--team:${team}` : undefined;
 const clarity = SITE.clarityId;
+// Markdown copy of this page for AI assistants (scripts/markdown.mjs).
+const md = hasMd(Astro.url.pathname) ? mdPath(Astro.url.pathname) : null;
 // Prerender same-site pages on hover/press so most clicks open instantly (not API, admin or query URLs).
 const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/wp-admin/*', '/wp-json/*', '/*\\?*'] } }] }, eagerness: 'moderate' }] };
 ---
@@ -52,6 +55,7 @@ const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="sitemap" type="application/xml" href="/sitemap_index.xml" />
+  {md && <link rel="alternate" type="text/markdown" href={md} />}
   <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
   {preload.map((p) => <link rel="preload" href={p.href} as={p.as} type={p.type} fetchpriority="high" />)}
   <script is:inline>(function(){try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')}catch(e){}})()</script>

@@ -15,7 +15,7 @@ import Lineup from './Lineup.astro';
 import { fiveOf } from '../lib/lineup';
 import Faqs from './Faqs.astro';
 import '../styles/directory.css';
-import { faqLd, faqFrom, faqQs } from '../lib/schema';
+import { faqLd, faqFrom, faqQs, datasetLd } from '../lib/schema';
 import { totals, playerList, teamList } from '../lib/data';
 import { SITE, LEAGUE } from '../lib/site';
 import { usd, short } from '../lib/format';
@@ -79,7 +79,7 @@ const pulseStats: [string, string][] = teamMode ? [
 ];
 const updatedIso = updated?.date ? new Date(updated.date + ' UTC').toISOString().slice(0, 10) : undefined;
 ---
-<Base meta={page.meta} ogImage={og} ogAlt={h1} ld={faqLdItems.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqLdItems)] : []}>
+<Base meta={page.meta} ogImage={og} ogAlt={h1} ld={[...(faqLdItems.length ? [faqLd(page.meta.canonical || Astro.url.pathname, faqLdItems)] : []), datasetLd(teamMode ? 'teams' : 'players', page.meta.canonical || Astro.url.pathname, teamMode ? teamList.length : playerList.length)]}>
   <section class:list={['hero', !teamMode && 'hero-lu']}>
     {teamMode && <Court />}
     <div class="wrap hero-grid">

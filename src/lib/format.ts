@@ -32,3 +32,8 @@ export function defs(html: string): string {
   return out + '</dl>';
 }
 export const slugify = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+// Markdown copy of a page, written at build by scripts/markdown.mjs ("/" → "/index.md", "/teams/x/" → "/teams/x.md").
+export const mdPath = (path: string) => (path === '/' ? '/index.md' : path.replace(/\/$/, '') + '.md');
+// Pages without a copy: the 404 page and search results.
+export const hasMd = (path: string) => !/^\/(404|search)(\/|\.html|$)/.test(path);
