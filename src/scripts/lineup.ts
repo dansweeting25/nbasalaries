@@ -1,5 +1,5 @@
-// Court hero (src/components/Lineup.astro). Selecting a player passes the ball along an arc on the floor and fills
-// the card; tabs or the pager swap the whole five; bench players sub in for the matching position.
+// Court hero (src/components/Lineup.astro). Selecting a player lifts them on the floor and fills the card; tabs or
+// the pager swap the whole five; bench players sub in for the matching position.
 import { vt } from '../render/tags';
 import { luCard } from '../render/lucard';
 type P = { s: string; n: string; l: string; p: string; pn: string; a: string; i: string; t: string; ti: string; ac: string; v: number; vs: string; c: { text: string; dir: string } | null; cap: string; r: number | null };
@@ -11,10 +11,6 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
   const D = JSON.parse(root.querySelector('[data-lu]')!.textContent || '{}') as { p: Record<string, P>; l: L[]; payroll: number; vs: string };
   const me = D.vs ? D.p[D.vs] : null;
-  const svg = root.querySelector<SVGSVGElement>('.lu-floor')!;
-  const pass = svg.querySelector<SVGPathElement>('.lu-pass')!;
-  const ball = svg.querySelector<SVGCircleElement>('.lu-ball')!;
-  const vb = svg.viewBox.baseVal;
   const toks = [...root.querySelectorAll<HTMLButtonElement>('.lu-p')];
   const card = root.querySelector<HTMLAnchorElement>('[data-lu-card]');
   const total = root.querySelector('[data-lu-total]');
@@ -22,10 +18,6 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
   let li = 0;
   let floor = [...D.l[0].slugs];
   let sel = D.l[0].focus || 0;
-  const xy = (i: number) => {
-    const s = toks[i].style;
-    return { x: (parseFloat(s.getPropertyValue('--x')) / 100) * vb.width, y: (parseFloat(s.getPropertyValue('--y')) / 100) * vb.height };
-  };
   const avatar = (x: P) => (x.i ? `/img/p/${x.i}-t.avif` : '/img/player.svg');
   const replay = (el: Element, cls: string) => { el.classList.toggle(cls, false); void (el as HTMLElement).offsetWidth; el.classList.toggle(cls, true); };
 
@@ -43,42 +35,13 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     total.textContent = short(v);
     if (share && D.payroll) share.textContent = `${((v / D.payroll) * 100).toFixed(1)}% of payroll`;
   };
-  // The pass: a lob from the current ball carrier to the new one, drawn over the floor.
-  let raf = 0;
-  const throwTo = (from: number, to: number) => {
-    const a = xy(from), b = xy(to);
-    const lift = Math.max(60, Math.hypot(b.x - a.x, b.y - a.y) * 0.45);
-    pass.setAttribute('d', `M${a.x} ${a.y - 34}Q${(a.x + b.x) / 2} ${Math.min(a.y, b.y) - 34 - lift} ${b.x} ${b.y - 34}`);
-    const len = pass.getTotalLength();
-    pass.style.strokeDasharray = `${len}`;
-    cancelAnimationFrame(raf);
-    if (calm || from === to) {
-      const p = pass.getPointAtLength(len);
-      ball.setAttribute('cx', String(p.x));
-      ball.setAttribute('cy', String(p.y));
-      pass.style.strokeDashoffset = String(len);
-      return;
-    }
-    const t0 = performance.now(), dur = 650;
-    const step = (t: number) => {
-      const k = Math.min(1, (t - t0) / dur), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
-      const p = pass.getPointAtLength(len * e);
-      ball.setAttribute('cx', p.x.toFixed(1));
-      ball.setAttribute('cy', p.y.toFixed(1));
-      pass.style.strokeDashoffset = String(len * (1 - e));
-      if (k < 1) raf = requestAnimationFrame(step);
-    };
-    raf = requestAnimationFrame(step);
-  };
   const select = (i: number) => {
-    const prev = sel;
     sel = i;
     toks.forEach((t, k) => { t.classList.toggle('on', k === i); t.setAttribute('aria-pressed', String(k === i)); });
     const x = D.p[floor[i]];
     if (!x) return;
     root.style.setProperty('--team', x.ac);
     fillCard(x);
-    throwTo(prev, i);
   };
   const paint = (i: number, slug: string, tag?: string) => {
     const x = D.p[slug], t = toks[i];
@@ -173,13 +136,12 @@ document.querySelectorAll<HTMLElement>('[data-lineup]').forEach((root) => {
     ends();
   }
 
-  // First view: the five jog on, then the ball drops to the top earner.
+  // First view: the five jog on.
   root.classList.add('ready');
   const io = new IntersectionObserver(([e]) => {
     if (!e.isIntersecting) return;
     io.disconnect();
     root.classList.add('in');
-    setTimeout(() => throwTo(sel, sel), calm ? 0 : 300);
   });
   io.observe(root);
 });

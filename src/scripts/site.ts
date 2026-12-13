@@ -4,9 +4,17 @@
 const root = document.documentElement;
 
 // ---------- Theme ----------
+// The page follows the device's light or dark setting, live, until the visitor picks the other one with the switch.
+// Picking the one the device already uses forgets the choice, so the page goes back to following the device.
+const sys = matchMedia('(prefers-color-scheme: light)');
+const stored = () => { try { return localStorage.getItem('theme'); } catch { return null; } };
+sys.addEventListener('change', () => { if (!stored()) root.dataset.theme = sys.matches ? 'light' : 'dark'; });
 document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
   const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-  const apply = () => { root.dataset.theme = next; try { localStorage.setItem('theme', next); } catch {} };
+  const apply = () => {
+    root.dataset.theme = next;
+    try { if (next === (sys.matches ? 'light' : 'dark')) localStorage.removeItem('theme'); else localStorage.setItem('theme', next); } catch {}
+  };
   const d = document as Document & { startViewTransition?: (cb: () => void) => unknown };
   if (d.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.startViewTransition(apply);
   else apply();

@@ -10,7 +10,7 @@
 .jump:hover .jump-n { background: var(--accent); color: var(--on-accent); }
 
 .lpanel { position: relative; overflow: hidden; isolation: isolate; border-radius: calc(var(--r-lg) + 6px); border: 1px solid var(--line-2); background: linear-gradient(160deg, color-mix(in oklch, var(--bg-3) 90%, transparent), color-mix(in oklch, var(--bg-2) 96%, transparent)); padding: clamp(22px, 2.4vw, 32px); box-shadow: 0 1px 0 rgb(255 255 255 / .05) inset, 0 40px 80px -40px rgb(0 0 0 / .7); }
-:root[data-theme="light"] .lpanel { box-shadow: 0 1px 0 #fff inset, 0 30px 60px -36px rgb(18 16 12 / .35); }
+:root[data-theme="light"] .lpanel { box-shadow: 0 1px 0 #fff inset, 0 30px 60px -36px rgb(10 10 12 / .26); }
 .lpanel::before { content: ""; position: absolute; z-index: -1; inset: -40% -30% auto auto; width: 80%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, var(--accent-soft), transparent); pointer-events: none; }
 .lpanel-k { font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 16px; }
 .lpanel-f { margin-top: 18px; font-size: .82rem; color: var(--ink-3); }

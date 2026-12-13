@@ -1,5 +1,6 @@
 /* NBA Salaries design system. One stylesheet, inlined into every page at build time.
-   Themes: dark "arena" (default) and light "paper", chosen by the visitor or their OS.
+   Themes: dark "arena" and a clean black-on-white light theme. The site follows the device's setting (dark when it
+   cannot tell); the switch in the header overrides it.
    Type: Archivo variable (wdth 62–100, wght 400–900), condensed for display, normal for reading. */
 
 @font-face { font-family: Archivo; src: url(/fonts/archivo-latin.woff2) format("woff2"); font-weight: 400 900; font-stretch: 62% 100%; font-display: swap; unicode-range: U+0000-00FF, U+2010-2027, U+2030-2033, U+2039-203A, U+2190-2193, U+2212, U+20AC, U+2122; }
@@ -31,14 +32,14 @@
 }
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #f3efe7; --bg-2: #fffdf9; --bg-3: #ebe6dc; --bg-4: #e2dccf;
-  --line: rgb(18 16 12 / .1); --line-2: rgb(18 16 12 / .18);
-  --ink: #111113; --ink-2: #47443e; --ink-3: #6b675f;
+  --bg: #ffffff; --bg-2: #f6f6f7; --bg-3: #ececee; --bg-4: #e1e1e5;
+  --line: rgb(10 10 12 / .09); --line-2: rgb(10 10 12 / .17);
+  --ink: #0a0a0b; --ink-2: #3c3c43; --ink-3: #5e5e68;
   --accent: #c2410c; --accent-ink: #a8370a; --accent-soft: rgb(194 65 12 / .1); --on-accent: #fff;
   --up: #0a6234; --down: #a82522; --up-soft: rgb(10 98 52 / .1); --down-soft: rgb(168 37 34 / .09);
   --team-ink: color-mix(in oklch, var(--team) 70%, var(--ink));
   --team-ink: oklch(from var(--team) clamp(.36, l, .5) max(c, .1) h);
-  --shadow: 0 1px 2px rgb(18 16 12 / .05), 0 18px 36px -22px rgb(18 16 12 / .35);
+  --shadow: 0 1px 2px rgb(10 10 12 / .05), 0 18px 36px -22px rgb(10 10 12 / .26);
 }
 
 /* --team-ink is worked out where --team is set, so cards and rows with their own team colour get their own ink. */
@@ -49,9 +50,14 @@
 * { margin: 0; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--hdr) + var(--band) + 56px); scrollbar-gutter: stable; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-/* Page wash: the accent (the team colour on team and player pages) glows down from the top of every page. */
-body::before { content: ""; position: absolute; inset: 0 0 auto; height: clamp(900px, 150vh, 1700px); z-index: -1; pointer-events: none; background: radial-gradient(75% 55% at 88% 0%, color-mix(in oklch, var(--team) 30%, transparent), transparent 72%), radial-gradient(60% 45% at 0% 14%, color-mix(in oklch, var(--team) 15%, transparent), transparent 70%); }
-:root[data-theme="light"] body::before { opacity: .65; }
+/* Page wash: the accent (the team colour on team and player pages) glows down from the top of every page. --glow lifts
+   the colour so a dark team colour reads as light rather than mud, and --glow-2 swings the hue a little for depth.
+   Every glow fades out through a mask, so there are no edges or seams anywhere. */
+:root { --glow: color-mix(in oklch, var(--team) 80%, #fff); --glow: oklch(from var(--team) clamp(.64, l, .76) max(c, .16) h); --glow-2: var(--glow); --glow-2: oklch(from var(--team) clamp(.56, l, .68) max(c, .15) calc(h - 38)); --wash: 1; }
+:root[data-theme="light"] { --glow: var(--team); --glow: oklch(from var(--team) clamp(.5, l, .62) max(c, .15) h); --glow-2: var(--glow); --glow-2: oklch(from var(--team) clamp(.5, l, .62) max(c, .14) calc(h - 38)); --wash: .45; }
+[style*="--team:"] { --glow: color-mix(in oklch, var(--team) 80%, #fff); --glow: oklch(from var(--team) clamp(.64, l, .76) max(c, .16) h); --glow-2: oklch(from var(--team) clamp(.56, l, .68) max(c, .15) calc(h - 38)); }
+:root[data-theme="light"] [style*="--team:"], :root[data-theme="light"][style*="--team:"] { --glow: var(--team); --glow: oklch(from var(--team) clamp(.5, l, .62) max(c, .15) h); --glow-2: oklch(from var(--team) clamp(.5, l, .62) max(c, .14) calc(h - 38)); }
+body::before { content: ""; position: absolute; inset: 0 0 auto; height: clamp(900px, 150vh, 1700px); z-index: -1; pointer-events: none; opacity: var(--wash); background: radial-gradient(70% 50% at 92% 0%, color-mix(in oklch, var(--glow) 26%, transparent), color-mix(in oklch, var(--glow) 9%, transparent) 45%, transparent 75%), radial-gradient(55% 40% at 0% 18%, color-mix(in oklch, var(--glow-2) 13%, transparent), transparent 72%); -webkit-mask-image: linear-gradient(#000 40%, transparent); mask-image: linear-gradient(#000 40%, transparent); }
 body { position: relative; isolation: isolate; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.6 var(--font); font-stretch: 100%; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; min-height: 100svh; display: flex; flex-direction: column; overflow-x: clip; }
 main { flex: 1; }
 img, svg, video, canvas, picture { display: block; max-width: 100%; }
@@ -78,10 +84,9 @@ table { border-collapse: collapse; width: 100%; }
 /* The hero's glow carries on down the page: each section picks up the accent (the team colour on team and player
    pages), alternating sides. */
 .sec { isolation: isolate; }
-.sec::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(55% 70% at 100% 0%, color-mix(in oklch, var(--team-ink, var(--team)) 24%, transparent), transparent 72%); }
-.sec:nth-of-type(even)::before { background: radial-gradient(55% 75% at 0% 40%, color-mix(in oklch, var(--team-ink, var(--team)) 20%, transparent), transparent 72%); }
-.sec:nth-of-type(3n)::before { background: radial-gradient(75% 60% at 50% 100%, color-mix(in oklch, var(--team-ink, var(--team)) 20%, transparent), transparent 72%); }
-:root[data-theme="light"] .sec::before { opacity: .75; }
+.sec::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: var(--wash); background: radial-gradient(50% 60% at 100% 30%, color-mix(in oklch, var(--glow) 13%, transparent), transparent 70%); -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent); }
+.sec:nth-of-type(even)::before { background: radial-gradient(50% 65% at 0% 50%, color-mix(in oklch, var(--glow-2) 11%, transparent), transparent 70%); }
+.sec:nth-of-type(3n)::before { background: radial-gradient(70% 55% at 50% 85%, color-mix(in oklch, var(--glow) 10%, transparent), transparent 70%); }
 .sec-tight { padding-block: clamp(36px, 5vw, 64px); }
 .sec-hd { display: grid; gap: 14px; margin-bottom: clamp(24px, 3vw, 40px); max-width: 860px; }
 .sec-hd.center { margin-inline: auto; text-align: center; justify-items: center; }
@@ -524,10 +529,10 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tmap-z .tmap-box svg { overflow: hidden; clip-path: inset(0 round var(--r-lg)); }
 .tm-land { fill: color-mix(in oklch, var(--ink) 5%, var(--bg-2)); }
 .tm-bord { fill: none; stroke: var(--line-2); stroke-linejoin: round; }
-:root[data-theme="light"] .tm-land { fill: #e3dbcb; stroke: rgb(18 16 12 / .16); stroke-width: 1; vector-effect: non-scaling-stroke; }
-:root[data-theme="light"] .tm-bord { stroke: rgb(255 253 249 / .95); }
+:root[data-theme="light"] .tm-land { fill: #e4e5e9; stroke: rgb(10 10 12 / .14); stroke-width: 1; vector-effect: non-scaling-stroke; }
+:root[data-theme="light"] .tm-bord { stroke: rgb(255 255 255 / .95); }
 :root[data-theme="light"] .tm-dot { fill: var(--ink-2); }
-:root[data-theme="light"] .tm-pin { background: #fff; border-color: rgb(18 16 12 / .1); box-shadow: 0 4px 10px -4px rgb(18 16 12 / .3); }
+:root[data-theme="light"] .tm-pin { background: #fff; border-color: rgb(10 10 12 / .1); box-shadow: 0 4px 10px -4px rgb(10 10 12 / .3); }
 .tm-ld { stroke: color-mix(in oklch, var(--ink) 40%, transparent); }
 .tm-dot { fill: var(--ink-3); }
 .tm-m { display: none; }
@@ -628,9 +633,11 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .tabs button[aria-selected="true"], .tabs button[aria-pressed="true"] { background: var(--bg-2); color: var(--ink); box-shadow: 0 2px 8px -2px rgb(0 0 0 / .4); }
 
 /* ---------- Court hero (Lineup.astro) ---------- */
-.lu { --floor-a: #16110d; --floor-b: #2a1d14; --line-c: rgb(255 255 255 / .5); position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+/* The floor: dark arena boards in the dark theme, pale grey boards in the light one; the key, centre circle and the
+   border outside the lines are painted in the selected player's team colour. */
+.lu { --floor-a: #0b0d11; --floor-b: #1b1f27; --plank: rgb(255 255 255 / .05); --apron: color-mix(in oklch, var(--team) 34%, #06070a); --paint: color-mix(in oklch, var(--team) 58%, transparent); --shine: rgb(255 255 255 / .11); --tint: .32; --line-c: rgb(255 255 255 / .86); position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .lu > * { min-width: 0; }
-:root[data-theme="light"] .lu { --floor-a: #e8cfa6; --floor-b: #d4a86f; --line-c: rgb(255 255 255 / .95); }
+:root[data-theme="light"] .lu { --floor-a: #d3d6dc; --floor-b: #eef0f3; --plank: rgb(10 10 12 / .055); --apron: color-mix(in oklch, var(--team) 78%, #fff); --paint: color-mix(in oklch, var(--team) 62%, transparent); --shine: rgb(255 255 255 / .75); --tint: .18; --line-c: #fff; }
 .lu-hd { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; position: relative; z-index: 2; margin-top: 14px; }
 .lu-sets { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
 .lu-more { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line-2); font-size: .86rem; font-weight: 700; color: var(--ink); transition: border-color .2s, transform .3s var(--spring); }
@@ -649,13 +656,17 @@ kbd { font: 600 .72rem/1 var(--font); padding: 4px 6px; border-radius: 5px; bord
 .lu-pager .icon-btn:disabled { opacity: .35; cursor: default; }
 .lu-court { position: relative; width: 100%; container-type: inline-size; }
 .lu-floor { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.lu-lines path { fill: none; stroke: var(--line-c); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
-.lu-paint { fill: color-mix(in oklch, var(--team) 50%, transparent); transition: fill .6s var(--ease); }
+.lu-fa { stop-color: var(--floor-a); } .lu-fb { stop-color: var(--floor-b); }
+.lu-ga { stop-color: var(--team); stop-opacity: var(--tint); } .lu-gb { stop-color: var(--team); stop-opacity: 0; }
+.lu-sa { stop-color: var(--shine); } .lu-sb { stop-color: var(--shine); stop-opacity: 0; }
+.lu-apron { fill: var(--apron); transition: fill .6s var(--ease); }
+.lu-planks { fill: none; stroke: var(--plank); stroke-width: 1; }
+.lu-lines path { fill: none; stroke: var(--line-c); stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+:root[data-theme="light"] .lu-lines path { stroke-width: 3.2; }
+.lu-paint { fill: var(--paint); transition: fill .6s var(--ease); }
 .lu-tint { transition: opacity .6s; }
 .lu-board { stroke: var(--line-c); stroke-width: 6; stroke-linecap: round; }
-.lu-rim { fill: none; stroke: var(--accent); stroke-width: 3; }
-.lu-pass { fill: none; stroke: rgb(255 255 255 / .55); stroke-width: 2.5; stroke-linecap: round; }
-.lu-ball { fill: var(--accent); stroke: #2a1205; stroke-width: 1.5; filter: drop-shadow(0 4px 4px rgb(0 0 0 / .45)); }
+.lu-rim { fill: none; stroke: var(--accent); stroke-width: 3.5; }
 .lu-p { --D: calc(clamp(46px, 15cqi, 96px) * var(--s)); position: absolute; left: var(--x); top: var(--y); width: var(--D); height: var(--D); translate: -50% -100%; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; transition: transform .45s var(--spring), opacity .35s var(--ease); transition-delay: var(--d, 0ms); -webkit-tap-highlight-color: transparent; }
 .lu-av { display: block; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 28%, color-mix(in oklch, var(--team) 80%, #fff 12%), color-mix(in oklch, var(--team) 55%, #000)); border: 3px solid color-mix(in oklch, var(--team) 60%, #fff 30%); box-shadow: 0 12px 22px -8px rgb(0 0 0 / .7); transition: transform .4s var(--spring), box-shadow .3s; }
 .lu-av img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }

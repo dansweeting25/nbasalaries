@@ -32,6 +32,13 @@ export const LINES = {
   board: poly([[22, 4], [28, 4]]),
   rim: poly(arc(HOOP[0], HOOP[1], 0.75, 0, 360, 24), true),
   ticks: [7, 8, 11, 14].map((v) => poly([[17, v], [16.4, v]]) + poly([[33, v], [33.6, v]])).join(''),
+  // Painted border outside the lines (behind the baseline and down both sidelines), clipped by the frame.
+  apron: poly([[-3, -5], [53, -5], [53, 47], [-3, 47]], true),
+  // Floorboards: a seam every 9 inches along the length of the court, and one staggered end joint per board.
+  planks: Array.from({ length: 66 }, (_, i) => {
+    const u = (i + 1) * 0.75, j = ((i * 37) % 41) + 3;
+    return poly([[u, 0], [u, 47]]) + poly([[u - 0.75, j], [u, j]]);
+  }).join(''),
 };
 // Five spots: a center on the baseline, a forward on the right block, wings wide on both sides and the point guard
 // up top. They are spread so no name label sits under another player from a 360px phone to a wide desktop.
