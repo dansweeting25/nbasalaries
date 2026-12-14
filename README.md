@@ -54,8 +54,9 @@ request goes straight to the static files. On staging it runs for everything, so
 - **Search.** `/?s=term`, `/page/N/?s=term` and `/search/term/` render results. `/wp-json/wp/v2/search` returns the
   same JSON as the WordPress REST API.
 - **Contact form.** `/api/forms` (and `/wp-admin/admin-ajax.php`) stores each submission in D1 (table
-  `submissions`). It emails the submission when email is set up: Cloudflare Email Sending, a `send_email` binding
-  named `EMAIL`, and the `FORM_TO` variable set in the dashboard. Turnstile is optional: set
+  `submissions`). It emails the submission through the `EMAIL` binding (`send_email` in `wrangler.jsonc`)
+  once `FORM_TO` is set in the dashboard. On the Workers Free plan that needs Email Routing enabled on nbasalaries.com and
+  FORM_TO set to a verified destination address; onboarding the domain to Email Sending lifts that limit. Turnstile is optional: set
   `PUBLIC_TURNSTILE_SITE_KEY` at build time and `TURNSTILE_SECRET` on the Worker.
 
 To read submissions:

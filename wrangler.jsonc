@@ -18,6 +18,10 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "nbasalaries", "database_id": "51016e02-7c34-45b1-8bdf-b83711eefccf", "migrations_dir": "migrations" }
   ],
+  // Contact form email (Cloudflare Email Service). Sends only once FORM_TO is set; FORM_TO must be a verified
+  // destination address in the account (Email Routing enabled on nbasalaries.com), or any address once the domain is
+  // onboarded to Email Sending.
+  "send_email": [{ "name": "EMAIL" }],
   // FORM_TO (where enquiries are emailed) and TURNSTILE_SECRET are set in the Cloudflare dashboard, not in git;
   // keep_vars stops a deploy from removing them.
   "keep_vars": true,
@@ -43,6 +47,8 @@
       "d1_databases": [
         { "binding": "DB", "database_name": "nbasalaries", "database_id": "51016e02-7c34-45b1-8bdf-b83711eefccf", "migrations_dir": "migrations" }
       ],
+      // Same binding so staging tests the production config. Staging has no FORM_TO, so it never emails.
+      "send_email": [{ "name": "EMAIL" }],
       "vars": {
         "SITE_URL": "https://nbasalaries.com",
         "SITE_NAME": "NBA Salaries",

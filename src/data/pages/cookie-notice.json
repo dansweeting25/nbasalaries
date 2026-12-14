@@ -111,7 +111,7 @@
  "blocks": [
   {
    "type": "html",
-   "html": "<p>Last updated 21 September 2026</p>"
+   "html": "<p>Last updated 14 December 2026</p>"
   },
   {
    "type": "h1",
@@ -119,7 +119,7 @@
   },
   {
    "type": "html",
-   "html": "<p>This notice lists every cookie nbasalaries.com sets, what each one is for and how long it lasts, along with the other domains your browser contacts. It sits alongside our Privacy Policy.</p>"
+   "html": "<p>This notice explains what nbasalaries.com stores in your browser, which other services your browser contacts when you use the site, and how to control both. It sits alongside our <a href=\"/privacy-policy/\">Privacy Policy</a>.</p>"
   },
   {
    "type": "h2",
@@ -128,16 +128,25 @@
   },
   {
    "type": "html",
-   "html": "<p>A cookie is a small text file a website asks your browser to store, so the site can recognise that browser on a later request. Some cookies are essential for a site to work. Others measure how a site is used, or support advertising. Under UK and EU rules a site may set strictly necessary cookies without asking, but needs your consent for anything else.</p><p>This site sets four cookies in total. None of them are advertising cookies, and none are set by a third party.</p>"
+   "html": "<p>A cookie is a small text file a website asks your browser to store, so the site can recognise that browser on a later request. Some cookies are essential for a site to work. Others measure how a site is used, or support advertising. Under UK and EU rules a site may store what is strictly necessary without asking, but needs your consent for anything else. The same rules cover other browser storage, such as local storage.</p><p>This site sets no cookies of its own. It stores one setting in your browser, and only if you ask it to.</p>"
   },
   {
    "type": "h2",
-   "text": "Cookies We Set",
+   "text": "What We Store in Your Browser",
    "id": null
   },
   {
    "type": "html",
-   "html": "<p>PHPSESSID</p><p>Keeps your browsing session together as you move between pages. Set by the web server.</p><p>Strictly necessary · Expires when you close your browser</p><p>breakdance_last_session_id</p><p>Identifies the current visit so the page builder does not count it twice.</p><p>Functional · Expires at the end of the session</p><p>breakdance_session_count</p><p>Counts how many separate visits your browser has made to the site.</p><p>Analytics · Expires after up to 1 year</p><p>breakdance_view_count</p><p>Counts how many pages your browser has viewed on the site.</p><p>Analytics · Expires after up to 1 year</p><p>The three beginning breakdance_ are set by Breakdance, the page builder this site is built with. They hold counts and a visit identifier, nothing else. They do not carry your name, your email address or anything you typed, they are not read by any third party, and they are not used to build a profile of you.</p>"
+   "html": "<p><strong>theme</strong></p><p>Remembers that you picked the light or dark theme with the switch in the header, so the next page opens in the colours you chose. It is kept in your browser&#8217;s local storage, not in a cookie, and it is never sent to us or anyone else. It is only created when you use the switch, and it is removed when you switch back to your device&#8217;s own setting.</p><p>Strictly necessary for the feature you asked for &middot; Kept until you clear it</p>"
+  },
+  {
+   "type": "h2",
+   "text": "Cookies Cloudflare May Set",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p>Cloudflare delivers and protects the site. If it needs to check that a request comes from a person rather than an automated attack, it can set a short-lived security cookie such as <strong>__cf_bm</strong> or <strong>cf_clearance</strong>. These are strictly necessary for security, hold no profile of you and expire within hours. Most visits never get one.</p><p>If the contact form shows a Cloudflare Turnstile check, it runs on the contact page only. Cloudflare uses it to tell people from bots and does not use it for advertising.</p>"
   },
   {
    "type": "h2",
@@ -146,7 +155,7 @@
   },
   {
    "type": "html",
-   "html": "<p>There is no advertising on this site, so there are no advertising cookies. We run no third party analytics product such as Google Analytics, so there is no analytics identifier shared with anyone. We use no social media pixels, no heatmap or session recording tools, and no fingerprinting.</p><p>Because there is no behavioural tracking, a Do Not Track or Global Privacy Control signal has nothing here to switch off.</p>"
+   "html": "<p>There is no advertising on this site, so there are no advertising cookies. We do not use Google Analytics or any other analytics product that sets cookies or identifies you. Visits are counted with Cloudflare Web Analytics, which works without cookies and without storing an identifier for you, and gives us totals rather than a record of any one reader. We use no social media pixels, no session recording and no fingerprinting.</p><p>Because there is no behavioural tracking, a Do Not Track or Global Privacy Control signal has nothing here to switch off.</p>"
   },
   {
    "type": "h2",
@@ -155,7 +164,7 @@
   },
   {
    "type": "html",
-   "html": "<p>Some files are served from other domains. Requesting a file from another domain reveals your IP address to it, whether or not a cookie is involved. None of these set a cookie on this site.</p><p>Cloudflare sits in front of the site to speed it up and protect it from abuse.</p><p>Google Fonts supplies the typefaces. Google receives the request.</p><p>unpkg supplies an open source animation library used for page effects.</p><p>cdn.nba.com supplies official team logos and player headshots.</p>"
+   "html": "<p>Everything on the page, including the fonts, team logos and player photos, is served from nbasalaries.com itself. Requesting a file from another domain reveals your IP address to it, so we keep that list short.</p><p>Cloudflare delivers the site and counts visits through cloudflareinsights.com.</p><p>challenges.cloudflare.com serves the contact form&#8217;s bot check, on the contact page only, when that check is switched on.</p>"
   },
   {
    "type": "h2",
@@ -164,7 +173,7 @@
   },
   {
    "type": "html",
-   "html": "<p>Every major browser lets you view, delete and block cookies by site, under a settings section usually called Privacy or Site Settings. Blocking the strictly necessary cookie may stop parts of the site working; blocking the three counters changes nothing you can see. Most browsers also offer a private mode that discards cookies when you close the window.</p><p>Everything published on this site is readable with cookies blocked entirely.</p>"
+   "html": "<p>Every major browser lets you view, delete and block cookies and other site data, under a settings section usually called Privacy or Site Settings. Clearing the site data for nbasalaries.com removes the theme setting, and the site then follows your device&#8217;s light or dark mode again. Most browsers also offer a private mode that discards everything when you close the window.</p><p>Everything published on this site is readable with cookies and site data blocked entirely.</p>"
   },
   {
    "type": "h2",
@@ -173,7 +182,7 @@
   },
   {
    "type": "html",
-   "html": "<p>This notice describes the site as it is today. We update it whenever the cookies on the site change, and change the date at the top.</p><p>Questions can go through the <a href=\"/contact/\">contact form</a>, and the wider picture is in our <a href=\"/privacy-policy/\">Privacy Policy</a>.</p>"
+   "html": "<p>This notice describes the site as it is today. We update it whenever what the site stores or contacts changes, and change the date at the top.</p><p>Questions can go through the <a href=\"/contact/\">contact form</a>, and the wider picture is in our <a href=\"/privacy-policy/\">Privacy Policy</a>.</p>"
   }
  ]
 }

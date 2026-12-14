@@ -410,7 +410,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The lowest standard NBA salary in 2026-27 is <strong>$1,357,763</strong>, the minimum for a player with no NBA experience. 11 players are on exactly that figure, including Alpha Diallo, Bogoljub Marković, and Bruce Thornton.</p><p>Two-way contracts pay even less: a flat $565,735, half the rookie minimum, for players who split time between the NBA and the G League. 90 players are on two-way deals this season.</p>"
+   "html": "<p>The lowest standard NBA salary in 2026-27 is <strong>$1,357,763</strong>, the minimum for a player with no NBA experience. 11 players are on exactly that figure, including Alpha Diallo, Bogoljub Marković, and Bruce Thornton.</p><p>Two-way contracts pay even less: $678,882 for a full season, half the rookie minimum, for players who split time between the NBA and the G League. Players signed partway through the season get a prorated share. 90 players are on two-way deals this season.</p>"
   },
   {
    "type": "bars",
@@ -557,7 +557,7 @@
     {
      "type": "faq",
      "q": "What Is the NBA Minimum Salary?",
-     "a": "<p>For 2026-27, the minimum salary for a player with no NBA experience is $1,357,763. The minimum rises with years of service, so veterans on minimum deals earn more. Two-way contracts pay a flat $565,735.</p>"
+     "a": "<p>For 2026-27, the minimum salary for a player with no NBA experience is $1,357,763. The minimum rises with years of service, so veterans on minimum deals earn more. Two-way contracts pay $678,882 for a full season, half the rookie minimum.</p>"
     },
     {
      "type": "faq",
