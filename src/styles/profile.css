@@ -378,7 +378,7 @@
 .why-l li:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .why-n { font-family: var(--display); font-stretch: 62%; font-weight: 900; font-size: 2.2rem; line-height: 1; color: var(--team-ink); }
 .why-l p { color: var(--ink-2); line-height: 1.55; }
-.why-close { padding: 16px 20px; border-left: 3px solid var(--team-ink); background: color-mix(in oklch, var(--team) 7%, transparent); border-radius: 0 var(--r) var(--r) 0; color: var(--ink); font-weight: 600; line-height: 1.55; }
+.why-close { padding: 16px 20px; background: color-mix(in oklch, var(--team) 8%, transparent); border-radius: var(--r); color: var(--ink); font-weight: 600; line-height: 1.55; }
 .why-close a, .why-l a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--team-ink); text-underline-offset: 3px; }
 
 /* Methodology: a notes card with the figure key, the text shown rather than folded away. */
