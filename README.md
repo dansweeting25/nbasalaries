@@ -67,9 +67,13 @@ npx wrangler d1 execute nbasalaries --remote --command "select * from submission
 
 ## Analytics
 
-No Google Analytics. Cloudflare Web Analytics (cookieless, added by Cloudflare at the edge) counts visits. Microsoft
-Clarity loads only once `PUBLIC_CLARITY_ID` is set, as a GitHub Actions variable or in `.env`, and waits for the first
-scroll, tap or keypress, or 6 seconds, so it never slows down the first paint.
+Google Analytics 4 (`G-QPK9L46XZ6`, the same property the WordPress site used) and, once `PUBLIC_CLARITY_ID` is set as
+a GitHub Actions variable or in `.env`, Microsoft Clarity. Both run on nbasalaries.com only, never on staging or previews,
+and wait for the first scroll, tap, keypress or pointer move, or 6 seconds, so they never slow down the first paint.
+Google Consent Mode keeps Analytics cookieless in the UK, the EU, Iceland, Liechtenstein, Norway and Switzerland, where
+the site would otherwise need a consent banner, and turns its advertising signals off everywhere. The cookie notice and
+privacy policy describe exactly this; change them if the setup changes. Cloudflare Web Analytics is also on, added by
+Cloudflare at the edge for browser requests (curl without an HTML Accept header won't see it), and sets no cookies.
 
 ## For AI assistants
 

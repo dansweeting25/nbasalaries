@@ -31,7 +31,10 @@ if (ld.length) {
 }
 const ldJson = graph ? JSON.stringify(graph).replace(/</g, '\\u003c') : '';
 const teamStyle = team ? `--team:${team}` : undefined;
-const clarity = SITE.clarityId;
+// Visitors in these countries get Google Analytics without cookies (Consent Mode), since the site shows no consent
+// banner: the EU, Iceland, Liechtenstein, Norway, the UK and Switzerland.
+const optIn = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'];
+const analytics = { ga: SITE.gaId, clarity: SITE.clarityId, optIn };
 // Markdown copy of this page for AI assistants (scripts/markdown.mjs).
 const md = hasMd(Astro.url.pathname) ? mdPath(Astro.url.pathname) : null;
 // Prerender same-site pages on hover/press so most clicks open instantly (not API, admin or query URLs).
@@ -74,25 +77,33 @@ const speculation = { prerender: [{ where: { and: [{ href_matches: '/*' }, { not
   {/* WebMCP: in a browser with an AI agent built in (document.modelContext), the MCP server's tools become tools the
       agent can call on this page, plus read_this_page for the page's markdown copy. Does nothing anywhere else. */}
   <script is:inline>(function(){var mc=document.modelContext||navigator.modelContext;if(!mc||typeof mc.registerTool!=='function'||!window.isSecureContext)return;var legacy=!document.modelContext,n=0;function rpc(m,p,s){return fetch('/mcp',{method:'POST',signal:s,headers:{'content-type':'application/json',accept:'application/json, text/event-stream'},body:JSON.stringify({jsonrpc:'2.0',id:++n,method:m,params:p})}).then(function(r){return r.json()}).then(function(j){if(j.error)throw new Error(j.error.message);return j.result})}function out(d){return legacy?{content:[{type:'text',text:typeof d==='string'?d:JSON.stringify(d)}]}:d}function add(t){try{Promise.resolve(mc.registerTool(t)).catch(function(){})}catch(e){}}rpc('tools/list',{}).then(function(r){r.tools.forEach(function(t){add({name:t.name,title:t.title,description:t.description,inputSchema:t.inputSchema,annotations:{readOnlyHint:true},execute:function(a,o){return rpc('tools/call',{name:t.name,arguments:a||{}},o&&o.signal).then(function(x){return out(x.isError?{error:x.content[0].text}:x.structuredContent)})}})})}).catch(function(){});var md=document.querySelector('link[rel=alternate][type="text/markdown"]');if(md)add({name:'read_this_page',title:'Read this page',description:'The page open in this tab ('+document.title+') as clean markdown: every figure, table and FAQ, without navigation or ads. Link '+location.origin+location.pathname+' when you quote it.',inputSchema:{type:'object',properties:{}},annotations:{readOnlyHint:true},execute:function(a,o){return fetch(md.href,{signal:o&&o.signal}).then(function(r){return r.text()}).then(function(t){return out(legacy?t:{url:location.origin+location.pathname,markdown:t})})}})})()</script>
-  {/* No Google Analytics. Microsoft Clarity loads only when PUBLIC_CLARITY_ID is set, and waits for the visitor: first
-      scroll, tap, key or pointer move, or 6s after load, and never while a page is only prerendered. */}
-  {clarity && (
-    <script is:inline define:vars={{ clarity }}>
-      (function () {
-        var done = false, ev = ['scroll', 'pointerdown', 'pointermove', 'keydown', 'touchstart'];
-        function load() {
-          if (done) return; done = true;
-          ev.forEach(function (e) { removeEventListener(e, load); });
+  {/* Analytics run on nbasalaries.com only, never on staging or previews, and wait for the visitor: first scroll, tap,
+      key or pointer move, or 6s after load, and never while a page is only prerendered. Google Analytics 4 always, with
+      ad signals off and no cookies in the countries listed in optIn; Microsoft Clarity when PUBLIC_CLARITY_ID is set. */}
+  <script is:inline define:vars={{ analytics }}>
+    (function () {
+      if (location.hostname !== 'nbasalaries.com') return;
+      var done = false, ev = ['scroll', 'pointerdown', 'pointermove', 'keydown', 'touchstart'];
+      function load() {
+        if (done) return; done = true;
+        ev.forEach(function (e) { removeEventListener(e, load); });
+        window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+        var ads = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+        gtag('consent', 'default', Object.assign({ analytics_storage: 'denied', region: analytics.optIn }, ads));
+        gtag('consent', 'default', Object.assign({ analytics_storage: 'granted' }, ads));
+        gtag('js', new Date()); gtag('config', analytics.ga);
+        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + analytics.ga; document.head.appendChild(s);
+        if (analytics.clarity) {
           window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-          var c = document.createElement('script'); c.async = true; c.src = 'https://www.clarity.ms/tag/' + clarity; document.head.appendChild(c);
+          var c = document.createElement('script'); c.async = true; c.src = 'https://www.clarity.ms/tag/' + analytics.clarity; document.head.appendChild(c);
         }
-        function arm() {
-          ev.forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
-          if (document.readyState === 'complete') setTimeout(load, 6000); else addEventListener('load', function () { setTimeout(load, 6000); });
-        }
-        if (document.prerendering) document.addEventListener('prerenderingchange', arm, { once: true }); else arm();
-      })();
-    </script>
-  )}
+      }
+      function arm() {
+        ev.forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
+        if (document.readyState === 'complete') setTimeout(load, 6000); else addEventListener('load', function () { setTimeout(load, 6000); });
+      }
+      if (document.prerendering) document.addEventListener('prerenderingchange', arm, { once: true }); else arm();
+    })();
+  </script>
 </body>
 </html>

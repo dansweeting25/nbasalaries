@@ -111,7 +111,7 @@
  "blocks": [
   {
    "type": "html",
-   "html": "<p>Last updated 14 December 2026</p>"
+   "html": "<p>Last updated 23 December 2026</p>"
   },
   {
    "type": "h1",
@@ -128,7 +128,7 @@
   },
   {
    "type": "html",
-   "html": "<p>There are no accounts, no newsletter and no paywall. We run no advertising, and visits are counted without cookies. Unless you write to us, the only record of your visit is a short-lived security log and an anonymous visit count. Nothing on this site is behind a form.</p>"
+   "html": "<p>There are no accounts, no newsletter and no paywall. We run no advertising. Visits are counted with Google Analytics. Unless you write to us, the only record of your visit is a short-lived security log and the Google Analytics count. Nothing on this site is behind a form.</p>"
   },
   {
    "type": "h2",
@@ -146,7 +146,7 @@
   },
   {
    "type": "html",
-   "html": "<h3>When You Use the Contact Form</h3><p>The contact form asks for your name, your email address, the subject of your enquiry, an optional link to a relevant page, and your message. We collect these so we can read and reply to what you sent. Submissions are stored in the site database and are also sent to the site owner by email. Our lawful basis is legitimate interest: you contacted us and we need the information to respond.</p><p>If your message concerns a correction to our data, we may keep it as part of our editorial record so we can show why a figure changed.</p><h3>When You Browse the Site</h3><p>Cloudflare, which hosts and delivers the site, records standard request information, including your IP address, browser type, the pages you request and the time of the request. This keeps the site running, helps diagnose faults and defends against abuse and automated attacks. The lawful basis is our legitimate interest in the security and reliability of the service. These logs are not used to build a profile of you.</p><p>We count visits with Cloudflare Web Analytics. It works without cookies, stores no identifier for you, and gives us aggregate figures such as page views and referring sites, not a record of individual readers.</p><h3>What We Do Not Collect</h3><p>We run no advertising and no analytics product that tracks individual readers. We do not ask for or store payment details. We operate no user accounts and no newsletter. We do not ask for your date of birth, we build no profiles of individual readers, and we make no attempt to identify you by name from your browsing.</p>"
+   "html": "<h3>When You Use the Contact Form</h3><p>The contact form asks for your name, your email address, the subject of your enquiry, an optional link to a relevant page, and your message. We collect these so we can read and reply to what you sent. Submissions are stored in the site database and are also sent to the site owner by email. Our lawful basis is legitimate interest: you contacted us and we need the information to respond.</p><p>If your message concerns a correction to our data, we may keep it as part of our editorial record so we can show why a figure changed.</p><h3>When You Browse the Site</h3><p>Cloudflare, which hosts and delivers the site, records standard request information, including your IP address, browser type, the pages you request and the time of the request. This keeps the site running, helps diagnose faults and defends against abuse and automated attacks. The lawful basis is our legitimate interest in the security and reliability of the service. These logs are not used to build a profile of you.</p><p>We count visits with Google Analytics 4. It records the pages you read, how you arrived, your approximate location, and your device and browser, so we can see what readers use and improve it. Google shortens IP addresses before storing them, and its advertising features are switched off. Outside the UK, the EU, Iceland, Liechtenstein, Norway and Switzerland it sets a cookie with a random identifier, and our lawful basis is legitimate interest in understanding how the site is used. Inside those countries it runs without cookies. Cloudflare Web Analytics also counts visits, without cookies or any identifier for you. Google keeps the detailed data for at most 14 months.</p><h3>What We Do Not Collect</h3><p>We run no advertising. We do not ask for or store payment details. We operate no user accounts and no newsletter. We do not ask for your date of birth, we build no profiles of individual readers, and we make no attempt to identify you by name from your browsing.</p>"
   },
   {
    "type": "h2",
@@ -155,7 +155,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The site sets no cookies of its own. It stores one setting in your browser, your light or dark theme choice, and only if you use the switch. Cloudflare may set a short-lived security cookie if it needs to check for automated traffic. There are no advertising cookies and no analytics cookies. Details are on our <a href=\"/cookie-notice/\">Cookie Notice</a>.</p><p>We run no behavioural tracking, so a Do Not Track or Global Privacy Control signal has nothing here to switch off.</p>"
+   "html": "<p>Google Analytics sets two cookies, except for visitors in the UK, the EU, Iceland, Liechtenstein, Norway and Switzerland. The site also stores one setting in your browser, your light or dark theme choice, and only if you use the switch. Cloudflare may set a short-lived security cookie if it needs to check for automated traffic. There are no advertising cookies. Details, and how to opt out, are on our <a href=\"/cookie-notice/\">Cookie Notice</a>.</p>"
   },
   {
    "type": "h2",
@@ -164,7 +164,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The services below necessarily receive your IP address, because your browser requests the site from them.</p><p>Cloudflare hosts, delivers and protects the site and counts visits, processing requests on our behalf. Fonts, logos and photos are all served from our own domain, so no font, image or script provider receives your request.</p><p>If the contact form&#8217;s bot check is switched on, Cloudflare Turnstile runs on the contact page.</p><p>Contact form messages are emailed to the site owner through Cloudflare&#8217;s email service.</p><p>Cloudflare receives the technical information any web server receives when it serves a file. They are not given your contact form submission, and we pass them nothing about you beyond the request itself. We do not sell personal data and we do not share it for advertising.</p>"
+   "html": "<p>The services below necessarily receive your IP address, because your browser requests the site from them.</p><p>Cloudflare hosts, delivers and protects the site and counts visits, processing requests on our behalf. Google receives the visit information described above through Google Analytics, as our processor. Fonts, logos and photos are all served from our own domain, so no font or image provider receives your request.</p><p>If the contact form&#8217;s bot check is switched on, Cloudflare Turnstile runs on the contact page.</p><p>Contact form messages are emailed to the site owner through Cloudflare&#8217;s email service.</p><p>Neither Cloudflare nor Google is given your contact form submission. We do not sell personal data and we do not share it for advertising.</p>"
   },
   {
    "type": "h2",
@@ -173,7 +173,7 @@
   },
   {
    "type": "html",
-   "html": "<p>Contact form submissions are kept for as long as they are useful to answer your enquiry and to maintain our correction record, and are reviewed periodically. Server and security logs are retained on a short rolling basis by Cloudflare. The theme setting stays in your browser until you clear it, as set out in the Cookie Notice.</p><h3>Where Your Data Is Held</h3><p>The site is served from Cloudflare&#8217;s global network, so a request is usually handled at a data centre near you and may be processed in the United States or elsewhere. Contact form submissions are stored in a Cloudflare database. Where personal data moves outside the UK or EEA, that transfer relies on the safeguards those providers have in place, including standard contractual clauses and, where applicable, certification under the EU-US and UK-US Data Privacy Framework.</p>"
+   "html": "<p>Contact form submissions are kept for as long as they are useful to answer your enquiry and to maintain our correction record, and are reviewed periodically. Server and security logs are retained on a short rolling basis by Cloudflare. Google keeps detailed Google Analytics data for at most 14 months. The theme setting stays in your browser until you clear it, as set out in the Cookie Notice.</p><h3>Where Your Data Is Held</h3><p>The site is served from Cloudflare&#8217;s global network, so a request is usually handled at a data centre near you and may be processed in the United States or elsewhere. Contact form submissions are stored in a Cloudflare database. Google Analytics data is processed by Google, mainly in the United States. Where personal data moves outside the UK or EEA, that transfer relies on the safeguards those providers have in place, including standard contractual clauses and, where applicable, certification under the EU-US and UK-US Data Privacy Framework.</p>"
   },
   {
    "type": "h2",

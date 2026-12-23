@@ -111,7 +111,7 @@
  "blocks": [
   {
    "type": "html",
-   "html": "<p>Last updated 14 December 2026</p>"
+   "html": "<p>Last updated 23 December 2026</p>"
   },
   {
    "type": "h1",
@@ -128,7 +128,7 @@
   },
   {
    "type": "html",
-   "html": "<p>A cookie is a small text file a website asks your browser to store, so the site can recognise that browser on a later request. Some cookies are essential for a site to work. Others measure how a site is used, or support advertising. Under UK and EU rules a site may store what is strictly necessary without asking, but needs your consent for anything else. The same rules cover other browser storage, such as local storage.</p><p>This site sets no cookies of its own. It stores one setting in your browser, and only if you ask it to.</p>"
+   "html": "<p>A cookie is a small text file a website asks your browser to store, so the site can recognise that browser on a later request. Some cookies are essential for a site to work. Others measure how a site is used, or support advertising. Under UK and EU rules a site may store what is strictly necessary without asking, but needs your consent for anything else. The same rules cover other browser storage, such as local storage.</p><p>This site uses Google Analytics to count visits. Outside the UK, the EU, Iceland, Liechtenstein, Norway and Switzerland, Google Analytics sets the cookies listed below. Inside those countries it runs without cookies. The site also stores one setting in your browser, and only if you ask it to.</p>"
   },
   {
    "type": "h2",
@@ -138,6 +138,15 @@
   {
    "type": "html",
    "html": "<p><strong>theme</strong></p><p>Remembers that you picked the light or dark theme with the switch in the header, so the next page opens in the colours you chose. It is kept in your browser&#8217;s local storage, not in a cookie, and it is never sent to us or anyone else. It is only created when you use the switch, and it is removed when you switch back to your device&#8217;s own setting.</p><p>Strictly necessary for the feature you asked for &middot; Kept until you clear it</p>"
+  },
+  {
+   "type": "h2",
+   "text": "Google Analytics Cookies",
+   "id": null
+  },
+  {
+   "type": "html",
+   "html": "<p><strong>_ga</strong> and <strong>_ga_QPK9L46XZ6</strong></p><p>Set by Google Analytics so it can tell a returning browser from a new one and count visits, pages read and how readers arrived. They hold a random number, not your name or email address. Google&#8217;s advertising features are switched off, so nothing is used to show you ads.</p><p>Not set for visitors in the UK, the EU, Iceland, Liechtenstein, Norway or Switzerland, where Google Analytics counts the visit without cookies &middot; Elsewhere, kept for up to two years</p>"
   },
   {
    "type": "h2",
@@ -155,7 +164,7 @@
   },
   {
    "type": "html",
-   "html": "<p>There is no advertising on this site, so there are no advertising cookies. We do not use Google Analytics or any other analytics product that sets cookies or identifies you. Visits are counted with Cloudflare Web Analytics, which works without cookies and without storing an identifier for you, and gives us totals rather than a record of any one reader. We use no social media pixels, no session recording and no fingerprinting.</p><p>Because there is no behavioural tracking, a Do Not Track or Global Privacy Control signal has nothing here to switch off.</p>"
+   "html": "<p>There is no advertising on this site, so there are no advertising cookies. Google Analytics&#8217; advertising features are switched off. Visits are also counted with Cloudflare Web Analytics, which sets no cookies and stores no identifier for you. We use no social media pixels, no session recording and no fingerprinting.</p><p>To stop Google Analytics counting your visits, block cookies and site data for nbasalaries.com in your browser, use a content blocker, or install Google&#8217;s opt-out add-on from tools.google.com/dlpage/gaoptout.</p>"
   },
   {
    "type": "h2",
@@ -164,7 +173,7 @@
   },
   {
    "type": "html",
-   "html": "<p>Everything on the page, including the fonts, team logos and player photos, is served from nbasalaries.com itself. Requesting a file from another domain reveals your IP address to it, so we keep that list short.</p><p>Cloudflare delivers the site and counts visits through cloudflareinsights.com.</p><p>challenges.cloudflare.com serves the contact form&#8217;s bot check, on the contact page only, when that check is switched on.</p>"
+   "html": "<p>Everything on the page, including the fonts, team logos and player photos, is served from nbasalaries.com itself. Requesting a file from another domain reveals your IP address to it, so we keep that list short.</p><p>Cloudflare delivers the site and counts visits through cloudflareinsights.com. googletagmanager.com and google-analytics.com receive the Google Analytics script and visit count, a few seconds after the page opens.</p><p>challenges.cloudflare.com serves the contact form&#8217;s bot check, on the contact page only, when that check is switched on.</p>"
   },
   {
    "type": "h2",
@@ -173,7 +182,7 @@
   },
   {
    "type": "html",
-   "html": "<p>Every major browser lets you view, delete and block cookies and other site data, under a settings section usually called Privacy or Site Settings. Clearing the site data for nbasalaries.com removes the theme setting, and the site then follows your device&#8217;s light or dark mode again. Most browsers also offer a private mode that discards everything when you close the window.</p><p>Everything published on this site is readable with cookies and site data blocked entirely.</p>"
+   "html": "<p>Every major browser lets you view, delete and block cookies and other site data, under a settings section usually called Privacy or Site Settings. Clearing the site data for nbasalaries.com removes the Google Analytics cookies and the theme setting, and the site then follows your device&#8217;s light or dark mode again. Most browsers also offer a private mode that discards everything when you close the window.</p><p>Everything published on this site is readable with cookies and site data blocked entirely.</p>"
   },
   {
    "type": "h2",
