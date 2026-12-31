@@ -833,7 +833,7 @@
     "dir": "up"
    },
    "age": "31",
-   "through": "2027-28",
+   "through": "2030-31",
    "option": "PO",
    "career": "$343.40M",
    "details": [
@@ -888,15 +888,15 @@
     },
     {
      "k": "Contract Through",
-     "v": "2027-28"
+     "v": "2030-31"
     },
     {
      "k": "Option",
-     "v": "2027-28: Player Option (deadline 6/29/27)"
+     "v": "2030-31: Player Option (deadline 6/29/30)"
     },
     {
      "k": "Free Agency",
-     "v": "2028"
+     "v": "2031"
     },
     {
      "k": "Career Earnings",
@@ -3845,11 +3845,11 @@
    "pos": "F",
    "posShort": "F",
    "nba": "1629008",
-   "accent": "#000000",
-   "team": "brooklyn-nets",
-   "tid": 947,
-   "conference": "Eastern",
-   "division": "Atlantic",
+   "accent": "#0C2340",
+   "team": "new-orleans-pelicans",
+   "tid": 1144,
+   "conference": "Western",
+   "division": "Southwest",
    "salary": 40806150,
    "change": 2473100,
    "changeChip": {
@@ -4855,11 +4855,11 @@
    "pos": "G",
    "posShort": "G",
    "nba": "1630224",
-   "accent": "#1D1160",
-   "team": "phoenix-suns",
-   "tid": 1149,
+   "accent": "#0C2340",
+   "team": "new-orleans-pelicans",
+   "tid": 1144,
    "conference": "Western",
-   "division": "Pacific",
+   "division": "Southwest",
    "salary": 36000000,
    "change": 2415501,
    "changeChip": {
@@ -5259,11 +5259,11 @@
    "pos": "G",
    "posShort": "G",
    "nba": "1629673",
-   "accent": "#0C2340",
-   "team": "new-orleans-pelicans",
-   "tid": 1144,
-   "conference": "Western",
-   "division": "Southwest",
+   "accent": "#000000",
+   "team": "brooklyn-nets",
+   "tid": 947,
+   "conference": "Eastern",
+   "division": "Atlantic",
    "salary": 34044642,
    "change": 2196427,
    "changeChip": {
@@ -5865,11 +5865,11 @@
    "pos": "F",
    "posShort": "F",
    "nba": "203932",
-   "accent": "#0E2240",
-   "team": "denver-nuggets",
-   "tid": 989,
+   "accent": "#C8102E",
+   "team": "los-angeles-clippers",
+   "tid": 1125,
    "conference": "Western",
-   "division": "Northwest",
+   "division": "Pacific",
    "salary": 31978037,
    "change": 9136582,
    "changeChip": {
@@ -6471,11 +6471,11 @@
    "pos": "G",
    "posShort": "G",
    "nba": "1627749",
-   "accent": "#0C2340",
-   "team": "new-orleans-pelicans",
-   "tid": 1144,
+   "accent": "#1D1160",
+   "team": "phoenix-suns",
+   "tid": 1149,
    "conference": "Western",
-   "division": "Southwest",
+   "division": "Pacific",
    "salary": 28767536,
    "change": -2033567,
    "changeChip": {
@@ -6976,11 +6976,11 @@
    "pos": "F",
    "posShort": "F",
    "nba": "1630530",
-   "accent": "#0C2340",
-   "team": "new-orleans-pelicans",
-   "tid": 1144,
-   "conference": "Western",
-   "division": "Southwest",
+   "accent": "#000000",
+   "team": "brooklyn-nets",
+   "tid": 947,
+   "conference": "Eastern",
+   "division": "Atlantic",
    "salary": 27000000,
    "change": 2000000,
    "changeChip": {
@@ -11521,11 +11521,11 @@
    "pos": "G",
    "posShort": "G",
    "nba": "1629611",
-   "accent": "#000000",
-   "team": "brooklyn-nets",
-   "tid": 947,
-   "conference": "Eastern",
-   "division": "Atlantic",
+   "accent": "#0C2340",
+   "team": "new-orleans-pelicans",
+   "tid": 1144,
+   "conference": "Western",
+   "division": "Southwest",
    "salary": 15500000,
    "change": 0,
    "changeChip": {
@@ -11715,107 +11715,6 @@
     }
    ],
    "nameHtml": "Julian| Champagnie"
-  },
-  {
-   "id": 1302,
-   "slug": "gary-trent-jr",
-   "name": "Gary Trent Jr.",
-   "pos": "G",
-   "posShort": "G",
-   "nba": "1629018",
-   "accent": "#00471B",
-   "team": "milwaukee-bucks",
-   "tid": 1142,
-   "conference": "Eastern",
-   "division": "Central",
-   "salary": 15200000,
-   "change": 11502895,
-   "changeChip": {
-    "text": "+$11.50M",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "9.21%",
-   "capChip": {
-    "text": "+6.82 pp",
-    "dir": "up"
-   },
-   "age": "27",
-   "through": "2029-30",
-   "option": "",
-   "career": "$76.97M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$15,200,000",
-     "ch": {
-      "text": "+$11.50M",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "$3,697,105"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "9.21%",
-     "ch": {
-      "text": "+6.82 pp",
-      "dir": "up"
-     }
-    },
-    {
-     "k": "Age",
-     "v": "27"
-    },
-    {
-     "k": "Position",
-     "v": "Guard"
-    },
-    {
-     "k": "Height",
-     "v": "6-5"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$64,000,000"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "$64,000,000"
-    },
-    {
-     "k": "Contract Type",
-     "v": "Free Agent"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2029-30"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2030"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$76,968,801"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$30,790,000"
-    }
-   ],
-   "nameHtml": "Gary| Trent Jr."
   },
   {
    "id": 971,
@@ -13534,11 +13433,11 @@
    "pos": "F",
    "posShort": "F",
    "nba": "1629060",
-   "accent": "#C8102E",
-   "team": "los-angeles-clippers",
-   "tid": 1125,
+   "accent": "#0E2240",
+   "team": "denver-nuggets",
+   "tid": 989,
    "conference": "Western",
-   "division": "Pacific",
+   "division": "Northwest",
    "salary": 14000000,
    "change": -4259259,
    "changeChip": {
@@ -16839,11 +16738,11 @@
    "pos": "F",
    "posShort": "F",
    "nba": "1627884",
-   "accent": "#C8102E",
-   "team": "los-angeles-clippers",
-   "tid": 1125,
+   "accent": "#0E2240",
+   "team": "denver-nuggets",
+   "tid": 989,
    "conference": "Western",
-   "division": "Pacific",
+   "division": "Northwest",
    "salary": 10476190,
    "change": 476190,
    "changeChip": {
@@ -20643,107 +20542,6 @@
    "nameHtml": "Taylor| Hendricks"
   },
   {
-   "id": 1342,
-   "slug": "bennedict-mathurin",
-   "name": "Bennedict Mathurin",
-   "pos": "G",
-   "posShort": "G",
-   "nba": "1631097",
-   "accent": "#0C2340",
-   "team": "new-orleans-pelicans",
-   "tid": 1144,
-   "conference": "Western",
-   "division": "Southwest",
-   "salary": 7804878,
-   "change": -1382695,
-   "changeChip": {
-    "text": "−$1.38M",
-    "dir": "down",
-    "title": "vs 2025-26"
-   },
-   "cap": "4.73%",
-   "capChip": {
-    "text": "−1.21 pp",
-    "dir": "down"
-   },
-   "age": "24",
-   "through": "2027-28",
-   "option": "PO",
-   "career": "$37.74M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$7,804,878",
-     "ch": {
-      "text": "−$1.38M",
-      "dir": "down",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "$9,187,573"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "4.73%",
-     "ch": {
-      "text": "−1.21 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Age",
-     "v": "24"
-    },
-    {
-     "k": "Position",
-     "v": "Guard"
-    },
-    {
-     "k": "Height",
-     "v": "6-5"
-    },
-    {
-     "k": "Nationality",
-     "v": "Canada"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$16,000,000"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "$16,000,000"
-    },
-    {
-     "k": "Contract Type",
-     "v": "Free Agent"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2027-28"
-    },
-    {
-     "k": "Option",
-     "v": "2027-28: Player Option (deadline 6/29/27)"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2028"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$37,741,051"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$15,100,000"
-    }
-   ],
-   "nameHtml": "Bennedict| Mathurin"
-  },
-  {
    "id": 1374,
    "slug": "jaylin-williams",
    "name": "Jaylin Williams",
@@ -21148,17 +20946,118 @@
    "nameHtml": "Donovan| Clingan"
   },
   {
+   "id": 1342,
+   "slug": "bennedict-mathurin",
+   "name": "Bennedict Mathurin",
+   "pos": "G",
+   "posShort": "G",
+   "nba": "1631097",
+   "accent": "#0C2340",
+   "team": "new-orleans-pelicans",
+   "tid": 1144,
+   "conference": "Western",
+   "division": "Southwest",
+   "salary": 7500000,
+   "change": -1687573,
+   "changeChip": {
+    "text": "−$1.69M",
+    "dir": "down",
+    "title": "vs 2025-26"
+   },
+   "cap": "4.55%",
+   "capChip": {
+    "text": "−1.39 pp",
+    "dir": "down"
+   },
+   "age": "24",
+   "through": "2027-28",
+   "option": "PO",
+   "career": "$37.44M",
+   "details": [
+    {
+     "k": "Salary 2026-27",
+     "v": "$7,500,000",
+     "ch": {
+      "text": "−$1.69M",
+      "dir": "down",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Salary 2025-26",
+     "v": "$9,187,573"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "4.55%",
+     "ch": {
+      "text": "−1.39 pp",
+      "dir": "down"
+     }
+    },
+    {
+     "k": "Age",
+     "v": "24"
+    },
+    {
+     "k": "Position",
+     "v": "Guard"
+    },
+    {
+     "k": "Height",
+     "v": "6-5"
+    },
+    {
+     "k": "Nationality",
+     "v": "Canada"
+    },
+    {
+     "k": "Contract Value",
+     "v": "$15,375,000"
+    },
+    {
+     "k": "Guaranteed",
+     "v": "$15,375,000"
+    },
+    {
+     "k": "Contract Type",
+     "v": "Free Agent"
+    },
+    {
+     "k": "Contract Through",
+     "v": "2027-28"
+    },
+    {
+     "k": "Option",
+     "v": "2027-28: Player Option (deadline 6/29/27)"
+    },
+    {
+     "k": "Free Agency",
+     "v": "2028"
+    },
+    {
+     "k": "Career Earnings",
+     "v": "$37,436,173"
+    },
+    {
+     "k": "Net Worth",
+     "v": "$14,970,000"
+    }
+   ],
+   "nameHtml": "Bennedict| Mathurin"
+  },
+  {
    "id": 995,
    "slug": "zeke-nnaji",
    "name": "Zeke Nnaji",
    "pos": "F",
    "posShort": "F",
    "nba": "1630192",
-   "accent": "#0E2240",
-   "team": "denver-nuggets",
-   "tid": 989,
+   "accent": "#C8102E",
+   "team": "los-angeles-clippers",
+   "tid": 1125,
    "conference": "Western",
-   "division": "Northwest",
+   "division": "Pacific",
    "salary": 7466667,
    "change": -711111,
    "changeChip": {
@@ -24849,11 +24748,11 @@
    "pos": "G",
    "posShort": "G",
    "nba": "1627739",
-   "accent": "#C8102E",
-   "team": "los-angeles-clippers",
-   "tid": 1125,
+   "accent": "#0E2240",
+   "team": "denver-nuggets",
+   "tid": 989,
    "conference": "Western",
-   "division": "Pacific",
+   "division": "Northwest",
    "salary": 5684800,
    "change": 258400,
    "changeChip": {
@@ -29109,107 +29008,6 @@
    "nameHtml": "DeAndre| Jordan"
   },
   {
-   "id": 999,
-   "slug": "demar-derozan",
-   "name": "DeMar DeRozan",
-   "pos": "F",
-   "posShort": "F",
-   "nba": "201942",
-   "accent": "#0E2240",
-   "team": "denver-nuggets",
-   "tid": 989,
-   "conference": "Western",
-   "division": "Northwest",
-   "salary": 3876529,
-   "change": -20693471,
-   "changeChip": {
-    "text": "−$20.69M",
-    "dir": "down",
-    "title": "vs 2025-26"
-   },
-   "cap": "2.35%",
-   "capChip": {
-    "text": "−13.54 pp",
-    "dir": "down"
-   },
-   "age": "37",
-   "through": "2026-27",
-   "option": "",
-   "career": "$310.45M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$3,876,529",
-     "ch": {
-      "text": "−$20.69M",
-      "dir": "down",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "$24,570,000"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "2.35%",
-     "ch": {
-      "text": "−13.54 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Age",
-     "v": "37"
-    },
-    {
-     "k": "Position",
-     "v": "Forward"
-    },
-    {
-     "k": "Height",
-     "v": "6-6"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$3,876,529"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "$3,876,529"
-    },
-    {
-     "k": "Contract Type",
-     "v": "Free Agent"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2026-27"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2027"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$310,452,299"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$80,000,000"
-    }
-   ],
-   "nameHtml": "DeMar| DeRozan"
-  },
-  {
    "id": 921,
    "slug": "gary-payton-ii",
    "name": "Gary Payton II",
@@ -32471,107 +32269,6 @@
     }
    ],
    "nameHtml": "Asa| Newell"
-  },
-  {
-   "id": 2306,
-   "slug": "mason-plumlee",
-   "name": "Mason Plumlee",
-   "pos": "C",
-   "posShort": "C",
-   "nba": "203486",
-   "accent": "#5A2D81",
-   "team": "sacramento-kings",
-   "tid": 1151,
-   "conference": "Western",
-   "division": "Pacific",
-   "salary": 3386393,
-   "change": -1396486,
-   "changeChip": {
-    "text": "−$1.40M",
-    "dir": "down",
-    "title": "vs 2025-26"
-   },
-   "cap": "2.05%",
-   "capChip": {
-    "text": "−1.04 pp",
-    "dir": "down"
-   },
-   "age": "36",
-   "through": "2026-27",
-   "option": "",
-   "career": "$89.98M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$3,386,393",
-     "ch": {
-      "text": "−$1.40M",
-      "dir": "down",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "$4,782,879"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "2.05%",
-     "ch": {
-      "text": "−1.04 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Age",
-     "v": "36"
-    },
-    {
-     "k": "Position",
-     "v": "Centre"
-    },
-    {
-     "k": "Height",
-     "v": "7-0"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$3,386,393"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "$0"
-    },
-    {
-     "k": "Contract Type",
-     "v": "Free Agent"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2026-27"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2027"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$89,980,253"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$35,990,000"
-    }
-   ],
-   "nameHtml": "Mason| Plumlee"
   },
   {
    "id": 1081,
@@ -41489,6 +41186,107 @@
    "nameHtml": "Moussa| Cisse"
   },
   {
+   "id": 1302,
+   "slug": "gary-trent-jr",
+   "name": "Gary Trent Jr.",
+   "pos": "G",
+   "posShort": "G",
+   "nba": "1629018",
+   "accent": "#E03A3E",
+   "team": "portland-trail-blazers",
+   "tid": 1150,
+   "conference": "Western",
+   "division": "Northwest",
+   "salary": 2176547,
+   "change": -1520558,
+   "changeChip": {
+    "text": "−$1.52M",
+    "dir": "down",
+    "title": "vs 2025-26"
+   },
+   "cap": "1.32%",
+   "capChip": {
+    "text": "−1.07 pp",
+    "dir": "down"
+   },
+   "age": "27",
+   "through": "2026-27",
+   "option": "",
+   "career": "$79.15M",
+   "details": [
+    {
+     "k": "Salary 2026-27",
+     "v": "$2,176,547",
+     "ch": {
+      "text": "−$1.52M",
+      "dir": "down",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Salary 2025-26",
+     "v": "$3,697,105"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "1.32%",
+     "ch": {
+      "text": "−1.07 pp",
+      "dir": "down"
+     }
+    },
+    {
+     "k": "Age",
+     "v": "27"
+    },
+    {
+     "k": "Position",
+     "v": "Guard"
+    },
+    {
+     "k": "Height",
+     "v": "6-5"
+    },
+    {
+     "k": "Nationality",
+     "v": "USA"
+    },
+    {
+     "k": "Contract Value",
+     "v": "$2,176,547"
+    },
+    {
+     "k": "Guaranteed",
+     "v": "Not Confirmed"
+    },
+    {
+     "k": "Contract Type",
+     "v": "Free Agent"
+    },
+    {
+     "k": "Contract Through",
+     "v": "2026-27"
+    },
+    {
+     "k": "Option",
+     "v": "None"
+    },
+    {
+     "k": "Free Agency",
+     "v": "2027"
+    },
+    {
+     "k": "Career Earnings",
+     "v": "$79,145,348"
+    },
+    {
+     "k": "Net Worth",
+     "v": "$31,660,000"
+    }
+   ],
+   "nameHtml": "Gary| Trent Jr."
+  },
+  {
    "id": 2302,
    "slug": "cam-thomas",
    "name": "Cam Thomas",
@@ -42490,6 +42288,107 @@
     }
    ],
    "nameHtml": "Baba| Miller"
+  },
+  {
+   "id": 2307,
+   "slug": "blake-wesley",
+   "name": "Blake Wesley",
+   "pos": "G",
+   "posShort": "G",
+   "nba": "1631104",
+   "accent": "#002D62",
+   "team": "indiana-pacers",
+   "tid": 1107,
+   "conference": "Eastern",
+   "division": "Central",
+   "salary": 1705149,
+   "change": -673721,
+   "changeChip": {
+    "text": "−$674k",
+    "dir": "down",
+    "title": "vs 2025-26"
+   },
+   "cap": "1.03%",
+   "capChip": {
+    "text": "−0.50 pp",
+    "dir": "down"
+   },
+   "age": "23",
+   "through": "2026-27",
+   "option": "",
+   "career": "$14.28M",
+   "details": [
+    {
+     "k": "Salary 2026-27",
+     "v": "$1,705,149",
+     "ch": {
+      "text": "−$674k",
+      "dir": "down",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Salary 2025-26",
+     "v": "$2,378,870"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "1.03%",
+     "ch": {
+      "text": "−0.50 pp",
+      "dir": "down"
+     }
+    },
+    {
+     "k": "Age",
+     "v": "23"
+    },
+    {
+     "k": "Position",
+     "v": "Guard"
+    },
+    {
+     "k": "Height",
+     "v": "6-4"
+    },
+    {
+     "k": "Nationality",
+     "v": "USA"
+    },
+    {
+     "k": "Contract Value",
+     "v": "$1,705,149"
+    },
+    {
+     "k": "Guaranteed",
+     "v": "Not Confirmed"
+    },
+    {
+     "k": "Contract Type",
+     "v": "Free Agent"
+    },
+    {
+     "k": "Contract Through",
+     "v": "2026-27"
+    },
+    {
+     "k": "Option",
+     "v": "None"
+    },
+    {
+     "k": "Free Agency",
+     "v": "2027"
+    },
+    {
+     "k": "Career Earnings",
+     "v": "$14,281,755"
+    },
+    {
+     "k": "Net Worth",
+     "v": "$5,710,000"
+    }
+   ],
+   "nameHtml": "Blake| Wesley"
   },
   {
    "id": 1084,
@@ -49797,100 +49696,6 @@
    "nameHtml": "RayJ| Dennis"
   },
   {
-   "id": 2263,
-   "slug": "reece-beekman",
-   "name": "Reece Beekman",
-   "pos": "G",
-   "posShort": "G",
-   "nba": "1641736",
-   "accent": "#002B5C",
-   "team": "washington-wizards",
-   "tid": 1155,
-   "conference": "Eastern",
-   "division": "Southeast",
-   "salary": 678882,
-   "change": null,
-   "changeChip": {
-    "text": "New",
-    "dir": "none",
-    "title": "No 2025-26 figure on record"
-   },
-   "cap": "0.41%",
-   "capChip": null,
-   "age": "25",
-   "through": "2026-27",
-   "option": "",
-   "career": "$1.26M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$678,882",
-     "ch": {
-      "text": "New",
-      "dir": "none",
-      "title": "No 2025-26 figure on record"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "None on Record"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "0.41%"
-    },
-    {
-     "k": "Age",
-     "v": "25"
-    },
-    {
-     "k": "Position",
-     "v": "Guard"
-    },
-    {
-     "k": "Height",
-     "v": "6-1"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$678,882"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "Not Confirmed"
-    },
-    {
-     "k": "Contract Type",
-     "v": "two-way"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2026-27"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2027"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$1,257,459"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$500,000"
-    }
-   ],
-   "nameHtml": "Reece| Beekman"
-  },
-  {
    "id": 1334,
    "slug": "rocco-zikarsky",
    "name": "Rocco Zikarsky",
@@ -51242,100 +51047,6 @@
    "nameHtml": "Sean| Pedulla"
   },
   {
-   "id": 1352,
-   "slug": "kobe-bufkin",
-   "name": "Kobe Bufkin",
-   "pos": "G",
-   "posShort": "G",
-   "nba": "1641723",
-   "accent": "#002B5C",
-   "team": "utah-jazz",
-   "tid": 1154,
-   "conference": "Western",
-   "division": "Northwest",
-   "salary": 663276,
-   "change": null,
-   "changeChip": {
-    "text": "New",
-    "dir": "none",
-    "title": "No 2025-26 figure on record"
-   },
-   "cap": "0.40%",
-   "capChip": null,
-   "age": "23",
-   "through": "2026-27",
-   "option": "",
-   "career": "$9.06M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$663,276",
-     "ch": {
-      "text": "New",
-      "dir": "none",
-      "title": "No 2025-26 figure on record"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "None on Record"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "0.40%"
-    },
-    {
-     "k": "Age",
-     "v": "23"
-    },
-    {
-     "k": "Position",
-     "v": "Guard"
-    },
-    {
-     "k": "Height",
-     "v": "6-4"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$663,276"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "Not Confirmed"
-    },
-    {
-     "k": "Contract Type",
-     "v": "two-way"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2026-27"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2027"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$9,056,556"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$3,620,000"
-    }
-   ],
-   "nameHtml": "Kobe| Bufkin"
-  },
-  {
    "id": 1278,
    "slug": "micah-peavy",
    "name": "Micah Peavy",
@@ -51435,107 +51146,6 @@
     }
    ],
    "nameHtml": "Micah| Peavy"
-  },
-  {
-   "id": 2230,
-   "slug": "kevin-mccullar-jr",
-   "name": "Kevin McCullar Jr.",
-   "pos": "G",
-   "posShort": "G",
-   "nba": "1641755",
-   "accent": "#CE1141",
-   "team": "toronto-raptors",
-   "tid": 1153,
-   "conference": "Eastern",
-   "division": "Atlantic",
-   "salary": 616456,
-   "change": -19979,
-   "changeChip": {
-    "text": "−$20k",
-    "dir": "down",
-    "title": "vs 2025-26"
-   },
-   "cap": "0.37%",
-   "capChip": {
-    "text": "−0.04 pp",
-    "dir": "down"
-   },
-   "age": "25",
-   "through": "2026-27",
-   "option": "",
-   "career": "$1.92M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$616,456",
-     "ch": {
-      "text": "−$20k",
-      "dir": "down",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "$636,435"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "0.37%",
-     "ch": {
-      "text": "−0.04 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Age",
-     "v": "25"
-    },
-    {
-     "k": "Position",
-     "v": "Guard"
-    },
-    {
-     "k": "Height",
-     "v": "6-6"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$616,456"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "Not Confirmed"
-    },
-    {
-     "k": "Contract Type",
-     "v": "two-way"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2026-27"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2027"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$1,922,468"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$770,000"
-    }
-   ],
-   "nameHtml": "Kevin| McCullar Jr."
   },
   {
    "id": 2298,
@@ -52208,6 +51818,302 @@
     }
    ],
    "nameHtml": "Zack| Austin"
+  },
+  {
+   "id": 2310,
+   "slug": "john-ukomadu",
+   "name": "John Ukomadu",
+   "pos": "F",
+   "posShort": "F",
+   "nba": "1642578",
+   "accent": "#002B5C",
+   "team": "washington-wizards",
+   "tid": 1155,
+   "conference": "Eastern",
+   "division": "Southeast",
+   "salary": 487703,
+   "change": null,
+   "changeChip": {
+    "text": "New",
+    "dir": "none",
+    "title": "No 2025-26 figure on record"
+   },
+   "cap": "0.30%",
+   "capChip": null,
+   "age": "25",
+   "through": "2027-28",
+   "option": "",
+   "career": "$488k",
+   "details": [
+    {
+     "k": "Salary 2026-27",
+     "v": "$487,703",
+     "ch": {
+      "text": "New",
+      "dir": "none",
+      "title": "No 2025-26 figure on record"
+     }
+    },
+    {
+     "k": "Salary 2025-26",
+     "v": "None on Record"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "0.30%"
+    },
+    {
+     "k": "Age",
+     "v": "25"
+    },
+    {
+     "k": "Position",
+     "v": "Forward"
+    },
+    {
+     "k": "Height",
+     "v": "6-7"
+    },
+    {
+     "k": "Nationality",
+     "v": "USA"
+    },
+    {
+     "k": "Contract Value",
+     "v": "$1,203,784"
+    },
+    {
+     "k": "Guaranteed",
+     "v": "Not Confirmed"
+    },
+    {
+     "k": "Contract Type",
+     "v": "two-way"
+    },
+    {
+     "k": "Contract Through",
+     "v": "2027-28"
+    },
+    {
+     "k": "Option",
+     "v": "None"
+    },
+    {
+     "k": "Free Agency",
+     "v": "2028"
+    },
+    {
+     "k": "Career Earnings",
+     "v": "$487,703"
+    },
+    {
+     "k": "Net Worth",
+     "v": "$200,000"
+    }
+   ],
+   "nameHtml": "John| Ukomadu"
+  },
+  {
+   "id": 2309,
+   "slug": "tyreke-key",
+   "name": "Tyreke Key",
+   "pos": "G",
+   "posShort": "G",
+   "nba": "1642615",
+   "accent": "#CE1141",
+   "team": "toronto-raptors",
+   "tid": 1153,
+   "conference": "Eastern",
+   "division": "Atlantic",
+   "salary": 444785,
+   "change": 393578,
+   "changeChip": {
+    "text": "+$394k",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "0.27%",
+   "capChip": {
+    "text": "+0.24 pp",
+    "dir": "up"
+   },
+   "age": "28",
+   "through": "2026-27",
+   "option": "",
+   "career": "$496k",
+   "details": [
+    {
+     "k": "Salary 2026-27",
+     "v": "$444,785",
+     "ch": {
+      "text": "+$394k",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Salary 2025-26",
+     "v": "$51,207"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "0.27%",
+     "ch": {
+      "text": "+0.24 pp",
+      "dir": "up"
+     }
+    },
+    {
+     "k": "Age",
+     "v": "28"
+    },
+    {
+     "k": "Position",
+     "v": "Guard"
+    },
+    {
+     "k": "Height",
+     "v": "6-1"
+    },
+    {
+     "k": "Nationality",
+     "v": "USA"
+    },
+    {
+     "k": "Contract Value",
+     "v": "$444,785"
+    },
+    {
+     "k": "Guaranteed",
+     "v": "Not Confirmed"
+    },
+    {
+     "k": "Contract Type",
+     "v": "two-way"
+    },
+    {
+     "k": "Contract Through",
+     "v": "2026-27"
+    },
+    {
+     "k": "Option",
+     "v": "None"
+    },
+    {
+     "k": "Free Agency",
+     "v": "2027"
+    },
+    {
+     "k": "Career Earnings",
+     "v": "$495,992"
+    },
+    {
+     "k": "Net Worth",
+     "v": "$200,000"
+    }
+   ],
+   "nameHtml": "Tyreke| Key"
+  },
+  {
+   "id": 2308,
+   "slug": "chucky-hepburn",
+   "name": "Chucky Hepburn",
+   "pos": "G",
+   "posShort": "G",
+   "nba": "1642935",
+   "accent": "#002B5C",
+   "team": "utah-jazz",
+   "tid": 1154,
+   "conference": "Western",
+   "division": "Northwest",
+   "salary": 417473,
+   "change": -218961,
+   "changeChip": {
+    "text": "−$219k",
+    "dir": "down",
+    "title": "vs 2025-26"
+   },
+   "cap": "0.25%",
+   "capChip": {
+    "text": "−0.16 pp",
+    "dir": "down"
+   },
+   "age": "23",
+   "through": "2026-27",
+   "option": "",
+   "career": "$1.05M",
+   "details": [
+    {
+     "k": "Salary 2026-27",
+     "v": "$417,473",
+     "ch": {
+      "text": "−$219k",
+      "dir": "down",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Salary 2025-26",
+     "v": "$636,434"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "0.25%",
+     "ch": {
+      "text": "−0.16 pp",
+      "dir": "down"
+     }
+    },
+    {
+     "k": "Age",
+     "v": "23"
+    },
+    {
+     "k": "Position",
+     "v": "Guard"
+    },
+    {
+     "k": "Height",
+     "v": "6-0"
+    },
+    {
+     "k": "Nationality",
+     "v": "USA"
+    },
+    {
+     "k": "Contract Value",
+     "v": "$417,473"
+    },
+    {
+     "k": "Guaranteed",
+     "v": "Not Confirmed"
+    },
+    {
+     "k": "Contract Type",
+     "v": "two-way"
+    },
+    {
+     "k": "Contract Through",
+     "v": "2026-27"
+    },
+    {
+     "k": "Option",
+     "v": "None"
+    },
+    {
+     "k": "Free Agency",
+     "v": "2027"
+    },
+    {
+     "k": "Career Earnings",
+     "v": "$1,053,907"
+    },
+    {
+     "k": "Net Worth",
+     "v": "$420,000"
+    }
+   ],
+   "nameHtml": "Chucky| Hepburn"
   }
  ],
  "teams": [
@@ -52497,101 +52403,6 @@
    ]
   },
   {
-   "id": 989,
-   "slug": "denver-nuggets",
-   "name": "Denver Nuggets",
-   "nbaTeamId": "1610612743",
-   "accent": "#0E2240",
-   "conference": "Western",
-   "division": "Northwest",
-   "logo": "/wp-content/uploads/2026/07/denver-nuggets-logo-150x150.png",
-   "payroll": 218127179,
-   "change": 30913148,
-   "changeChip": {
-    "text": "+$30.91M",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "132.23%",
-   "capChip": {
-    "text": "+11.17 pp",
-    "dir": "up"
-   },
-   "tax": "$75.29M",
-   "dead": "$667k",
-   "top": {
-    "name": "Nikola Jokic",
-    "value": "$59.03M"
-   },
-   "details": [
-    {
-     "k": "Cap Payroll 2026-27",
-     "v": "$218,127,179",
-     "ch": {
-      "text": "+$30.91M",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Cap Payroll 2025-26",
-     "v": "$187,214,031"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "132.23%",
-     "ch": {
-      "text": "+11.17 pp",
-      "dir": "up"
-     }
-    },
-    {
-     "k": "Active Roster Payroll",
-     "v": "$217,460,512"
-    },
-    {
-     "k": "Dead Cap",
-     "v": "$666,667"
-    },
-    {
-     "k": "Cap Holds",
-     "v": "$23,965,600"
-    },
-    {
-     "k": "Tax Salary",
-     "v": "$219,218,837"
-    },
-    {
-     "k": "Versus Tax Line",
-     "v": "$18.79M Above"
-    },
-    {
-     "k": "Est. Luxury-Tax Bill",
-     "v": "$75,294,150"
-    },
-    {
-     "k": "Top Salary",
-     "v": "Nikola Jokic · $59.03M"
-    },
-    {
-     "k": "Conference",
-     "v": "Western"
-    },
-    {
-     "k": "Division",
-     "v": "Northwest"
-    },
-    {
-     "k": "Arena",
-     "v": "Ball Arena"
-    },
-    {
-     "k": "Founded",
-     "v": "1967"
-    }
-   ]
-  },
-  {
    "id": 1146,
    "slug": "oklahoma-city-thunder",
    "name": "Oklahoma City Thunder",
@@ -52790,19 +52601,19 @@
    "conference": "Western",
    "division": "Pacific",
    "logo": "/wp-content/uploads/2026/07/phoenix-suns-logo-150x150.png",
-   "payroll": 213776085,
-   "change": 26908949,
+   "payroll": 210309990,
+   "change": 23442854,
    "changeChip": {
-    "text": "+$26.91M",
+    "text": "+$23.44M",
     "dir": "up",
     "title": "vs 2025-26"
    },
-   "cap": "129.59%",
+   "cap": "127.49%",
    "capChip": {
-    "text": "+8.76 pp",
+    "text": "+6.66 pp",
     "dir": "up"
    },
-   "tax": "$44.61M",
+   "tax": "$30.60M",
    "dead": "$23.20M",
    "top": {
     "name": "Devin Booker",
@@ -52811,9 +52622,9 @@
    "details": [
     {
      "k": "Cap Payroll 2026-27",
-     "v": "$213,776,085",
+     "v": "$210,309,990",
      "ch": {
-      "text": "+$26.91M",
+      "text": "+$23.44M",
       "dir": "up",
       "title": "vs 2025-26"
      }
@@ -52824,15 +52635,15 @@
     },
     {
      "k": "Share of Salary Cap",
-     "v": "129.59%",
+     "v": "127.49%",
      "ch": {
-      "text": "+8.76 pp",
+      "text": "+6.66 pp",
       "dir": "up"
      }
     },
     {
      "k": "Active Roster Payroll",
-     "v": "$190,579,034"
+     "v": "$187,112,939"
     },
     {
      "k": "Dead Cap",
@@ -52844,15 +52655,15 @@
     },
     {
      "k": "Tax Salary",
-     "v": "$213,776,085"
+     "v": "$210,309,990"
     },
     {
      "k": "Versus Tax Line",
-     "v": "$13.35M Above"
+     "v": "$9.88M Above"
     },
     {
      "k": "Est. Luxury-Tax Bill",
-     "v": "$44,610,468"
+     "v": "$30,600,468"
     },
     {
      "k": "Top Salary",
@@ -52968,6 +52779,196 @@
     {
      "k": "Founded",
      "v": "1970"
+    }
+   ]
+  },
+  {
+   "id": 989,
+   "slug": "denver-nuggets",
+   "name": "Denver Nuggets",
+   "nbaTeamId": "1610612743",
+   "accent": "#0E2240",
+   "conference": "Western",
+   "division": "Northwest",
+   "logo": "/wp-content/uploads/2026/07/denver-nuggets-logo-150x150.png",
+   "payroll": 208843465,
+   "change": 21629434,
+   "changeChip": {
+    "text": "+$21.63M",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "126.60%",
+   "capChip": {
+    "text": "+5.54 pp",
+    "dir": "up"
+   },
+   "tax": "$29.38M",
+   "dead": "$3.12M",
+   "top": {
+    "name": "Nikola Jokic",
+    "value": "$59.03M"
+   },
+   "details": [
+    {
+     "k": "Cap Payroll 2026-27",
+     "v": "$208,843,465",
+     "ch": {
+      "text": "+$21.63M",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Cap Payroll 2025-26",
+     "v": "$187,214,031"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "126.60%",
+     "ch": {
+      "text": "+5.54 pp",
+      "dir": "up"
+     }
+    },
+    {
+     "k": "Active Roster Payroll",
+     "v": "$205,727,377"
+    },
+    {
+     "k": "Dead Cap",
+     "v": "$3,116,088"
+    },
+    {
+     "k": "Cap Holds",
+     "v": "$23,965,600"
+    },
+    {
+     "k": "Tax Salary",
+     "v": "$209,935,123"
+    },
+    {
+     "k": "Versus Tax Line",
+     "v": "$9.51M Above"
+    },
+    {
+     "k": "Est. Luxury-Tax Bill",
+     "v": "$29,382,150"
+    },
+    {
+     "k": "Top Salary",
+     "v": "Nikola Jokic · $59.03M"
+    },
+    {
+     "k": "Conference",
+     "v": "Western"
+    },
+    {
+     "k": "Division",
+     "v": "Northwest"
+    },
+    {
+     "k": "Arena",
+     "v": "Ball Arena"
+    },
+    {
+     "k": "Founded",
+     "v": "1967"
+    }
+   ]
+  },
+  {
+   "id": 1107,
+   "slug": "indiana-pacers",
+   "name": "Indiana Pacers",
+   "nbaTeamId": "1610612754",
+   "accent": "#002D62",
+   "conference": "Eastern",
+   "division": "Central",
+   "logo": "/wp-content/uploads/2026/07/indiana-pacers-logo-150x150.png",
+   "payroll": 207890650,
+   "change": 20981550,
+   "changeChip": {
+    "text": "+$20.98M",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "126.02%",
+   "capChip": {
+    "text": "+5.16 pp",
+    "dir": "up"
+   },
+   "tax": "$7.81M",
+   "dead": "None",
+   "top": {
+    "name": "Pascal Siakam",
+    "value": "$48.92M"
+   },
+   "details": [
+    {
+     "k": "Cap Payroll 2026-27",
+     "v": "$207,890,650",
+     "ch": {
+      "text": "+$20.98M",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Cap Payroll 2025-26",
+     "v": "$186,909,100"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "126.02%",
+     "ch": {
+      "text": "+5.16 pp",
+      "dir": "up"
+     }
+    },
+    {
+     "k": "Active Roster Payroll",
+     "v": "$207,890,650"
+    },
+    {
+     "k": "Dead Cap",
+     "v": "None"
+    },
+    {
+     "k": "Cap Holds",
+     "v": "$4,634,537"
+    },
+    {
+     "k": "Tax Salary",
+     "v": "$207,890,650"
+    },
+    {
+     "k": "Versus Tax Line",
+     "v": "$7.46M Above"
+    },
+    {
+     "k": "Est. Luxury-Tax Bill",
+     "v": "$7,812,313"
+    },
+    {
+     "k": "Top Salary",
+     "v": "Pascal Siakam · $48.92M"
+    },
+    {
+     "k": "Conference",
+     "v": "Eastern"
+    },
+    {
+     "k": "Division",
+     "v": "Central"
+    },
+    {
+     "k": "Arena",
+     "v": "Gainbridge Fieldhouse"
+    },
+    {
+     "k": "Founded",
+     "v": "1967"
     }
    ]
   },
@@ -53162,101 +53163,6 @@
    ]
   },
   {
-   "id": 1107,
-   "slug": "indiana-pacers",
-   "name": "Indiana Pacers",
-   "nbaTeamId": "1610612754",
-   "accent": "#002D62",
-   "conference": "Eastern",
-   "division": "Central",
-   "logo": "/wp-content/uploads/2026/07/indiana-pacers-logo-150x150.png",
-   "payroll": 206299934,
-   "change": 19390834,
-   "changeChip": {
-    "text": "+$19.39M",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "125.06%",
-   "capChip": {
-    "text": "+4.20 pp",
-    "dir": "up"
-   },
-   "tax": "$5.87M",
-   "dead": "None",
-   "top": {
-    "name": "Pascal Siakam",
-    "value": "$48.92M"
-   },
-   "details": [
-    {
-     "k": "Cap Payroll 2026-27",
-     "v": "$206,299,934",
-     "ch": {
-      "text": "+$19.39M",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Cap Payroll 2025-26",
-     "v": "$186,909,100"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "125.06%",
-     "ch": {
-      "text": "+4.20 pp",
-      "dir": "up"
-     }
-    },
-    {
-     "k": "Active Roster Payroll",
-     "v": "$206,299,934"
-    },
-    {
-     "k": "Dead Cap",
-     "v": "None"
-    },
-    {
-     "k": "Cap Holds",
-     "v": "$4,634,537"
-    },
-    {
-     "k": "Tax Salary",
-     "v": "$206,299,934"
-    },
-    {
-     "k": "Versus Tax Line",
-     "v": "$5.87M Above"
-    },
-    {
-     "k": "Est. Luxury-Tax Bill",
-     "v": "$5,871,934"
-    },
-    {
-     "k": "Top Salary",
-     "v": "Pascal Siakam · $48.92M"
-    },
-    {
-     "k": "Conference",
-     "v": "Eastern"
-    },
-    {
-     "k": "Division",
-     "v": "Central"
-    },
-    {
-     "k": "Arena",
-     "v": "Gainbridge Fieldhouse"
-    },
-    {
-     "k": "Founded",
-     "v": "1967"
-    }
-   ]
-  },
-  {
    "id": 1153,
    "slug": "toronto-raptors",
    "name": "Toronto Raptors",
@@ -53280,8 +53186,8 @@
    "tax": "$1.03M",
    "dead": "None",
    "top": {
-    "name": "Scottie Barnes",
-    "value": "$41.75M"
+    "name": "Kawhi Leonard",
+    "value": "$50.30M"
    },
    "details": [
     {
@@ -53331,7 +53237,7 @@
     },
     {
      "k": "Top Salary",
-     "v": "Scottie Barnes · $41.75M"
+     "v": "Kawhi Leonard · $50.30M"
     },
     {
      "k": "Conference",
@@ -53835,20 +53741,20 @@
    "conference": "Western",
    "division": "Pacific",
    "logo": "/wp-content/uploads/2026/07/sacramento-kings-logo-150x150.png",
-   "payroll": 198127281,
-   "change": 10279722,
+   "payroll": 196395794,
+   "change": 8548235,
    "changeChip": {
-    "text": "+$10.28M",
+    "text": "+$8.55M",
     "dir": "up",
     "title": "vs 2025-26"
    },
-   "cap": "120.11%",
+   "cap": "119.06%",
    "capChip": {
-    "text": "−1.36 pp",
+    "text": "−2.41 pp",
     "dir": "down"
    },
    "tax": "None",
-   "dead": "$3.33M",
+   "dead": "$3.74M",
    "top": {
     "name": "Zach LaVine",
     "value": "$48.97M"
@@ -53856,9 +53762,9 @@
    "details": [
     {
      "k": "Cap Payroll 2026-27",
-     "v": "$198,127,281",
+     "v": "$196,395,794",
      "ch": {
-      "text": "+$10.28M",
+      "text": "+$8.55M",
       "dir": "up",
       "title": "vs 2025-26"
      }
@@ -53869,19 +53775,19 @@
     },
     {
      "k": "Share of Salary Cap",
-     "v": "120.11%",
+     "v": "119.06%",
      "ch": {
-      "text": "−1.36 pp",
+      "text": "−2.41 pp",
       "dir": "down"
      }
     },
     {
      "k": "Active Roster Payroll",
-     "v": "$194,793,948"
+     "v": "$192,654,224"
     },
     {
      "k": "Dead Cap",
-     "v": "$3,333,333"
+     "v": "$3,741,570"
     },
     {
      "k": "Cap Holds",
@@ -53889,11 +53795,11 @@
     },
     {
      "k": "Tax Salary",
-     "v": "$198,127,281"
+     "v": "$196,395,794"
     },
     {
      "k": "Versus Tax Line",
-     "v": "$2.30M Below"
+     "v": "$4.03M Below"
     },
     {
      "k": "Est. Luxury-Tax Bill",
@@ -53930,16 +53836,16 @@
    "conference": "Western",
    "division": "Southwest",
    "logo": "/wp-content/uploads/2026/07/new-orleans-pelicans-logo-150x150.png",
-   "payroll": 196674755,
-   "change": 9071865,
+   "payroll": 195097480,
+   "change": 7494590,
    "changeChip": {
-    "text": "+$9.07M",
+    "text": "+$7.49M",
     "dir": "up",
     "title": "vs 2025-26"
    },
-   "cap": "119.23%",
+   "cap": "118.27%",
    "capChip": {
-    "text": "−2.09 pp",
+    "text": "−3.04 pp",
     "dir": "down"
    },
    "tax": "None",
@@ -53951,9 +53857,9 @@
    "details": [
     {
      "k": "Cap Payroll 2026-27",
-     "v": "$196,674,755",
+     "v": "$195,097,480",
      "ch": {
-      "text": "+$9.07M",
+      "text": "+$7.49M",
       "dir": "up",
       "title": "vs 2025-26"
      }
@@ -53964,15 +53870,15 @@
     },
     {
      "k": "Share of Salary Cap",
-     "v": "119.23%",
+     "v": "118.27%",
      "ch": {
-      "text": "−2.09 pp",
+      "text": "−3.04 pp",
       "dir": "down"
      }
     },
     {
      "k": "Active Roster Payroll",
-     "v": "$196,525,927"
+     "v": "$194,948,652"
     },
     {
      "k": "Dead Cap",
@@ -53984,11 +53890,11 @@
     },
     {
      "k": "Tax Salary",
-     "v": "$196,674,755"
+     "v": "$195,097,480"
     },
     {
      "k": "Versus Tax Line",
-     "v": "$3.75M Below"
+     "v": "$5.33M Below"
     },
     {
      "k": "Est. Luxury-Tax Bill",
@@ -54215,16 +54121,16 @@
    "conference": "Western",
    "division": "Northwest",
    "logo": "/wp-content/uploads/2026/07/portland-trail-blazers-logo-150x150.png",
-   "payroll": 192092673,
-   "change": 4902881,
+   "payroll": 193613003,
+   "change": 6423211,
    "changeChip": {
-    "text": "+$4.90M",
+    "text": "+$6.42M",
     "dir": "up",
     "title": "vs 2025-26"
    },
-   "cap": "116.45%",
+   "cap": "117.37%",
    "capChip": {
-    "text": "−4.60 pp",
+    "text": "−3.67 pp",
     "dir": "down"
    },
    "tax": "None",
@@ -54236,9 +54142,9 @@
    "details": [
     {
      "k": "Cap Payroll 2026-27",
-     "v": "$192,092,673",
+     "v": "$193,613,003",
      "ch": {
-      "text": "+$4.90M",
+      "text": "+$6.42M",
       "dir": "up",
       "title": "vs 2025-26"
      }
@@ -54249,15 +54155,15 @@
     },
     {
      "k": "Share of Salary Cap",
-     "v": "116.45%",
+     "v": "117.37%",
      "ch": {
-      "text": "−4.60 pp",
+      "text": "−3.67 pp",
       "dir": "down"
      }
     },
     {
      "k": "Active Roster Payroll",
-     "v": "$191,824,641"
+     "v": "$193,344,971"
     },
     {
      "k": "Dead Cap",
@@ -54269,11 +54175,11 @@
     },
     {
      "k": "Tax Salary",
-     "v": "$192,092,673"
+     "v": "$193,613,003"
     },
     {
      "k": "Versus Tax Line",
-     "v": "$8.34M Below"
+     "v": "$6.81M Below"
     },
     {
      "k": "Est. Luxury-Tax Bill",
@@ -54294,6 +54200,101 @@
     {
      "k": "Arena",
      "v": "Moda Center"
+    },
+    {
+     "k": "Founded",
+     "v": "1970"
+    }
+   ]
+  },
+  {
+   "id": 1125,
+   "slug": "los-angeles-clippers",
+   "name": "LA Clippers",
+   "nbaTeamId": "1610612746",
+   "accent": "#C8102E",
+   "conference": "Western",
+   "division": "Pacific",
+   "logo": "/wp-content/uploads/2026/07/los-angeles-clippers-logo-150x150.png",
+   "payroll": 192350267,
+   "change": 2233353,
+   "changeChip": {
+    "text": "+$2.23M",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "116.60%",
+   "capChip": {
+    "text": "−6.33 pp",
+    "dir": "down"
+   },
+   "tax": "None",
+   "dead": "$2.15M",
+   "top": {
+    "name": "Darius Garland",
+    "value": "$42.17M"
+   },
+   "details": [
+    {
+     "k": "Cap Payroll 2026-27",
+     "v": "$192,350,267",
+     "ch": {
+      "text": "+$2.23M",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Cap Payroll 2025-26",
+     "v": "$190,116,914"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "116.60%",
+     "ch": {
+      "text": "−6.33 pp",
+      "dir": "down"
+     }
+    },
+    {
+     "k": "Active Roster Payroll",
+     "v": "$190,199,350"
+    },
+    {
+     "k": "Dead Cap",
+     "v": "$2,150,917"
+    },
+    {
+     "k": "Cap Holds",
+     "v": "$19,364,679"
+    },
+    {
+     "k": "Tax Salary",
+     "v": "$192,350,267"
+    },
+    {
+     "k": "Versus Tax Line",
+     "v": "$8.08M Below"
+    },
+    {
+     "k": "Est. Luxury-Tax Bill",
+     "v": "None"
+    },
+    {
+     "k": "Top Salary",
+     "v": "Darius Garland · $42.17M"
+    },
+    {
+     "k": "Conference",
+     "v": "Western"
+    },
+    {
+     "k": "Division",
+     "v": "Pacific"
+    },
+    {
+     "k": "Arena",
+     "v": "Intuit Dome"
     },
     {
      "k": "Founded",
@@ -54418,7 +54419,7 @@
     "dir": "down"
    },
    "tax": "None",
-   "dead": "$27.02M",
+   "dead": "$42.22M",
    "top": {
     "name": "Tyler Herro",
     "value": "$33.00M"
@@ -54447,11 +54448,11 @@
     },
     {
      "k": "Active Roster Payroll",
-     "v": "$160,392,370"
+     "v": "$145,192,370"
     },
     {
      "k": "Dead Cap",
-     "v": "$27,019,047"
+     "v": "$42,219,047"
     },
     {
      "k": "Cap Holds",
@@ -54587,101 +54588,6 @@
    ]
   },
   {
-   "id": 1125,
-   "slug": "los-angeles-clippers",
-   "name": "LA Clippers",
-   "nbaTeamId": "1610612746",
-   "accent": "#C8102E",
-   "conference": "Western",
-   "division": "Pacific",
-   "logo": "/wp-content/uploads/2026/07/los-angeles-clippers-logo-150x150.png",
-   "payroll": 183066553,
-   "change": -7050361,
-   "changeChip": {
-    "text": "−$7.05M",
-    "dir": "down",
-    "title": "vs 2025-26"
-   },
-   "cap": "110.98%",
-   "capChip": {
-    "text": "−11.96 pp",
-    "dir": "down"
-   },
-   "tax": "None",
-   "dead": "$2.15M",
-   "top": {
-    "name": "Darius Garland",
-    "value": "$42.17M"
-   },
-   "details": [
-    {
-     "k": "Cap Payroll 2026-27",
-     "v": "$183,066,553",
-     "ch": {
-      "text": "−$7.05M",
-      "dir": "down",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Cap Payroll 2025-26",
-     "v": "$190,116,914"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "110.98%",
-     "ch": {
-      "text": "−11.96 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Active Roster Payroll",
-     "v": "$180,915,636"
-    },
-    {
-     "k": "Dead Cap",
-     "v": "$2,150,917"
-    },
-    {
-     "k": "Cap Holds",
-     "v": "$19,364,679"
-    },
-    {
-     "k": "Tax Salary",
-     "v": "$183,066,553"
-    },
-    {
-     "k": "Versus Tax Line",
-     "v": "$17.36M Below"
-    },
-    {
-     "k": "Est. Luxury-Tax Bill",
-     "v": "None"
-    },
-    {
-     "k": "Top Salary",
-     "v": "Darius Garland · $42.17M"
-    },
-    {
-     "k": "Conference",
-     "v": "Western"
-    },
-    {
-     "k": "Division",
-     "v": "Pacific"
-    },
-    {
-     "k": "Arena",
-     "v": "Intuit Dome"
-    },
-    {
-     "k": "Founded",
-     "v": "1970"
-    }
-   ]
-  },
-  {
    "id": 967,
    "slug": "charlotte-hornets",
    "name": "Charlotte Hornets",
@@ -54785,20 +54691,20 @@
    "conference": "Eastern",
    "division": "Central",
    "logo": "/wp-content/uploads/2026/07/chicago-bulls-logo-150x150.png",
-   "payroll": 165770083,
-   "change": -17110640,
+   "payroll": 166185502,
+   "change": -16695221,
    "changeChip": {
-    "text": "−$17.11M",
+    "text": "−$16.70M",
     "dir": "down",
     "title": "vs 2025-26"
    },
-   "cap": "100.49%",
+   "cap": "100.74%",
    "capChip": {
-    "text": "−17.77 pp",
+    "text": "−17.51 pp",
     "dir": "down"
    },
    "tax": "None",
-   "dead": "$1.08M",
+   "dead": "$1.49M",
    "top": {
     "name": "Josh Giddey",
     "value": "$25.00M"
@@ -54806,9 +54712,9 @@
    "details": [
     {
      "k": "Cap Payroll 2026-27",
-     "v": "$165,770,083",
+     "v": "$166,185,502",
      "ch": {
-      "text": "−$17.11M",
+      "text": "−$16.70M",
       "dir": "down",
       "title": "vs 2025-26"
      }
@@ -54819,9 +54725,9 @@
     },
     {
      "k": "Share of Salary Cap",
-     "v": "100.49%",
+     "v": "100.74%",
      "ch": {
-      "text": "−17.77 pp",
+      "text": "−17.51 pp",
       "dir": "down"
      }
     },
@@ -54831,7 +54737,7 @@
     },
     {
      "k": "Dead Cap",
-     "v": "$1,075,459"
+     "v": "$1,490,878"
     },
     {
      "k": "Cap Holds",
@@ -54839,11 +54745,11 @@
     },
     {
      "k": "Tax Salary",
-     "v": "$165,770,083"
+     "v": "$166,185,502"
     },
     {
      "k": "Versus Tax Line",
-     "v": "$34.66M Below"
+     "v": "$34.24M Below"
     },
     {
      "k": "Est. Luxury-Tax Bill",
@@ -54868,6 +54774,101 @@
     {
      "k": "Founded",
      "v": "1966"
+    }
+   ]
+  },
+  {
+   "id": 947,
+   "slug": "brooklyn-nets",
+   "name": "Brooklyn Nets",
+   "nbaTeamId": "1610612751",
+   "accent": "#000000",
+   "conference": "Eastern",
+   "division": "Atlantic",
+   "logo": "/wp-content/uploads/2026/07/brooklyn-nets-logo-150x150.png",
+   "payroll": 164794850,
+   "change": 14035759,
+   "changeChip": {
+    "text": "+$14.04M",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "99.90%",
+   "capChip": {
+    "text": "+2.41 pp",
+    "dir": "up"
+   },
+   "tax": "None",
+   "dead": "None",
+   "top": {
+    "name": "Jordan Poole",
+    "value": "$34.04M"
+   },
+   "details": [
+    {
+     "k": "Cap Payroll 2026-27",
+     "v": "$164,794,850",
+     "ch": {
+      "text": "+$14.04M",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Cap Payroll 2025-26",
+     "v": "$150,759,091"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "99.90%",
+     "ch": {
+      "text": "+2.41 pp",
+      "dir": "up"
+     }
+    },
+    {
+     "k": "Active Roster Payroll",
+     "v": "$164,794,850"
+    },
+    {
+     "k": "Dead Cap",
+     "v": "None"
+    },
+    {
+     "k": "Cap Holds",
+     "v": "$3,173,040"
+    },
+    {
+     "k": "Tax Salary",
+     "v": "$164,794,850"
+    },
+    {
+     "k": "Versus Tax Line",
+     "v": "$35.63M Below"
+    },
+    {
+     "k": "Est. Luxury-Tax Bill",
+     "v": "None"
+    },
+    {
+     "k": "Top Salary",
+     "v": "Jordan Poole · $34.04M"
+    },
+    {
+     "k": "Conference",
+     "v": "Eastern"
+    },
+    {
+     "k": "Division",
+     "v": "Atlantic"
+    },
+    {
+     "k": "Arena",
+     "v": "Barclays Center"
+    },
+    {
+     "k": "Founded",
+     "v": "1967"
     }
    ]
   },
@@ -54963,101 +54964,6 @@
     {
      "k": "Founded",
      "v": "1995"
-    }
-   ]
-  },
-  {
-   "id": 947,
-   "slug": "brooklyn-nets",
-   "name": "Brooklyn Nets",
-   "nbaTeamId": "1610612751",
-   "accent": "#000000",
-   "conference": "Eastern",
-   "division": "Atlantic",
-   "logo": "/wp-content/uploads/2026/07/brooklyn-nets-logo-150x150.png",
-   "payroll": 160056358,
-   "change": 9297267,
-   "changeChip": {
-    "text": "+$9.30M",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "97.03%",
-   "capChip": {
-    "text": "−0.46 pp",
-    "dir": "down"
-   },
-   "tax": "None",
-   "dead": "None",
-   "top": {
-    "name": "Michael Porter Jr.",
-    "value": "$40.81M"
-   },
-   "details": [
-    {
-     "k": "Cap Payroll 2026-27",
-     "v": "$160,056,358",
-     "ch": {
-      "text": "+$9.30M",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Cap Payroll 2025-26",
-     "v": "$150,759,091"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "97.03%",
-     "ch": {
-      "text": "−0.46 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Active Roster Payroll",
-     "v": "$160,056,358"
-    },
-    {
-     "k": "Dead Cap",
-     "v": "None"
-    },
-    {
-     "k": "Cap Holds",
-     "v": "$3,173,040"
-    },
-    {
-     "k": "Tax Salary",
-     "v": "$160,056,358"
-    },
-    {
-     "k": "Versus Tax Line",
-     "v": "$40.37M Below"
-    },
-    {
-     "k": "Est. Luxury-Tax Bill",
-     "v": "None"
-    },
-    {
-     "k": "Top Salary",
-     "v": "Michael Porter Jr. · $40.81M"
-    },
-    {
-     "k": "Conference",
-     "v": "Eastern"
-    },
-    {
-     "k": "Division",
-     "v": "Atlantic"
-    },
-    {
-     "k": "Arena",
-     "v": "Barclays Center"
-    },
-    {
-     "k": "Founded",
-     "v": "1967"
     }
    ]
   }

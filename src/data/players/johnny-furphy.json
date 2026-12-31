@@ -12,7 +12,7 @@
    "og:description": "Johnny Furphy's 2026-27 salary at the Pacers is $2,296,271, due for free agency in 2028. See the full contract, worth $8,589,485, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/johnny-furphy/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:18+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642277.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:57:36+00:00",
-     "dateModified": "2026-09-21T20:34:18+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Johnny Furphy's 2026-27 salary at the Pacers is $2,296,271, due for free agency in 2028. See the full contract, worth $8,589,485, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/johnny-furphy/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#404 in the NBA"
+    "note": "#401 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.11%",
+    "value": "1.10%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -264,7 +264,7 @@
    "color": "#002D62",
    "salary": "$2,296,271",
    "cap": "1.39%",
-   "payroll": "1.11%",
+   "payroll": "1.10%",
    "delta": {
     "salary": 340894,
     "cap": 0.12759526674859156,
@@ -432,8 +432,8 @@
        }
       },
       "payroll": {
-       "v": "1.11%",
-       "n": 1.1130740352055,
+       "v": "1.10%",
+       "n": 1.1045571313573,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -449,7 +449,7 @@
  },
  "salary": {
   "heading": "How Much Is Johnny Furphy’s Salary in 2026-27?",
-  "html": "<p>Furphy earns <strong>$2.3m</strong> in 2026-27, fourteenth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the third year of his rookie contract. It rises from <strong>$1.96m</strong> last season.</p><p>His career earnings come to <strong>$6.1m</strong> across three seasons, all at Indiana. The salary is <strong>1.11%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Furphy earns <strong>$2.3m</strong> in 2026-27, fourteenth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the third year of his rookie contract. It rises from <strong>$1.96m</strong> last season.</p><p>His career earnings come to <strong>$6.1m</strong> across three seasons, all at Indiana. The salary is <strong>1.10%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -501,8 +501,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.1130740352055,
-    "value": "1.11%",
+    "share": 1.1045571313573,
+    "value": "1.10%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -510,7 +510,7 @@
     }
    }
   ],
-  "copy": "<p>Furphy's <strong>$2.3m</strong> takes up <strong>1.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.11%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Furphy's <strong>$2.3m</strong> takes up <strong>1.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.10%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

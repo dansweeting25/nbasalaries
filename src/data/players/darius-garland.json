@@ -12,7 +12,7 @@
    "og:description": "What is Darius Garland's salary? He earns $42,166,510 at the LA Clippers in 2026-27, due for free agency in 2028, on a $197,230,450 contract.",
    "og:url": "https://nbasalaries.com/players/darius-garland/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:04:47+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629636.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T21:39:33+00:00",
-     "dateModified": "2026-10-22T01:04:47+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "What is Darius Garland's salary? He earns $42,166,510 at the LA Clippers in 2026-27, due for free agency in 2028, on a $197,230,450 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/darius-garland/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "23.31%",
+    "value": "22.17%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -339,7 +339,7 @@
    "color": "#C8102E",
    "salary": "$42,166,510",
    "cap": "25.56%",
-   "payroll": "23.31%",
+   "payroll": "22.17%",
    "delta": {
     "salary": 2720420,
     "cap": 0.05432154574119252,
@@ -357,17 +357,17 @@
   },
   "players": [
    "brandon-ingram",
+   "aaron-gordon",
    "max-strus",
-   "rui-hachimura",
-   "derrick-jones-jr",
    "keaton-wagler",
    "brook-lopez",
+   "zeke-nnaji",
    "gradey-dick",
    "isaiah-jackson",
    "bradley-beal",
-   "kris-dunn",
    "jordan-miller",
-   "yanic-konan-niederhauser"
+   "yanic-konan-niederhauser",
+   "kobe-sanders"
   ]
  },
  "leagueCarousel": {
@@ -540,8 +540,8 @@
        }
       },
       "payroll": {
-       "v": "23.31%",
-       "n": 23.307277873981,
+       "v": "22.17%",
+       "n": 22.169639380997,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -713,7 +713,7 @@
  },
  "salary": {
   "heading": "How Much Is Darius Garland Paid in 2026-27?",
-  "html": "<p>Garland earns <strong>$42.17m</strong> in 2026-27, the highest salary on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It rises from <strong>$39.45m</strong> last season.</p><p>His career earnings reach <strong>$181.43m</strong> across eight seasons. The salary is <strong>23.31%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "html": "<p>Garland earns <strong>$42.17m</strong> in 2026-27, the highest salary on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It rises from <strong>$39.45m</strong> last season.</p><p>His career earnings reach <strong>$181.43m</strong> across eight seasons. The salary is <strong>22.17%</strong> of the club’s <strong>$190.20m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -765,8 +765,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 23.307277873981,
-    "value": "23.31%",
+    "share": 22.169639380997,
+    "value": "22.17%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -774,7 +774,7 @@
     }
    }
   ],
-  "copy": "<p>Garland's <strong>$42.17m</strong> takes up <strong>25.56%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.31%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Garland's <strong>$42.17m</strong> takes up <strong>25.56%</strong> of the <strong>$164.96m</strong> salary cap and <strong>22.17%</strong> of the Clippers' <strong>$190.20m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

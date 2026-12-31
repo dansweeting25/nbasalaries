@@ -12,7 +12,7 @@
    "og:description": "See Jeremiah Fears's $7,896,240 salary at the New Orleans Pelicans for 2026-27, due for free agency in 2029, plus the $34,193,629 contract behind it.",
    "og:url": "https://nbasalaries.com/players/jeremiah-fears/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-21T22:49:21+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642847.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:37:48+00:00",
-     "dateModified": "2026-10-21T22:49:21+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Jeremiah Fears's $7,896,240 salary at the New Orleans Pelicans for 2026-27, due for free agency in 2029, plus the $34,193,629 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jeremiah-fears/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#204 in the NBA"
+    "note": "#203 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "4.02%",
+    "value": "4.05%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#0C2340",
    "salary": "$7,896,240",
    "cap": "4.79%",
-   "payroll": "4.02%",
+   "payroll": "4.05%",
    "delta": {
     "salary": 376200,
     "cap": -0.07598173747259196,
@@ -267,9 +267,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "bennedict-mathurin",
    "saddiq-bey",
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "4.02%",
-       "n": 4.0179126085486,
+       "v": "4.05%",
+       "n": 4.0504204153204,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "How Much Is Jeremiah Fears Paid in 2026-27?",
-  "html": "<p>Fears earns <strong>$7.9m</strong> in 2026-27, sixth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the second year of his rookie contract. It rises from <strong>$7.52m</strong> last season.</p><p>His career earnings come to <strong>$15.42m</strong> across two seasons, both at New Orleans. The salary is <strong>4.02%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Fears earns <strong>$7.9m</strong> in 2026-27, sixth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the second year of his rookie contract. It rises from <strong>$7.52m</strong> last season.</p><p>His career earnings come to <strong>$15.42m</strong> across two seasons, both at New Orleans. The salary is <strong>4.05%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 4.0179126085486,
-    "value": "4.02%",
+    "share": 4.0504204153204,
+    "value": "4.05%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Fears's <strong>$7.9m</strong> takes up <strong>4.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.02%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Fears's <strong>$7.9m</strong> takes up <strong>4.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.05%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

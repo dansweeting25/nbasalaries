@@ -1,18 +1,18 @@
 {
  "slug": "derrick-jones-jr",
  "meta": {
-  "title": "Derrick Jones Jr. Salary and Pay 2026 | LA Clippers Deal",
-  "description": "Derrick Jones Jr.'s salary is $10,476,190 with the Clippers in 2026-27, due for free agency in 2027, on a contract worth $30,000,000 in total.",
+  "title": "Derrick Jones Jr. Salary 2026-27 | Denver Nuggets Deal",
+  "description": "Derrick Jones Jr.'s salary is $10,476,190 with the Nuggets in 2026-27, after a December trade from the Clippers, on a contract worth $30,000,000 in total.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/derrick-jones-jr/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Derrick Jones Jr. Salary and Pay 2026 | LA Clippers Deal",
-   "og:description": "Derrick Jones Jr.'s salary is $10,476,190 with the Clippers in 2026-27, due for free agency in 2027, on a contract worth $30,000,000 in total.",
+   "og:title": "Derrick Jones Jr. Salary 2026-27 | Denver Nuggets Deal",
+   "og:description": "Derrick Jones Jr.'s salary is $10,476,190 with the Nuggets in 2026-27, after a December trade from the Clippers, on a contract worth $30,000,000 in total.",
    "og:url": "https://nbasalaries.com/players/derrick-jones-jr/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:08:16+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627884.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/derrick-jones-jr/",
      "url": "https://nbasalaries.com/players/derrick-jones-jr/",
-     "name": "Derrick Jones Jr. Salary and Pay 2026 | LA Clippers Deal",
+     "name": "Derrick Jones Jr. Salary 2026-27 | Denver Nuggets Deal",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T21:42:04+00:00",
-     "dateModified": "2026-10-22T01:08:16+00:00",
-     "description": "Derrick Jones Jr.'s salary is $10,476,190 with the Clippers in 2026-27, due for free agency in 2027, on a contract worth $30,000,000 in total.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Derrick Jones Jr.'s salary is $10,476,190 with the Nuggets in 2026-27, after a December trade from the Clippers, on a contract worth $30,000,000 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/derrick-jones-jr/#breadcrumb"
      },
@@ -114,9 +114,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
-     "name": "LA Clippers",
-     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
      "sport": "Basketball"
     },
     {
@@ -140,7 +140,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
      }
     }
    ]
@@ -148,17 +148,17 @@
  },
  "name": "Derrick Jones Jr.",
  "wpId": 1162,
- "accent": "#C8102E",
- "accentText": "#C8102E",
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
  "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627884.png",
  "nbaId": "1627884",
  "team": {
-  "slug": "los-angeles-clippers",
-  "name": "LA Clippers"
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
  },
  "identity": [
   "Forward",
-  "#5"
+  "#24"
  ],
  "ticker": {
   "rate": 0.33219780568239,
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#168 in the NBA"
+    "note": "#167 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "5.79%",
+    "value": "5.09%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#5 within LA Clippers"
+    "note": "#6 within Denver Nuggets"
    },
    {
     "label": "Career base pay",
@@ -379,12 +379,12 @@
   },
   {
    "season": "2026-27",
-   "team": "Los Angeles Clippers",
-   "teamSlug": "los-angeles-clippers",
-   "color": "#C8102E",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
    "salary": "$10,476,190",
    "cap": "6.35%",
-   "payroll": "5.79%",
+   "payroll": "5.09%",
    "delta": {
     "salary": 476190,
     "cap": -0.11563233305108511,
@@ -395,24 +395,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More LA Clippers Salaries",
+  "heading": "More Denver Nuggets Salaries",
   "cta": {
-   "href": "/teams/los-angeles-clippers/",
-   "text": "LA Clippers"
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
   },
   "players": [
-   "darius-garland",
-   "brandon-ingram",
-   "max-strus",
+   "nikola-jokic",
+   "jamal-murray",
+   "cameron-johnson",
+   "christian-braun",
    "rui-hachimura",
-   "keaton-wagler",
-   "brook-lopez",
-   "gradey-dick",
-   "isaiah-jackson",
-   "bradley-beal",
+   "spencer-jones",
    "kris-dunn",
-   "jordan-miller",
-   "yanic-konan-niederhauser"
+   "julian-strawther",
+   "tyus-jones",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -438,7 +438,7 @@
  },
  "history": {
   "heading": "Derrick Jones Jr.’s Career Earnings",
-  "intro": "<p>Jones has signed seven contracts in eleven seasons, at Phoenix, Miami, Portland, Chicago, Dallas and the Clippers.</p>",
+  "intro": "<p>Jones has signed seven contracts in eleven seasons, at Phoenix, Miami, Portland, Chicago, Dallas and the Clippers. Denver has paid the latest since trading for him in December 2026.</p>",
   "stints": [
    {
     "years": "2024-25 to 2026-27",
@@ -531,8 +531,8 @@
      {
       "season": "2026-27",
       "age": "29",
-      "team": "los-angeles-clippers",
-      "short": "LAC",
+      "team": "denver-nuggets",
+      "short": "DEN",
       "salary": {
        "v": "$10,476,190",
        "n": 10476190,
@@ -552,8 +552,8 @@
        }
       },
       "payroll": {
-       "v": "5.79%",
-       "n": 5.7906492946801,
+       "v": "5.09%",
+       "n": 5.092268298351,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -976,8 +976,8 @@
   "sources": ""
  },
  "salary": {
-  "heading": "What Is Derrick Jones Jr.’s Salary at the Clippers in 2026-27?",
-  "html": "<p>Jones earns <strong>$10.48m</strong> in 2026-27, fifth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the last year of his contract. It rises from <strong>$10m</strong> last season.</p><p>His career earnings reach <strong>$58.99m</strong> across eleven seasons. The salary is <strong>5.79%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "heading": "What Is Derrick Jones Jr.’s Salary at Denver in 2026-27?",
+  "html": "<p>Jones earns <strong>$10.48m</strong> in 2026-27, sixth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the last year of his contract. It rises from <strong>$10m</strong> last season.</p><p>The <a href=\"/teams/los-angeles-clippers/\">Clippers</a> traded him to Denver with <a href=\"/players/kris-dunn/\">Kris Dunn</a> and <a href=\"/players/rui-hachimura/\">Rui Hachimura</a> on December 16, 2026, for <a href=\"/players/aaron-gordon/\">Aaron Gordon</a>, <a href=\"/players/zeke-nnaji/\">Zeke Nnaji</a> and two draft picks. His career earnings reach <strong>$58.99m</strong> across eleven seasons. The salary is <strong>5.09%</strong> of the club’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1011,8 +1011,8 @@
   ]
  },
  "contract": {
-  "heading": "How Long Is Derrick Jones Jr.’s Contract With the Clippers?",
-  "html": "<p>Jones signed a three-year contract worth <strong>$30m</strong> with the Clippers on July 9, 2024 using the non-taxpayer mid-level exception, fully guaranteed with no options.</p><p>It is the largest contract of his career and expires at the end of this season. He becomes an unrestricted free agent in 2027 at 30.</p>"
+  "heading": "How Long Is Derrick Jones Jr.’s Contract?",
+  "html": "<p>Jones signed a three-year contract worth <strong>$30m</strong> with the Clippers on July 9, 2024 using the non-taxpayer mid-level exception, fully guaranteed with no options.</p><p>It is the largest contract of his career and expires at the end of this season. Denver took on the rest of it in December 2026. He becomes an unrestricted free agent in 2027 at 30.</p>"
  },
  "proportions": {
   "heading": "Derrick Jones Jr.’s Salary As a Percentage of Cap and Payroll",
@@ -1029,8 +1029,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 5.7906492946801,
-    "value": "5.79%",
+    "share": 5.092268298351,
+    "value": "5.09%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1038,7 +1038,7 @@
     }
    }
   ],
-  "copy": "<p>Jones's <strong>$10.48m</strong> takes up <strong>6.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.79%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Jones's <strong>$10.48m</strong> takes up <strong>6.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.09%</strong> of the Nuggets' <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -1082,7 +1082,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Derrick Jones Jr.",
-   "value": "#5",
+   "value": "#24",
    "facts": [
     [
      "Position",
@@ -1102,7 +1102,7 @@
     ],
     [
      "Team",
-     "LA Clippers"
+     "Denver Nuggets"
     ]
    ]
   }
@@ -1119,7 +1119,7 @@
  },
  "why": {
   "heading": "Why Is Derrick Jones Jr. Paid $10.48m?",
-  "html": "<p>Jones is paid <strong>$10.48m</strong> because he defends several positions at a high level and the mid-level exception is what a club over the cap can offer for that.</p><ul><li>He went undrafted and his first four NBA seasons paid him under <strong>$4.1m</strong> combined.</li><li>He won the slam dunk contest in 2020, which raised his profile without changing his salary.</li><li>His scoring has rarely reached double figures, which is what separates this from a larger number.</li><li>He reached the Finals with <a href=\"/teams/dallas-mavericks/\">Dallas</a> in 2024 while earning the veteran minimum.</li><li>He turns 30 in February, and the contract runs out four months after that.</li></ul><p>He has signed seven NBA contracts with six different clubs.</p>",
+  "html": "<p>Jones is paid <strong>$10.48m</strong> because he defends several positions at a high level and the mid-level exception is what a club over the cap can offer for that.</p><ul><li>He went undrafted and his first four NBA seasons paid him under <strong>$4.1m</strong> combined.</li><li>He won the slam dunk contest in 2020, which raised his profile without changing his salary.</li><li>His scoring has rarely reached double figures, which is what separates this from a larger number.</li><li>He reached the Finals with <a href=\"/teams/dallas-mavericks/\">Dallas</a> in 2024 while earning the veteran minimum.</li><li>He turns 30 in February, and the contract runs out four months after that.</li></ul><p>He has signed seven NBA contracts with six different clubs, and Denver is the seventh to pay him.</p>",
   "sources": ""
  },
  "methodology": {

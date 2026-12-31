@@ -12,7 +12,7 @@
    "og:description": "Julius Randle's salary at the Nets is $33,333,334 for 2026-27, fully guaranteed. The deal is worth $100,000,000 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/julius-randle/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:52+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203944.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:43:47+00:00",
-     "dateModified": "2026-09-21T20:34:52+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Julius Randle's salary at the Nets is $33,333,334 for 2026-27, fully guaranteed. The deal is worth $100,000,000 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/julius-randle/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "20.83%",
+    "value": "20.23%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
    "color": "#000000",
    "salary": "$33,333,334",
    "cap": "20.21%",
-   "payroll": "20.83%",
+   "payroll": "20.23%",
    "delta": {
     "salary": 2469136,
     "cap": 0.24895858463316856,
@@ -431,11 +431,11 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
-   "terance-mann",
+   "jordan-poole",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -549,8 +549,8 @@
        }
       },
       "payroll": {
-       "v": "20.83%",
-       "n": 20.825998052511,
+       "v": "20.23%",
+       "n": 20.227169720413,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1025,7 +1025,7 @@
  },
  "salary": {
   "heading": "What Is Julius Randle’s Salary at Brooklyn in 2026-27?",
-  "html": "<p>Randle earns <strong>$33.33m</strong> in 2026-27, up from <strong>$30.86m</strong> last season. He’s second on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll behind <a href=\"/players/michael-porter-jr/\">Michael Porter Jr.</a></p><p>He’s been paid about <strong>$228.15m</strong> across thirteen seasons, which is more than anyone else on this roster. The salary accounts for <strong>20.83%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll, so he and Porter together take up close to half of it.</p>",
+  "html": "<p>Randle earns <strong>$33.33m</strong> in 2026-27, up from <strong>$30.86m</strong> last season. He’s second on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll behind <a href=\"/players/jordan-poole/\">Jordan Poole</a>, who arrived in December.</p><p>He’s been paid about <strong>$228.15m</strong> across thirteen seasons, which is more than anyone else on this roster. The salary accounts for <strong>20.23%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll, so he and Poole together take up about two-fifths of it.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1077,8 +1077,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 20.825998052511,
-    "value": "20.83%",
+    "share": 20.227169720413,
+    "value": "20.23%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1086,7 +1086,7 @@
     }
    }
   ],
-  "copy": "<p>Randle's <strong>$33.33m</strong> takes up <strong>20.21%</strong> of the <strong>$164.96m</strong> salary cap and <strong>20.83%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Randle's <strong>$33.33m</strong> takes up <strong>20.21%</strong> of the <strong>$164.96m</strong> salary cap and <strong>20.23%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

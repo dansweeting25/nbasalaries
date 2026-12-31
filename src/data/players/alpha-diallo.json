@@ -12,7 +12,7 @@
    "og:description": "Alpha Diallo's 2026-27 salary at the Nuggets is $1,357,763, due for free agency in 2027. See the deal, the guarantees and what he has earned so far.",
    "og:url": "https://nbasalaries.com/players/alpha-diallo/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-21T23:46:21+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643813.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:10:19+00:00",
-     "dateModified": "2026-10-21T23:46:21+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Alpha Diallo's 2026-27 salary at the Nuggets is $1,357,763, due for free agency in 2027. See the deal, the guarantees and what he has earned so far.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/alpha-diallo/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#426 in the NBA"
+    "note": "#425 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.62%",
+    "value": "0.66%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -233,7 +233,7 @@
    "color": "#0E2240",
    "salary": "$1,357,763",
    "cap": "0.82%",
-   "payroll": "0.62%",
+   "payroll": "0.66%",
    "draft": "Undrafted",
    "delta": {
     "salary": null,
@@ -253,14 +253,14 @@
   "players": [
    "nikola-jokic",
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
    "tyus-jones",
-   "demar-derozan",
    "marvin-bagley-iii",
    "daron-holmes-ii"
   ]
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "0.62%",
-       "n": 0.62437220786089,
+       "v": "0.66%",
+       "n": 0.65998168051304,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "What Is Alpha Diallo’s Salary With the Nuggets?",
-  "html": "<p>Diallo earns <strong>$1.36m</strong> in 2026-27 at the veteran minimum, his first NBA salary at 29. He is joint thirteenth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll.</p><p>The figure is <strong>0.62%</strong> of Denver’s <strong>$217.46m</strong> payroll. Nothing before this season appears on the NBA record.</p>",
+  "html": "<p>Diallo earns <strong>$1.36m</strong> in 2026-27 at the veteran minimum, his first NBA salary at 29. He is joint thirteenth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll.</p><p>The figure is <strong>0.66%</strong> of Denver’s <strong>$205.73m</strong> payroll. Nothing before this season appears on the NBA record.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,8 +405,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.62437220786089,
-    "value": "0.62%",
+    "share": 0.65998168051304,
+    "value": "0.66%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Diallo's <strong>$1.36m</strong> takes up <strong>0.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.62%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Diallo's <strong>$1.36m</strong> takes up <strong>0.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.66%</strong> of Denver's <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -495,7 +495,7 @@
  },
  "why": {
   "heading": "Why Are the Nuggets Paying Alpha Diallo the Minimum?",
-  "html": "<p>Diallo is paid <strong>$1.36m</strong> because the veteran minimum is what a club offers a 29 year old arriving from Europe with no NBA record at all.</p><ul><li>He went undrafted in 2020, so no club ever held his rights or owed him anything.</li><li>He is a 6’7″ forward who defends and rebounds, which is the profile that translates most reliably from European basketball.</li><li>Six seasons abroad meant he arrived at 29, and age holds down a first contract.</li><li>The whole amount is guaranteed, which is unusual for a player with no NBA minutes.</li><li>Veteran minimum contracts are partly reimbursed by the league, so the cost to Denver is lower than the figure.</li></ul><p>He is the oldest player on this roster apart from <a href=\"/players/demar-derozan/\">DeMar DeRozan</a>.</p>",
+  "html": "<p>Diallo is paid <strong>$1.36m</strong> because the veteran minimum is what a club offers a 29 year old arriving from Europe with no NBA record at all.</p><ul><li>He went undrafted in 2020, so no club ever held his rights or owed him anything.</li><li>He is a 6’7″ forward who defends and rebounds, which is the profile that translates most reliably from European basketball.</li><li>Six seasons abroad meant he arrived at 29, and age holds down a first contract.</li><li>The whole amount is guaranteed, which is unusual for a player with no NBA minutes.</li><li>Veteran minimum contracts are partly reimbursed by the league, so the cost to Denver is lower than the figure.</li></ul><p>He signed his first NBA contract at 29.</p>",
   "sources": ""
  },
  "methodology": {

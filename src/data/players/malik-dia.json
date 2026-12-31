@@ -12,7 +12,7 @@
    "og:description": "Malik Dia earns a $678,882 salary at the Pelicans in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
    "og:url": "https://nbasalaries.com/players/malik-dia/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-21T23:33:01+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643738.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:45:07+00:00",
-     "dateModified": "2026-10-21T23:33:01+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Malik Dia earns a $678,882 salary at the Pelicans in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/malik-dia/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -252,9 +252,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "jeremiah-fears",
    "bennedict-mathurin",
@@ -337,7 +337,7 @@
       },
       "payroll": {
        "v": "0.35%",
-       "n": 0.34544144396785,
+       "n": 0.34823631404233,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "What Is Malik Dia’s Salary at New Orleans in 2026-27?",
-  "html": "<p>Dia earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with Pierre and Reese at the bottom of the <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> salary list.</p><p>It is his first NBA salary and the whole of his career earnings. The salary is not counted in the club’s <strong>$196.53m</strong> payroll and sits outside the salary cap.</p>",
+  "html": "<p>Dia earns <strong>$679k</strong> in 2026-27 on a two-way contract, level with Pierre and Reese at the bottom of the <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> salary list.</p><p>It is his first NBA salary and the whole of his career earnings. The salary is not counted in the club’s <strong>$194.95m</strong> payroll and sits outside the salary cap.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,7 +405,7 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.34544144396785,
+    "share": 0.34823631404233,
     "value": "0.35%",
     "change": {
      "text": "—",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Dia's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Dia's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

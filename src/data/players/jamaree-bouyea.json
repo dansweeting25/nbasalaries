@@ -12,7 +12,7 @@
    "og:description": "Jamaree Bouyea's salary for 2026-27 is $2,584,539 at the Phoenix Suns, before free agency in 2027. The contract is worth $3,158,749 across its full term.",
    "og:url": "https://nbasalaries.com/players/jamaree-bouyea/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T02:05:06+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631123.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:33:10+00:00",
-     "dateModified": "2026-10-22T02:05:06+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jamaree Bouyea's salary for 2026-27 is $2,584,539 at the Phoenix Suns, before free agency in 2027. The contract is worth $3,158,749 across its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jamaree-bouyea/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#377 in the NBA"
+    "note": "#374 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.36%",
+    "value": "1.38%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -233,7 +233,7 @@
    "color": "#1D1160",
    "salary": "$2,584,539",
    "cap": "1.57%",
-   "payroll": "1.36%",
+   "payroll": "1.38%",
    "draft": "Undrafted",
    "delta": {
     "salary": null,
@@ -252,7 +252,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "mark-williams",
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "1.36%",
-       "n": 1.3561507505595,
+       "v": "1.38%",
+       "n": 1.3812721951847,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "What Is Jamaree Bouyea’s Salary at Phoenix in 2026-27?",
-  "html": "<p>Bouyea earns <strong>$2.58m</strong> in 2026-27, twelfth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the second year of a contract signed mid-season.</p><p>It is the first published salary of his career. Four earlier seasons were split across clubs or spent on two-way deals. The salary is <strong>1.36%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "html": "<p>Bouyea earns <strong>$2.58m</strong> in 2026-27, twelfth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the second year of a contract signed mid-season.</p><p>It is the first published salary of his career. Four earlier seasons were split across clubs or spent on two-way deals. The salary is <strong>1.38%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,8 +405,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.3561507505595,
-    "value": "1.36%",
+    "share": 1.3812721951847,
+    "value": "1.38%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Bouyea's <strong>$2.58m</strong> takes up <strong>1.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.36%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Bouyea's <strong>$2.58m</strong> takes up <strong>1.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.38%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

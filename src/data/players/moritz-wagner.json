@@ -12,7 +12,7 @@
    "og:description": "See Moritz Wagner's $9,000,000 salary at the Brooklyn Nets for 2026-27, with 2027-28 also under contract, plus the $18,450,000 contract behind it.",
    "og:url": "https://nbasalaries.com/players/moritz-wagner/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:50+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629021.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:46:10+00:00",
-     "dateModified": "2026-09-21T20:34:50+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Moritz Wagner's $9,000,000 salary at the Brooklyn Nets for 2026-27, with 2027-28 also under contract, plus the $18,450,000 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/moritz-wagner/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#186 in the NBA"
+    "note": "#185 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "5.62%",
+    "value": "5.46%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -354,7 +354,7 @@
    "color": "#000000",
    "salary": "$9,000,000",
    "cap": "5.46%",
-   "payroll": "5.62%",
+   "payroll": "5.46%",
    "delta": {
     "salary": 4000000,
     "cap": 2.2226652806043847,
@@ -371,9 +371,9 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
    "keon-ellis",
    "mikel-brown-jr",
@@ -456,8 +456,8 @@
        }
       },
       "payroll": {
-       "v": "5.62%",
-       "n": 5.6230193617176,
+       "v": "5.46%",
+       "n": 5.4613357152848,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -881,7 +881,7 @@
  },
  "salary": {
   "heading": "What Is Moritz Wagner’s Salary With the Nets?",
-  "html": "<p>Wagner earns <strong>$9m</strong> in 2026-27, up from <strong>$5m</strong> last season. He’s fifth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll, level with <a href=\"/players/keon-ellis/\">Keon Ellis</a> on the same figure.</p><p>He’s been paid about <strong>$40.43m</strong> across nine seasons, and one of those produced no published salary at all. This year’s figure is <strong>5.62%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Wagner earns <strong>$9m</strong> in 2026-27, up from <strong>$5m</strong> last season. He’s fifth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll, level with <a href=\"/players/keon-ellis/\">Keon Ellis</a> on the same figure.</p><p>He’s been paid about <strong>$40.43m</strong> across nine seasons, and one of those produced no published salary at all. This year’s figure is <strong>5.46%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -933,8 +933,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 5.6230193617176,
-    "value": "5.62%",
+    "share": 5.4613357152848,
+    "value": "5.46%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -942,7 +942,7 @@
     }
    }
   ],
-  "copy": "<p>Wagner's <strong>$9m</strong> takes up <strong>5.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.62%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Wagner's <strong>$9m</strong> takes up <strong>5.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.46%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

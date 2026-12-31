@@ -12,7 +12,7 @@
    "og:description": "Kelly Oubre Jr. takes a $8,050,000 salary from the Indiana Pacers this season, fully guaranteed. His current deal is worth $16,500,000 over its full term.",
    "og:url": "https://nbasalaries.com/players/kelly-oubre-jr/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:18+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626162.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:52:48+00:00",
-     "dateModified": "2026-09-21T20:34:18+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Kelly Oubre Jr. takes a $8,050,000 salary from the Indiana Pacers this season, fully guaranteed. His current deal is worth $16,500,000 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/kelly-oubre-jr/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#199 in the NBA"
+    "note": "#198 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.90%",
+    "value": "3.87%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -399,7 +399,7 @@
    "color": "#002D62",
    "salary": "$8,050,000",
    "cap": "4.88%",
-   "payroll": "3.90%",
+   "payroll": "3.87%",
    "delta": {
     "salary": -332150,
     "cap": -0.5402414192900302,
@@ -501,8 +501,8 @@
        }
       },
       "payroll": {
-       "v": "3.90%",
-       "n": 3.9020855915543,
+       "v": "3.87%",
+       "n": 3.8722280198749,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1001,7 +1001,7 @@
  },
  "salary": {
   "heading": "How Much Is Kelly Oubre Jr. Paid in 2026-27?",
-  "html": "<p>Oubre earns <strong>$8.05m</strong> in 2026-27, ninth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the first year of a new contract. He was paid <strong>$8.38m</strong> at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> last season.</p><p>His career earnings reach <strong>$90.26m</strong> across twelve seasons. The salary is <strong>3.90%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Oubre earns <strong>$8.05m</strong> in 2026-27, ninth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the first year of a new contract. He was paid <strong>$8.38m</strong> at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> last season.</p><p>His career earnings reach <strong>$90.26m</strong> across twelve seasons. The salary is <strong>3.87%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1053,8 +1053,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.9020855915543,
-    "value": "3.90%",
+    "share": 3.8722280198749,
+    "value": "3.87%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1062,7 +1062,7 @@
     }
    }
   ],
-  "copy": "<p>Oubre's <strong>$8.05m</strong> takes up <strong>4.88%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.90%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Oubre's <strong>$8.05m</strong> takes up <strong>4.88%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.87%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

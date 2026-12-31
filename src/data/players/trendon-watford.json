@@ -12,7 +12,7 @@
    "og:description": "Trendon Watford takes a $2,845,883 salary from the New Orleans Pelicans this season. His current deal is worth $2,845,883 over its full term.",
    "og:url": "https://nbasalaries.com/players/trendon-watford/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-21T22:34:47+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630570.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:40:13+00:00",
-     "dateModified": "2026-10-21T22:34:47+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Trendon Watford takes a $2,845,883 salary from the New Orleans Pelicans this season. His current deal is worth $2,845,883 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/trendon-watford/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#356 in the NBA"
+    "note": "#353 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.45%",
+    "value": "1.46%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -309,7 +309,7 @@
    "color": "#0C2340",
    "salary": "$2,845,883",
    "cap": "1.73%",
-   "payroll": "1.45%",
+   "payroll": "1.46%",
    "delta": {
     "salary": 384420,
     "cap": 0.13351981178229666,
@@ -327,9 +327,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "jeremiah-fears",
    "bennedict-mathurin",
@@ -411,8 +411,8 @@
        }
       },
       "payroll": {
-       "v": "1.45%",
-       "n": 1.4480954464598,
+       "v": "1.46%",
+       "n": 1.4598115815646,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -713,7 +713,7 @@
  },
  "salary": {
   "heading": "What Is Trendon Watford’s Salary at New Orleans in 2026-27?",
-  "html": "<p>Watford earns <strong>$2.85m</strong> in 2026-27, thirteenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a>. It rises from <strong>$2.46m</strong> at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> last season.</p><p>His career earnings reach <strong>$12.05m</strong> across six seasons. The salary is <strong>1.45%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Watford earns <strong>$2.85m</strong> in 2026-27, thirteenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a>. It rises from <strong>$2.46m</strong> at <a href=\"/teams/philadelphia-76ers/\">Philadelphia</a> last season.</p><p>His career earnings reach <strong>$12.05m</strong> across six seasons. The salary is <strong>1.46%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -765,8 +765,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.4480954464598,
-    "value": "1.45%",
+    "share": 1.4598115815646,
+    "value": "1.46%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -774,7 +774,7 @@
     }
    }
   ],
-  "copy": "<p>Watford's <strong>$2.85m</strong> takes up <strong>1.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.45%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Watford's <strong>$2.85m</strong> takes up <strong>1.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.46%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

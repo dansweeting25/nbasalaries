@@ -12,7 +12,7 @@
    "og:description": "AJ Green's salary at the Bucks is $10,044,644 for 2026-27, due for free agency in 2030. The deal is worth $45,000,000 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/aj-green/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:47:19+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631260.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:18:36+00:00",
-     "dateModified": "2026-10-22T01:47:19+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "AJ Green's salary at the Bucks is $10,044,644 for 2026-27, due for free agency in 2030. The deal is worth $45,000,000 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/aj-green/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#171 in the NBA"
+    "note": "#170 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "6.26%",
+    "value": "6.92%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#6 within Milwaukee Bucks"
+    "note": "#5 within Milwaukee Bucks"
    },
    {
     "label": "Career base pay",
@@ -279,7 +279,7 @@
    "color": "#00471B",
    "salary": "$10,044,644",
    "cap": "6.09%",
-   "payroll": "6.26%",
+   "payroll": "6.92%",
    "delta": {
     "salary": 7743057,
     "cap": 4.600817986509932,
@@ -299,7 +299,6 @@
    "tyler-herro",
    "myles-turner",
    "kyle-kuzma",
-   "gary-trent-jr",
    "caris-levert",
    "brayden-burries",
    "jaime-jaquez-jr",
@@ -307,7 +306,8 @@
    "nate-ament",
    "kelel-ware",
    "ryan-rollins",
-   "kasparas-jakucionis"
+   "kasparas-jakucionis",
+   "jericho-sims"
   ]
  },
  "leagueCarousel": {
@@ -381,8 +381,8 @@
        }
       },
       "payroll": {
-       "v": "6.26%",
-       "n": 6.2625447831465,
+       "v": "6.92%",
+       "n": 6.9181624351197,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -521,7 +521,7 @@
  },
  "salary": {
   "heading": "How Much Are the Bucks Paying AJ Green in 2026-27?",
-  "html": "<p>Green earns <strong>$10.04m</strong> in 2026-27, sixth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the first year of his extension. It rises from <strong>$2.3m</strong> last season.</p><p>His published career earnings come to <strong>$16.37m</strong> across five seasons, all of them at Milwaukee. The salary is <strong>6.26%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "html": "<p>Green earns <strong>$10.04m</strong> in 2026-27, fifth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the first year of his extension. It rises from <strong>$2.3m</strong> last season.</p><p>His published career earnings come to <strong>$16.37m</strong> across five seasons, all of them at Milwaukee. The salary is <strong>6.92%</strong> of the club’s <strong>$145.19m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -573,8 +573,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 6.2625447831465,
-    "value": "6.26%",
+    "share": 6.9181624351197,
+    "value": "6.92%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -582,7 +582,7 @@
     }
    }
   ],
-  "copy": "<p>Green's <strong>$10.04m</strong> takes up <strong>6.09%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.26%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Green's <strong>$10.04m</strong> takes up <strong>6.09%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.92%</strong> of the Bucks' <strong>$145.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

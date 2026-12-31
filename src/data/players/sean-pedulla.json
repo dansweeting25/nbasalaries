@@ -12,7 +12,7 @@
    "og:description": "Sean Pedulla's salary is $667,177 on a prorated two-way contract with the Sacramento Kings in 2026-27, signed after Houston waived him on October 19, 2026.",
    "og:url": "https://nbasalaries.com/players/sean-pedulla/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T23:27:07+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642951.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:38:16+00:00",
-     "dateModified": "2026-12-02T23:27:07+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Sean Pedulla's salary is $667,177 on a prorated two-way contract with the Sacramento Kings in 2026-27, signed after Houston waived him on October 19, 2026.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/sean-pedulla/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#515 in the NBA"
+    "note": "#513 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.34%",
+    "value": "0.35%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#18 within Sacramento Kings"
+    "note": "#17 within Sacramento Kings"
    },
    {
     "label": "Career base pay",
@@ -249,7 +249,7 @@
    "color": "#5A2D81",
    "salary": "$667,177",
    "cap": "0.40%",
-   "payroll": "0.34%",
+   "payroll": "0.35%",
    "delta": {
     "salary": 473320,
     "cap": 0.27909077606845467,
@@ -274,10 +274,10 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
-   "daeqwon-plowden"
+   "daeqwon-plowden",
+   "maxime-raynaud"
   ]
  },
  "leagueCarousel": {
@@ -351,8 +351,8 @@
        }
       },
       "payroll": {
-       "v": "0.34%",
-       "n": 0.34250396732038,
+       "v": "0.35%",
+       "n": 0.34630800516473,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -425,7 +425,7 @@
  },
  "salary": {
   "heading": "What Is Sean Pedulla’s Salary With the Kings?",
-  "html": "<p>Pedulla earns <strong>$667k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/sacramento-kings/\">Sacramento</a>, the league-wide two-way rate prorated from the day he signed. He joined after <a href=\"/teams/houston-rockets/\">Houston</a> waived him from an earlier two-way deal on October 19, 2026, before the season started.</p><p>His career earnings come to <strong>$861k</strong> across two seasons. Two-way contracts sit outside the salary cap, so it is not counted in the Kings’ <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Pedulla earns <strong>$667k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/sacramento-kings/\">Sacramento</a>, the league-wide two-way rate prorated from the day he signed. He joined after <a href=\"/teams/houston-rockets/\">Houston</a> waived him from an earlier two-way deal on October 19, 2026, before the season started.</p><p>His career earnings come to <strong>$861k</strong> across two seasons. Two-way contracts sit outside the salary cap, so it is not counted in the Kings’ <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -477,8 +477,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.34250396732038,
-    "value": "0.34%",
+    "share": 0.34630800516473,
+    "value": "0.35%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -486,7 +486,7 @@
     }
    }
   ],
-  "copy": "<p>Pedulla's <strong>$667k</strong> takes up <strong>0.4%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Pedulla's <strong>$667k</strong> takes up <strong>0.4%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

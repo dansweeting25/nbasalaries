@@ -12,7 +12,7 @@
    "og:description": "Duop Reath's salary is $678,882 on a two-way contract with the Phoenix Suns in 2026-27, after Phoenix converted his Exhibit 10 deal on October 19.",
    "og:url": "https://nbasalaries.com/players/duop-reath/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T00:37:55+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641871.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-10-22T00:37:47+00:00",
-     "dateModified": "2026-10-22T00:37:55+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Duop Reath's salary is $678,882 on a two-way contract with the Phoenix Suns in 2026-27, after Phoenix converted his Exhibit 10 deal on October 19.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/duop-reath/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -267,7 +267,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "mark-williams",
@@ -352,7 +352,7 @@
       },
       "payroll": {
        "v": "0.36%",
-       "n": 0.35622071628299,
+       "n": 0.36281937723184,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -425,7 +425,7 @@
  },
  "salary": {
   "heading": "What Is Duop Reath’s Salary at Phoenix in 2026-27?",
-  "html": "<p>Reath earns <strong>$679k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/phoenix-suns/\">Phoenix</a>, the fixed league-wide rate. The club converted his Exhibit 10 deal on October 19, 2026.</p><p>Two-way contracts sit outside the salary cap, so it is not counted in the Suns’ <strong>$190.58m</strong> payroll. The salary is <strong>0.41%</strong> of the cap.</p>",
+  "html": "<p>Reath earns <strong>$679k</strong> in 2026-27 on a two-way contract at <a href=\"/teams/phoenix-suns/\">Phoenix</a>, the fixed league-wide rate. The club converted his Exhibit 10 deal on October 19, 2026.</p><p>Two-way contracts sit outside the salary cap, so it is not counted in the Suns’ <strong>$187.11m</strong> payroll. The salary is <strong>0.41%</strong> of the cap.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -477,7 +477,7 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.35622071628299,
+    "share": 0.36281937723184,
     "value": "0.36%",
     "change": {
      "text": "—",
@@ -486,7 +486,7 @@
     }
    }
   ],
-  "copy": "<p>Reath's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Reath's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not counted in the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

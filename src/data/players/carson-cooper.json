@@ -12,7 +12,7 @@
    "og:description": "Carson Cooper earns a prorated $596,948 salary on a two-way contract with the Los Angeles Lakers in 2026-27, signed after Memphis waived him in November. See the full deal.",
    "og:url": "https://nbasalaries.com/players/carson-cooper/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T23:29:10+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643721.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-10-11T23:32:42+00:00",
-     "dateModified": "2026-12-02T23:29:10+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Carson Cooper earns a prorated $596,948 salary on a two-way contract with the Los Angeles Lakers in 2026-27, signed after Memphis waived him in November. See the full deal.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/carson-cooper/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#522 in the NBA"
+    "note": "#518 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -233,7 +233,7 @@
    "color": "#552583",
    "salary": "$678,882",
    "cap": "0.41%",
-   "payroll": "0.35%",
+   "payroll": "0.30%",
    "draft": "Undrafted",
    "delta": {
     "salary": null,
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "0.35%",
-       "n": 0.34514233373101,
+       "v": "0.30%",
+       "n": 0.30348724201858,
        "ch": {
         "text": "—",
         "dir": "none",

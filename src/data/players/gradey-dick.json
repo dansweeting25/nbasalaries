@@ -12,7 +12,7 @@
    "og:description": "See Gradey Dick's $7,131,511 salary at the LA Clippers for 2026-27, due for restricted free agency in 2027, plus the $21,422,551 contract behind it.",
    "og:url": "https://nbasalaries.com/players/gradey-dick/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:12:15+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641711.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:02:09+00:00",
-     "dateModified": "2026-10-22T01:12:15+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Gradey Dick's $7,131,511 salary at the LA Clippers for 2026-27, due for restricted free agency in 2027, plus the $21,422,551 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/gradey-dick/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#216 in the NBA"
+    "note": "#215 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.94%",
+    "value": "3.75%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#C8102E",
    "salary": "$7,131,511",
    "cap": "4.32%",
-   "payroll": "3.94%",
+   "payroll": "3.75%",
    "delta": {
     "salary": 2140951,
     "cap": 1.0960842036896965,
@@ -298,16 +298,16 @@
   "players": [
    "darius-garland",
    "brandon-ingram",
+   "aaron-gordon",
    "max-strus",
-   "rui-hachimura",
-   "derrick-jones-jr",
    "keaton-wagler",
    "brook-lopez",
+   "zeke-nnaji",
    "isaiah-jackson",
    "bradley-beal",
-   "kris-dunn",
    "jordan-miller",
-   "yanic-konan-niederhauser"
+   "yanic-konan-niederhauser",
+   "kobe-sanders"
   ]
  },
  "leagueCarousel": {
@@ -480,8 +480,8 @@
        }
       },
       "payroll": {
-       "v": "3.94%",
-       "n": 3.9418986427464,
+       "v": "3.75%",
+       "n": 3.7494928347547,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -497,7 +497,7 @@
  },
  "salary": {
   "heading": "How Much Is Gradey Dick’s Salary in 2026-27?",
-  "html": "<p>Dick earns <strong>$7.13m</strong> in 2026-27, eighth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the last year of his rookie contract. Toronto traded him to Los Angeles in September with Brandon Ingram for Kawhi Leonard. The salary rises from <strong>$4.99m</strong> last season.</p><p>His career earnings come to <strong>$21.42m</strong> across four seasons, the first three at Toronto. The salary is <strong>3.94%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "html": "<p>Dick earns <strong>$7.13m</strong> in 2026-27, eighth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the last year of his rookie contract. Toronto traded him to Los Angeles in September with Brandon Ingram for Kawhi Leonard. The salary rises from <strong>$4.99m</strong> last season.</p><p>His career earnings come to <strong>$21.42m</strong> across four seasons, the first three at Toronto. The salary is <strong>3.75%</strong> of the club’s <strong>$190.20m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -549,8 +549,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.9418986427464,
-    "value": "3.94%",
+    "share": 3.7494928347547,
+    "value": "3.75%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -558,7 +558,7 @@
     }
    }
   ],
-  "copy": "<p>Dick's <strong>$7.13m</strong> takes up <strong>4.32%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.94%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Dick's <strong>$7.13m</strong> takes up <strong>4.32%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.75%</strong> of the Clippers' <strong>$190.20m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

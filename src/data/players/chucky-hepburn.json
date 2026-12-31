@@ -1,0 +1,578 @@
+{
+ "slug": "chucky-hepburn",
+ "meta": {
+  "title": "Chucky Hepburn Salary 2026-27: Utah Jazz Two-Way Contract",
+  "description": "Chucky Hepburn earns a prorated $417,473 salary on a two-way contract with the Utah Jazz in 2026-27, signed in December after a season with the Raptors.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/chucky-hepburn/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Chucky Hepburn Salary 2026-27: Utah Jazz Two-Way Contract",
+   "og:description": "Chucky Hepburn earns a prorated $417,473 salary on a two-way contract with the Utah Jazz in 2026-27, signed in December after a season with the Raptors.",
+   "og:url": "https://nbasalaries.com/players/chucky-hepburn/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642935.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642935.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/chucky-hepburn/",
+     "url": "https://nbasalaries.com/players/chucky-hepburn/",
+     "name": "Chucky Hepburn Salary 2026-27: Utah Jazz Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Chucky Hepburn earns a prorated $417,473 salary on a two-way contract with the Utah Jazz in 2026-27, signed in December after a season with the Raptors.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/chucky-hepburn/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/chucky-hepburn/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/chucky-hepburn/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/chucky-hepburn/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Chucky Hepburn"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/utah-jazz/#team",
+     "name": "Utah Jazz",
+     "url": "https://nbasalaries.com/teams/utah-jazz/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/chucky-hepburn/#player",
+     "name": "Chucky Hepburn",
+     "url": "https://nbasalaries.com/players/chucky-hepburn/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642935.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642935/"
+     ],
+     "birthDate": "2003-02-09",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 417473
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/utah-jazz/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Chucky Hepburn",
+ "wpId": 2308,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642935.png",
+ "nbaId": "1642935",
+ "team": {
+  "slug": "utah-jazz",
+  "name": "Utah Jazz"
+ },
+ "identity": [
+  "Guard",
+  "#24"
+ ],
+ "ticker": {
+  "rate": 0.013237981988838,
+  "base": 1053907,
+  "annual": 417473,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Chucky Hepburn Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$1,053,907",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $1,053,907 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/chucky-hepburn",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Chucky Hepburn’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.42M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#525 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.23%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#18 within Utah Jazz"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$1.05M",
+    "change": {
+     "text": "+$417,473",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025-26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Chucky Hepburn’s Salary Trajectory",
+ "graphIntro": "<p>See how Hepburn's pay has moved from <strong>$636k</strong> on a two-way at Toronto in 2025-26 to <strong>$417k</strong> this season, which is lower because Utah signed him more than two months in.</p>",
+ "graph": [
+  {
+   "season": "2025-26",
+   "team": "Toronto Raptors",
+   "teamSlug": "toronto-raptors",
+   "color": "#CE1141",
+   "salary": "$636,434",
+   "cap": "0.41%",
+   "payroll": "Not verified",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Utah Jazz",
+   "teamSlug": "utah-jazz",
+   "color": "#002B5C",
+   "salary": "$417,473",
+   "cap": "0.25%",
+   "payroll": "0.23%",
+   "delta": {
+    "salary": -218961,
+    "cap": -0.15846607259059348,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Utah Jazz Salaries",
+  "cta": {
+   "href": "/teams/utah-jazz/",
+   "text": "Utah Jazz"
+  },
+  "players": [
+   "jaren-jackson-jr",
+   "lauri-markkanen",
+   "josh-green",
+   "darryn-peterson",
+   "jusuf-nurkic",
+   "ace-bailey",
+   "keyonte-george",
+   "jaxson-hayes",
+   "josh-okogie",
+   "brice-sensabaugh",
+   "svi-mykhailiuk",
+   "mo-bamba"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Chucky Hepburn’s Career Earnings",
+  "intro": "<p>Hepburn has been paid under two two-way contracts, at Toronto in 2025-26 and at Utah since December 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Utah Jazz",
+    "short": "UTA",
+    "tagline": "2026 Jazz Two-way",
+    "range": "$417,473 – $417,473",
+    "facts": [
+     [
+      "Signed",
+      "26 Dec 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$417,473"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "utah-jazz",
+      "short": "UTA",
+      "salary": {
+       "v": "$417,473",
+       "n": 417473,
+       "ch": {
+        "text": "−$218,961",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "0.25%",
+       "n": 0.25307375682737,
+       "ch": {
+        "text": "−0.16 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.23%",
+       "n": 0.22851319628088,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Toronto Raptors",
+    "short": "TOR",
+    "tagline": "2025 Raptors Two-way",
+    "range": "$636,434 – $636,434",
+    "facts": [
+     [
+      "Signed",
+      "2025"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$636,434"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "toronto-raptors",
+      "short": "TOR",
+      "salary": {
+       "v": "$636,434",
+       "n": 636434,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.41%",
+       "n": 0.41153982941796,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Chucky Hepburn’s Salary in 2026-27?",
+  "html": "<p>Hepburn earns <strong>$417k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/utah-jazz/\">Utah</a>, the two-way rate prorated from his December 26 signing.</p><p>He was paid <strong>$636k</strong> on a two-way at <a href=\"/teams/toronto-raptors/\">Toronto</a> last season, so his career earnings come to <strong>$1.05m</strong>. Two-way contracts sit outside the salary cap, so his salary is not counted in the Jazz’s <strong>$182.69m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Chucky Hepburn Beyond 2026?",
+  "html": "<p>The two-way contract covers this season. Utah can convert it to a standard deal at any point, and if it does not he becomes a free agent in the summer of 2027 at 24.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Chucky Hepburn Earn Over Time?",
+  "intro": "<p>A <strong>$417k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$34,789"
+   },
+   {
+    "label": "Per Week",
+    "value": "$8,028"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,144"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$48"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is Chucky Hepburn’s Contract With the Jazz?",
+  "html": "<p>Hepburn signed a two-way contract with Utah on December 26, 2026 worth <strong>$417k</strong> for this season, the two-way rate prorated from the signing date.</p><p>He had re-signed with Toronto in June and was waived on October 12, before the season started. The Jazz waived Kobe Bufkin to open the spot.</p>"
+ },
+ "proportions": {
+  "heading": "Chucky Hepburn’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.25307375682737,
+    "value": "0.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.22851319628088,
+    "value": "0.23%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Hepburn's <strong>$417k</strong> takes up <strong>0.25%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Jazz's <strong>$182.69m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Jazz Two-way",
+   "value": "$417,473",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "26 Dec 2026"
+    ],
+    [
+     "Starts",
+     "26 Dec 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Chucky Hepburn",
+   "value": "#24",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-0"
+    ],
+    [
+     "College",
+     "Louisville"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Utah Jazz"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Chucky Hepburn’s Net Worth in 2026?",
+  "html": "<p>Hepburn’s net worth is estimated at around <strong>$420k</strong>, taken from his <strong>$1.05m</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is from Omaha, played his last college season at Louisville and went undrafted in 2025.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$420k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Chucky Hepburn on a Two-Way Contract?",
+  "html": "<p>Hepburn is paid <strong>$417k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He went undrafted out of Louisville in 2025.</li><li>Toronto paid him <strong>$636k</strong> on a two-way contract in 2025-26.</li><li>The Raptors re-signed him in June 2026 and waived him on October 12.</li><li>He was without an NBA contract until the day after Christmas.</li><li>The Jazz waived Kobe Bufkin to sign him.</li></ul>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

@@ -1,18 +1,18 @@
 {
  "name": "index",
  "meta": {
-  "title": "NBA Player Salaries and Contracts 2026 | $566k to $62.6M",
-  "description": "All 526 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+  "title": "NBA Player Salaries and Contracts 2026 | $417k to $62.6M",
+  "description": "All 525 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/",
   "og": {
    "og:locale": "en_US",
    "og:type": "website",
-   "og:title": "NBA Player Salaries and Contracts 2026 | $566k to $62.6M",
-   "og:description": "All 526 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+   "og:title": "NBA Player Salaries and Contracts 2026 | $417k to $62.6M",
+   "og:description": "All 525 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
    "og:url": "https://nbasalaries.com/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T11:47:32+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/",
      "url": "https://nbasalaries.com/",
-     "name": "NBA Player Salaries and Contracts 2026 | $566k to $62.6M",
+     "name": "NBA Player Salaries and Contracts 2026 | $417k to $62.6M",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-01-09T20:16:04+00:00",
-     "dateModified": "2026-09-21T11:47:32+00:00",
-     "description": "All 526 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "All 525 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/#breadcrumb"
      },
@@ -122,14 +122,14 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "url": "https://nbasalaries.com/players/giannis-antetokounmpo/",
-       "name": "Giannis Antetokounmpo"
+       "url": "https://nbasalaries.com/players/anthony-davis/",
+       "name": "Anthony Davis"
       },
       {
        "@type": "ListItem",
        "position": 4,
-       "url": "https://nbasalaries.com/players/anthony-davis/",
-       "name": "Anthony Davis"
+       "url": "https://nbasalaries.com/players/giannis-antetokounmpo/",
+       "name": "Giannis Antetokounmpo"
       },
       {
        "@type": "ListItem",
@@ -146,8 +146,8 @@
       {
        "@type": "ListItem",
        "position": 7,
-       "url": "https://nbasalaries.com/players/karl-anthony-towns/",
-       "name": "Karl-Anthony Towns"
+       "url": "https://nbasalaries.com/players/devin-booker/",
+       "name": "Devin Booker"
       },
       {
        "@type": "ListItem",
@@ -158,8 +158,8 @@
       {
        "@type": "ListItem",
        "position": 9,
-       "url": "https://nbasalaries.com/players/devin-booker/",
-       "name": "Devin Booker"
+       "url": "https://nbasalaries.com/players/karl-anthony-towns/",
+       "name": "Karl-Anthony Towns"
       },
       {
        "@type": "ListItem",
@@ -182,20 +182,20 @@
       {
        "@type": "ListItem",
        "position": 13,
-       "url": "https://nbasalaries.com/players/evan-mobley/",
-       "name": "Evan Mobley"
-      },
-      {
-       "@type": "ListItem",
-       "position": 14,
        "url": "https://nbasalaries.com/players/cade-cunningham/",
        "name": "Cade Cunningham"
       },
       {
        "@type": "ListItem",
-       "position": 15,
+       "position": 14,
        "url": "https://nbasalaries.com/players/donovan-mitchell/",
        "name": "Donovan Mitchell"
+      },
+      {
+       "@type": "ListItem",
+       "position": 15,
+       "url": "https://nbasalaries.com/players/evan-mobley/",
+       "name": "Evan Mobley"
       },
       {
        "@type": "ListItem",
@@ -206,14 +206,14 @@
       {
        "@type": "ListItem",
        "position": 17,
-       "url": "https://nbasalaries.com/players/deaaron-fox/",
-       "name": "De&#8217;Aaron Fox"
+       "url": "https://nbasalaries.com/players/bam-adebayo/",
+       "name": "Bam Adebayo"
       },
       {
        "@type": "ListItem",
        "position": 18,
-       "url": "https://nbasalaries.com/players/bam-adebayo/",
-       "name": "Bam Adebayo"
+       "url": "https://nbasalaries.com/players/deaaron-fox/",
+       "name": "De'Aaron Fox"
       },
       {
        "@type": "ListItem",
@@ -242,20 +242,20 @@
       {
        "@type": "ListItem",
        "position": 23,
+       "url": "https://nbasalaries.com/players/anthony-edwards/",
+       "name": "Anthony Edwards"
+      },
+      {
+       "@type": "ListItem",
+       "position": 24,
        "url": "https://nbasalaries.com/players/pascal-siakam/",
        "name": "Pascal Siakam"
       },
       {
        "@type": "ListItem",
-       "position": 24,
+       "position": 25,
        "url": "https://nbasalaries.com/players/tyrese-haliburton/",
        "name": "Tyrese Haliburton"
-      },
-      {
-       "@type": "ListItem",
-       "position": 25,
-       "url": "https://nbasalaries.com/players/anthony-edwards/",
-       "name": "Anthony Edwards"
       }
      ]
     }
@@ -276,26 +276,26 @@
    "items": [
     [
      "Players",
-     "526"
+     "525"
     ],
     [
      "Combined Salary",
-     "$5.86B"
+     "$5.85B"
     ],
     [
      "Average Salary",
-     "$11.15M"
+     "$11.13M"
     ],
     [
      "Median Salary",
-     "$5.09M"
+     "$5.03M"
     ]
    ]
   },
   {
    "type": "updated",
    "label": "Last Updated:",
-   "date": "December 2, 2026",
+   "date": "December 31, 2026",
    "datetime": null
   },
   {
@@ -337,7 +337,7 @@
   },
   {
    "type": "html",
-   "html": "<p>NBA players earn an average of <strong>$11.15M</strong> in 2026-27, but the typical player makes far less: the median salary is <strong>$5.09M</strong>. Pay ranges from $565,735 on a two-way contract to $62.59M for Stephen Curry, and the league’s 526 players earn $5.86B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
+   "html": "<p>NBA players earn an average of <strong>$11.13M</strong> in 2026-27, but the typical player makes far less: the median salary is <strong>$5.03M</strong>. Pay ranges from $417,473 on a two-way contract to $62.59M for Stephen Curry, and the league’s 525 players earn $5.85B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
   },
   {
    "type": "anchor",
@@ -420,7 +420,7 @@
      "href": "/players/alpha-diallo/",
      "name": "Alpha Diallo",
      "value": "$1.36M",
-     "bar": 12.18,
+     "bar": 12.2,
      "sub": "Denver Nuggets",
      "color": "#0E2240"
     },
@@ -428,7 +428,7 @@
      "href": "/players/bogoljub-markovic/",
      "name": "Bogoljub Marković",
      "value": "$1.36M",
-     "bar": 12.18,
+     "bar": 12.2,
      "sub": "Milwaukee Bucks",
      "color": "#00471B"
     },
@@ -436,7 +436,7 @@
      "href": "/players/bruce-thornton/",
      "name": "Bruce Thornton",
      "value": "$1.36M",
-     "bar": 12.18,
+     "bar": 12.2,
      "sub": "Houston Rockets",
      "color": "#CE1141"
     },
@@ -444,7 +444,7 @@
      "href": "/players/emanuel-sharp/",
      "name": "Emanuel Sharp",
      "value": "$1.36M",
-     "bar": 12.18,
+     "bar": 12.2,
      "sub": "Sacramento Kings",
      "color": "#5A2D81"
     },
@@ -452,12 +452,12 @@
      "href": "/players/henri-veesaar/",
      "name": "Henri Veesaar",
      "value": "$1.36M",
-     "bar": 12.18,
+     "bar": 12.2,
      "sub": "Atlanta Hawks",
      "color": "#E03A3E"
     }
    ],
-   "note": "Bars are drawn against the league average salary of $11.15M."
+   "note": "Bars are drawn against the league average salary of $11.13M."
   },
   {
    "type": "anchor",
@@ -552,7 +552,7 @@
     {
      "type": "faq",
      "q": "What Is the Average NBA Salary?",
-     "a": "<p>The average NBA salary for 2026-27 is $11.15M across the 526 players in our database, including two-way contracts. The median is much lower at $5.09M, because a small group of maximum contracts pulls the average up.</p>"
+     "a": "<p>The average NBA salary for 2026-27 is $11.13M across the 525 players in our database, including two-way contracts. The median is much lower at $5.03M, because a small group of maximum contracts pulls the average up.</p>"
     },
     {
      "type": "faq",

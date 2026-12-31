@@ -12,7 +12,7 @@
    "og:description": "Christian Braun's salary for 2026-27 is $21,551,726 at the Denver Nuggets, fully guaranteed. The contract is worth $125,000,000 across its full term.",
    "og:url": "https://nbasalaries.com/players/christian-braun/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631128.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:44:34+00:00",
-     "dateModified": "2026-09-21T20:34:31+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Christian Braun's salary for 2026-27 is $21,551,726 at the Denver Nuggets, fully guaranteed. The contract is worth $125,000,000 across its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/christian-braun/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "9.91%",
+    "value": "10.48%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#5 within Denver Nuggets"
+    "note": "#4 within Denver Nuggets"
    },
    {
     "label": "Career base pay",
@@ -294,7 +294,7 @@
    "color": "#0E2240",
    "salary": "$21,551,726",
    "cap": "13.06%",
-   "payroll": "9.91%",
+   "payroll": "10.48%",
    "delta": {
     "salary": 16629929,
     "cap": 9.882139130313918,
@@ -313,16 +313,16 @@
   "players": [
    "nikola-jokic",
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
    "tyus-jones",
-   "demar-derozan",
    "marvin-bagley-iii",
    "daron-holmes-ii",
-   "trevon-brazile"
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "9.91%",
-       "n": 9.9106388565847,
+       "v": "10.48%",
+       "n": 10.475866806973,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "What Is Christian Braun’s 2026-27 Salary?",
-  "html": "<p>Braun earns <strong>$21.55m</strong> in 2026-27, fifth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the first year of his extension. It is more than four times the <strong>$4.92m</strong> he was paid last season.</p><p>His career earnings come to <strong>$35.32m</strong> across five seasons. This year’s salary is <strong>9.91%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Braun earns <strong>$21.55m</strong> in 2026-27, fourth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the first year of his extension. It is more than four times the <strong>$4.92m</strong> he was paid last season.</p><p>His career earnings come to <strong>$35.32m</strong> across five seasons. This year’s salary is <strong>10.48%</strong> of Denver’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 9.9106388565847,
-    "value": "9.91%",
+    "share": 10.475866806973,
+    "value": "10.48%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Braun's <strong>$21.55m</strong> takes up <strong>13.06%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.91%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Braun's <strong>$21.55m</strong> takes up <strong>13.06%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.48%</strong> of Denver's <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

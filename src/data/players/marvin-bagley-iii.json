@@ -12,7 +12,7 @@
    "og:description": "Marvin Bagley III's salary for 2026-27 is $3,506,659 at the Denver Nuggets, fully guaranteed. The contract is worth $3,506,659 across its full term.",
    "og:url": "https://nbasalaries.com/players/marvin-bagley-iii/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628963.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:52:19+00:00",
-     "dateModified": "2026-09-21T20:34:31+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Marvin Bagley III's salary for 2026-27 is $3,506,659 at the Denver Nuggets, fully guaranteed. The contract is worth $3,506,659 across its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/marvin-bagley-iii/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#318 in the NBA"
+    "note": "#316 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.61%",
+    "value": "1.70%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -354,7 +354,7 @@
    "color": "#0E2240",
    "salary": "$3,506,659",
    "cap": "2.13%",
-   "payroll": "1.61%",
+   "payroll": "1.70%",
    "delta": {
     "salary": 1210385,
     "cap": 0.6409016088775088,
@@ -373,16 +373,16 @@
   "players": [
    "nikola-jokic",
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
    "tyus-jones",
-   "demar-derozan",
    "daron-holmes-ii",
-   "trevon-brazile"
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -456,8 +456,8 @@
        }
       },
       "payroll": {
-       "v": "1.61%",
-       "n": 1.6125497763934,
+       "v": "1.70%",
+       "n": 1.7045174303661,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -809,7 +809,7 @@
  },
  "salary": {
   "heading": "How Much Are the Nuggets Paying Marvin Bagley III in 2026-27?",
-  "html": "<p>Bagley earns <strong>$3.51m</strong> in 2026-27 at the veteran minimum, eleventh on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. He was paid <strong>$12.5m</strong> a season for three straight years before that.</p><p>His career earnings come to <strong>$79.44m</strong> across nine seasons. The salary is <strong>1.61%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Bagley earns <strong>$3.51m</strong> in 2026-27 at the veteran minimum, eleventh on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. He was paid <strong>$12.5m</strong> a season for three straight years before that.</p><p>His career earnings come to <strong>$79.44m</strong> across nine seasons. The salary is <strong>1.70%</strong> of Denver’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -861,8 +861,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.6125497763934,
-    "value": "1.61%",
+    "share": 1.7045174303661,
+    "value": "1.70%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -870,7 +870,7 @@
     }
    }
   ],
-  "copy": "<p>Bagley's <strong>$3.51m</strong> takes up <strong>2.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.61%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Bagley's <strong>$3.51m</strong> takes up <strong>2.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.70%</strong> of Denver's <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

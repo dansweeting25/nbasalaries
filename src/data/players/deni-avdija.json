@@ -12,7 +12,7 @@
    "og:description": "How much is Deni Avdija's salary? $13,125,000 at the Trail Blazers for 2026-27, running to free agency in 2028, on a deal worth $55,000,000.",
    "og:url": "https://nbasalaries.com/players/deni-avdija/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:41:23+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630166.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:38:31+00:00",
-     "dateModified": "2026-09-21T22:41:23+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "How much is Deni Avdija's salary? $13,125,000 at the Trail Blazers for 2026-27, running to free agency in 2028, on a deal worth $55,000,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/deni-avdija/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#143 in the NBA"
+    "note": "#142 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "6.84%",
+    "value": "6.79%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -324,7 +324,7 @@
    "color": "#E03A3E",
    "salary": "$13,125,000",
    "cap": "7.96%",
-   "payroll": "6.84%",
+   "payroll": "6.79%",
    "delta": {
     "salary": -1250000,
     "cap": -1.3389369236236606,
@@ -492,8 +492,8 @@
        }
       },
       "payroll": {
-       "v": "6.84%",
-       "n": 6.8421866615145,
+       "v": "6.79%",
+       "n": 6.788384477815,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -665,7 +665,7 @@
  },
  "salary": {
   "heading": "What Is Deni Avdija’s Salary in 2026-27?",
-  "html": "<p>Avdija earns <strong>$13.12m</strong> in 2026-27, eighth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of a four-year extension. It falls from <strong>$14.38m</strong> last season.</p><p>His career earnings come to <strong>$63.47m</strong> across seven seasons. The salary is <strong>6.84%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Avdija earns <strong>$13.12m</strong> in 2026-27, eighth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of a four-year extension. It falls from <strong>$14.38m</strong> last season.</p><p>His career earnings come to <strong>$63.47m</strong> across seven seasons. The salary is <strong>6.79%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -717,8 +717,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 6.8421866615145,
-    "value": "6.84%",
+    "share": 6.788384477815,
+    "value": "6.79%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -726,7 +726,7 @@
     }
    }
   ],
-  "copy": "<p>Avdija's <strong>$13.12m</strong> takes up <strong>7.96%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.84%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Avdija's <strong>$13.12m</strong> takes up <strong>7.96%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.79%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -109,8 +109,18 @@ While WordPress is still live, `npm run sync` refreshes all content from it:
 
 Check `git diff --stat src/data` afterwards.
 
-After go-live, edit the JSON in `src/data` directly. For a salary change, that means the player file, the
-player's row in `league.json`, and the team file. New players also need `npm run images` for their headshots.
+After go-live, edit the JSON in `src/data` directly. For a trade, signing, waiver or extension:
+
+1. Edit the player file, his row in `league.json` (team and salary) and the contract rows in the team files. Waived
+   salary goes in the team's `Dead Cap` detail in `league.json`.
+2. Set `_snapshot` in `scripts/team-adjustments.json` to the day the rosters were checked.
+3. Run `npm run refresh` (`npm run refresh -- --check` only lists the changes). It recalculates payrolls, ranks, cap
+   and tax lines, payroll shares, the league lists, and the figures on the home, teams, about and article pages, and
+   dates every page it changed. It prints a "by hand" line for any sentence it cannot safely reword.
+4. A player who leaves the league: move his file to `src/data/inactive/`, take him out of `league.json` and
+   `search.json`, and add a 302 to his last club in `public/_redirects`.
+
+The build fetches headshots for new players from NBA.com (`scripts/images.mjs`).
 
 ## Run locally
 

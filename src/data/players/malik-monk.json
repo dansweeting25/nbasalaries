@@ -12,7 +12,7 @@
    "og:description": "Malik Monk takes a $20,190,035 salary from the Sacramento Kings this season, fully guaranteed. His current deal is worth $77,975,308 over its full term.",
    "og:url": "https://nbasalaries.com/players/malik-monk/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:09:27+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628370.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:45:28+00:00",
-     "dateModified": "2026-12-02T00:09:27+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Malik Monk takes a $20,190,035 salary from the Sacramento Kings this season, fully guaranteed. His current deal is worth $77,975,308 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/malik-monk/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "10.36%",
+    "value": "10.48%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -369,7 +369,7 @@
    "color": "#5A2D81",
    "salary": "$20,190,035",
    "cap": "12.24%",
-   "payroll": "10.36%",
+   "payroll": "10.48%",
    "delta": {
     "salary": 1392416,
     "cap": 0.08409920072025834,
@@ -393,11 +393,11 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -537,8 +537,8 @@
        }
       },
       "payroll": {
-       "v": "10.36%",
-       "n": 10.364816364829,
+       "v": "10.48%",
+       "n": 10.479933728315,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -857,7 +857,7 @@
  },
  "salary": {
   "heading": "What Is Malik Monk’s Salary With the Kings?",
-  "html": "<p>Monk earns <strong>$20.19m</strong> in 2026-27, fifth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the third year of a four-year contract. It rises from <strong>$18.8m</strong> last season.</p><p>His career earnings come to <strong>$93.33m</strong> across ten seasons. The salary is <strong>10.36%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Monk earns <strong>$20.19m</strong> in 2026-27, fifth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the third year of a four-year contract. It rises from <strong>$18.8m</strong> last season.</p><p>His career earnings come to <strong>$93.33m</strong> across ten seasons. The salary is <strong>10.48%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -909,8 +909,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 10.364816364829,
-    "value": "10.36%",
+    "share": 10.479933728315,
+    "value": "10.48%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -918,7 +918,7 @@
     }
    }
   ],
-  "copy": "<p>Monk's <strong>$20.19m</strong> takes up <strong>12.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.36%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Monk's <strong>$20.19m</strong> takes up <strong>12.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.48%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "What is Bryce McGowens's salary? He earns $2,584,539 at the New Orleans Pelicans in 2026-27, running to free agency in 2028, on a $6,243,879 contract.",
    "og:url": "https://nbasalaries.com/players/bryce-mcgowens/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:31:35+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631121.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:42:41+00:00",
-     "dateModified": "2026-12-02T00:31:35+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "What is Bryce McGowens's salary? He earns $2,584,539 at the New Orleans Pelicans in 2026-27, running to free agency in 2028, on a $6,243,879 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/bryce-mcgowens/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#377 in the NBA"
+    "note": "#374 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.32%",
+    "value": "1.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -264,7 +264,7 @@
    "color": "#0C2340",
    "salary": "$2,584,539",
    "cap": "1.57%",
-   "payroll": "1.32%",
+   "payroll": "1.33%",
    "delta": {
     "salary": null,
     "cap": null,
@@ -282,9 +282,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "jeremiah-fears",
    "bennedict-mathurin",
@@ -366,8 +366,8 @@
        }
       },
       "payroll": {
-       "v": "1.32%",
-       "n": 1.3151135015381,
+       "v": "1.33%",
+       "n": 1.3257537169326,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -473,7 +473,7 @@
  },
  "salary": {
   "heading": "What Is Bryce McGowens’s Salary With the Pelicans?",
-  "html": "<p>McGowens earns <strong>$2.58m</strong> in 2026-27, fourteenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the first salary he has been paid in three years.</p><p>His published career earnings come to <strong>$5.38m</strong> across five seasons. The salary is <strong>1.32%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>McGowens earns <strong>$2.58m</strong> in 2026-27, fourteenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the first salary he has been paid in three years.</p><p>His published career earnings come to <strong>$5.38m</strong> across five seasons. The salary is <strong>1.33%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -525,8 +525,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.3151135015381,
-    "value": "1.32%",
+    "share": 1.3257537169326,
+    "value": "1.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -534,7 +534,7 @@
     }
    }
   ],
-  "copy": "<p>McGowens's <strong>$2.58m</strong> takes up <strong>1.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.32%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>McGowens's <strong>$2.58m</strong> takes up <strong>1.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.33%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "Aaron Nesmith's salary at the Pacers is $11,000,000 for 2026-27, fully guaranteed. The deal is worth $33,000,000 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/aaron-nesmith/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630174.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:47:32+00:00",
-     "dateModified": "2026-09-21T20:34:20+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Aaron Nesmith's salary at the Pacers is $11,000,000 for 2026-27, fully guaranteed. The deal is worth $33,000,000 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/aaron-nesmith/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#161 in the NBA"
+    "note": "#160 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "5.33%",
+    "value": "5.29%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -324,7 +324,7 @@
    "color": "#002D62",
    "salary": "$11,000,000",
    "cap": "6.67%",
-   "payroll": "5.33%",
+   "payroll": "5.29%",
    "delta": {
     "salary": 0,
     "cap": -0.4447306200961689,
@@ -492,8 +492,8 @@
        }
       },
       "payroll": {
-       "v": "5.33%",
-       "n": 5.3320424232419,
+       "v": "5.29%",
+       "n": 5.2912432569719,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -664,7 +664,7 @@
  },
  "salary": {
   "heading": "How Much Are the Pacers Paying Aaron Nesmith in 2026-27?",
-  "html": "<p>Nesmith earns <strong>$11m</strong> in 2026-27, level with McConnell as the sixth largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It has been <strong>$11m</strong> in each of the last three seasons.</p><p>His career earnings come to <strong>$49.53m</strong> across seven seasons. The salary is <strong>5.33%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Nesmith earns <strong>$11m</strong> in 2026-27, level with McConnell as the sixth largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It has been <strong>$11m</strong> in each of the last three seasons.</p><p>His career earnings come to <strong>$49.53m</strong> across seven seasons. The salary is <strong>5.29%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -716,8 +716,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 5.3320424232419,
-    "value": "5.33%",
+    "share": 5.2912432569719,
+    "value": "5.29%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -725,7 +725,7 @@
     }
    }
   ],
-  "copy": "<p>Nesmith's <strong>$11m</strong> takes up <strong>6.67%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.33%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Nesmith's <strong>$11m</strong> takes up <strong>6.67%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.29%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

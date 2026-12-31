@@ -12,7 +12,7 @@
    "og:description": "Noah Clowney takes a $5,414,034 salary from the Nets this season, fully guaranteed. His current deal is worth $15,146,274 over its full term.",
    "og:url": "https://nbasalaries.com/players/noah-clowney/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:50+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641730.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:49:55+00:00",
-     "dateModified": "2026-09-21T20:34:50+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Noah Clowney takes a $5,414,034 salary from the Nets this season, fully guaranteed. His current deal is worth $15,146,274 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/noah-clowney/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#258 in the NBA"
+    "note": "#257 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.38%",
+    "value": "3.29%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#000000",
    "salary": "$5,414,034",
    "cap": "3.28%",
-   "payroll": "3.38%",
+   "payroll": "3.29%",
    "delta": {
     "salary": 2015394,
     "cap": 1.0843324771358689,
@@ -296,9 +296,9 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
    "keon-ellis",
    "moritz-wagner",
@@ -480,8 +480,8 @@
        }
       },
       "payroll": {
-       "v": "3.38%",
-       "n": 3.3825797785553,
+       "v": "3.29%",
+       "n": 3.2853174719962,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -497,7 +497,7 @@
  },
  "salary": {
   "heading": "How Much Is Noah Clowney Paid in 2026-27?",
-  "html": "<p>Clowney earns <strong>$5.41m</strong> in 2026-27, up from <strong>$3.40m</strong> last season and the final year of his rookie contract. He’s ninth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$15.15m</strong> across four seasons, which is the full value of the deal. This year’s salary is <strong>3.38%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Clowney earns <strong>$5.41m</strong> in 2026-27, up from <strong>$3.40m</strong> last season and the final year of his rookie contract. He’s ninth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$15.15m</strong> across four seasons, which is the full value of the deal. This year’s salary is <strong>3.29%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -549,8 +549,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.3825797785553,
-    "value": "3.38%",
+    "share": 3.2853174719962,
+    "value": "3.29%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -558,7 +558,7 @@
     }
    }
   ],
-  "copy": "<p>Clowney's <strong>$5.41m</strong> takes up <strong>3.28%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.38%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Clowney's <strong>$5.41m</strong> takes up <strong>3.28%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.29%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -629,7 +629,7 @@
  ],
  "worth": {
   "heading": "How Much Is Noah Clowney Worth?",
-  "html": "<p>Clowney’s net worth is estimated at around <strong>$6.1m</strong>, derived from his <strong>$15.15m</strong> in career earnings. Nobody publishes a figure for a player in his fourth season.</p><p>Picks in the twenties of the first round earn between <strong>$3m</strong> and <strong>$5.50m</strong> a season, so his whole rookie contract is worth less than what <a href=\"/players/michael-porter-jr/\">Michael Porter Jr.</a> earns in five months. He was 19 when the money started.</p>",
+  "html": "<p>Clowney’s net worth is estimated at around <strong>$6.1m</strong>, derived from his <strong>$15.15m</strong> in career earnings. Nobody publishes a figure for a player in his fourth season.</p><p>Picks in the twenties of the first round earn between <strong>$3m</strong> and <strong>$5.50m</strong> a season, so his whole rookie contract is worth less than what <a href=\"/players/jordan-poole/\">Jordan Poole</a> earns in six months. He was 19 when the money started.</p>",
   "stat": {
    "label": "Estimated Net Worth",
    "value": "$6M",

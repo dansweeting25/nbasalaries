@@ -1,18 +1,18 @@
 {
  "slug": "milwaukee-bucks",
  "meta": {
-  "title": "Milwaukee Bucks Salaries 2026-27, $160.4M Team Payroll",
-  "description": "The Bucks sit $4,568,630 below the salary cap in 2026-27 at $160,392,370. See all Milwaukee Bucks salaries, led by Tyler Herro on $33,000,000.",
+  "title": "Milwaukee Bucks Salaries 2026-27, $145.2M Team Payroll",
+  "description": "Milwaukee Bucks salaries come to $145,192,370 across the 2026-27 roster, with $42,219,047 more in dead cap. See every contract, led by Tyler Herro on $33,000,000.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/teams/milwaukee-bucks/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Milwaukee Bucks Salaries 2026-27, $160.4M Team Payroll",
-   "og:description": "The Bucks sit $4,568,630 below the salary cap in 2026-27 at $160,392,370. See all Milwaukee Bucks salaries, led by Tyler Herro on $33,000,000.",
+   "og:title": "Milwaukee Bucks Salaries 2026-27, $145.2M Team Payroll",
+   "og:description": "Milwaukee Bucks salaries come to $145,192,370 across the 2026-27 roster, with $42,219,047 more in dead cap. See every contract, led by Tyler Herro on $33,000,000.",
    "og:url": "https://nbasalaries.com/teams/milwaukee-bucks/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T23:14:56+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/milwaukee-bucks-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/teams/milwaukee-bucks/",
      "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
-     "name": "Milwaukee Bucks Salaries 2026-27, $160.4M Team Payroll",
+     "name": "Milwaukee Bucks Salaries 2026-27, $145.2M Team Payroll",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/milwaukee-bucks-logo.png",
      "datePublished": "2026-09-14T04:53:38+00:00",
-     "dateModified": "2026-12-02T23:14:56+00:00",
-     "description": "The Bucks sit $4,568,630 below the salary cap in 2026-27 at $160,392,370. See all Milwaukee Bucks salaries, led by Tyler Herro on $33,000,000.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Milwaukee Bucks salaries come to $145,192,370 across the 2026-27 roster, with $42,219,047 more in dead cap. See every contract, led by Tyler Herro on $33,000,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/milwaukee-bucks/#breadcrumb"
      },
@@ -178,12 +178,6 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/gary-trent-jr/#player",
-       "name": "Gary Trent Jr.",
-       "url": "https://nbasalaries.com/players/gary-trent-jr/"
-      },
-      {
-       "@type": "Person",
        "@id": "https://nbasalaries.com/players/jaime-jaquez-jr/#player",
        "name": "Jaime Jaquez Jr.",
        "url": "https://nbasalaries.com/players/jaime-jaquez-jr/"
@@ -209,7 +203,7 @@
       {
        "@type": "Person",
        "@id": "https://nbasalaries.com/players/kelel-ware/#player",
-       "name": "Kel&#8217;el Ware",
+       "name": "Kel'el Ware",
        "url": "https://nbasalaries.com/players/kelel-ware/"
       },
       {
@@ -269,8 +263,8 @@
  "stats": [
   {
    "label": "Active cap payroll",
-   "value": "$160.39M",
-   "note": "#28 of 30 NBA teams"
+   "value": "$145.19M",
+   "note": "#29 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
@@ -292,11 +286,11 @@
   },
   {
    "label": "Top-three salary share",
-   "value": "49.92%",
+   "value": "55.15%",
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Has the Bucks’ Payroll Changed Over Time?",
   "intro": "<p>Track Milwaukee Bucks payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -389,12 +383,11 @@
  },
  "roster": {
   "heading": "Milwaukee Bucks Salaries by Player in 2026-27",
-  "intro": "<p>Milwaukee Bucks have 15 standard contracts in this snapshot, with $160.39M in active cap charges. Tyler Herro carries the largest cap hit at $33.00M.</p>",
+  "intro": "<p>Milwaukee Bucks have 14 standard contracts in this snapshot, with $145.19M in active cap charges. Tyler Herro carries the largest cap hit at $33.00M.</p>",
   "players": [
    "tyler-herro",
    "myles-turner",
    "kyle-kuzma",
-   "gary-trent-jr",
    "caris-levert",
    "aj-green",
    "brayden-burries",
@@ -458,10 +451,10 @@
    },
    {
     "slug": "indiana-pacers",
-    "value": "$206.30M",
+    "value": "$207.89M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "+$19.39M",
+     "text": "+$20.98M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -478,10 +471,10 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
+    "value": "$166.19M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
      "title": "vs 2025-26"
     }
@@ -490,8 +483,8 @@
  },
  "cap": {
   "heading": "How Much Is the Milwaukee Bucks’ Payroll in 2026-27?",
-  "prose": "<p>Milwaukee Bucks salaries put <strong>$187.41 million</strong> on the books for 2026-27, which is <strong>$22.45 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$27.02 million</strong> in dead cap, which rose when Kevin Porter Jr. was waived in October, less a <strong>$0.35 million</strong> set-off after he signed with Orlando, on top of a standard roster of <strong>$160.39 million</strong>.</p><p>Tyler Herro leads the roster on <strong>$33.00 million</strong>, with Myles Turner at <strong>$26.58 million</strong> and Kyle Kuzma at <strong>$19.43 million</strong>, roughly <strong>49.3%</strong> of the roster total. Their tax salary is <strong>$13.02 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$16.83 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
-  "intro": "<p>The Milwaukee Bucks standard roster accounts for $160.39M. Add $27.02M in dead cap to reach $187.41M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "prose": "<p>Milwaukee Bucks salaries put <strong>$187.41 million</strong> on the books for 2026-27, which is <strong>$22.45 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$42.22 million</strong> in dead cap, which now covers Gary Trent Jr., released in December, as well as Kevin Porter Jr., waived in October, on top of a standard roster of <strong>$145.19 million</strong>.</p><p>Tyler Herro is the largest salary at <strong>$33.00 million</strong>, followed by Myles Turner on <strong>$26.58 million</strong> and Kyle Kuzma on <strong>$20.49 million</strong>, about <strong>55.2%</strong> of the roster total between them. Tax salary is <strong>$13.02 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$16.83 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Milwaukee Bucks standard roster accounts for $145.19M. Add $42.22M in dead cap to reach $187.41M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
     "label": "Salary Cap",
@@ -563,11 +556,11 @@
     "html": "<p>Giannis Antetokounmpo scored 50 in the clinching game and won Finals MVP as Milwaukee became champions in 2021.</p>"
    }
   ],
-  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $178.93M to $183.22M. The current roster puts 49.92% of active cap payroll into its three largest contracts.</p>"
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $178.93M to $183.22M. The current roster puts 55.15% of active cap payroll into its three largest contracts.</p>"
  },
  "contracts": {
   "heading": "Bucks Contracts and Future Salaries",
-  "prose": "<p>Bucks contracts and future salaries are unusually short. Five deals run out after this season, Herro, Kuzma, Caris LeVert and Jaime Jaquez Jr. among them, which clears a large share of the payroll in one go.</p><p>What remains is spread thin: Turner is signed to <strong>2028-29</strong> at <strong>$108.87 million</strong>, while Gary Trent Jr., AJ Green and Brayden Burries run to <strong>2029-30</strong>.</p><p>For each player’s 2026-27 figure, see the full list of Milwaukee Bucks salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Bucks contracts and future salaries are unusually short. Five deals run out after this season, Herro, Kuzma, Caris LeVert and Jaime Jaquez Jr. among them, which clears a large share of the payroll in one go.</p><p>What remains is spread thin: Turner is signed to <strong>2028-29</strong> at <strong>$108.87 million</strong>, while AJ Green and Brayden Burries run to <strong>2029-30</strong>. The league ruled in December that Gary Trent Jr.’s <strong>$64.00 million</strong> contract circumvented the cap, so its full cost stays on Milwaukee’s cap to 2029-30 as dead money, although he now plays for Portland. Those later years are not in the table below.</p><p>For each player’s 2026-27 figure, see the full list of Milwaukee Bucks salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -672,51 +665,6 @@
      null,
      null,
      null,
-     null,
-     null
-    ]
-   },
-   {
-    "slug": "gary-trent-jr",
-    "name": "Gary Trent Jr.",
-    "pos": "SG",
-    "cells": [
-     {
-      "kind": "g",
-      "value": "$15.20M",
-      "badge": "",
-      "detail": [
-       "$15,200,000 scheduled cap charge.",
-       "Protected salary: $15,200,000"
-      ]
-     },
-     {
-      "kind": "g",
-      "value": "$16.40M",
-      "badge": "",
-      "detail": [
-       "$16,400,000 scheduled cap charge.",
-       "Protected salary: $16,400,000"
-      ]
-     },
-     {
-      "kind": "g",
-      "value": "$16.40M",
-      "badge": "",
-      "detail": [
-       "$16,400,000 scheduled cap charge.",
-       "Protected salary: $16,400,000"
-      ]
-     },
-     {
-      "kind": "g",
-      "value": "$16.00M",
-      "badge": "",
-      "detail": [
-       "$16,000,000 scheduled cap charge.",
-       "Protected salary: $16,000,000"
-      ]
-     },
      null,
      null
     ]
@@ -1113,16 +1061,12 @@
   "seasons": [
    {
     "season": "2027-28",
-    "value": "$90.82M",
+    "value": "$74.42M",
     "rank": "#30 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
       "$232.70M"
-     ],
-     [
-      "new-york-knicks",
-      "$221.29M"
      ],
      [
       "cleveland-cavaliers",
@@ -1135,6 +1079,10 @@
      [
       "indiana-pacers",
       "$211.51M"
+     ],
+     [
+      "new-york-knicks",
+      "$209.38M"
      ],
      [
       "philadelphia-76ers",
@@ -1169,10 +1117,6 @@
       "$190.27M"
      ],
      [
-      "denver-nuggets",
-      "$189.98M"
-     ],
-     [
       "washington-wizards",
       "$189.86M"
      ],
@@ -1194,11 +1138,19 @@
      ],
      [
       "new-orleans-pelicans",
-      "$180.35M"
+      "$172.28M"
      ],
      [
       "phoenix-suns",
-      "$176.21M"
+      "$170.96M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$165.17M"
+     ],
+     [
+      "denver-nuggets",
+      "$161.98M"
      ],
      [
       "chicago-bulls",
@@ -1209,12 +1161,12 @@
       "$138.77M"
      ],
      [
-      "los-angeles-clippers",
-      "$137.16M"
-     ],
-     [
       "golden-state-warriors",
       "$135.55M"
+     ],
+     [
+      "brooklyn-nets",
+      "$131.83M"
      ],
      [
       "charlotte-hornets",
@@ -1225,23 +1177,19 @@
       "$123.54M"
      ],
      [
-      "brooklyn-nets",
-      "$118.83M"
-     ],
-     [
       "memphis-grizzlies",
       "$108.25M"
      ],
      [
       "milwaukee-bucks",
-      "$90.82M"
+      "$74.42M"
      ]
     ]
    },
    {
     "season": "2028-29",
-    "value": "$84.93M",
-    "rank": "#23 of 30",
+    "value": "$68.53M",
+    "rank": "#24 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1254,6 +1202,10 @@
      [
       "philadelphia-76ers",
       "$208.57M"
+     ],
+     [
+      "new-york-knicks",
+      "$197.76M"
      ],
      [
       "orlando-magic",
@@ -1288,10 +1240,6 @@
       "$158.76M"
      ],
      [
-      "new-york-knicks",
-      "$144.73M"
-     ],
-     [
       "phoenix-suns",
       "$144.18M"
      ],
@@ -1302,10 +1250,6 @@
      [
       "houston-rockets",
       "$123.30M"
-     ],
-     [
-      "denver-nuggets",
-      "$122.32M"
      ],
      [
       "miami-heat",
@@ -1320,10 +1264,6 @@
       "$94.46M"
      ],
      [
-      "new-orleans-pelicans",
-      "$90.64M"
-     ],
-     [
       "dallas-mavericks",
       "$89.41M"
      ],
@@ -1332,12 +1272,20 @@
       "$88.44M"
      ],
      [
-      "milwaukee-bucks",
-      "$84.93M"
+      "denver-nuggets",
+      "$85.22M"
      ],
      [
       "charlotte-hornets",
       "$84.58M"
+     ],
+     [
+      "brooklyn-nets",
+      "$77.41M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$68.53M"
      ],
      [
       "chicago-bulls",
@@ -1348,8 +1296,12 @@
       "$66.74M"
      ],
      [
-      "brooklyn-nets",
-      "$46.41M"
+      "los-angeles-clippers",
+      "$63.76M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$59.64M"
      ],
      [
       "sacramento-kings",
@@ -1358,17 +1310,13 @@
      [
       "memphis-grizzlies",
       "$36.88M"
-     ],
-     [
-      "los-angeles-clippers",
-      "$26.67M"
      ]
     ]
    },
    {
     "season": "2029-30",
-    "value": "$49.02M",
-    "rank": "#17 of 30",
+    "value": "$33.02M",
+    "rank": "#21 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1407,6 +1355,10 @@
       "$121.84M"
      ],
      [
+      "new-york-knicks",
+      "$108.09M"
+     ],
+     [
       "utah-jazz",
       "$102.82M"
      ],
@@ -1431,14 +1383,6 @@
       "$57.02M"
      ],
      [
-      "new-york-knicks",
-      "$51.12M"
-     ],
-     [
-      "milwaukee-bucks",
-      "$49.02M"
-     ],
-     [
       "portland-trail-blazers",
       "$47.33M"
      ],
@@ -1453,6 +1397,10 @@
      [
       "new-orleans-pelicans",
       "$41.09M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$33.02M"
      ],
      [
       "miami-heat",
@@ -1496,7 +1444,7 @@
  },
  "peers": {
   "heading": "How Do the Bucks Rank Against NBA Payrolls?",
-  "intro": "<p>Milwaukee Bucks rank #24 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
+  "intro": "<p>Milwaukee Bucks rank #25 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1529,16 +1477,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "bar": 98.76,
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "bar": 98.55,
@@ -1560,10 +1498,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
-    "bar": 96.79,
+    "value": "$210.31M",
+    "bar": 95.22,
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1575,6 +1513,26 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$208.84M",
+    "bar": 94.56,
+    "change": {
+     "text": "+$21.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$207.89M",
+    "bar": 94.13,
+    "change": {
+     "text": "+$20.98M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1594,16 +1552,6 @@
     "bar": 93.55,
     "change": {
      "text": "+$20.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "indiana-pacers",
-    "value": "$206.30M",
-    "bar": 93.41,
-    "change": {
-     "text": "+$19.39M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1670,20 +1618,20 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
-    "bar": 89.71,
+    "value": "$196.40M",
+    "bar": 88.92,
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
-    "value": "$196.67M",
-    "bar": 89.05,
+    "value": "$195.10M",
+    "bar": 88.33,
     "change": {
-     "text": "+$9.07M",
+     "text": "+$7.49M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1710,10 +1658,20 @@
    },
    {
     "slug": "portland-trail-blazers",
-    "value": "$192.09M",
-    "bar": 86.97,
+    "value": "$193.61M",
+    "bar": 87.66,
     "change": {
-     "text": "+$4.90M",
+     "text": "+$6.42M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$192.35M",
+    "bar": 87.09,
+    "change": {
+     "text": "+$2.23M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1749,16 +1707,6 @@
     }
    },
    {
-    "slug": "los-angeles-clippers",
-    "value": "$183.07M",
-    "bar": 82.89,
-    "change": {
-     "text": "−$7.05M",
-     "dir": "down",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
     "bar": 77.3,
@@ -1770,11 +1718,21 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
-    "bar": 75.06,
+    "value": "$166.19M",
+    "bar": 75.24,
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$164.79M",
+    "bar": 74.61,
+    "change": {
+     "text": "+$14.04M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1784,16 +1742,6 @@
     "bar": 73.26,
     "change": {
      "text": "+$3.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "brooklyn-nets",
-    "value": "$160.06M",
-    "bar": 72.47,
-    "change": {
-     "text": "+$9.30M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1834,16 +1782,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "label": "2026-27 Cap Payroll",
@@ -1862,6 +1800,16 @@
      "dir": "up",
      "title": "vs 2025-26"
     }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$210.31M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$23.44M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
    }
   ]
  },
@@ -1874,11 +1822,11 @@
    },
    {
     "q": "What Is the Milwaukee Bucks Payroll?",
-    "a": "<p>The active roster cap payroll is $160,392,370 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $145,192,370 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",
-    "a": "<p>Standard-roster cap charges equal 97.23% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+    "a": "<p>Standard-roster cap charges equal 88.02% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
    },
    {
     "q": "Are Future Contract Totals Fully Guaranteed?",

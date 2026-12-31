@@ -219,7 +219,7 @@ const faqLdItems = faqFrom([
                     <span class="stint-t">{s.team}</span>
                     {s.tagline && <span class="stint-tag">{s.tagline}</span>}
                   </span>
-                  <span class="stint-r">{String(s.range || '').replace(/\s*[–—-]\s*(?=\$)/, ' to ')}{/\$/.test(s.range || '') && <VT t="R" />}</span>
+                  <span class="stint-r">{[...new Set(String(s.range || '').split(/\s*[–—-]\s*(?=\$)/))].join(' to ')}{/\$/.test(s.range || '') && <VT t="R" />}</span>
                 </span>
               </summary>
               <div class="acc-b">

@@ -12,7 +12,7 @@
    "og:description": "De'Andre Hunter earns a $24,910,714 salary at the Sacramento Kings in 2026-27, before free agency in 2027. The full deal is worth $90,000,000.",
    "og:url": "https://nbasalaries.com/players/deandre-hunter/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:08:44+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629631.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:45:26+00:00",
-     "dateModified": "2026-12-02T00:08:44+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "De'Andre Hunter earns a $24,910,714 salary at the Sacramento Kings in 2026-27, before free agency in 2027. The full deal is worth $90,000,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/deandre-hunter/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "12.79%",
+    "value": "12.93%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -339,7 +339,7 @@
    "color": "#5A2D81",
    "salary": "$24,910,714",
    "cap": "15.10%",
-   "payroll": "12.79%",
+   "payroll": "12.93%",
    "delta": {
     "salary": 1607143,
     "cap": 0.03209165016944837,
@@ -363,11 +363,11 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -540,8 +540,8 @@
        }
       },
       "payroll": {
-       "v": "12.79%",
-       "n": 12.78823816436,
+       "v": "12.93%",
+       "n": 12.930271386108,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -713,7 +713,7 @@
  },
  "salary": {
   "heading": "How Much Is De’Andre Hunter’s Salary in 2026-27?",
-  "html": "<p>Hunter earns <strong>$24.91m</strong> in 2026-27, third at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the last year of a four-year extension. It rises from <strong>$23.3m</strong> last season.</p><p>His career earnings come to <strong>$122.1m</strong> across eight seasons. The salary is <strong>12.79%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Hunter earns <strong>$24.91m</strong> in 2026-27, third at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the last year of a four-year extension. It rises from <strong>$23.3m</strong> last season.</p><p>His career earnings come to <strong>$122.1m</strong> across eight seasons. The salary is <strong>12.93%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -765,8 +765,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 12.78823816436,
-    "value": "12.79%",
+    "share": 12.930271386108,
+    "value": "12.93%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -774,7 +774,7 @@
     }
    }
   ],
-  "copy": "<p>Hunter's <strong>$24.91m</strong> takes up <strong>15.1%</strong> of the <strong>$164.96m</strong> salary cap and <strong>12.79%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Hunter's <strong>$24.91m</strong> takes up <strong>15.1%</strong> of the <strong>$164.96m</strong> salary cap and <strong>12.93%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

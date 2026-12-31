@@ -12,7 +12,7 @@
    "og:description": "Herbert Jones's salary at the Pelicans is $14,898,786 for 2026-27, fully guaranteed. The deal is worth $53,827,872 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/herbert-jones/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T23:09:50+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630529.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:37:47+00:00",
-     "dateModified": "2026-09-21T23:09:50+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Herbert Jones's salary at the Pelicans is $14,898,786 for 2026-27, fully guaranteed. The deal is worth $53,827,872 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/herbert-jones/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#123 in the NBA"
+    "note": "#122 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "7.58%",
+    "value": "7.64%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -309,7 +309,7 @@
    "color": "#0C2340",
    "salary": "$14,898,786",
    "cap": "9.03%",
-   "payroll": "7.58%",
+   "payroll": "7.64%",
    "delta": {
     "salary": 961212,
     "cap": 0.019193551593129854,
@@ -327,9 +327,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "jeremiah-fears",
    "bennedict-mathurin",
    "saddiq-bey",
@@ -510,8 +510,8 @@
        }
       },
       "payroll": {
-       "v": "7.58%",
-       "n": 7.5810791112564,
+       "v": "7.64%",
+       "n": 7.642415501288,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -616,7 +616,7 @@
  },
  "salary": {
   "heading": "What Is Herbert Jones’s 2026-27 Salary?",
-  "html": "<p>Jones earns <strong>$14.9m</strong> in 2026-27, fifth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the last year of his contract. It rises from <strong>$13.94m</strong> last season.</p><p>His career earnings reach <strong>$57.31m</strong> across six seasons, all of them at New Orleans. The salary is <strong>7.58%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Jones earns <strong>$14.9m</strong> in 2026-27, fifth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the last year of his contract. It rises from <strong>$13.94m</strong> last season.</p><p>His career earnings reach <strong>$57.31m</strong> across six seasons, all of them at New Orleans. The salary is <strong>7.64%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -668,8 +668,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 7.5810791112564,
-    "value": "7.58%",
+    "share": 7.642415501288,
+    "value": "7.64%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -677,7 +677,7 @@
     }
    }
   ],
-  "copy": "<p>Jones's <strong>$14.9m</strong> takes up <strong>9.03%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.58%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Jones's <strong>$14.9m</strong> takes up <strong>9.03%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.64%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

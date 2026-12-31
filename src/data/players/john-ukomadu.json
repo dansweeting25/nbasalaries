@@ -1,0 +1,505 @@
+{
+ "slug": "john-ukomadu",
+ "meta": {
+  "title": "John Ukomadu Salary 2026-27: Wizards Two-Way Contract",
+  "description": "John Ukomadu earns a prorated $487,703 salary with the Washington Wizards in 2026-27, the first season of a two-year two-way contract signed in December.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/john-ukomadu/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "John Ukomadu Salary 2026-27: Wizards Two-Way Contract",
+   "og:description": "John Ukomadu earns a prorated $487,703 salary with the Washington Wizards in 2026-27, the first season of a two-year two-way contract signed in December.",
+   "og:url": "https://nbasalaries.com/players/john-ukomadu/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/john-ukomadu/",
+     "url": "https://nbasalaries.com/players/john-ukomadu/",
+     "name": "John Ukomadu Salary 2026-27: Wizards Two-Way Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "John Ukomadu earns a prorated $487,703 salary with the Washington Wizards in 2026-27, the first season of a two-year two-way contract signed in December.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/john-ukomadu/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/john-ukomadu/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/john-ukomadu/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/john-ukomadu/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "John Ukomadu"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/john-ukomadu/#player",
+     "name": "John Ukomadu",
+     "url": "https://nbasalaries.com/players/john-ukomadu/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
+     "sameAs": [
+      "https://www.nba.com/player/1642578/"
+     ],
+     "birthDate": "2001-10-30",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Forward",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 487703
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "John Ukomadu",
+ "wpId": 2310,
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
+ "nbaId": "1642578",
+ "team": {
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
+ },
+ "identity": [
+  "Forward"
+ ],
+ "ticker": {
+  "rate": 0.015464960679858,
+  "base": 487703,
+  "annual": 487703,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, John Ukomadu Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$487,703",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $487,703 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/john-ukomadu",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "John Ukomadu’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$0.49M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#523 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "0.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#18 within Washington Wizards"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$0.49M",
+    "change": {
+     "text": "+$487,703",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025-26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing John Ukomadu’s Salary Trajectory",
+ "graphIntro": "",
+ "graph": [
+  {
+   "season": "2026-27",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
+   "salary": "$487,703",
+   "cap": "0.30%",
+   "payroll": "0.25%",
+   "draft": "Undrafted",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Washington Wizards Salaries",
+  "cta": {
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
+  },
+  "players": [
+   "anthony-davis",
+   "trae-young",
+   "aj-dybantsa",
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley",
+   "kyshawn-george"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "anthony-davis",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "John Ukomadu’s Career Earnings",
+  "intro": "<p>Ukomadu is on his first NBA contract, a two-year two-way with Washington. He had training camp deals with Detroit in 2025 and 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27 to 2027-28",
+    "team": "Washington Wizards",
+    "short": "WAS",
+    "tagline": "2026 Wizards Two-way",
+    "range": "$487,703 – $487,703",
+    "facts": [
+     [
+      "Signed",
+      "8 Dec 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "two-way"
+     ],
+     [
+      "Contract Base Value",
+      "$1,203,784"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "25",
+      "team": "washington-wizards",
+      "short": "WAS",
+      "salary": {
+       "v": "$487,703",
+       "n": 487703,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "0.30%",
+       "n": 0.29564745606537,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "0.25%",
+       "n": 0.2507953653281,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is John Ukomadu’s Salary in 2026-27?",
+  "html": "<p>Ukomadu earns <strong>$488k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/washington-wizards/\">Washington</a>, the two-way rate prorated from his December 8 signing.</p><p>It is his first NBA salary. Two-way contracts sit outside the salary cap, so his salary is not counted in the Wizards’ <strong>$194.46m</strong> payroll.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for John Ukomadu Beyond 2026?",
+  "html": "<p>The contract runs through 2027-28, when the two-way salary is <strong>$716k</strong> for a full season. Washington can convert it to a standard deal at any point before then.</p>"
+ },
+ "time": {
+  "heading": "How Much Does John Ukomadu Earn Over Time?",
+  "intro": "<p>A <strong>$488k</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$40,642"
+   },
+   {
+    "label": "Per Week",
+    "value": "$9,379"
+   },
+   {
+    "label": "Per Day",
+    "value": "$1,336"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$56"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$1"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Is John Ukomadu’s Contract With the Wizards?",
+  "html": "<p>Ukomadu signed a two-year two-way contract with Washington on December 8, 2026 worth <strong>$1.2m</strong> in total. It pays <strong>$488k</strong> this season, prorated from the signing date, and <strong>$716k</strong> in 2027-28.</p><p>Detroit had him in training camp in both 2025 and 2026. The Wizards waived Reece Beekman to open the spot.</p>"
+ },
+ "proportions": {
+  "heading": "John Ukomadu’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 0.29564745606537,
+    "value": "0.30%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.2507953653281,
+    "value": "0.25%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Ukomadu's <strong>$488k</strong> takes up <strong>0.30%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Wizards Two-way",
+   "value": "$1,203,784",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "8 Dec 2026"
+    ],
+    [
+     "Starts",
+     "8 Dec 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2028"
+    ],
+    [
+     "Duration",
+     "2026-27 to 2027-28"
+    ],
+    [
+     "Signing Mechanism",
+     "two-way"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "John Ukomadu",
+   "value": "",
+   "facts": [
+    [
+     "Position",
+     "Forward"
+    ],
+    [
+     "Height",
+     "6-7"
+    ],
+    [
+     "College",
+     "Eastern Kentucky"
+    ],
+    [
+     "Draft",
+     "Undrafted"
+    ],
+    [
+     "Team",
+     "Washington Wizards"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is John Ukomadu’s Net Worth in 2026?",
+  "html": "<p>Ukomadu’s net worth is estimated at around <strong>$200k</strong>, taken from his <strong>$488k</strong> in career earnings. No outlet publishes a figure for him.</p><p>He is from Detroit, played college basketball at Eastern Kentucky and went undrafted. Washington is the first club to give him an NBA salary.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$200k",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is John Ukomadu on a Two-Way Contract?",
+  "html": "<p>Ukomadu is paid <strong>$488k</strong> because he is on a two-way contract, and the two-way rate fixed by the collective agreement is prorated from the day he signed.</p><ul><li>He went undrafted out of Eastern Kentucky.</li><li>Detroit gave him a training camp contract in 2025 and another in 2026.</li><li>Washington signed him for two seasons.</li><li>The second season pays the full two-way rate, <strong>$716k</strong>.</li><li>The Wizards waived Reece Beekman to sign him.</li></ul>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

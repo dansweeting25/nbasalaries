@@ -12,7 +12,7 @@
    "og:description": "Luke Kennard's salary at the Suns is $6,064,000 for 2026-27, with a player option for 2027-28. The deal is worth $12,431,200 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/luke-kennard/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T02:02:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628379.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:26:19+00:00",
-     "dateModified": "2026-10-22T02:02:34+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Luke Kennard's salary at the Suns is $6,064,000 for 2026-27, with a player option for 2027-28. The deal is worth $12,431,200 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/luke-kennard/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#230 in the NBA"
+    "note": "#229 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.18%",
+    "value": "3.24%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -369,7 +369,7 @@
    "color": "#1D1160",
    "salary": "$6,064,000",
    "cap": "3.68%",
-   "payroll": "3.18%",
+   "payroll": "3.24%",
    "delta": {
     "salary": -4936000,
     "cap": -3.4369530241795583,
@@ -387,7 +387,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "mark-williams",
@@ -471,8 +471,8 @@
        }
       },
       "payroll": {
-       "v": "3.18%",
-       "n": 3.1818820112185,
+       "v": "3.24%",
+       "n": 3.2408234472764,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -881,7 +881,7 @@
  },
  "salary": {
   "heading": "How Much Is Luke Kennard’s Salary at Phoenix?",
-  "html": "<p>Kennard earns <strong>$6.06m</strong> in 2026-27, eighth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> on a new two-year contract. It falls from <strong>$11m</strong> last season.</p><p>His career earnings come to <strong>$83.36m</strong> across ten seasons. The salary is <strong>3.18%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "html": "<p>Kennard earns <strong>$6.06m</strong> in 2026-27, eighth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> on a new two-year contract. It falls from <strong>$11m</strong> last season.</p><p>His career earnings come to <strong>$83.36m</strong> across ten seasons. The salary is <strong>3.24%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -933,8 +933,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.1818820112185,
-    "value": "3.18%",
+    "share": 3.2408234472764,
+    "value": "3.24%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -942,7 +942,7 @@
     }
    }
   ],
-  "copy": "<p>Kennard's <strong>$6.06m</strong> takes up <strong>3.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.18%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Kennard's <strong>$6.06m</strong> takes up <strong>3.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.24%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

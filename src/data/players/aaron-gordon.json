@@ -1,18 +1,18 @@
 {
  "slug": "aaron-gordon",
  "meta": {
-  "title": "How Much Is Aaron Gordon Paid? Nuggets Salary 2026",
-  "description": "Aaron Gordon's 2026-27 salary at the Nuggets is $31,978,037, due for free agency in 2029. See the full contract, worth $103,608,840, and its guarantees.",
+  "title": "Aaron Gordon Salary 2026-27 | LA Clippers Contract",
+  "description": "Aaron Gordon's 2026-27 salary at the Clippers is $31,978,037, after a December trade from Denver. See the full contract, worth $103,608,840, and its guarantees.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/aaron-gordon/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "How Much Is Aaron Gordon Paid? Nuggets Salary 2026",
-   "og:description": "Aaron Gordon's 2026-27 salary at the Nuggets is $31,978,037, due for free agency in 2029. See the full contract, worth $103,608,840, and its guarantees.",
+   "og:title": "Aaron Gordon Salary 2026-27 | LA Clippers Contract",
+   "og:description": "Aaron Gordon's 2026-27 salary at the Clippers is $31,978,037, after a December trade from Denver. See the full contract, worth $103,608,840, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/aaron-gordon/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203932.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/aaron-gordon/",
      "url": "https://nbasalaries.com/players/aaron-gordon/",
-     "name": "How Much Is Aaron Gordon Paid? Nuggets Salary 2026",
+     "name": "Aaron Gordon Salary 2026-27 | LA Clippers Contract",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:42:57+00:00",
-     "dateModified": "2026-09-21T20:34:34+00:00",
-     "description": "Aaron Gordon's 2026-27 salary at the Nuggets is $31,978,037, due for free agency in 2029. See the full contract, worth $103,608,840, and its guarantees.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Aaron Gordon's 2026-27 salary at the Clippers is $31,978,037, after a December trade from Denver. See the full contract, worth $103,608,840, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/aaron-gordon/#breadcrumb"
      },
@@ -114,9 +114,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
-     "name": "Denver Nuggets",
-     "url": "https://nbasalaries.com/teams/denver-nuggets/",
+     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
+     "name": "LA Clippers",
+     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
      "sport": "Basketball"
     },
     {
@@ -140,7 +140,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
+      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
      }
     }
    ]
@@ -148,13 +148,13 @@
  },
  "name": "Aaron Gordon",
  "wpId": 992,
- "accent": "#0E2240",
- "accentText": "#0E2240",
+ "accent": "#C8102E",
+ "accentText": "#C8102E",
  "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/203932.png",
  "nbaId": "203932",
  "team": {
-  "slug": "denver-nuggets",
-  "name": "Denver Nuggets"
+  "slug": "los-angeles-clippers",
+  "name": "LA Clippers"
  },
  "identity": [
   "Forward",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "14.71%",
+    "value": "16.81%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#3 within Denver Nuggets"
+    "note": "#3 within LA Clippers"
    },
    {
     "label": "Career base pay",
@@ -409,12 +409,12 @@
   },
   {
    "season": "2026-27",
-   "team": "Denver Nuggets",
-   "teamSlug": "denver-nuggets",
-   "color": "#0E2240",
+   "team": "LA Clippers",
+   "teamSlug": "los-angeles-clippers",
+   "color": "#C8102E",
    "salary": "$31,978,037",
    "cap": "19.39%",
-   "payroll": "14.71%",
+   "payroll": "16.81%",
    "delta": {
     "salary": 9136582,
     "cap": 4.615150242060164,
@@ -425,24 +425,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More Denver Nuggets Salaries",
+  "heading": "More LA Clippers Salaries",
   "cta": {
-   "href": "/teams/denver-nuggets/",
-   "text": "Denver Nuggets"
+   "href": "/teams/los-angeles-clippers/",
+   "text": "LA Clippers"
   },
   "players": [
-   "nikola-jokic",
-   "jamal-murray",
-   "cameron-johnson",
-   "christian-braun",
+   "darius-garland",
+   "brandon-ingram",
+   "max-strus",
+   "keaton-wagler",
+   "brook-lopez",
    "zeke-nnaji",
-   "spencer-jones",
-   "julian-strawther",
-   "tyus-jones",
-   "demar-derozan",
-   "marvin-bagley-iii",
-   "daron-holmes-ii",
-   "trevon-brazile"
+   "gradey-dick",
+   "isaiah-jackson",
+   "bradley-beal",
+   "jordan-miller",
+   "yanic-konan-niederhauser",
+   "kobe-sanders"
   ]
  },
  "leagueCarousel": {
@@ -468,7 +468,7 @@
  },
  "history": {
   "heading": "Aaron Gordon’s Career Earnings Since 2014",
-  "intro": "<p>Gordon has signed four contracts in thirteen seasons, two at Orlando and two at Denver.</p>",
+  "intro": "<p>Gordon has signed four contracts in thirteen seasons, two at Orlando and two at Denver. The Clippers have paid the latest since trading for him in December 2026.</p>",
   "stints": [
    {
     "years": "2026-27 to 2028-29",
@@ -495,8 +495,8 @@
      {
       "season": "2026-27",
       "age": "31",
-      "team": "denver-nuggets",
-      "short": "DEN",
+      "team": "los-angeles-clippers",
+      "short": "LAC",
       "salary": {
        "v": "$31,978,037",
        "n": 31978037,
@@ -516,8 +516,8 @@
        }
       },
       "payroll": {
-       "v": "14.71%",
-       "n": 14.705215538166,
+       "v": "16.81%",
+       "n": 16.812905512033,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1000,8 +1000,8 @@
   "sources": ""
  },
  "salary": {
-  "heading": "What Is Aaron Gordon’s Salary at Denver in 2026-27?",
-  "html": "<p>Gordon earns <strong>$31.98m</strong> in 2026-27, third on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. It jumps from <strong>$22.84m</strong> last season, the first year of a new extension taking effect.</p><p>His career earnings reach <strong>$213.64m</strong> across thirteen seasons. The salary is <strong>14.71%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "heading": "What Is Aaron Gordon’s Salary at the Clippers in 2026-27?",
+  "html": "<p>Gordon earns <strong>$31.98m</strong> in 2026-27, third on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It jumps from <strong>$22.84m</strong> last season, the first year of a new extension taking effect.</p><p><a href=\"/teams/denver-nuggets/\">Denver</a> traded him to the Clippers with <a href=\"/players/zeke-nnaji/\">Zeke Nnaji</a>, a first-round pick and a second-round pick on December 16, 2026, for <a href=\"/players/kris-dunn/\">Kris Dunn</a>, <a href=\"/players/rui-hachimura/\">Rui Hachimura</a> and <a href=\"/players/derrick-jones-jr/\">Derrick Jones Jr.</a> His career earnings reach <strong>$213.64m</strong> across thirteen seasons. The salary is <strong>16.81%</strong> of the club’s <strong>$190.20m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1035,8 +1035,8 @@
   ]
  },
  "contract": {
-  "heading": "What Is Aaron Gordon’s Contract With the Nuggets?",
-  "html": "<p>Gordon signed a maximum veteran extension on October 21, 2024, three years and <strong>$103.61m</strong> with every dollar guaranteed. The last season is a player option.</p><p>It replaced an extension that had paid him a flat <strong>$22.84m</strong> for two seasons, and the rise this year is <strong>$9.14m</strong>. He reaches free agency in 2029 at 33 if he declines the option.</p>"
+  "heading": "What Is Aaron Gordon’s Contract With the Clippers?",
+  "html": "<p>Gordon signed a maximum veteran extension with Denver on October 21, 2024, three years and <strong>$103.61m</strong> with every dollar guaranteed. The last season is a player option. The Clippers took it on in December 2026.</p><p>It replaced an extension that had paid him a flat <strong>$22.84m</strong> for two seasons, and the rise this year is <strong>$9.14m</strong>. He reaches free agency in 2029 at 33 if he declines the option.</p>"
  },
  "proportions": {
   "heading": "Aaron Gordon’s Salary As a Percentage of Cap and Payroll",
@@ -1053,8 +1053,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 14.705215538166,
-    "value": "14.71%",
+    "share": 16.812905512033,
+    "value": "16.81%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1062,7 +1062,7 @@
     }
    }
   ],
-  "copy": "<p>Gordon's <strong>$31.98m</strong> takes up <strong>19.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>14.71%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Gordon's <strong>$31.98m</strong> takes up <strong>19.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>16.81%</strong> of the Clippers' <strong>$190.20m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -1126,7 +1126,7 @@
     ],
     [
      "Team",
-     "Denver Nuggets"
+     "LA Clippers"
     ]
    ]
   }
@@ -1143,7 +1143,7 @@
  },
  "why": {
   "heading": "Why Is Aaron Gordon on a Maximum Deal?",
-  "html": "<p>Gordon is paid <strong>$31.98m</strong> because he defends the opposing team’s best forward and finishes what Jokić creates, which is a specific job on a specific team.</p><ul><li>He guarded the league’s best forwards through the 2023 championship run, which is the work that earned the extension.</li><li>He shoots efficiently on low volume, because almost everything he takes is set up by somebody else.</li><li>He was the fourth pick in 2014, so his earnings started high and have never dropped far.</li><li>He turned 31 in September, and the contract is short enough to end before that becomes a problem.</li><li>The last season is a player option, so the final decision belongs to him.</li></ul><p>He has earned more in his career than every Denver player except Jokić and <a href=\"/players/jamal-murray/\">Jamal Murray</a>.</p>",
+  "html": "<p>Gordon is paid <strong>$31.98m</strong> because he defended the opposing team’s best forward and finished what Jokić created, and Denver paid to keep that before trading him.</p><ul><li>He guarded the league’s best forwards through the 2023 championship run, which is the work that earned the extension.</li><li>He shoots efficiently on low volume, because most of what he takes is set up by somebody else.</li><li>He was the fourth pick in 2014, so his earnings started high and have never dropped far.</li><li>He turned 31 in September, and the contract is short enough to end before that becomes a problem.</li><li>The last season is a player option, so the final decision belongs to him.</li></ul><p>He spent more than five years at Denver and won a championship there before the December trade.</p>",
   "sources": ""
  },
  "methodology": {

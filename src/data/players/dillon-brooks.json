@@ -12,7 +12,7 @@
    "og:description": "Dillon Brooks's 2026-27 salary at the Suns is $19,992,727, with 2027-28 also under contract. See the full contract, worth $86,000,001, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/dillon-brooks/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:59:59+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628415.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:26:14+00:00",
-     "dateModified": "2026-10-22T01:59:59+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Dillon Brooks's 2026-27 salary at the Suns is $19,992,727, with 2027-28 also under contract. See the full contract, worth $86,000,001, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/dillon-brooks/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "10.49%",
+    "value": "10.68%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -369,7 +369,7 @@
    "color": "#1D1160",
    "salary": "$19,992,727",
    "cap": "12.12%",
-   "payroll": "10.49%",
+   "payroll": "10.68%",
    "delta": {
     "salary": -1131383,
     "cap": -1.539897734493783,
@@ -387,7 +387,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "mark-williams",
    "collin-gillespie",
@@ -570,8 +570,8 @@
        }
       },
       "payroll": {
-       "v": "10.49%",
-       "n": 10.490517545597,
+       "v": "10.68%",
+       "n": 10.68484472899,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -832,7 +832,7 @@
  },
  "salary": {
   "heading": "What Is Dillon Brooks’s Salary in 2026-27?",
-  "html": "<p>Brooks earns <strong>$19.99m</strong> in 2026-27, fourth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the last year of a four-year contract. It falls from <strong>$21.12m</strong> last season.</p><p>His career earnings come to <strong>$124.81m</strong> across ten seasons. The salary is <strong>10.49%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "html": "<p>Brooks earns <strong>$19.99m</strong> in 2026-27, fourth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the last year of a four-year contract. It falls from <strong>$21.12m</strong> last season.</p><p>His career earnings come to <strong>$124.81m</strong> across ten seasons. The salary is <strong>10.68%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -884,8 +884,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 10.490517545597,
-    "value": "10.49%",
+    "share": 10.68484472899,
+    "value": "10.68%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -893,7 +893,7 @@
     }
    }
   ],
-  "copy": "<p>Brooks's <strong>$19.99m</strong> takes up <strong>12.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.49%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Brooks's <strong>$19.99m</strong> takes up <strong>12.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.68%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

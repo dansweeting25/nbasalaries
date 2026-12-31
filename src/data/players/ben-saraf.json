@@ -12,7 +12,7 @@
    "og:description": "Ben Saraf's salary at the Nets is $3,028,560 for 2026-27, running to free agency in 2029. The deal is worth $14,806,816 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/ben-saraf/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:02:01+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642879.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:59:15+00:00",
-     "dateModified": "2026-12-01T23:02:01+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Ben Saraf's salary at the Nets is $3,028,560 for 2026-27, running to free agency in 2029. The deal is worth $14,806,816 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/ben-saraf/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#342 in the NBA"
+    "note": "#339 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.89%",
+    "value": "1.84%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#000000",
    "salary": "$3,028,560",
    "cap": "1.84%",
-   "payroll": "1.89%",
+   "payroll": "1.84%",
    "delta": {
     "salary": 144000,
     "cap": -0.02932956316072355,
@@ -266,12 +266,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "1.89%",
-       "n": 1.8921835020137,
+       "v": "1.84%",
+       "n": 1.8377758770981,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "What Is Ben Saraf’s 2026-27 Salary?",
-  "html": "<p>Saraf earns <strong>$3.03m</strong> in 2026-27, up from <strong>$2.88m</strong> as a rookie. He’s thirteenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$5.91m</strong> across two seasons. The salary is <strong>1.89%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Saraf earns <strong>$3.03m</strong> in 2026-27, up from <strong>$2.88m</strong> as a rookie. He’s thirteenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$5.91m</strong> across two seasons. The salary is <strong>1.84%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.8921835020137,
-    "value": "1.89%",
+    "share": 1.8377758770981,
+    "value": "1.84%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Saraf's <strong>$3.03m</strong> takes up <strong>1.84%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.89%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Saraf's <strong>$3.03m</strong> takes up <strong>1.84%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.84%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -1,18 +1,18 @@
 {
  "slug": "kris-dunn",
  "meta": {
-  "title": "Kris Dunn 2026 Salary and LA Clippers Contract Details",
-  "description": "Kris Dunn's salary at the LA Clippers is $5,684,800 for 2026-27, before free agency in 2027. The deal is worth $16,279,200 in total. Full breakdown here.",
+  "title": "Kris Dunn Salary 2026-27 | Denver Nuggets Contract Details",
+  "description": "Kris Dunn's salary at the Denver Nuggets is $5,684,800 for 2026-27, after a December trade. He is a free agent in 2027. The deal is worth $16,279,200.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/kris-dunn/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Kris Dunn 2026 Salary and LA Clippers Contract Details",
-   "og:description": "Kris Dunn's salary at the LA Clippers is $5,684,800 for 2026-27, before free agency in 2027. The deal is worth $16,279,200 in total. Full breakdown here.",
+   "og:title": "Kris Dunn Salary 2026-27 | Denver Nuggets Contract Details",
+   "og:description": "Kris Dunn's salary at the Denver Nuggets is $5,684,800 for 2026-27, after a December trade. He is a free agent in 2027. The deal is worth $16,279,200.",
    "og:url": "https://nbasalaries.com/players/kris-dunn/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:14:25+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627739.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/kris-dunn/",
      "url": "https://nbasalaries.com/players/kris-dunn/",
-     "name": "Kris Dunn 2026 Salary and LA Clippers Contract Details",
+     "name": "Kris Dunn Salary 2026-27 | Denver Nuggets Contract Details",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T21:44:37+00:00",
-     "dateModified": "2026-10-22T01:14:25+00:00",
-     "description": "Kris Dunn's salary at the LA Clippers is $5,684,800 for 2026-27, before free agency in 2027. The deal is worth $16,279,200 in total. Full breakdown here.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Kris Dunn's salary at the Denver Nuggets is $5,684,800 for 2026-27, after a December trade. He is a free agent in 2027. The deal is worth $16,279,200.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/kris-dunn/#breadcrumb"
      },
@@ -114,9 +114,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team",
-     "name": "LA Clippers",
-     "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
+     "@id": "https://nbasalaries.com/teams/denver-nuggets/#team",
+     "name": "Denver Nuggets",
+     "url": "https://nbasalaries.com/teams/denver-nuggets/",
      "sport": "Basketball"
     },
     {
@@ -140,7 +140,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#team"
+      "@id": "https://nbasalaries.com/teams/denver-nuggets/#team"
      }
     }
    ]
@@ -148,17 +148,17 @@
  },
  "name": "Kris Dunn",
  "wpId": 1167,
- "accent": "#C8102E",
- "accentText": "#C8102E",
+ "accent": "#0E2240",
+ "accentText": "#0E2240",
  "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627739.png",
  "nbaId": "1627739",
  "team": {
-  "slug": "los-angeles-clippers",
-  "name": "LA Clippers"
+  "slug": "denver-nuggets",
+  "name": "Denver Nuggets"
  },
  "identity": [
   "Guard",
-  "#8"
+  "#22"
  ],
  "ticker": {
   "rate": 0.1802638254693,
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#248 in the NBA"
+    "note": "#247 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.14%",
+    "value": "2.76%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#11 within LA Clippers"
+    "note": "#8 within Denver Nuggets"
    },
    {
     "label": "Career base pay",
@@ -349,12 +349,12 @@
   },
   {
    "season": "2026-27",
-   "team": "Los Angeles Clippers",
-   "teamSlug": "los-angeles-clippers",
-   "color": "#C8102E",
+   "team": "Denver Nuggets",
+   "teamSlug": "denver-nuggets",
+   "color": "#0E2240",
    "salary": "$5,684,800",
    "cap": "3.45%",
-   "payroll": "3.14%",
+   "payroll": "2.76%",
    "delta": {
     "salary": 258400,
     "cap": -0.06274657256375571,
@@ -365,24 +365,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More LA Clippers Salaries",
+  "heading": "More Denver Nuggets Salaries",
   "cta": {
-   "href": "/teams/los-angeles-clippers/",
-   "text": "LA Clippers"
+   "href": "/teams/denver-nuggets/",
+   "text": "Denver Nuggets"
   },
   "players": [
-   "darius-garland",
-   "brandon-ingram",
-   "max-strus",
+   "nikola-jokic",
+   "jamal-murray",
+   "cameron-johnson",
+   "christian-braun",
    "rui-hachimura",
    "derrick-jones-jr",
-   "keaton-wagler",
-   "brook-lopez",
-   "gradey-dick",
-   "isaiah-jackson",
-   "bradley-beal",
-   "jordan-miller",
-   "yanic-konan-niederhauser"
+   "spencer-jones",
+   "julian-strawther",
+   "tyus-jones",
+   "marvin-bagley-iii",
+   "daron-holmes-ii",
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -408,7 +408,7 @@
  },
  "history": {
   "heading": "Kris Dunn’s Career Earnings Since 2016",
-  "intro": "<p>Dunn has signed nine contracts in eleven seasons, at Minnesota, Atlanta, Portland, Utah and the Clippers.</p>",
+  "intro": "<p>Dunn has signed nine contracts in eleven seasons, at Minnesota, Atlanta, Portland, Utah and the Clippers. Denver has paid the latest since trading for him in December 2026.</p>",
   "stints": [
    {
     "years": "2024-25 to 2026-27",
@@ -501,8 +501,8 @@
      {
       "season": "2026-27",
       "age": "32",
-      "team": "los-angeles-clippers",
-      "short": "LAC",
+      "team": "denver-nuggets",
+      "short": "DEN",
       "salary": {
        "v": "$5,684,800",
        "n": 5684800,
@@ -522,8 +522,8 @@
        }
       },
       "payroll": {
-       "v": "3.14%",
-       "n": 3.1422380760942,
+       "v": "2.76%",
+       "n": 2.7632685950203,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -808,8 +808,8 @@
   "sources": ""
  },
  "salary": {
-  "heading": "What Is Kris Dunn’s Salary With the Clippers?",
-  "html": "<p>Dunn earns <strong>$5.68m</strong> in 2026-27, eleventh on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the last year of his contract. It rises from <strong>$5.43m</strong> last season.</p><p>His career earnings reach <strong>$41.12m</strong> across eleven seasons. The salary is <strong>3.14%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "heading": "What Is Kris Dunn’s Salary With the Nuggets?",
+  "html": "<p>Dunn earns <strong>$5.68m</strong> in 2026-27, eighth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the last year of his contract. It rises from <strong>$5.43m</strong> last season.</p><p>The <a href=\"/teams/los-angeles-clippers/\">Clippers</a> traded him to Denver with <a href=\"/players/rui-hachimura/\">Rui Hachimura</a> and <a href=\"/players/derrick-jones-jr/\">Derrick Jones Jr.</a> on December 16, 2026, for <a href=\"/players/aaron-gordon/\">Aaron Gordon</a>, <a href=\"/players/zeke-nnaji/\">Zeke Nnaji</a> and two draft picks. His career earnings reach <strong>$41.12m</strong> across eleven seasons. The salary is <strong>2.76%</strong> of the club’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -843,8 +843,8 @@
   ]
  },
  "contract": {
-  "heading": "What Does Kris Dunn’s Contract With the Clippers Include?",
-  "html": "<p>Dunn is in the final season of a three-year contract worth <strong>$16.28m</strong> that he signed in a sign-and-trade to the Clippers on July 18, 2024, of which <strong>$10.59m</strong> was guaranteed.</p><p>It has paid him about <strong>$5.43m</strong> a season. He becomes an unrestricted free agent in 2027 at 33.</p>"
+  "heading": "What Does Kris Dunn’s Contract With the Nuggets Include?",
+  "html": "<p>Dunn is in the final season of a three-year contract worth <strong>$16.28m</strong> that he signed in a sign-and-trade to the Clippers on July 18, 2024, of which <strong>$10.59m</strong> was guaranteed.</p><p>It has paid him about <strong>$5.43m</strong> a season, and Denver took on the rest of it in December 2026. He becomes an unrestricted free agent in 2027 at 33.</p>"
  },
  "proportions": {
   "heading": "Kris Dunn’s Salary As a Percentage of Cap and Payroll",
@@ -861,8 +861,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.1422380760942,
-    "value": "3.14%",
+    "share": 2.7632685950203,
+    "value": "2.76%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -870,7 +870,7 @@
     }
    }
   ],
-  "copy": "<p>Dunn's <strong>$5.68m</strong> takes up <strong>3.45%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.14%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Dunn's <strong>$5.68m</strong> takes up <strong>3.45%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.76%</strong> of the Nuggets' <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -914,7 +914,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Kris Dunn",
-   "value": "#8",
+   "value": "#22",
    "facts": [
     [
      "Position",
@@ -934,7 +934,7 @@
     ],
     [
      "Team",
-     "LA Clippers"
+     "Denver Nuggets"
     ]
    ]
   }

@@ -12,7 +12,7 @@
    "og:description": "Jamal Murray is paid a salary of $50,105,628 by the Denver Nuggets in 2026-27, with 2027-28 also under contract, as part of a contract worth $207,845,568.",
    "og:url": "https://nbasalaries.com/players/jamal-murray/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627750.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:42:04+00:00",
-     "dateModified": "2026-09-21T20:34:34+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jamal Murray is paid a salary of $50,105,628 by the Denver Nuggets in 2026-27, with 2027-28 also under contract, as part of a contract worth $207,845,568.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jamal-murray/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "23.04%",
+    "value": "24.36%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -384,7 +384,7 @@
    "color": "#0E2240",
    "salary": "$50,105,628",
    "cap": "30.37%",
-   "payroll": "23.04%",
+   "payroll": "24.36%",
    "delta": {
     "salary": 3711528,
     "cap": 0.3742266353865489,
@@ -402,17 +402,17 @@
   },
   "players": [
    "nikola-jokic",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
    "tyus-jones",
-   "demar-derozan",
    "marvin-bagley-iii",
    "daron-holmes-ii",
-   "trevon-brazile"
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -519,8 +519,8 @@
        }
       },
       "payroll": {
-       "v": "23.04%",
-       "n": 23.041253577109,
+       "v": "24.36%",
+       "n": 24.355352569337,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -881,7 +881,7 @@
  },
  "salary": {
   "heading": "What Is Jamal Murray’s Salary in 2026-27?",
-  "html": "<p>Murray earns <strong>$50.11m</strong> in 2026-27, second on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll behind <a href=\"/players/nikola-jokic/\">Nikola Jokić</a>. It rises from <strong>$46.39m</strong> in the first year of the deal.</p><p>His career earnings reach <strong>$269.26m</strong> across eleven seasons, all at Denver. The salary is <strong>23.04%</strong> of the club’s <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Murray earns <strong>$50.11m</strong> in 2026-27, second on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll behind <a href=\"/players/nikola-jokic/\">Nikola Jokić</a>. It rises from <strong>$46.39m</strong> in the first year of the deal.</p><p>His career earnings reach <strong>$269.26m</strong> across eleven seasons, all at Denver. The salary is <strong>24.36%</strong> of the club’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -933,8 +933,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 23.041253577109,
-    "value": "23.04%",
+    "share": 24.355352569337,
+    "value": "24.36%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -942,7 +942,7 @@
     }
    }
   ],
-  "copy": "<p>Murray's <strong>$50.11m</strong> takes up <strong>30.37%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.04%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Murray's <strong>$50.11m</strong> takes up <strong>30.37%</strong> of the <strong>$164.96m</strong> salary cap and <strong>24.36%</strong> of Denver's <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

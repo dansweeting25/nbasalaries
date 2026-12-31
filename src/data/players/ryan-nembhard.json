@@ -12,7 +12,7 @@
    "og:description": "Ryan Nembhard's 2026-27 salary on a Denver Nuggets two-way contract is $678,882, and Charlotte still owes him $2,150,917 after waiving him in September.",
    "og:url": "https://nbasalaries.com/players/ryan-nembhard/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-11T23:52:47+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642948.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T22:01:34+00:00",
-     "dateModified": "2026-10-11T23:52:47+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Ryan Nembhard's 2026-27 salary on a Denver Nuggets two-way contract is $678,882, and Charlotte still owes him $2,150,917 after waiving him in September.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/ryan-nembhard/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.31%",
+    "value": "0.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -233,7 +233,7 @@
    "color": "#0E2240",
    "salary": "$678,882",
    "cap": "0.41%",
-   "payroll": "0.31%",
+   "payroll": "0.33%",
    "draft": "Undrafted",
    "delta": {
     "salary": null,
@@ -253,13 +253,13 @@
   "players": [
    "nikola-jokic",
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
-   "demar-derozan",
    "tyus-jones",
    "marvin-bagley-iii",
    "daron-holmes-ii"
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "0.31%",
-       "n": 0.31218633385725,
+       "v": "0.33%",
+       "n": 0.32999108329661,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "How Much Is Ryan Nembhard’s Salary at Denver?",
-  "html": "<p>Nembhard earns <strong>$679k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/denver-nuggets/\">Denver</a>, signed on September 30. Charlotte, which acquired him from Atlanta on September 22 and waived him four days later, still owes him the <strong>$2.15m</strong> he was due this season.</p><p>His published career earnings come to <strong>$2.83m</strong>, all of it this season. Two-way contracts sit outside the salary cap, so his salary is not counted in the Nuggets’ <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Nembhard earns <strong>$679k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/denver-nuggets/\">Denver</a>, signed on September 30. Charlotte, which acquired him from Atlanta on September 22 and waived him four days later, still owes him the <strong>$2.15m</strong> he was due this season.</p><p>His published career earnings come to <strong>$2.83m</strong>, all of it this season. Two-way contracts sit outside the salary cap, so his salary is not counted in the Nuggets’ <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,8 +405,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.31218633385725,
-    "value": "0.31%",
+    "share": 0.32999108329661,
+    "value": "0.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Nembhard's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Nuggets' <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Nembhard's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Nuggets' <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

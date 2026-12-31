@@ -12,7 +12,7 @@
    "og:description": "Jordan Goodwin's salary at the Suns is $5,864,198 for 2026-27, fully guaranteed. The deal is worth $19,000,000 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/jordan-goodwin/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T02:03:15+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630692.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:28:23+00:00",
-     "dateModified": "2026-10-22T02:03:15+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jordan Goodwin's salary at the Suns is $5,864,198 for 2026-27, fully guaranteed. The deal is worth $19,000,000 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jordan-goodwin/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#243 in the NBA"
+    "note": "#242 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.08%",
+    "value": "3.13%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#1D1160",
    "salary": "$5,864,198",
    "cap": "3.55%",
-   "payroll": "3.08%",
+   "payroll": "3.13%",
    "delta": {
     "salary": 3514620,
     "cap": 2.035582747047508,
@@ -297,7 +297,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "mark-williams",
@@ -381,8 +381,8 @@
        }
       },
       "payroll": {
-       "v": "3.08%",
-       "n": 3.0770425670224,
+       "v": "3.13%",
+       "n": 3.1340419488574,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "What Is Jordan Goodwin’s Salary With the Suns?",
-  "html": "<p>Goodwin earns <strong>$5.86m</strong> in 2026-27, ninth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of a new four-year contract. It rises from <strong>$2.35m</strong> last season.</p><p>His published career earnings come to <strong>$9.17m</strong> across six seasons, because several were split across clubs or spent on two-way deals. The salary is <strong>3.08%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "html": "<p>Goodwin earns <strong>$5.86m</strong> in 2026-27, ninth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of a new four-year contract. It rises from <strong>$2.35m</strong> last season.</p><p>His published career earnings come to <strong>$9.17m</strong> across six seasons, because several were split across clubs or spent on two-way deals. The salary is <strong>3.13%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.0770425670224,
-    "value": "3.08%",
+    "share": 3.1340419488574,
+    "value": "3.13%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Goodwin's <strong>$5.86m</strong> takes up <strong>3.55%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.08%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Goodwin's <strong>$5.86m</strong> takes up <strong>3.55%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.13%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

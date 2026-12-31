@@ -12,7 +12,7 @@
    "og:description": "What is Domantas Sabonis's salary? He earns $45,472,000 at the Sacramento Kings in 2026-27, running to free agency in 2028, on a $186,016,000 contract.",
    "og:url": "https://nbasalaries.com/players/domantas-sabonis/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:08:26+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627734.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:45:25+00:00",
-     "dateModified": "2026-12-02T00:08:26+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "What is Domantas Sabonis's salary? He earns $45,472,000 at the Sacramento Kings in 2026-27, running to free agency in 2028, on a $186,016,000 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/domantas-sabonis/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "23.34%",
+    "value": "23.60%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -384,7 +384,7 @@
    "color": "#5A2D81",
    "salary": "$45,472,000",
    "cap": "27.57%",
-   "payroll": "23.34%",
+   "payroll": "23.60%",
    "delta": {
     "salary": 3136000,
     "cap": 0.18940853439252336,
@@ -408,11 +408,11 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -552,8 +552,8 @@
        }
       },
       "payroll": {
-       "v": "23.34%",
-       "n": 23.343641045768,
+       "v": "23.60%",
+       "n": 23.602908389904,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -881,7 +881,7 @@
  },
  "salary": {
   "heading": "How Much Is Domantas Sabonis’s Salary at Sacramento?",
-  "html": "<p>Sabonis earns <strong>$45.47m</strong> in 2026-27, second at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the third year of a four-year extension. It rises from <strong>$42.34m</strong> last season.</p><p>His career earnings come to <strong>$226.89m</strong> across eleven seasons. The salary is <strong>23.34%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Sabonis earns <strong>$45.47m</strong> in 2026-27, second at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the third year of a four-year extension. It rises from <strong>$42.34m</strong> last season.</p><p>His career earnings come to <strong>$226.89m</strong> across eleven seasons. The salary is <strong>23.60%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -933,8 +933,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 23.343641045768,
-    "value": "23.34%",
+    "share": 23.602908389904,
+    "value": "23.60%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -942,7 +942,7 @@
     }
    }
   ],
-  "copy": "<p>Sabonis's <strong>$45.47m</strong> takes up <strong>27.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.34%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Sabonis's <strong>$45.47m</strong> takes up <strong>27.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.60%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "Pascal Siakam earns a $48,924,624 salary at the Indiana Pacers in 2026-27, due for free agency in 2028. The full deal is worth $188,950,272.",
    "og:url": "https://nbasalaries.com/players/pascal-siakam/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627783.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:44:57+00:00",
-     "dateModified": "2026-09-21T20:34:20+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Pascal Siakam earns a $48,924,624 salary at the Indiana Pacers in 2026-27, due for free agency in 2028. The full deal is worth $188,950,272.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/pascal-siakam/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "23.72%",
+    "value": "23.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -384,7 +384,7 @@
    "color": "#002D62",
    "salary": "$48,924,624",
    "cap": "29.66%",
-   "payroll": "23.72%",
+   "payroll": "23.53%",
    "delta": {
     "salary": 3374112,
     "cap": 0.20379005382533322,
@@ -552,8 +552,8 @@
        }
       },
       "payroll": {
-       "v": "23.72%",
-       "n": 23.715288246287,
+       "v": "23.53%",
+       "n": 23.533826076353,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -881,7 +881,7 @@
  },
  "salary": {
   "heading": "What Is Pascal Siakam’s Salary in 2026-27?",
-  "html": "<p>Siakam earns <strong>$48.92m</strong> in 2026-27, the largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll alongside Haliburton’s. It rises from <strong>$45.55m</strong> last season.</p><p>His career earnings reach <strong>$279.96m</strong> across eleven seasons. This year’s salary is <strong>23.72%</strong> of Indiana’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Siakam earns <strong>$48.92m</strong> in 2026-27, the largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll alongside Haliburton’s. It rises from <strong>$45.55m</strong> last season.</p><p>His career earnings reach <strong>$279.96m</strong> across eleven seasons. This year’s salary is <strong>23.53%</strong> of Indiana’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -933,8 +933,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 23.715288246287,
-    "value": "23.72%",
+    "share": 23.533826076353,
+    "value": "23.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -942,7 +942,7 @@
     }
    }
   ],
-  "copy": "<p>Siakam's <strong>$48.92m</strong> takes up <strong>29.66%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.72%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Siakam's <strong>$48.92m</strong> takes up <strong>29.66%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.53%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

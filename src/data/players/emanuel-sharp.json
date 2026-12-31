@@ -12,7 +12,7 @@
    "og:description": "Emanuel Sharp's 2026-27 salary at the Kings is $1,357,763, running to free agency in 2029. See the full contract, worth $6,346,496, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/emanuel-sharp/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:11:40+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643567.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:50:23+00:00",
-     "dateModified": "2026-12-02T00:11:40+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Emanuel Sharp's 2026-27 salary at the Kings is $1,357,763, running to free agency in 2029. See the full contract, worth $6,346,496, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/emanuel-sharp/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#426 in the NBA"
+    "note": "#425 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -210,7 +210,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#15 within Sacramento Kings"
+    "note": "#14 within Sacramento Kings"
    },
    {
     "label": "Career base pay",
@@ -259,10 +259,10 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
-   "daeqwon-plowden"
+   "daeqwon-plowden",
+   "maxime-raynaud"
   ]
  },
  "leagueCarousel": {
@@ -337,7 +337,7 @@
       },
       "payroll": {
        "v": "0.70%",
-       "n": 0.69702524844355,
+       "n": 0.70476679504312,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "What Is Emanuel Sharp’s 2026-27 Salary?",
-  "html": "<p>Sharp earns <strong>$1.36m</strong> in 2026-27, fifteenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>0.7%</strong> of the club’s <strong>$194.79m</strong> payroll and <strong>0.82%</strong> of the salary cap.</p>",
+  "html": "<p>Sharp earns <strong>$1.36m</strong> in 2026-27, fourteenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>0.70%</strong> of the club’s <strong>$192.65m</strong> payroll and <strong>0.82%</strong> of the salary cap.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,7 +405,7 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.69702524844355,
+    "share": 0.70476679504312,
     "value": "0.70%",
     "change": {
      "text": "—",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Sharp's <strong>$1.36m</strong> takes up <strong>0.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.7%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Sharp's <strong>$1.36m</strong> takes up <strong>0.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.70%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

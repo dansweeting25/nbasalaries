@@ -1,18 +1,18 @@
 {
  "slug": "los-angeles-clippers",
  "meta": {
-  "title": "LA Clippers Salaries 2026-27, $180.92M Across the Roster",
-  "description": "The Clippers rank twenty-fourth in the NBA for payroll in 2026-27, at $180,915,636. Browse all 18 LA Clippers salaries, led by Darius Garland.",
+  "title": "LA Clippers Salaries 2026-27, $190.20M Across the Roster",
+  "description": "The Clippers rank twenty-second in the NBA for payroll in 2026-27, at $190,199,350. Browse all 17 LA Clippers salaries, led by Darius Garland.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/teams/los-angeles-clippers/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "LA Clippers Salaries 2026-27, $180.92M Across the Roster",
-   "og:description": "The Clippers rank twenty-fourth in the NBA for payroll in 2026-27, at $180,915,636. Browse all 18 LA Clippers salaries, led by Darius Garland.",
+   "og:title": "LA Clippers Salaries 2026-27, $190.20M Across the Roster",
+   "og:description": "The Clippers rank twenty-second in the NBA for payroll in 2026-27, at $190,199,350. Browse all 17 LA Clippers salaries, led by Darius Garland.",
    "og:url": "https://nbasalaries.com/teams/los-angeles-clippers/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:56:08+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/los-angeles-clippers-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/teams/los-angeles-clippers/",
      "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
-     "name": "LA Clippers Salaries 2026-27, $180.92M Across the Roster",
+     "name": "LA Clippers Salaries 2026-27, $190.20M Across the Roster",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/los-angeles-clippers-logo.png",
      "datePublished": "2026-09-14T01:00:35+00:00",
-     "dateModified": "2026-12-01T23:56:08+00:00",
-     "description": "The Clippers rank twenty-fourth in the NBA for payroll in 2026-27, at $180,915,636. Browse all 18 LA Clippers salaries, led by Darius Garland.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "The Clippers rank twenty-second in the NBA for payroll in 2026-27, at $190,199,350. Browse all 17 LA Clippers salaries, led by Darius Garland.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/los-angeles-clippers/#breadcrumb"
      },
@@ -148,6 +148,12 @@
      "athlete": [
       {
        "@type": "Person",
+       "@id": "https://nbasalaries.com/players/aaron-gordon/#player",
+       "name": "Aaron Gordon",
+       "url": "https://nbasalaries.com/players/aaron-gordon/"
+      },
+      {
+       "@type": "Person",
        "@id": "https://nbasalaries.com/players/baba-miller/#player",
        "name": "Baba Miller",
        "url": "https://nbasalaries.com/players/baba-miller/"
@@ -157,6 +163,12 @@
        "@id": "https://nbasalaries.com/players/bradley-beal/#player",
        "name": "Bradley Beal",
        "url": "https://nbasalaries.com/players/bradley-beal/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/brandon-ingram/#player",
+       "name": "Brandon Ingram",
+       "url": "https://nbasalaries.com/players/brandon-ingram/"
       },
       {
        "@type": "Person",
@@ -178,9 +190,9 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/derrick-jones-jr/#player",
-       "name": "Derrick Jones Jr.",
-       "url": "https://nbasalaries.com/players/derrick-jones-jr/"
+       "@id": "https://nbasalaries.com/players/gradey-dick/#player",
+       "name": "Gradey Dick",
+       "url": "https://nbasalaries.com/players/gradey-dick/"
       },
       {
        "@type": "Person",
@@ -214,12 +226,6 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/kris-dunn/#player",
-       "name": "Kris Dunn",
-       "url": "https://nbasalaries.com/players/kris-dunn/"
-      },
-      {
-       "@type": "Person",
        "@id": "https://nbasalaries.com/players/max-strus/#player",
        "name": "Max Strus",
        "url": "https://nbasalaries.com/players/max-strus/"
@@ -232,15 +238,15 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/rui-hachimura/#player",
-       "name": "Rui Hachimura",
-       "url": "https://nbasalaries.com/players/rui-hachimura/"
-      },
-      {
-       "@type": "Person",
        "@id": "https://nbasalaries.com/players/yanic-konan-niederhauser/#player",
        "name": "Yanic Konan Niederhäuser",
        "url": "https://nbasalaries.com/players/yanic-konan-niederhauser/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/zeke-nnaji/#player",
+       "name": "Zeke Nnaji",
+       "url": "https://nbasalaries.com/players/zeke-nnaji/"
       }
      ]
     }
@@ -257,34 +263,34 @@
  "stats": [
   {
    "label": "Active cap payroll",
-   "value": "$180.92M",
-   "note": "#24 of 30 NBA teams"
+   "value": "$190.20M",
+   "note": "#22 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
-   "value": "$183.07M",
+   "value": "$192.35M",
    "note": "vs. 2025-26",
    "change": {
-    "text": "−$7.05M",
-    "dir": "down"
+    "text": "+$2.23M",
+    "dir": "up"
    }
   },
   {
    "label": "Share of salary cap",
-   "value": "110.98%",
+   "value": "116.60%",
    "note": "vs. 2025-26",
    "change": {
-    "text": "−11.96 pp",
+    "text": "−6.33 pp",
     "dir": "down"
    }
   },
   {
    "label": "Top-three salary share",
-   "value": "40.25%",
+   "value": "60.01%",
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "Clippers Payroll by Season",
   "intro": "<p>Track LA Clippers payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -327,7 +333,7 @@
    },
    {
     "season": "2026-27",
-    "payroll": 183066553,
+    "payroll": 192350267,
     "cap": 164961000,
     "tax": 200428000,
     "cash": null,
@@ -367,8 +373,8 @@
    [
     "2026-27",
     {
-     "text": "−$7.05M",
-     "dir": "down",
+     "text": "+$2.23M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    ]
@@ -377,19 +383,18 @@
  },
  "roster": {
   "heading": "LA Clippers Salaries by Player in 2026-27",
-  "intro": "<p>LA Clippers have 15 standard contracts in this snapshot, with $180.92M in active cap charges. Darius Garland carries the largest cap hit at $42.17M.</p>",
+  "intro": "<p>LA Clippers have 14 standard contracts in this snapshot, with $190.20M in active cap charges. Darius Garland carries the largest cap hit at $42.17M.</p>",
   "players": [
    "darius-garland",
    "brandon-ingram",
+   "aaron-gordon",
    "max-strus",
-   "rui-hachimura",
-   "derrick-jones-jr",
    "keaton-wagler",
    "brook-lopez",
+   "zeke-nnaji",
    "gradey-dick",
    "isaiah-jackson",
    "bradley-beal",
-   "kris-dunn",
    "jordan-miller",
    "yanic-konan-niederhauser",
    "kobe-sanders",
@@ -446,10 +451,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
+    "value": "$210.31M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -466,10 +471,10 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
+    "value": "$196.40M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -478,35 +483,35 @@
  },
  "cap": {
   "heading": "How Much Is the LA Clippers’ Payroll in 2026-27?",
-  "prose": "<p>LA Clippers salaries put <strong>$183.07 million</strong> on the books for 2026-27, which is <strong>$18.11 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$2.15 million</strong> in dead cap for Johni Broome, waived in September, on top of a standard roster of <strong>$180.92 million</strong>.</p><p>Darius Garland is the largest salary at <strong>$42.17 million</strong>, followed by Brandon Ingram on <strong>$40.00 million</strong> and Max Strus on <strong>$16.66 million</strong>, about <strong>54.6%</strong> of the roster total between them. Their tax salary is <strong>$17.36 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$25.95 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
-  "intro": "<p>The LA Clippers standard roster accounts for $180.92M. Add $2.15M in dead cap to reach $183.07M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "prose": "<p>LA Clippers salaries put <strong>$192.35 million</strong> on the books for 2026-27, which is <strong>$27.39 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$2.15 million</strong> in dead cap for Johni Broome, waived in September, on top of a standard roster of <strong>$190.20 million</strong>.</p><p>Darius Garland is the largest salary at <strong>$42.17 million</strong>, followed by Brandon Ingram on <strong>$40.00 million</strong> and Aaron Gordon on <strong>$31.98 million</strong>, about <strong>60.0%</strong> of the roster total between them. Tax salary is <strong>$8.08 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$14.98 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The LA Clippers standard roster accounts for $190.20M. Add $2.15M in dead cap to reach $192.35M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
     "label": "Salary Cap",
     "value": "$164.96M",
     "fill": 100,
-    "status": "$18.11M above",
+    "status": "$27.39M above",
     "basis": "Using cap payroll before holds"
    },
    {
     "label": "Luxury-Tax Line",
     "value": "$200.43M",
-    "fill": 91.337813578941,
-    "status": "$17.36M below",
+    "fill": 95.969758217415,
+    "status": "$8.08M below",
     "basis": "Using tax salary"
    },
    {
     "label": "First Apron",
     "value": "$209.02M",
-    "fill": 87.585366122049,
-    "status": "$25.95M below",
+    "fill": 92.830785828768,
+    "status": "$14.98M below",
     "basis": "Using apron salary"
    },
    {
     "label": "Second Apron",
     "value": "$221.69M",
-    "fill": 82.579212489738,
-    "status": "$38.62M below",
+    "fill": 87.524817534711,
+    "status": "$27.66M below",
     "basis": "Using apron salary"
    }
   ],
@@ -551,11 +556,11 @@
     "html": "<p>The Clippers moved to Los Angeles in 1984.</p>"
    }
   ],
-  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $170.72M to $200.06M. The current roster puts 40.25% of active cap payroll into its three largest contracts.</p>"
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $170.72M to $200.06M. The current roster puts 60.01% of active cap payroll into its three largest contracts.</p>"
  },
  "contracts": {
   "heading": "What Contracts Do the Clippers Have on the Books?",
-  "prose": "<p>The contracts the Clippers have on the books turn over quickly. Five deals end after this season, Max Strus, Derrick Jones Jr., Brook Lopez and Gradey Dick among them, which takes a large share of the payroll off at once.</p><p>Garland’s designated rookie extension, worth <strong>$197.23 million</strong>, runs one year longer, to 2027-28, as does Brandon Ingram’s deal, which has a player option for that season. Ingram and Dick arrived from Toronto in September in the trade that sent Kawhi Leonard to the Raptors. After that the only commitments reaching <strong>2029-30</strong> are the contracts of Keaton Wagler, Kobe Sanders and Baba Miller, all signed this year.</p><p>For each player’s 2026-27 figure, see the full list of LA Clippers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>The contracts the Clippers have on the books grew longer in December, when they sent three expiring or optional deals to Denver for Aaron Gordon and Zeke Nnaji. Gordon’s extension, worth <strong>$103.61 million</strong>, runs to <strong>2028-29</strong>. Three deals still end after this season: Max Strus, Brook Lopez and Gradey Dick.</p><p>Garland’s designated rookie extension, worth <strong>$197.23 million</strong>, runs one year longer, to 2027-28, as does Brandon Ingram’s deal, which has a player option for that season. Ingram and Dick arrived from Toronto in September in the trade that sent Kawhi Leonard to the Raptors. After that the only commitments reaching <strong>2029-30</strong> are the contracts of Keaton Wagler, Kobe Sanders and Baba Miller, all signed this year.</p><p>For each player’s 2026-27 figure, see the full list of LA Clippers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -625,57 +630,6 @@
       "detail": [
        "$16,660,836 scheduled cap charge.",
        "Protected salary: $16,660,836"
-      ]
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   },
-   {
-    "slug": "rui-hachimura",
-    "name": "Rui Hachimura",
-    "pos": "PF",
-    "cells": [
-     {
-      "kind": "g",
-      "value": "$14.00M",
-      "badge": "",
-      "detail": [
-       "$14,000,000 scheduled cap charge.",
-       "Protected salary: $14,000,000"
-      ]
-     },
-     {
-      "kind": "to",
-      "value": "$14.00M",
-      "badge": "TO",
-      "detail": [
-       "$14,000,000 scheduled cap charge.",
-       "Team option.",
-       "Protected salary: Not confirmed"
-      ]
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   },
-   {
-    "slug": "derrick-jones-jr",
-    "name": "Derrick Jones Jr.",
-    "pos": "SF",
-    "cells": [
-     {
-      "kind": "g",
-      "value": "$10.48M",
-      "badge": "",
-      "detail": [
-       "$10,476,190 scheduled cap charge.",
-       "Protected salary: $10,476,190"
       ]
      },
      null,
@@ -806,27 +760,6 @@
        "Protected salary: $3,373,020"
       ]
      },
-     null,
-     null,
-     null,
-     null
-    ]
-   },
-   {
-    "slug": "kris-dunn",
-    "name": "Kris Dunn",
-    "pos": "PG",
-    "cells": [
-     {
-      "kind": "g",
-      "value": "$5.68M",
-      "badge": "",
-      "detail": [
-       "$5,684,800 scheduled cap charge.",
-       "Protected salary: $5,684,800"
-      ]
-     },
-     null,
      null,
      null,
      null,
@@ -1050,6 +983,74 @@
      null,
      null
     ]
+   },
+   {
+    "slug": "aaron-gordon",
+    "name": "Aaron Gordon",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$31.98M",
+      "badge": "",
+      "detail": [
+       "$31,978,037 scheduled cap charge.",
+       "Protected salary: $31,978,037"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$34.54M",
+      "badge": "",
+      "detail": [
+       "$34,536,280 scheduled cap charge.",
+       "Protected salary: $34,536,280"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$37.09M",
+      "badge": "PO",
+      "detail": [
+       "$37,094,523 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $37,094,523"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "zeke-nnaji",
+    "name": "Zeke Nnaji",
+    "pos": "PF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$7.47M",
+      "badge": "",
+      "detail": [
+       "$7,466,667 scheduled cap charge.",
+       "Protected salary: $7,466,667"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$7.47M",
+      "badge": "PO",
+      "detail": [
+       "$7,466,667 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $7,466,667"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
    }
   ],
   "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
@@ -1060,16 +1061,12 @@
   "seasons": [
    {
     "season": "2027-28",
-    "value": "$137.16M",
-    "rank": "#24 of 30",
+    "value": "$165.17M",
+    "rank": "#21 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
       "$232.70M"
-     ],
-     [
-      "new-york-knicks",
-      "$221.29M"
      ],
      [
       "cleveland-cavaliers",
@@ -1082,6 +1079,10 @@
      [
       "indiana-pacers",
       "$211.51M"
+     ],
+     [
+      "new-york-knicks",
+      "$209.38M"
      ],
      [
       "philadelphia-76ers",
@@ -1116,10 +1117,6 @@
       "$190.27M"
      ],
      [
-      "denver-nuggets",
-      "$189.98M"
-     ],
-     [
       "washington-wizards",
       "$189.86M"
      ],
@@ -1141,11 +1138,19 @@
      ],
      [
       "new-orleans-pelicans",
-      "$180.35M"
+      "$172.28M"
      ],
      [
       "phoenix-suns",
-      "$176.21M"
+      "$170.96M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$165.17M"
+     ],
+     [
+      "denver-nuggets",
+      "$161.98M"
      ],
      [
       "chicago-bulls",
@@ -1156,12 +1161,12 @@
       "$138.77M"
      ],
      [
-      "los-angeles-clippers",
-      "$137.16M"
-     ],
-     [
       "golden-state-warriors",
       "$135.55M"
+     ],
+     [
+      "brooklyn-nets",
+      "$131.83M"
      ],
      [
       "charlotte-hornets",
@@ -1172,23 +1177,19 @@
       "$123.54M"
      ],
      [
-      "brooklyn-nets",
-      "$118.83M"
-     ],
-     [
       "memphis-grizzlies",
       "$108.25M"
      ],
      [
       "milwaukee-bucks",
-      "$90.82M"
+      "$74.42M"
      ]
     ]
    },
    {
     "season": "2028-29",
-    "value": "$26.67M",
-    "rank": "#30 of 30",
+    "value": "$63.76M",
+    "rank": "#27 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1201,6 +1202,10 @@
      [
       "philadelphia-76ers",
       "$208.57M"
+     ],
+     [
+      "new-york-knicks",
+      "$197.76M"
      ],
      [
       "orlando-magic",
@@ -1235,10 +1240,6 @@
       "$158.76M"
      ],
      [
-      "new-york-knicks",
-      "$144.73M"
-     ],
-     [
       "phoenix-suns",
       "$144.18M"
      ],
@@ -1249,10 +1250,6 @@
      [
       "houston-rockets",
       "$123.30M"
-     ],
-     [
-      "denver-nuggets",
-      "$122.32M"
      ],
      [
       "miami-heat",
@@ -1267,10 +1264,6 @@
       "$94.46M"
      ],
      [
-      "new-orleans-pelicans",
-      "$90.64M"
-     ],
-     [
       "dallas-mavericks",
       "$89.41M"
      ],
@@ -1279,12 +1272,20 @@
       "$88.44M"
      ],
      [
-      "milwaukee-bucks",
-      "$84.93M"
+      "denver-nuggets",
+      "$85.22M"
      ],
      [
       "charlotte-hornets",
       "$84.58M"
+     ],
+     [
+      "brooklyn-nets",
+      "$77.41M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$68.53M"
      ],
      [
       "chicago-bulls",
@@ -1295,8 +1296,12 @@
       "$66.74M"
      ],
      [
-      "brooklyn-nets",
-      "$46.41M"
+      "los-angeles-clippers",
+      "$63.76M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$59.64M"
      ],
      [
       "sacramento-kings",
@@ -1305,10 +1310,6 @@
      [
       "memphis-grizzlies",
       "$36.88M"
-     ],
-     [
-      "los-angeles-clippers",
-      "$26.67M"
      ]
     ]
    },
@@ -1354,6 +1355,10 @@
       "$121.84M"
      ],
      [
+      "new-york-knicks",
+      "$108.09M"
+     ],
+     [
       "utah-jazz",
       "$102.82M"
      ],
@@ -1378,14 +1383,6 @@
       "$57.02M"
      ],
      [
-      "new-york-knicks",
-      "$51.12M"
-     ],
-     [
-      "milwaukee-bucks",
-      "$49.02M"
-     ],
-     [
       "portland-trail-blazers",
       "$47.33M"
      ],
@@ -1400,6 +1397,10 @@
      [
       "new-orleans-pelicans",
       "$41.09M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$33.02M"
      ],
      [
       "miami-heat",
@@ -1443,7 +1444,7 @@
  },
  "peers": {
   "heading": "How Much Do the Clippers Spend Compared With Other NBA Teams?",
-  "intro": "<p>LA Clippers rank #26 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
+  "intro": "<p>LA Clippers rank #23 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1476,16 +1477,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "bar": 98.76,
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "bar": 98.55,
@@ -1507,10 +1498,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
-    "bar": 96.79,
+    "value": "$210.31M",
+    "bar": 95.22,
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1522,6 +1513,26 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$208.84M",
+    "bar": 94.56,
+    "change": {
+     "text": "+$21.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$207.89M",
+    "bar": 94.13,
+    "change": {
+     "text": "+$20.98M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1541,16 +1552,6 @@
     "bar": 93.55,
     "change": {
      "text": "+$20.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "indiana-pacers",
-    "value": "$206.30M",
-    "bar": 93.41,
-    "change": {
-     "text": "+$19.39M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1617,20 +1618,20 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
-    "bar": 89.71,
+    "value": "$196.40M",
+    "bar": 88.92,
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
-    "value": "$196.67M",
-    "bar": 89.05,
+    "value": "$195.10M",
+    "bar": 88.33,
     "change": {
-     "text": "+$9.07M",
+     "text": "+$7.49M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1657,10 +1658,20 @@
    },
    {
     "slug": "portland-trail-blazers",
-    "value": "$192.09M",
-    "bar": 86.97,
+    "value": "$193.61M",
+    "bar": 87.66,
     "change": {
-     "text": "+$4.90M",
+     "text": "+$6.42M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$192.35M",
+    "bar": 87.09,
+    "change": {
+     "text": "+$2.23M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1696,16 +1707,6 @@
     }
    },
    {
-    "slug": "los-angeles-clippers",
-    "value": "$183.07M",
-    "bar": 82.89,
-    "change": {
-     "text": "−$7.05M",
-     "dir": "down",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
     "bar": 77.3,
@@ -1717,11 +1718,21 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
-    "bar": 75.06,
+    "value": "$166.19M",
+    "bar": 75.24,
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$164.79M",
+    "bar": 74.61,
+    "change": {
+     "text": "+$14.04M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1731,16 +1742,6 @@
     "bar": 73.26,
     "change": {
      "text": "+$3.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "brooklyn-nets",
-    "value": "$160.06M",
-    "bar": 72.47,
-    "change": {
-     "text": "+$9.30M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1781,16 +1782,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "label": "2026-27 Cap Payroll",
@@ -1809,6 +1800,16 @@
      "dir": "up",
      "title": "vs 2025-26"
     }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$210.31M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$23.44M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
    }
   ]
  },
@@ -1821,11 +1822,11 @@
    },
    {
     "q": "What Is the LA Clippers Payroll?",
-    "a": "<p>The active roster cap payroll is $180,915,636 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $190,199,350 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",
-    "a": "<p>Standard-roster cap charges equal 109.67% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+    "a": "<p>Standard-roster cap charges equal 115.30% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
    },
    {
     "q": "Are Future Contract Totals Fully Guaranteed?",

@@ -12,7 +12,7 @@
    "og:description": "The Charlotte Hornets sit $3,269,127 below the salary cap in 2026-27, at $161,691,873. Browse all 18 Charlotte Hornets salaries, led by Coby White.",
    "og:url": "https://nbasalaries.com/teams/charlotte-hornets/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:40:10+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/charlotte-hornets-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -41,7 +41,7 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/charlotte-hornets-logo.png",
      "datePublished": "2026-09-13T23:06:34+00:00",
-     "dateModified": "2026-12-02T00:40:10+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "The Charlotte Hornets sit $3,269,127 below the salary cap in 2026-27, at $161,691,873. Browse all 18 Charlotte Hornets salaries, led by Coby White.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/charlotte-hornets/#breadcrumb"
@@ -172,12 +172,6 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/dorian-finney-smith/#player",
-       "name": "Dorian Finney-Smith",
-       "url": "https://nbasalaries.com/players/dorian-finney-smith/"
-      },
-      {
-       "@type": "Person",
        "@id": "https://nbasalaries.com/players/grant-williams/#player",
        "name": "Grant Williams",
        "url": "https://nbasalaries.com/players/grant-williams/"
@@ -239,7 +233,7 @@
       {
        "@type": "Person",
        "@id": "https://nbasalaries.com/players/royce-oneale/#player",
-       "name": "Royce O&#8217;Neale",
+       "name": "Royce O'Neale",
        "url": "https://nbasalaries.com/players/royce-oneale/"
       },
       {
@@ -276,7 +270,7 @@
   {
    "label": "Active cap payroll",
    "value": "$161.69M",
-   "note": "#27 of 30 NBA teams"
+   "note": "#28 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
@@ -302,7 +296,7 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "The Hornets Payroll, Season by Season",
   "intro": "<p>Track Charlotte Hornets payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -1113,15 +1107,11 @@
    {
     "season": "2027-28",
     "value": "$125.25M",
-    "rank": "#26 of 30",
+    "rank": "#27 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
       "$232.70M"
-     ],
-     [
-      "new-york-knicks",
-      "$221.29M"
      ],
      [
       "cleveland-cavaliers",
@@ -1134,6 +1124,10 @@
      [
       "indiana-pacers",
       "$211.51M"
+     ],
+     [
+      "new-york-knicks",
+      "$209.38M"
      ],
      [
       "philadelphia-76ers",
@@ -1168,10 +1162,6 @@
       "$190.27M"
      ],
      [
-      "denver-nuggets",
-      "$189.98M"
-     ],
-     [
       "washington-wizards",
       "$189.86M"
      ],
@@ -1193,11 +1183,19 @@
      ],
      [
       "new-orleans-pelicans",
-      "$180.35M"
+      "$172.28M"
      ],
      [
       "phoenix-suns",
-      "$176.21M"
+      "$170.96M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$165.17M"
+     ],
+     [
+      "denver-nuggets",
+      "$161.98M"
      ],
      [
       "chicago-bulls",
@@ -1208,12 +1206,12 @@
       "$138.77M"
      ],
      [
-      "los-angeles-clippers",
-      "$137.16M"
-     ],
-     [
       "golden-state-warriors",
       "$135.55M"
+     ],
+     [
+      "brooklyn-nets",
+      "$131.83M"
      ],
      [
       "charlotte-hornets",
@@ -1224,23 +1222,19 @@
       "$123.54M"
      ],
      [
-      "brooklyn-nets",
-      "$118.83M"
-     ],
-     [
       "memphis-grizzlies",
       "$108.25M"
      ],
      [
       "milwaukee-bucks",
-      "$90.82M"
+      "$74.42M"
      ]
     ]
    },
    {
     "season": "2028-29",
     "value": "$84.58M",
-    "rank": "#24 of 30",
+    "rank": "#22 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1253,6 +1247,10 @@
      [
       "philadelphia-76ers",
       "$208.57M"
+     ],
+     [
+      "new-york-knicks",
+      "$197.76M"
      ],
      [
       "orlando-magic",
@@ -1287,10 +1285,6 @@
       "$158.76M"
      ],
      [
-      "new-york-knicks",
-      "$144.73M"
-     ],
-     [
       "phoenix-suns",
       "$144.18M"
      ],
@@ -1301,10 +1295,6 @@
      [
       "houston-rockets",
       "$123.30M"
-     ],
-     [
-      "denver-nuggets",
-      "$122.32M"
      ],
      [
       "miami-heat",
@@ -1319,10 +1309,6 @@
       "$94.46M"
      ],
      [
-      "new-orleans-pelicans",
-      "$90.64M"
-     ],
-     [
       "dallas-mavericks",
       "$89.41M"
      ],
@@ -1331,12 +1317,20 @@
       "$88.44M"
      ],
      [
-      "milwaukee-bucks",
-      "$84.93M"
+      "denver-nuggets",
+      "$85.22M"
      ],
      [
       "charlotte-hornets",
       "$84.58M"
+     ],
+     [
+      "brooklyn-nets",
+      "$77.41M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$68.53M"
      ],
      [
       "chicago-bulls",
@@ -1347,8 +1341,12 @@
       "$66.74M"
      ],
      [
-      "brooklyn-nets",
-      "$46.41M"
+      "los-angeles-clippers",
+      "$63.76M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$59.64M"
      ],
      [
       "sacramento-kings",
@@ -1357,17 +1355,13 @@
      [
       "memphis-grizzlies",
       "$36.88M"
-     ],
-     [
-      "los-angeles-clippers",
-      "$26.67M"
      ]
     ]
    },
    {
     "season": "2029-30",
     "value": "$44.17M",
-    "rank": "#20 of 30",
+    "rank": "#19 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1406,6 +1400,10 @@
       "$121.84M"
      ],
      [
+      "new-york-knicks",
+      "$108.09M"
+     ],
+     [
       "utah-jazz",
       "$102.82M"
      ],
@@ -1430,14 +1428,6 @@
       "$57.02M"
      ],
      [
-      "new-york-knicks",
-      "$51.12M"
-     ],
-     [
-      "milwaukee-bucks",
-      "$49.02M"
-     ],
-     [
       "portland-trail-blazers",
       "$47.33M"
      ],
@@ -1452,6 +1442,10 @@
      [
       "new-orleans-pelicans",
       "$41.09M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$33.02M"
      ],
      [
       "miami-heat",
@@ -1528,16 +1522,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "bar": 98.76,
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "bar": 98.55,
@@ -1559,10 +1543,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
-    "bar": 96.79,
+    "value": "$210.31M",
+    "bar": 95.22,
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1574,6 +1558,26 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$208.84M",
+    "bar": 94.56,
+    "change": {
+     "text": "+$21.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$207.89M",
+    "bar": 94.13,
+    "change": {
+     "text": "+$20.98M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1593,16 +1597,6 @@
     "bar": 93.55,
     "change": {
      "text": "+$20.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "indiana-pacers",
-    "value": "$206.30M",
-    "bar": 93.41,
-    "change": {
-     "text": "+$19.39M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1669,20 +1663,20 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
-    "bar": 89.71,
+    "value": "$196.40M",
+    "bar": 88.92,
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
-    "value": "$196.67M",
-    "bar": 89.05,
+    "value": "$195.10M",
+    "bar": 88.33,
     "change": {
-     "text": "+$9.07M",
+     "text": "+$7.49M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1709,10 +1703,20 @@
    },
    {
     "slug": "portland-trail-blazers",
-    "value": "$192.09M",
-    "bar": 86.97,
+    "value": "$193.61M",
+    "bar": 87.66,
     "change": {
-     "text": "+$4.90M",
+     "text": "+$6.42M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$192.35M",
+    "bar": 87.09,
+    "change": {
+     "text": "+$2.23M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1748,16 +1752,6 @@
     }
    },
    {
-    "slug": "los-angeles-clippers",
-    "value": "$183.07M",
-    "bar": 82.89,
-    "change": {
-     "text": "−$7.05M",
-     "dir": "down",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
     "bar": 77.3,
@@ -1769,11 +1763,21 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
-    "bar": 75.06,
+    "value": "$166.19M",
+    "bar": 75.24,
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$164.79M",
+    "bar": 74.61,
+    "change": {
+     "text": "+$14.04M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1783,16 +1787,6 @@
     "bar": 73.26,
     "change": {
      "text": "+$3.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "brooklyn-nets",
-    "value": "$160.06M",
-    "bar": 72.47,
-    "change": {
-     "text": "+$9.30M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1833,16 +1827,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "label": "2026-27 Cap Payroll",
@@ -1861,6 +1845,16 @@
      "dir": "up",
      "title": "vs 2025-26"
     }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$210.31M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$23.44M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
    }
   ]
  },
@@ -1873,7 +1867,7 @@
    },
    {
     "q": "What Is the Charlotte Hornets Payroll?",
-    "a": "<p>The active roster cap payroll is $161,691,873 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $161,691,873 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

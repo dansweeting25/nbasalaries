@@ -12,7 +12,7 @@
    "og:description": "DeAndre Jordan's salary is $3,876,529 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $7,946,884 in total.",
    "og:url": "https://nbasalaries.com/players/deandre-jordan/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T23:11:45+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201599.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:40:08+00:00",
-     "dateModified": "2026-09-21T23:11:45+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "DeAndre Jordan's salary is $3,876,529 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $7,946,884 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/deandre-jordan/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#289 in the NBA"
+    "note": "#288 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.97%",
+    "value": "1.99%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -474,7 +474,7 @@
    "color": "#0C2340",
    "salary": "$3,876,529",
    "cap": "2.35%",
-   "payroll": "1.97%",
+   "payroll": "1.99%",
    "delta": {
     "salary": 1606649,
     "cap": 0.8821854982966859,
@@ -492,9 +492,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "jeremiah-fears",
    "bennedict-mathurin",
@@ -576,8 +576,8 @@
        }
       },
       "payroll": {
-       "v": "1.97%",
-       "n": 1.9725280318866,
+       "v": "1.99%",
+       "n": 1.9884872043127,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1313,7 +1313,7 @@
  },
  "salary": {
   "heading": "What Is DeAndre Jordan’s Salary With the Pelicans?",
-  "html": "<p>Jordan earns <strong>$3.88m</strong> in 2026-27, tenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a>. It rises from <strong>$2.27m</strong> at the same club last season.</p><p>His career earnings reach <strong>$161.9m</strong> across nineteen seasons. The salary is <strong>1.97%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Jordan earns <strong>$3.88m</strong> in 2026-27, tenth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a>. It rises from <strong>$2.27m</strong> at the same club last season.</p><p>His career earnings reach <strong>$161.9m</strong> across nineteen seasons. The salary is <strong>1.99%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1365,8 +1365,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.9725280318866,
-    "value": "1.97%",
+    "share": 1.9884872043127,
+    "value": "1.99%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1374,7 +1374,7 @@
     }
    }
   ],
-  "copy": "<p>Jordan's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.97%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Jordan's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.99%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

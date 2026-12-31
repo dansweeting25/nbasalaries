@@ -12,7 +12,7 @@
    "og:description": "Ben Simmons's salary at the Kings is $3,524,115 for 2026-27, the final season of the deal. The deal is worth $3,524,115 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/ben-simmons/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:11:03+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627732.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:47:49+00:00",
-     "dateModified": "2026-12-02T00:11:03+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Ben Simmons's salary at the Kings is $3,524,115 for 2026-27, the final season of the deal. The deal is worth $3,524,115 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/ben-simmons/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#313 in the NBA"
+    "note": "#311 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.81%",
+    "value": "1.83%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -354,7 +354,7 @@
    "color": "#5A2D81",
    "salary": "$3,524,115",
    "cap": "2.14%",
-   "payroll": "1.81%",
+   "payroll": "1.83%",
    "delta": {
     "salary": null,
     "cap": null,
@@ -378,11 +378,11 @@
    "malik-monk",
    "darius-acuff-jr",
    "precious-achiuwa",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -456,8 +456,8 @@
        }
       },
       "payroll": {
-       "v": "1.81%",
-       "n": 1.809150148751,
+       "v": "1.83%",
+       "n": 1.8292435674808,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -785,7 +785,7 @@
  },
  "salary": {
   "heading": "How Much Is Ben Simmons Paid in 2026-27?",
-  "html": "<p>Simmons earns <strong>$3.52m</strong> in 2026-27 at the veteran minimum, eighth at <a href=\"/teams/sacramento-kings/\">Sacramento</a>. The full amount is now owed after he tore his Achilles on October 18, 2026.</p><p>His career earnings come to <strong>$167.05m</strong> across nine recorded seasons. The salary is <strong>1.81%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Simmons earns <strong>$3.52m</strong> in 2026-27 at the veteran minimum, eighth at <a href=\"/teams/sacramento-kings/\">Sacramento</a>. The full amount is now owed after he tore his Achilles on October 18, 2026.</p><p>His career earnings come to <strong>$167.05m</strong> across nine recorded seasons. The salary is <strong>1.83%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -837,8 +837,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.809150148751,
-    "value": "1.81%",
+    "share": 1.8292435674808,
+    "value": "1.83%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -846,7 +846,7 @@
     }
    }
   ],
-  "copy": "<p>Simmons's <strong>$3.52m</strong> takes up <strong>2.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.81%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Simmons's <strong>$3.52m</strong> takes up <strong>2.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.83%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

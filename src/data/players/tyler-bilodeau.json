@@ -12,7 +12,7 @@
    "og:description": "Tyler Bilodeau earns a $678,882 salary at the Nets in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
    "og:url": "https://nbasalaries.com/players/tyler-bilodeau/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T04:14:29+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643548.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:05:51+00:00",
-     "dateModified": "2026-10-22T04:14:29+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Tyler Bilodeau earns a $678,882 salary at the Nets in 2026-27, the final season of the deal. See the full contract terms and career earnings.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/tyler-bilodeau/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.42%",
+    "value": "0.41%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -233,7 +233,7 @@
    "color": "#000000",
    "salary": "$678,882",
    "cap": "0.41%",
-   "payroll": "0.42%",
+   "payroll": "0.41%",
    "draft": "2026 round 2, 43 overall",
    "delta": {
     "salary": null,
@@ -251,12 +251,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "0.42%",
-       "n": 0.42415184781351,
+       "v": "0.41%",
+       "n": 0.41195583478489,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "What Is Tyler Bilodeau’s 2026-27 Salary?",
-  "html": "<p>Bilodeau earns <strong>$678.88k</strong> in 2026-27 on a two-way contract, his first season as a professional. Only <strong>$91k</strong> of it is guaranteed.</p><p>He was a second-round pick, which comes with no guaranteed contract at all, so a two-way is the normal starting point. Two-way pay doesn’t count against the cap and sits outside <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>‘s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Bilodeau earns <strong>$678.88k</strong> in 2026-27 on a two-way contract, his first season as a professional. Only <strong>$91k</strong> of it is guaranteed.</p><p>He was a second-round pick, which comes with no guaranteed contract at all, so a two-way is the normal starting point. Two-way pay doesn’t count against the cap and sits outside <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>‘s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,8 +405,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.42415184781351,
-    "value": "0.42%",
+    "share": 0.41195583478489,
+    "value": "0.41%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Bilodeau's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Bilodeau's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -495,7 +495,7 @@
  },
  "why": {
   "heading": "Why Do the Nets Have Tyler Bilodeau on a Two-Way Deal?",
-  "html": "<p>Bilodeau is on a two-way contract because he went 43rd, and second-round picks have no guaranteed money waiting for them.</p><ul><li>The rookie scale covers only the first round, so a pick in the forties is negotiated from nothing.</li><li>He’s a 6’9″ forward who scores from the perimeter, which is what got him drafted at all after four college seasons.</li><li>Brooklyn already has seven players on first-round rookie contracts, so the minutes he’s competing for are limited.</li><li>Only <strong>$91k</strong> is guaranteed, so the club can end the arrangement at almost no cost.</li><li>Converting a two-way into a standard contract is the step that turns this into a career, and most players never take it.</li></ul><p>He earns about a sixtieth of what <a href=\"/players/michael-porter-jr/\">Michael Porter Jr.</a> does on the same roster.</p>",
+  "html": "<p>Bilodeau is on a two-way contract because he went 43rd, and second-round picks have no guaranteed money waiting for them.</p><ul><li>The rookie scale covers only the first round, so a pick in the forties is negotiated from nothing.</li><li>He’s a 6’9″ forward who scores from the perimeter, which is what got him drafted at all after four college seasons.</li><li>Brooklyn already has seven players on first-round rookie contracts, so the minutes he’s competing for are limited.</li><li>Only <strong>$91k</strong> is guaranteed, so the club can end the arrangement at almost no cost.</li><li>Converting a two-way into a standard contract is the step that turns this into a career, and most players never take it.</li></ul><p>He earns about a fiftieth of what <a href=\"/players/jordan-poole/\">Jordan Poole</a> does on the same roster.</p>",
   "sources": ""
  },
  "methodology": {

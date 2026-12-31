@@ -12,7 +12,7 @@
    "og:description": "Nikola Jokić's salary is $59,033,114 with the Denver Nuggets in 2026-27, with a player option for 2027-28, on a contract worth $276,122,630 in total.",
    "og:url": "https://nbasalaries.com/players/nikola-jokic/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203999.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:41:17+00:00",
-     "dateModified": "2026-09-21T20:34:34+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Nikola Jokić's salary is $59,033,114 with the Denver Nuggets in 2026-27, with a player option for 2027-28, on a contract worth $276,122,630 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/nikola-jokic/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "27.15%",
+    "value": "28.69%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -399,7 +399,7 @@
    "color": "#0E2240",
    "salary": "$59,033,114",
    "cap": "35.79%",
-   "payroll": "27.15%",
+   "payroll": "28.69%",
    "delta": {
     "salary": 3808588,
     "cap": 0.0760501640376745,
@@ -417,17 +417,17 @@
   },
   "players": [
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
    "tyus-jones",
-   "demar-derozan",
    "marvin-bagley-iii",
    "daron-holmes-ii",
-   "trevon-brazile"
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -600,8 +600,8 @@
        }
       },
       "payroll": {
-       "v": "27.15%",
-       "n": 27.146590181853,
+       "v": "28.69%",
+       "n": 28.694826551937,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -929,7 +929,7 @@
  },
  "salary": {
   "heading": "What Is Nikola Jokić’s Salary With the Nuggets?",
-  "html": "<p>Jokić earns <strong>$59.03m</strong> in 2026-27, the largest salary on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the fourth year of his extension. It rises from <strong>$55.22m</strong> last season.</p><p>His career earnings reach <strong>$361.69m</strong> across twelve seasons, all of them at Denver. This year’s salary is <strong>27.15%</strong> of the club’s <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Jokić earns <strong>$59.03m</strong> in 2026-27, the largest salary on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll and the fourth year of his extension. It rises from <strong>$55.22m</strong> last season.</p><p>His career earnings reach <strong>$361.69m</strong> across twelve seasons, all of them at Denver. This year’s salary is <strong>28.69%</strong> of the club’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -981,8 +981,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 27.146590181853,
-    "value": "27.15%",
+    "share": 28.694826551937,
+    "value": "28.69%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -990,7 +990,7 @@
     }
    }
   ],
-  "copy": "<p>Jokić's <strong>$59.03m</strong> takes up <strong>35.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>27.15%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Jokić's <strong>$59.03m</strong> takes up <strong>35.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>28.69%</strong> of Denver's <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

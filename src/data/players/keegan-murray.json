@@ -12,7 +12,7 @@
    "og:description": "See Keegan Murray's $24,137,936 salary at the Sacramento Kings for 2026-27, with 2027-28 also under contract, plus the $140,000,000 contract behind it.",
    "og:url": "https://nbasalaries.com/players/keegan-murray/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:09:27+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631099.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:45:27+00:00",
-     "dateModified": "2026-12-02T00:09:27+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Keegan Murray's $24,137,936 salary at the Sacramento Kings for 2026-27, with 2027-28 also under contract, plus the $140,000,000 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/keegan-murray/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "12.39%",
+    "value": "12.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#5A2D81",
    "salary": "$24,137,936",
    "cap": "14.63%",
-   "payroll": "12.39%",
+   "payroll": "12.53%",
    "delta": {
     "salary": 12993843,
     "cap": 7.426361872451848,
@@ -318,11 +318,11 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "12.39%",
-       "n": 12.391522553873,
+       "v": "12.53%",
+       "n": 12.529149633387,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "What Is Keegan Murray’s 2026-27 Salary?",
-  "html": "<p>Murray earns <strong>$24.14m</strong> in 2026-27, fourth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of a five-year extension. It rises from <strong>$11.14m</strong> last season.</p><p>His career earnings come to <strong>$60.51m</strong> across five seasons, all at Sacramento. The salary is <strong>12.39%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Murray earns <strong>$24.14m</strong> in 2026-27, fourth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of a five-year extension. It rises from <strong>$11.14m</strong> last season.</p><p>His career earnings come to <strong>$60.51m</strong> across five seasons, all at Sacramento. The salary is <strong>12.53%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 12.391522553873,
-    "value": "12.39%",
+    "share": 12.529149633387,
+    "value": "12.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Murray's <strong>$24.14m</strong> takes up <strong>14.63%</strong> of the <strong>$164.96m</strong> salary cap and <strong>12.39%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Murray's <strong>$24.14m</strong> takes up <strong>14.63%</strong> of the <strong>$164.96m</strong> salary cap and <strong>12.53%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

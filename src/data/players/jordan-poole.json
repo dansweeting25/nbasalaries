@@ -1,18 +1,18 @@
 {
  "slug": "jordan-poole",
  "meta": {
-  "title": "Jordan Poole 2026 Salary and Pelicans Contract Details",
-  "description": "Jordan Poole earns a $34,044,642 salary at the New Orleans Pelicans in 2026-27, before free agency in 2027. The full deal is worth $128,000,000.",
+  "title": "Jordan Poole Salary 2026-27 | Brooklyn Nets Contract",
+  "description": "Jordan Poole earns a $34,044,642 salary at the Brooklyn Nets in 2026-27, after a December trade. He is a free agent in 2027, when the $128,000,000 deal ends.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/jordan-poole/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Jordan Poole 2026 Salary and Pelicans Contract Details",
-   "og:description": "Jordan Poole earns a $34,044,642 salary at the New Orleans Pelicans in 2026-27, before free agency in 2027. The full deal is worth $128,000,000.",
+   "og:title": "Jordan Poole Salary 2026-27 | Brooklyn Nets Contract",
+   "og:description": "Jordan Poole earns a $34,044,642 salary at the Brooklyn Nets in 2026-27, after a December trade. He is a free agent in 2027, when the $128,000,000 deal ends.",
    "og:url": "https://nbasalaries.com/players/jordan-poole/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T23:08:49+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629673.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/jordan-poole/",
      "url": "https://nbasalaries.com/players/jordan-poole/",
-     "name": "Jordan Poole 2026 Salary and Pelicans Contract Details",
+     "name": "Jordan Poole Salary 2026-27 | Brooklyn Nets Contract",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:35:37+00:00",
-     "dateModified": "2026-09-21T23:08:49+00:00",
-     "description": "Jordan Poole earns a $34,044,642 salary at the New Orleans Pelicans in 2026-27, before free agency in 2027. The full deal is worth $128,000,000.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Jordan Poole earns a $34,044,642 salary at the Brooklyn Nets in 2026-27, after a December trade. He is a free agent in 2027, when the $128,000,000 deal ends.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jordan-poole/#breadcrumb"
      },
@@ -114,9 +114,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
-     "name": "New Orleans Pelicans",
-     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
+     "name": "Brooklyn Nets",
+     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
      "sport": "Basketball"
     },
     {
@@ -140,7 +140,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
      }
     }
    ]
@@ -148,17 +148,17 @@
  },
  "name": "Jordan Poole",
  "wpId": 1337,
- "accent": "#0C2340",
- "accentText": "#0C2340",
+ "accent": "#000000",
+ "accentText": "#000000",
  "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629673.png",
  "nbaId": "1629673",
  "team": {
-  "slug": "new-orleans-pelicans",
-  "name": "New Orleans Pelicans"
+  "slug": "brooklyn-nets",
+  "name": "Brooklyn Nets"
  },
  "identity": [
   "Guard",
-  "#3"
+  "#12"
  ],
  "ticker": {
   "rate": 1.0795485159817,
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "17.32%",
+    "value": "20.66%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#2 within New Orleans Pelicans"
+    "note": "#1 within Brooklyn Nets"
    },
    {
     "label": "Career base pay",
@@ -334,12 +334,12 @@
   },
   {
    "season": "2026-27",
-   "team": "New Orleans Pelicans",
-   "teamSlug": "new-orleans-pelicans",
-   "color": "#0C2340",
+   "team": "Brooklyn Nets",
+   "teamSlug": "brooklyn-nets",
+   "color": "#000000",
    "salary": "$34,044,642",
    "cap": "20.64%",
-   "payroll": "17.32%",
+   "payroll": "20.66%",
    "delta": {
     "salary": 2196427,
     "cap": 0.04385746504563315,
@@ -350,24 +350,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More New Orleans Pelicans Salaries",
+  "heading": "More Brooklyn Nets Salaries",
   "cta": {
-   "href": "/teams/new-orleans-pelicans/",
-   "text": "New Orleans Pelicans"
+   "href": "/teams/brooklyn-nets/",
+   "text": "Brooklyn Nets"
   },
   "players": [
-   "zion-williamson",
-   "dejounte-murray",
+   "julius-randle",
    "trey-murphy-iii",
-   "herbert-jones",
-   "jeremiah-fears",
-   "bennedict-mathurin",
-   "saddiq-bey",
-   "derik-queen",
-   "deandre-jordan",
-   "yves-missi",
-   "aj-johnson",
-   "trendon-watford"
+   "dayron-sharpe",
+   "keon-ellis",
+   "moritz-wagner",
+   "mikel-brown-jr",
+   "egor-demin",
+   "noah-clowney",
+   "josh-minott",
+   "nolan-traore",
+   "drake-powell",
+   "ben-saraf"
   ]
  },
  "leagueCarousel": {
@@ -393,7 +393,7 @@
  },
  "history": {
   "heading": "Jordan Poole’s Career Earnings Since 2019",
-  "intro": "<p>Poole has signed two contracts in eight seasons, both of them at Golden State.</p>",
+  "intro": "<p>Poole has signed two contracts in eight seasons, both of them at Golden State. Brooklyn is the third club to take on the second.</p>",
   "stints": [
    {
     "years": "2023-24 to 2026-27",
@@ -519,8 +519,8 @@
      {
       "season": "2026-27",
       "age": "27",
-      "team": "new-orleans-pelicans",
-      "short": "NOP",
+      "team": "brooklyn-nets",
+      "short": "BKN",
       "salary": {
        "v": "$34,044,642",
        "n": 34044642,
@@ -540,8 +540,8 @@
        }
       },
       "payroll": {
-       "v": "17.32%",
-       "n": 17.323231860395,
+       "v": "20.66%",
+       "n": 20.658802140965,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -713,7 +713,7 @@
  },
  "salary": {
   "heading": "How Much Is Jordan Poole Paid in 2026-27?",
-  "html": "<p>Poole earns <strong>$34.04m</strong> in 2026-27, second at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the last year of his extension. It rises from <strong>$31.85m</strong> last season.</p><p>His career earnings reach <strong>$133.09m</strong> across eight seasons. The salary is <strong>17.32%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Poole earns <strong>$34.04m</strong> in 2026-27, the largest salary at <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> and the last year of his extension. It rises from <strong>$31.85m</strong> last season.</p><p><a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> traded him to Brooklyn with <a href=\"/players/trey-murphy-iii/\">Trey Murphy III</a> on December 11, 2026, for <a href=\"/players/michael-porter-jr/\">Michael Porter Jr.</a>, <a href=\"/players/terance-mann/\">Terance Mann</a> and four draft picks. His career earnings reach <strong>$133.09m</strong> across eight seasons. The salary is <strong>20.66%</strong> of the club’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -747,8 +747,8 @@
   ]
  },
  "contract": {
-  "heading": "What Does Jordan Poole’s Contract With the Pelicans Include?",
-  "html": "<p>Poole is in the last year of a four-year extension worth <strong>$128m</strong> that he signed with <a href=\"/teams/golden-state-warriors/\">Golden State</a> in 2022 under Bird rights, of which <strong>$123m</strong> is guaranteed, with <strong>$17m</strong> of incentives attached.</p><p>New Orleans has had the contract since 2025. He becomes an unrestricted free agent in 2027 at 28.</p>"
+  "heading": "What Does Jordan Poole’s Contract With the Nets Include?",
+  "html": "<p>Poole is in the last year of a four-year extension worth <strong>$128m</strong> that he signed with <a href=\"/teams/golden-state-warriors/\">Golden State</a> in 2022 under Bird rights, of which <strong>$123m</strong> is guaranteed, with <strong>$17m</strong> of incentives attached.</p><p>New Orleans had the contract from 2025 until December 2026, when Brooklyn took it on. He becomes an unrestricted free agent in 2027 at 28.</p>"
  },
  "proportions": {
   "heading": "Jordan Poole’s Salary As a Percentage of Cap and Payroll",
@@ -765,8 +765,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 17.323231860395,
-    "value": "17.32%",
+    "share": 20.658802140965,
+    "value": "20.66%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -774,7 +774,7 @@
     }
    }
   ],
-  "copy": "<p>Poole's <strong>$34.04m</strong> takes up <strong>20.64%</strong> of the <strong>$164.96m</strong> salary cap and <strong>17.32%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Poole's <strong>$34.04m</strong> takes up <strong>20.64%</strong> of the <strong>$164.96m</strong> salary cap and <strong>20.66%</strong> of the Nets' <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -818,7 +818,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Jordan Poole",
-   "value": "#3",
+   "value": "#12",
    "facts": [
     [
      "Position",
@@ -838,7 +838,7 @@
     ],
     [
      "Team",
-     "New Orleans Pelicans"
+     "Brooklyn Nets"
     ]
    ]
   }
@@ -854,8 +854,8 @@
   "sources": ""
  },
  "why": {
-  "heading": "Why Did the Pelicans Extend Jordan Poole?",
-  "html": "<p>Poole is paid <strong>$34.04m</strong> because Golden State extended him at that price weeks after he had been a starter on a championship team, and the contract has followed him since.</p><ul><li>He was extended in October 2022 for <strong>$128m</strong> over four years.</li><li>His pay went from <strong>$3.9m</strong> to <strong>$27.46m</strong> when it started, and he had been traded by then.</li><li>The contract carries <strong>$17m</strong> of incentives, tied to awards he has not won.</li><li>He went 28th in 2019, so the rookie scale paid him only <strong>$10.09m</strong> across four years.</li><li>He has been traded twice inside this contract.</li></ul><p>He has earned <strong>$133.09m</strong> and <strong>$123m</strong> of it comes from one contract.</p>",
+  "heading": "Why Is Jordan Poole Paid $34.04m?",
+  "html": "<p>Poole is paid <strong>$34.04m</strong> because Golden State extended him at that price weeks after he had been a starter on a championship team, and the contract has followed him since.</p><ul><li>He was extended in October 2022 for <strong>$128m</strong> over four years.</li><li>His pay went from <strong>$3.9m</strong> to <strong>$27.46m</strong> when it started, and he had been traded by then.</li><li>The contract carries <strong>$17m</strong> of incentives, tied to awards he has not won.</li><li>He went 28th in 2019, so the rookie scale paid him only <strong>$10.09m</strong> across four years.</li><li>He has been traded three times since he signed it, to Washington, New Orleans and now Brooklyn.</li></ul><p>He has earned <strong>$133.09m</strong> and <strong>$123m</strong> of it comes from one contract.</p>",
   "sources": ""
  },
  "methodology": {

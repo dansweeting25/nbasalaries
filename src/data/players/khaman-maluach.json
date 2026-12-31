@@ -12,7 +12,7 @@
    "og:description": "Khaman Maluach's salary is $6,316,680 at the Phoenix Suns in 2026-27. Phoenix exercised his $6,617,160 option for 2027-28 on October 1, 2026.",
    "og:url": "https://nbasalaries.com/players/khaman-maluach/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T02:01:54+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642863.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:26:18+00:00",
-     "dateModified": "2026-10-22T02:01:54+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Khaman Maluach's salary is $6,316,680 at the Phoenix Suns in 2026-27. Phoenix exercised his $6,617,160 option for 2027-28 on October 1, 2026.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/khaman-maluach/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#227 in the NBA"
+    "note": "#226 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.31%",
+    "value": "3.38%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#1D1160",
    "salary": "$6,316,680",
    "cap": "3.83%",
-   "payroll": "3.31%",
+   "payroll": "3.38%",
    "delta": {
     "salary": 300600,
     "cap": -0.06100556402140134,
@@ -267,7 +267,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "mark-williams",
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "3.31%",
-       "n": 3.3144674245752,
+       "v": "3.38%",
+       "n": 3.3758648834007,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "What Is Khaman Maluach’s Salary at Phoenix in 2026-27?",
-  "html": "<p>Maluach earns <strong>$6.32m</strong> in 2026-27, seventh at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the second year of his rookie contract. It rises from <strong>$6.02m</strong> last season.</p><p>His career earnings come to <strong>$12.33m</strong> across two seasons, both at Phoenix. The salary is <strong>3.31%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "html": "<p>Maluach earns <strong>$6.32m</strong> in 2026-27, seventh at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the second year of his rookie contract. It rises from <strong>$6.02m</strong> last season.</p><p>His career earnings come to <strong>$12.33m</strong> across two seasons, both at Phoenix. The salary is <strong>3.38%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.3144674245752,
-    "value": "3.31%",
+    "share": 3.3758648834007,
+    "value": "3.38%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Maluach's <strong>$6.32m</strong> takes up <strong>3.83%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.31%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Maluach's <strong>$6.32m</strong> takes up <strong>3.83%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.38%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

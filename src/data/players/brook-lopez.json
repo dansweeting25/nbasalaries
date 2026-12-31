@@ -12,7 +12,7 @@
    "og:description": "Brook Lopez's salary at the LA Clippers is $9,187,500 for 2026-27, before free agency in 2027. The deal is worth $17,937,500 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/brook-lopez/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:09:51+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201572.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T21:42:06+00:00",
-     "dateModified": "2026-10-22T01:09:51+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Brook Lopez's salary at the LA Clippers is $9,187,500 for 2026-27, before free agency in 2027. The deal is worth $17,937,500 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/brook-lopez/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#183 in the NBA"
+    "note": "#182 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "5.08%",
+    "value": "4.83%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#7 within LA Clippers"
+    "note": "#6 within LA Clippers"
    },
    {
     "label": "Career base pay",
@@ -504,7 +504,7 @@
    "color": "#C8102E",
    "salary": "$9,187,500",
    "cap": "5.57%",
-   "payroll": "5.08%",
+   "payroll": "4.83%",
    "delta": {
     "salary": 437500,
     "cap": -0.08854879111356695,
@@ -523,16 +523,16 @@
   "players": [
    "darius-garland",
    "brandon-ingram",
+   "aaron-gordon",
    "max-strus",
-   "rui-hachimura",
-   "derrick-jones-jr",
    "keaton-wagler",
+   "zeke-nnaji",
    "gradey-dick",
    "isaiah-jackson",
    "bradley-beal",
-   "kris-dunn",
    "jordan-miller",
-   "yanic-konan-niederhauser"
+   "yanic-konan-niederhauser",
+   "kobe-sanders"
   ]
  },
  "leagueCarousel": {
@@ -639,8 +639,8 @@
        }
       },
       "payroll": {
-       "v": "5.08%",
-       "n": 5.0783338594349,
+       "v": "4.83%",
+       "n": 4.8304581482534,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1361,7 +1361,7 @@
  },
  "salary": {
   "heading": "What Is Brook Lopez’s Salary at the Clippers in 2026-27?",
-  "html": "<p>Lopez earns <strong>$9.19m</strong> in 2026-27, seventh on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It rises from <strong>$8.75m</strong> last season after the club exercised its option.</p><p>His career earnings reach <strong>$239.02m</strong> across nineteen seasons. The salary is <strong>5.08%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "html": "<p>Lopez earns <strong>$9.19m</strong> in 2026-27, sixth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It rises from <strong>$8.75m</strong> last season after the club exercised its option.</p><p>His career earnings reach <strong>$239.02m</strong> across nineteen seasons. The salary is <strong>4.83%</strong> of the club’s <strong>$190.20m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1413,8 +1413,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 5.0783338594349,
-    "value": "5.08%",
+    "share": 4.8304581482534,
+    "value": "4.83%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1422,7 +1422,7 @@
     }
    }
   ],
-  "copy": "<p>Lopez's <strong>$9.19m</strong> takes up <strong>5.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.08%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Lopez's <strong>$9.19m</strong> takes up <strong>5.57%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.83%</strong> of the Clippers' <strong>$190.20m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

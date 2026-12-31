@@ -30,7 +30,7 @@ const what = kind || (path.startsWith('/players/') ? 'Player salary profile' : p
       <div class="ap-side">
         <div class="ap-top">
           <h2 id="about-page-h" class="ap-h">About this page</h2>
-          <a class="btn btn-ghost ap-fix" href={`/contact/?page=${encodeURIComponent(path)}`}>Report a correction</a>
+          <a class="btn btn-ghost ap-fix" href={`/contact/#page=${path}`}>Report a correction</a>
         </div>
         <dl class="ap-grid">
           {published && <div><dt>Created</dt><dd><time datetime={published}>{fmt(published)}</time></dd></div>}

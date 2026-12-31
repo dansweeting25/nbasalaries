@@ -12,7 +12,7 @@
    "og:description": "Alex Karaban's salary at the Kings is $2,948,280 for 2026-27, due for free agency in 2030. The deal is worth $15,140,872 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/alex-karaban/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:31:29+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642284.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:47:51+00:00",
-     "dateModified": "2026-12-02T00:31:29+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Alex Karaban's salary at the Kings is $2,948,280 for 2026-27, due for free agency in 2030. The deal is worth $15,140,872 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/alex-karaban/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#349 in the NBA"
+    "note": "#346 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.51%",
+    "value": "1.53%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#10 within Sacramento Kings"
+    "note": "#9 within Sacramento Kings"
    },
    {
     "label": "Career base pay",
@@ -233,7 +233,7 @@
    "color": "#5A2D81",
    "salary": "$2,948,280",
    "cap": "1.79%",
-   "payroll": "1.51%",
+   "payroll": "1.53%",
    "draft": "2026 round 1, 29 overall",
    "delta": {
     "salary": null,
@@ -259,10 +259,10 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "1.51%",
-       "n": 1.5135377819849,
+       "v": "1.53%",
+       "n": 1.530347966832,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "How Much Is Alex Karaban Paid in 2026-27?",
-  "html": "<p>Karaban earns <strong>$2.95m</strong> in 2026-27, tenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>1.51%</strong> of the club’s <strong>$194.79m</strong> payroll and <strong>1.79%</strong> of the salary cap.</p>",
+  "html": "<p>Karaban earns <strong>$2.95m</strong> in 2026-27, ninth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>1.53%</strong> of the club’s <strong>$192.65m</strong> payroll and <strong>1.79%</strong> of the salary cap.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,8 +405,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.5135377819849,
-    "value": "1.51%",
+    "share": 1.530347966832,
+    "value": "1.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Karaban's <strong>$2.95m</strong> takes up <strong>1.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.51%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Karaban's <strong>$2.95m</strong> takes up <strong>1.79%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.53%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

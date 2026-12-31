@@ -12,7 +12,7 @@
    "og:description": "Nolan Traore's salary is $4,002,000 at the Brooklyn Nets in 2026-27, running to free agency in 2029. The $18,463,882 deal carries $7,813,560 guaranteed.",
    "og:url": "https://nbasalaries.com/players/nolan-traore/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:01:23+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642849.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:58:10+00:00",
-     "dateModified": "2026-12-01T23:01:23+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Nolan Traore's salary is $4,002,000 at the Brooklyn Nets in 2026-27, running to free agency in 2029. The $18,463,882 deal carries $7,813,560 guaranteed.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/nolan-traore/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#282 in the NBA"
+    "note": "#281 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.50%",
+    "value": "2.43%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#000000",
    "salary": "$4,002,000",
    "cap": "2.43%",
-   "payroll": "2.50%",
+   "payroll": "2.43%",
    "delta": {
     "salary": 190440,
     "cap": -0.038656116737685764,
@@ -266,12 +266,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "2.50%",
-       "n": 2.5003692761771,
+       "v": "2.43%",
+       "n": 2.4284739480633,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "What Is Nolan Traore’s 2026-27 Salary?",
-  "html": "<p>Traore earns <strong>$4m</strong> in 2026-27, up from <strong>$3.81m</strong> as a rookie. He’s eleventh on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll and one of five first-round picks from the 2025 draft on this roster.</p><p>His career earnings come to <strong>$7.81m</strong> across two seasons. The salary is <strong>2.50%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Traore earns <strong>$4m</strong> in 2026-27, up from <strong>$3.81m</strong> as a rookie. He’s eleventh on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll and one of five first-round picks from the 2025 draft on this roster.</p><p>His career earnings come to <strong>$7.81m</strong> across two seasons. The salary is <strong>2.43%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.5003692761771,
-    "value": "2.50%",
+    "share": 2.4284739480633,
+    "value": "2.43%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Traore's <strong>$4m</strong> takes up <strong>2.43%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.50%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Traore's <strong>$4m</strong> takes up <strong>2.43%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.43%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

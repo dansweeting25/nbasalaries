@@ -36,7 +36,8 @@ if (form) {
   });
 }
 
-// "Report a correction" links pass the page they came from: fill it in.
-const from = new URLSearchParams(location.search).get('page');
+// "Report a correction" links pass the page they came from: fill it in. It travels in the fragment (#page=/…), which
+// search engines ignore; ?page= is still read for links saved before that.
+const from = new URLSearchParams(location.hash.slice(1)).get('page') || new URLSearchParams(location.search).get('page');
 const pageField = document.getElementById('f-url') as HTMLInputElement | null;
 if (from && from.startsWith('/') && pageField && !pageField.value) pageField.value = location.origin + from;

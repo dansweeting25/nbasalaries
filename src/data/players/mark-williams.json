@@ -12,7 +12,7 @@
    "og:description": "Mark Williams's salary at the Suns is $11,728,395 for 2026-27, fully guaranteed. The deal is worth $38,000,000 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/mark-williams/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T02:00:47+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631109.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:26:16+00:00",
-     "dateModified": "2026-10-22T02:00:47+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Mark Williams's salary at the Suns is $11,728,395 for 2026-27, fully guaranteed. The deal is worth $38,000,000 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/mark-williams/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#155 in the NBA"
+    "note": "#154 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "6.15%",
+    "value": "6.27%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#1D1160",
    "salary": "$11,728,395",
    "cap": "7.11%",
-   "payroll": "6.15%",
+   "payroll": "6.27%",
    "delta": {
     "salary": 5451864,
     "cap": 3.051180665759431,
@@ -312,7 +312,7 @@
   },
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "collin-gillespie",
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "6.15%",
-       "n": 6.154084609328,
+       "v": "6.27%",
+       "n": 6.2680833632783,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "What Is Mark Williams’s Salary With the Suns?",
-  "html": "<p>Williams earns <strong>$11.73m</strong> in 2026-27, fifth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of a new three-year contract. It rises from <strong>$6.28m</strong> last season.</p><p>His career earnings come to <strong>$29.73m</strong> across five seasons. The salary is <strong>6.15%</strong> of the club’s <strong>$190.58m</strong> payroll.</p>",
+  "html": "<p>Williams earns <strong>$11.73m</strong> in 2026-27, fifth at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the first year of a new three-year contract. It rises from <strong>$6.28m</strong> last season.</p><p>His career earnings come to <strong>$29.73m</strong> across five seasons. The salary is <strong>6.27%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 6.154084609328,
-    "value": "6.15%",
+    "share": 6.2680833632783,
+    "value": "6.27%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Williams's <strong>$11.73m</strong> takes up <strong>7.11%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.15%</strong> of the Suns' <strong>$190.58m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Williams's <strong>$11.73m</strong> takes up <strong>7.11%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.27%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

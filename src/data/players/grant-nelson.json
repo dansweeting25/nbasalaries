@@ -12,7 +12,7 @@
    "og:description": "Grant Nelson's salary is $678,882 with the Nets in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
    "og:url": "https://nbasalaries.com/players/grant-nelson/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T04:13:55+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641761.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:05:06+00:00",
-     "dateModified": "2026-10-22T04:13:55+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Grant Nelson's salary is $678,882 with the Nets in 2026-27, the final season of the deal. See the contract, its guarantees and his career earnings.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/grant-nelson/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.42%",
+    "value": "0.41%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#000000",
    "salary": "$678,882",
    "cap": "0.41%",
-   "payroll": "0.42%",
+   "payroll": "0.41%",
    "delta": {
     "salary": 605729,
     "cap": 0.36423769654547566,
@@ -266,12 +266,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -351,8 +351,8 @@
        }
       },
       "payroll": {
-       "v": "0.42%",
-       "n": 0.42415184781351,
+       "v": "0.41%",
+       "n": 0.41195583478489,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -425,7 +425,7 @@
  },
  "salary": {
   "heading": "What Is Grant Nelson’s Salary With the Nets?",
-  "html": "<p>Nelson earns <strong>$678.88k</strong> in 2026-27 on a two-way contract, with <strong>$91k</strong> guaranteed. He’s on identical terms to <a href=\"/players/tyler-bilodeau/\">Tyler Bilodeau</a> and almost identical terms to <a href=\"/players/chaney-johnson/\">Chaney Johnson</a>.</p><p>He earned <strong>$73.15k</strong> last season from a single ten-day contract, which is the smallest published figure anywhere on this roster. Two-way pay sits outside <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>‘s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Nelson earns <strong>$678.88k</strong> in 2026-27 on a two-way contract, with <strong>$91k</strong> guaranteed. He’s on identical terms to <a href=\"/players/tyler-bilodeau/\">Tyler Bilodeau</a> and almost identical terms to <a href=\"/players/chaney-johnson/\">Chaney Johnson</a>.</p><p>He earned <strong>$73.15k</strong> last season from a single ten-day contract, which is the smallest published figure anywhere on this roster. Two-way pay sits outside <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>‘s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -477,8 +477,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.42415184781351,
-    "value": "0.42%",
+    "share": 0.41195583478489,
+    "value": "0.41%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -486,7 +486,7 @@
     }
    }
   ],
-  "copy": "<p>Nelson's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Nelson's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

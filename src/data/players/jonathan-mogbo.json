@@ -12,7 +12,7 @@
    "og:description": "Jonathan Mogbo's 2026-27 salary at the Kings is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
    "og:url": "https://nbasalaries.com/players/jonathan-mogbo/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T23:31:21+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642367.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:50:24+00:00",
-     "dateModified": "2026-12-02T23:31:21+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jonathan Mogbo's 2026-27 salary at the Kings is $678,882, on a two-way contract. See the deal, the guarantees and what he has earned so far.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jonathan-mogbo/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -210,7 +210,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#16 within Sacramento Kings"
+    "note": "#15 within Sacramento Kings"
    },
    {
     "label": "Career base pay",
@@ -289,10 +289,10 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
-   "daeqwon-plowden"
+   "daeqwon-plowden",
+   "maxime-raynaud"
   ]
  },
  "leagueCarousel": {
@@ -367,7 +367,7 @@
       },
       "payroll": {
        "v": "0.35%",
-       "n": 0.34851288090326,
+       "n": 0.35238365705389,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -473,7 +473,7 @@
  },
  "salary": {
   "heading": "What Is Jonathan Mogbo’s Salary in 2026-27?",
-  "html": "<p>Mogbo earns <strong>$679k</strong> in 2026-27 on a two-way contract, down from <strong>$1.96m</strong> last season. He is level with Leaky Black on the <a href=\"/teams/sacramento-kings/\">Sacramento</a> salary list, above only Sean Pedulla, whose <strong>$667k</strong> is prorated from his October 23 signing.</p><p>His career earnings come to <strong>$4.5m</strong> across three seasons. The salary is not counted in the club’s <strong>$194.79m</strong> payroll and sits outside the salary cap.</p>",
+  "html": "<p>Mogbo earns <strong>$679k</strong> in 2026-27 on a two-way contract, down from <strong>$1.96m</strong> last season. He is level with Leaky Black on the <a href=\"/teams/sacramento-kings/\">Sacramento</a> salary list, above only Sean Pedulla, whose <strong>$667k</strong> is prorated from his October 23 signing.</p><p>His career earnings come to <strong>$4.5m</strong> across three seasons. The salary is not counted in the club’s <strong>$192.65m</strong> payroll and sits outside the salary cap.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -525,7 +525,7 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.34851288090326,
+    "share": 0.35238365705389,
     "value": "0.35%",
     "change": {
      "text": "—",
@@ -534,7 +534,7 @@
     }
    }
   ],
-  "copy": "<p>Mogbo's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Mogbo's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. As a two-way deal it is not counted in the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

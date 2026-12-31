@@ -12,7 +12,7 @@
    "og:description": "Jrue Holiday earns a $34,800,000 salary at the Trail Blazers in 2026-27, running to free agency in 2028. The full deal is worth $134,400,000.",
    "og:url": "https://nbasalaries.com/players/jrue-holiday/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:39:18+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201950.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:35:25+00:00",
-     "dateModified": "2026-09-21T22:39:18+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jrue Holiday earns a $34,800,000 salary at the Trail Blazers in 2026-27, running to free agency in 2028. The full deal is worth $134,400,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jrue-holiday/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "18.14%",
+    "value": "18.00%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -489,7 +489,7 @@
    "color": "#E03A3E",
    "salary": "$34,800,000",
    "cap": "21.10%",
-   "payroll": "18.14%",
+   "payroll": "18.00%",
    "delta": {
     "salary": 2400000,
     "cap": 0.14495551101468251,
@@ -657,8 +657,8 @@
        }
       },
       "payroll": {
-       "v": "18.14%",
-       "n": 18.141569205387,
+       "v": "18.00%",
+       "n": 17.998916558321,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1265,7 +1265,7 @@
  },
  "salary": {
   "heading": "How Much Are the Trail Blazers Paying Jrue Holiday in 2026-27?",
-  "html": "<p>Holiday earns <strong>$34.8m</strong> in 2026-27, second at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of a four-year extension. It rises from <strong>$32.4m</strong> last season.</p><p>His career earnings come to <strong>$350.09m</strong> across eighteen seasons, more than anyone else at the club. The salary is <strong>18.14%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Holiday earns <strong>$34.8m</strong> in 2026-27, second at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of a four-year extension. It rises from <strong>$32.4m</strong> last season.</p><p>His career earnings come to <strong>$350.09m</strong> across eighteen seasons, more than anyone else at the club. The salary is <strong>18.00%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1317,8 +1317,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 18.141569205387,
-    "value": "18.14%",
+    "share": 17.998916558321,
+    "value": "18.00%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1326,7 +1326,7 @@
     }
    }
   ],
-  "copy": "<p>Holiday's <strong>$34.8m</strong> takes up <strong>21.1%</strong> of the <strong>$164.96m</strong> salary cap and <strong>18.14%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Holiday's <strong>$34.8m</strong> takes up <strong>21.1%</strong> of the <strong>$164.96m</strong> salary cap and <strong>18.00%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "Yves Missi's 2026-27 salary at the Pelicans is $3,512,760, running to free agency in 2028. See the full contract, worth $15,654,827, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/yves-missi/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-21T22:51:08+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642274.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:40:10+00:00",
-     "dateModified": "2026-10-21T22:51:08+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Yves Missi's 2026-27 salary at the Pelicans is $3,512,760, running to free agency in 2028. See the full contract, worth $15,654,827, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/yves-missi/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#317 in the NBA"
+    "note": "#315 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.79%",
+    "value": "1.80%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -264,7 +264,7 @@
    "color": "#0C2340",
    "salary": "$3,512,760",
    "cap": "2.13%",
-   "payroll": "1.79%",
+   "payroll": "1.80%",
    "delta": {
     "salary": 159720,
     "cap": -0.03874071080956343,
@@ -282,9 +282,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "jeremiah-fears",
    "bennedict-mathurin",
@@ -432,8 +432,8 @@
        }
       },
       "payroll": {
-       "v": "1.79%",
-       "n": 1.7874282816638,
+       "v": "1.80%",
+       "n": 1.8018898637986,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -449,7 +449,7 @@
  },
  "salary": {
   "heading": "How Much Is Yves Missi’s Salary at New Orleans?",
-  "html": "<p>Missi earns <strong>$3.51m</strong> in 2026-27, eleventh at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the third year of his rookie contract. It rises from <strong>$3.35m</strong> last season.</p><p>His career earnings come to <strong>$10.06m</strong> across three seasons, all of them at New Orleans. The salary is <strong>1.79%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Missi earns <strong>$3.51m</strong> in 2026-27, eleventh at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the third year of his rookie contract. It rises from <strong>$3.35m</strong> last season.</p><p>His career earnings come to <strong>$10.06m</strong> across three seasons, all of them at New Orleans. The salary is <strong>1.80%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -501,8 +501,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.7874282816638,
-    "value": "1.79%",
+    "share": 1.8018898637986,
+    "value": "1.80%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -510,7 +510,7 @@
     }
    }
   ],
-  "copy": "<p>Missi's <strong>$3.51m</strong> takes up <strong>2.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.79%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Missi's <strong>$3.51m</strong> takes up <strong>2.13%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.80%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

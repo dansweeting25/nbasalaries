@@ -12,7 +12,7 @@
    "og:description": "Josh Minott takes a $4,500,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $9,000,000 over its full term.",
    "og:url": "https://nbasalaries.com/players/josh-minott/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:49+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631169.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:50:34+00:00",
-     "dateModified": "2026-09-21T20:34:49+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Josh Minott takes a $4,500,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $9,000,000 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/josh-minott/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#275 in the NBA"
+    "note": "#274 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.81%",
+    "value": "2.73%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#000000",
    "salary": "$4,500,000",
    "cap": "2.73%",
-   "payroll": "2.81%",
+   "payroll": "2.73%",
    "delta": {
     "salary": 2121130,
     "cap": 1.1896594103009634,
@@ -311,12 +311,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "2.81%",
-       "n": 2.8115096808588,
+       "v": "2.73%",
+       "n": 2.7306678576424,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -593,7 +593,7 @@
  },
  "salary": {
   "heading": "What Is Josh Minott’s Salary at Brooklyn in 2026-27?",
-  "html": "<p>Minott earns <strong>$4.50m</strong> in 2026-27, up from <strong>$2.38m</strong> last season. He’s tenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll, and this is the first season of his career paying above <strong>$2.50m</strong>.</p><p>He’s been paid about <strong>$11.64m</strong> across five seasons. The salary accounts for <strong>2.81%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Minott earns <strong>$4.50m</strong> in 2026-27, up from <strong>$2.38m</strong> last season. He’s tenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll, and this is the first season of his career paying above <strong>$2.50m</strong>.</p><p>He’s been paid about <strong>$11.64m</strong> across five seasons. The salary accounts for <strong>2.73%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -645,8 +645,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.8115096808588,
-    "value": "2.81%",
+    "share": 2.7306678576424,
+    "value": "2.73%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -654,7 +654,7 @@
     }
    }
   ],
-  "copy": "<p>Minott's <strong>$4.50m</strong> takes up <strong>2.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.81%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Minott's <strong>$4.50m</strong> takes up <strong>2.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.73%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -96,6 +96,10 @@ function legacy(url: URL): string | null {
   if (p === '/wp-sitemap.xml' || /^\/wp-sitemap-[\w-]+\.xml$/.test(p)) return '/sitemap_index.xml';
   if (/^\/comments\/feed\/?$/.test(p)) return '/feed/';
   if (/^\/(author|category|tag)\/[^/]+\/(feed\/|page\/\d+\/)?$/.test(p)) return '/articles/';
+  // Archives WordPress made for divisions, conferences and positions
+  if (/^\/nba_(division|conference)\//.test(p)) return '/teams/';
+  const pos = p.match(/^\/player_position\/([\w-]*)/i)?.[1].toLowerCase();
+  if (pos !== undefined) return /cent|^c$/.test(pos) ? '/positions/centers/' : /forward|^[sp]?f$/.test(pos) ? '/positions/forwards/' : /guard|^[sp]?g$/.test(pos) ? '/positions/guards/' : '/';
   if (/^\/\d{4}\/(\d{2}\/){0,2}(page\/\d+\/)?$/.test(p)) return '/articles/';
   if (/^\/page\/\d+\/?$/.test(p) && !q.has('s')) return '/';
   if (/^\/teams\/page\/\d+\/?$/.test(p)) return '/teams/';

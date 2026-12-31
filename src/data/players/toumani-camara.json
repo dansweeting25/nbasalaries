@@ -12,7 +12,7 @@
    "og:description": "What is Toumani Camara's salary? He earns $18,080,358 at the Trail Blazers in 2026-27, due for free agency in 2030, on a $81,000,000 contract.",
    "og:url": "https://nbasalaries.com/players/toumani-camara/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:39:53+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641739.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:35:28+00:00",
-     "dateModified": "2026-09-21T22:39:53+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "What is Toumani Camara's salary? He earns $18,080,358 at the Trail Blazers in 2026-27, due for free agency in 2030, on a $81,000,000 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/toumani-camara/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "9.43%",
+    "value": "9.35%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#E03A3E",
    "salary": "$18,080,358",
    "cap": "10.96%",
-   "payroll": "9.43%",
+   "payroll": "9.35%",
    "delta": {
     "salary": 15858681,
     "cap": 9.523771595895859,
@@ -381,8 +381,8 @@
        }
       },
       "payroll": {
-       "v": "9.43%",
-       "n": 9.425461664229,
+       "v": "9.35%",
+       "n": 9.3513464076601,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -521,7 +521,7 @@
  },
  "salary": {
   "heading": "What Is Toumani Camara’s Salary With the Trail Blazers?",
-  "html": "<p>Camara earns <strong>$18.08m</strong> in 2026-27, fourth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the first year of a four-year extension. It rises from <strong>$2.22m</strong> last season.</p><p>His career earnings come to <strong>$23.31m</strong> across four seasons, all at Portland. The salary is <strong>9.43%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Camara earns <strong>$18.08m</strong> in 2026-27, fourth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the first year of a four-year extension. It rises from <strong>$2.22m</strong> last season.</p><p>His career earnings come to <strong>$23.31m</strong> across four seasons, all at Portland. The salary is <strong>9.35%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -573,8 +573,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 9.425461664229,
-    "value": "9.43%",
+    "share": 9.3513464076601,
+    "value": "9.35%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -582,7 +582,7 @@
     }
    }
   ],
-  "copy": "<p>Camara's <strong>$18.08m</strong> takes up <strong>10.96%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.43%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Camara's <strong>$18.08m</strong> takes up <strong>10.96%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.35%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

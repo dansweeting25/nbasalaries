@@ -12,7 +12,7 @@
    "og:description": "What is Precious Achiuwa's salary? He earns $5,477,000 at the Kings in 2026-27, with 2027-28 also under contract, on a $11,227,850 contract.",
    "og:url": "https://nbasalaries.com/players/precious-achiuwa/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:09:59+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630173.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:47:48+00:00",
-     "dateModified": "2026-12-02T00:09:59+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "What is Precious Achiuwa's salary? He earns $5,477,000 at the Kings in 2026-27, with 2027-28 also under contract, on a $11,227,850 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/precious-achiuwa/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#255 in the NBA"
+    "note": "#254 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.81%",
+    "value": "2.84%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -324,7 +324,7 @@
    "color": "#5A2D81",
    "salary": "$5,477,000",
    "cap": "3.32%",
-   "payroll": "2.81%",
+   "payroll": "2.84%",
    "delta": {
     "salary": 3365484,
     "cap": 1.9548007836966361,
@@ -348,11 +348,11 @@
    "malik-monk",
    "darius-acuff-jr",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -426,8 +426,8 @@
        }
       },
       "payroll": {
-       "v": "2.81%",
-       "n": 2.8116889955945,
+       "v": "2.84%",
+       "n": 2.8429171633423,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -713,7 +713,7 @@
  },
  "salary": {
   "heading": "How Much Is Precious Achiuwa’s Salary in 2026-27?",
-  "html": "<p>Achiuwa earns <strong>$5.48m</strong> in 2026-27, seventh at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of a new two-year contract. It rises from <strong>$2.11m</strong> last season.</p><p>His career earnings come to <strong>$26.1m</strong> across seven seasons. The salary is <strong>2.81%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Achiuwa earns <strong>$5.48m</strong> in 2026-27, seventh at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the first year of a new two-year contract. It rises from <strong>$2.11m</strong> last season.</p><p>His career earnings come to <strong>$26.1m</strong> across seven seasons. The salary is <strong>2.84%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -765,8 +765,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.8116889955945,
-    "value": "2.81%",
+    "share": 2.8429171633423,
+    "value": "2.84%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -774,7 +774,7 @@
     }
    }
   ],
-  "copy": "<p>Achiuwa's <strong>$5.48m</strong> takes up <strong>3.32%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.81%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Achiuwa's <strong>$5.48m</strong> takes up <strong>3.32%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.84%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -1,18 +1,18 @@
 {
  "slug": "brooklyn-nets",
  "meta": {
-  "title": "Brooklyn Nets Salaries 2026-27, $160.06M Total Payroll",
-  "description": "Brooklyn Nets salaries add up to a $160,056,358 payroll in 2026-27. See every contract on the roster, led by Michael Porter Jr. on $40,806,150.",
+  "title": "Brooklyn Nets Salaries 2026-27, $164.79M Total Payroll",
+  "description": "Brooklyn Nets salaries add up to a $164,794,850 payroll in 2026-27. See every contract on the roster, led by Jordan Poole on $34,044,642.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/teams/brooklyn-nets/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Brooklyn Nets Salaries 2026-27, $160.06M Total Payroll",
-   "og:description": "Brooklyn Nets salaries add up to a $160,056,358 payroll in 2026-27. See every contract on the roster, led by Michael Porter Jr. on $40,806,150.",
+   "og:title": "Brooklyn Nets Salaries 2026-27, $164.79M Total Payroll",
+   "og:description": "Brooklyn Nets salaries add up to a $164,794,850 payroll in 2026-27. See every contract on the roster, led by Jordan Poole on $34,044,642.",
    "og:url": "https://nbasalaries.com/teams/brooklyn-nets/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:52:08+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/brooklyn-nets-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/teams/brooklyn-nets/",
      "url": "https://nbasalaries.com/teams/brooklyn-nets/",
-     "name": "Brooklyn Nets Salaries 2026-27, $160.06M Total Payroll",
+     "name": "Brooklyn Nets Salaries 2026-27, $164.79M Total Payroll",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/brooklyn-nets-logo.png",
      "datePublished": "2026-09-13T22:39:44+00:00",
-     "dateModified": "2026-12-01T23:52:08+00:00",
-     "description": "Brooklyn Nets salaries add up to a $160,056,358 payroll in 2026-27. See every contract on the roster, led by Michael Porter Jr. on $40,806,150.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Brooklyn Nets salaries add up to a $164,794,850 payroll in 2026-27. See every contract on the roster, led by Jordan Poole on $34,044,642.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/brooklyn-nets/#breadcrumb"
      },
@@ -167,7 +167,7 @@
       {
        "@type": "Person",
        "@id": "https://nbasalaries.com/players/dayron-sharpe/#player",
-       "name": "Day&#8217;Ron Sharpe",
+       "name": "Day'Ron Sharpe",
        "url": "https://nbasalaries.com/players/dayron-sharpe/"
       },
       {
@@ -187,6 +187,12 @@
        "@id": "https://nbasalaries.com/players/grant-nelson/#player",
        "name": "Grant Nelson",
        "url": "https://nbasalaries.com/players/grant-nelson/"
+      },
+      {
+       "@type": "Person",
+       "@id": "https://nbasalaries.com/players/jordan-poole/#player",
+       "name": "Jordan Poole",
+       "url": "https://nbasalaries.com/players/jordan-poole/"
       },
       {
        "@type": "Person",
@@ -214,12 +220,6 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/michael-porter-jr/#player",
-       "name": "Michael Porter Jr.",
-       "url": "https://nbasalaries.com/players/michael-porter-jr/"
-      },
-      {
-       "@type": "Person",
        "@id": "https://nbasalaries.com/players/mikel-brown-jr/#player",
        "name": "Mikel Brown Jr.",
        "url": "https://nbasalaries.com/players/mikel-brown-jr/"
@@ -244,9 +244,9 @@
       },
       {
        "@type": "Person",
-       "@id": "https://nbasalaries.com/players/terance-mann/#player",
-       "name": "Terance Mann",
-       "url": "https://nbasalaries.com/players/terance-mann/"
+       "@id": "https://nbasalaries.com/players/trey-murphy-iii/#player",
+       "name": "Trey Murphy III",
+       "url": "https://nbasalaries.com/players/trey-murphy-iii/"
       },
       {
        "@type": "Person",
@@ -269,34 +269,34 @@
  "stats": [
   {
    "label": "Active cap payroll",
-   "value": "$160.06M",
-   "note": "#29 of 30 NBA teams"
+   "value": "$164.79M",
+   "note": "#26 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
-   "value": "$160.06M",
+   "value": "$164.79M",
    "note": "vs. 2025-26",
    "change": {
-    "text": "+$9.30M",
+    "text": "+$14.04M",
     "dir": "up"
    }
   },
   {
    "label": "Share of salary cap",
-   "value": "97.03%",
+   "value": "99.90%",
    "note": "vs. 2025-26",
    "change": {
-    "text": "−0.46 pp",
-    "dir": "down"
+    "text": "+2.41 pp",
+    "dir": "up"
    }
   },
   {
    "label": "Top-three salary share",
-   "value": "56.00%",
+   "value": "57.27%",
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-12-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "The Nets Payroll, Season by Season",
   "intro": "<p>Track Brooklyn Nets payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -339,7 +339,7 @@
    },
    {
     "season": "2026-27",
-    "payroll": 160056358,
+    "payroll": 164794850,
     "cap": 164961000,
     "tax": 200428000,
     "cash": null,
@@ -379,7 +379,7 @@
    [
     "2026-27",
     {
-     "text": "+$9.30M",
+     "text": "+$14.04M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -389,11 +389,11 @@
  },
  "roster": {
   "heading": "Brooklyn Nets Salaries by Player in 2026-27",
-  "intro": "<p>Brooklyn Nets have 15 standard contracts in this snapshot, with $160.06M in active cap charges. Michael Porter Jr. carries the largest cap hit at $40.81M.</p>",
+  "intro": "<p>Brooklyn Nets have 15 standard contracts in this snapshot, with $164.79M in active cap charges. Michael Porter Jr. carries the largest cap hit at $40.81M.</p>",
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
    "keon-ellis",
    "moritz-wagner",
@@ -490,35 +490,35 @@
  },
  "cap": {
   "heading": "Where Do the Nets Sit Against the Salary Cap?",
-  "prose": "<p>Brooklyn Nets salaries put <strong>$160.06 million</strong> on the books for 2026-27, which is <strong>$4.90 million</strong> below the <strong>$164.96 million</strong> salary cap.</p><p>Michael Porter Jr. is the largest salary at <strong>$40.81 million</strong>, followed by Julius Randle on <strong>$33.33 million</strong> and Terance Mann on <strong>$15.50 million</strong>, about <strong>56.0%</strong> of the roster total between them. Their tax salary is <strong>$40.37 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$48.96 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
-  "intro": "<p>The Brooklyn Nets standard roster accounts for $160.06M. Add $0.00M in dead cap to reach $160.06M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "prose": "<p>Brooklyn Nets salaries put <strong>$164.79 million</strong> on the books for 2026-27, which is <strong>$0.17 million</strong> below the <strong>$164.96 million</strong> salary cap.</p><p>Jordan Poole is the largest salary at <strong>$34.04 million</strong>, followed by Julius Randle on <strong>$33.33 million</strong> and Trey Murphy III on <strong>$27.00 million</strong>, about <strong>57.3%</strong> of the roster total between them. Tax salary is <strong>$35.63 million</strong> below the <strong>$200.43 million</strong> luxury-tax line and apron salary sits <strong>$39.97 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Brooklyn Nets standard roster accounts for $164.79M. Add $0.00M in dead cap to reach $164.79M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
     "label": "Salary Cap",
     "value": "$164.96M",
-    "fill": 97.026786937519,
-    "status": "$4.90M below",
+    "fill": 99.899279223574,
+    "status": "$0.17M below",
     "basis": "Using cap payroll before holds"
    },
    {
     "label": "Luxury-Tax Line",
     "value": "$200.43M",
-    "fill": 79.85728441136,
-    "status": "$40.37M below",
+    "fill": 82.221471051949,
+    "status": "$35.63M below",
     "basis": "Using tax salary"
    },
    {
     "label": "First Apron",
     "value": "$209.02M",
-    "fill": 76.576493553094,
-    "status": "$48.96M below",
+    "fill": 80.876898787168,
+    "status": "$39.97M below",
     "basis": "Using apron salary"
    },
    {
     "label": "Second Apron",
     "value": "$221.69M",
-    "fill": 72.199578683363,
-    "status": "$61.63M below",
+    "fill": 76.254183845619,
+    "status": "$52.64M below",
     "basis": "Using apron salary"
    }
   ],
@@ -563,11 +563,11 @@
     "html": "<p>The Nets opened their first Brooklyn season in 2012.</p>"
    }
   ],
-  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $150.76M to $169.92M. The current roster puts 56.00% of active cap payroll into its three largest contracts.</p>"
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $150.76M to $169.92M. The current roster puts 57.27% of active cap payroll into its three largest contracts.</p>"
  },
  "contracts": {
   "heading": "Nets Contracts and Future Salaries",
-  "prose": "<p>Nets contracts thin out quickly after this season. Porter’s designated rookie extension, worth <strong>$179.30 million</strong> in total, runs out in <strong>2026-27</strong>, and Noah Clowney’s deal is the only other one ending with it.</p><p>The long-term money sits with the younger players: Mikel Brown Jr. and Joshua Jefferson are signed to <strong>2029-30</strong>, Egor Dëmin to 2028-29. Randle’s <strong>$100.00 million</strong> agreement runs one further season, to 2027-28.</p><p>For each player’s 2026-27 figure, see the full list of Brooklyn Nets salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Nets contracts thin out quickly after this season. Jordan Poole’s rookie extension, worth <strong>$128.00 million</strong> in total, runs out in <strong>2026-27</strong>, and Noah Clowney’s deal is the only other one ending with it.</p><p>The long-term money sits with Trey Murphy III, who arrived with Poole from New Orleans in December and whose <strong>$112.00 million</strong> extension runs to 2028-29, and with the younger players: Mikel Brown Jr. and Joshua Jefferson are signed to <strong>2029-30</strong>, Egor Dëmin to 2028-29. Randle’s <strong>$100.00 million</strong> agreement runs one further season, to 2027-28.</p><p>For each player’s 2026-27 figure, see the full list of Brooklyn Nets salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -597,27 +597,6 @@
   ],
   "rows": [
    {
-    "slug": "michael-porter-jr",
-    "name": "Michael Porter Jr.",
-    "pos": "SF",
-    "cells": [
-     {
-      "kind": "g",
-      "value": "$40.81M",
-      "badge": "",
-      "detail": [
-       "$40,806,150 scheduled cap charge.",
-       "Protected salary: $40,806,150"
-      ]
-     },
-     null,
-     null,
-     null,
-     null,
-     null
-    ]
-   },
-   {
     "slug": "julius-randle",
     "name": "Julius Randle",
     "pos": "PF",
@@ -639,35 +618,6 @@
        "$35,802,468 scheduled cap charge.",
        "Player option.",
        "Protected salary: $35,802,468"
-      ]
-     },
-     null,
-     null,
-     null,
-     null
-    ]
-   },
-   {
-    "slug": "terance-mann",
-    "name": "Terance Mann",
-    "pos": "SG",
-    "cells": [
-     {
-      "kind": "g",
-      "value": "$15.50M",
-      "badge": "",
-      "detail": [
-       "$15,500,000 scheduled cap charge.",
-       "Protected salary: $15,500,000"
-      ]
-     },
-     {
-      "kind": "g",
-      "value": "$16.00M",
-      "badge": "",
-      "detail": [
-       "$16,000,000 scheduled cap charge.",
-       "Protected salary: $16,000,000"
       ]
      },
      null,
@@ -1098,6 +1048,64 @@
      null,
      null
     ]
+   },
+   {
+    "slug": "trey-murphy-iii",
+    "name": "Trey Murphy III",
+    "pos": "SF",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$27.00M",
+      "badge": "",
+      "detail": [
+       "$27,000,000 scheduled cap charge.",
+       "Protected salary: $27,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$29.00M",
+      "badge": "",
+      "detail": [
+       "$29,000,000 scheduled cap charge.",
+       "Protected salary: $29,000,000"
+      ]
+     },
+     {
+      "kind": "g",
+      "value": "$31.00M",
+      "badge": "",
+      "detail": [
+       "$31,000,000 scheduled cap charge.",
+       "Protected salary: $31,000,000"
+      ]
+     },
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "slug": "jordan-poole",
+    "name": "Jordan Poole",
+    "pos": "SG",
+    "cells": [
+     {
+      "kind": "g",
+      "value": "$34.04M",
+      "badge": "",
+      "detail": [
+       "$34,044,642 scheduled cap charge.",
+       "Protected salary: $34,044,642"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
    }
   ],
   "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
@@ -1108,16 +1116,12 @@
   "seasons": [
    {
     "season": "2027-28",
-    "value": "$118.83M",
-    "rank": "#28 of 30",
+    "value": "$131.83M",
+    "rank": "#26 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
       "$232.70M"
-     ],
-     [
-      "new-york-knicks",
-      "$221.29M"
      ],
      [
       "cleveland-cavaliers",
@@ -1130,6 +1134,10 @@
      [
       "indiana-pacers",
       "$211.51M"
+     ],
+     [
+      "new-york-knicks",
+      "$209.38M"
      ],
      [
       "philadelphia-76ers",
@@ -1164,10 +1172,6 @@
       "$190.27M"
      ],
      [
-      "denver-nuggets",
-      "$189.98M"
-     ],
-     [
       "washington-wizards",
       "$189.86M"
      ],
@@ -1189,11 +1193,19 @@
      ],
      [
       "new-orleans-pelicans",
-      "$180.35M"
+      "$172.28M"
      ],
      [
       "phoenix-suns",
-      "$176.21M"
+      "$170.96M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$165.17M"
+     ],
+     [
+      "denver-nuggets",
+      "$161.98M"
      ],
      [
       "chicago-bulls",
@@ -1204,12 +1216,12 @@
       "$138.77M"
      ],
      [
-      "los-angeles-clippers",
-      "$137.16M"
-     ],
-     [
       "golden-state-warriors",
       "$135.55M"
+     ],
+     [
+      "brooklyn-nets",
+      "$131.83M"
      ],
      [
       "charlotte-hornets",
@@ -1220,23 +1232,19 @@
       "$123.54M"
      ],
      [
-      "brooklyn-nets",
-      "$118.83M"
-     ],
-     [
       "memphis-grizzlies",
       "$108.25M"
      ],
      [
       "milwaukee-bucks",
-      "$90.82M"
+      "$74.42M"
      ]
     ]
    },
    {
     "season": "2028-29",
-    "value": "$46.41M",
-    "rank": "#27 of 30",
+    "value": "$77.41M",
+    "rank": "#23 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1249,6 +1257,10 @@
      [
       "philadelphia-76ers",
       "$208.57M"
+     ],
+     [
+      "new-york-knicks",
+      "$197.76M"
      ],
      [
       "orlando-magic",
@@ -1283,10 +1295,6 @@
       "$158.76M"
      ],
      [
-      "new-york-knicks",
-      "$144.73M"
-     ],
-     [
       "phoenix-suns",
       "$144.18M"
      ],
@@ -1297,10 +1305,6 @@
      [
       "houston-rockets",
       "$123.30M"
-     ],
-     [
-      "denver-nuggets",
-      "$122.32M"
      ],
      [
       "miami-heat",
@@ -1315,10 +1319,6 @@
       "$94.46M"
      ],
      [
-      "new-orleans-pelicans",
-      "$90.64M"
-     ],
-     [
       "dallas-mavericks",
       "$89.41M"
      ],
@@ -1327,12 +1327,20 @@
       "$88.44M"
      ],
      [
-      "milwaukee-bucks",
-      "$84.93M"
+      "denver-nuggets",
+      "$85.22M"
      ],
      [
       "charlotte-hornets",
       "$84.58M"
+     ],
+     [
+      "brooklyn-nets",
+      "$77.41M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$68.53M"
      ],
      [
       "chicago-bulls",
@@ -1343,8 +1351,12 @@
       "$66.74M"
      ],
      [
-      "brooklyn-nets",
-      "$46.41M"
+      "los-angeles-clippers",
+      "$63.76M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$59.64M"
      ],
      [
       "sacramento-kings",
@@ -1353,10 +1365,6 @@
      [
       "memphis-grizzlies",
       "$36.88M"
-     ],
-     [
-      "los-angeles-clippers",
-      "$26.67M"
      ]
     ]
    },
@@ -1402,6 +1410,10 @@
       "$121.84M"
      ],
      [
+      "new-york-knicks",
+      "$108.09M"
+     ],
+     [
       "utah-jazz",
       "$102.82M"
      ],
@@ -1426,14 +1438,6 @@
       "$57.02M"
      ],
      [
-      "new-york-knicks",
-      "$51.12M"
-     ],
-     [
-      "milwaukee-bucks",
-      "$49.02M"
-     ],
-     [
       "portland-trail-blazers",
       "$47.33M"
      ],
@@ -1448,6 +1452,10 @@
      [
       "new-orleans-pelicans",
       "$41.09M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$33.02M"
      ],
      [
       "miami-heat",
@@ -1491,7 +1499,7 @@
  },
  "peers": {
   "heading": "Where Does the Nets’ Payroll Rank in the NBA?",
-  "intro": "<p>Brooklyn Nets rank #30 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
+  "intro": "<p>Brooklyn Nets rank #29 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1524,16 +1532,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "bar": 98.76,
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "bar": 98.55,
@@ -1555,10 +1553,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
-    "bar": 96.79,
+    "value": "$210.31M",
+    "bar": 95.22,
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1570,6 +1568,26 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$208.84M",
+    "bar": 94.56,
+    "change": {
+     "text": "+$21.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$207.89M",
+    "bar": 94.13,
+    "change": {
+     "text": "+$20.98M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1589,16 +1607,6 @@
     "bar": 93.55,
     "change": {
      "text": "+$20.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "indiana-pacers",
-    "value": "$206.30M",
-    "bar": 93.41,
-    "change": {
-     "text": "+$19.39M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1665,20 +1673,20 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
-    "bar": 89.71,
+    "value": "$196.40M",
+    "bar": 88.92,
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
-    "value": "$196.67M",
-    "bar": 89.05,
+    "value": "$195.10M",
+    "bar": 88.33,
     "change": {
-     "text": "+$9.07M",
+     "text": "+$7.49M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1705,10 +1713,20 @@
    },
    {
     "slug": "portland-trail-blazers",
-    "value": "$192.09M",
-    "bar": 86.97,
+    "value": "$193.61M",
+    "bar": 87.66,
     "change": {
-     "text": "+$4.90M",
+     "text": "+$6.42M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$192.35M",
+    "bar": 87.09,
+    "change": {
+     "text": "+$2.23M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1744,16 +1762,6 @@
     }
    },
    {
-    "slug": "los-angeles-clippers",
-    "value": "$183.07M",
-    "bar": 82.89,
-    "change": {
-     "text": "−$7.05M",
-     "dir": "down",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
     "bar": 77.3,
@@ -1765,11 +1773,21 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
-    "bar": 75.06,
+    "value": "$166.19M",
+    "bar": 75.24,
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$164.79M",
+    "bar": 74.61,
+    "change": {
+     "text": "+$14.04M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1779,16 +1797,6 @@
     "bar": 73.26,
     "change": {
      "text": "+$3.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "brooklyn-nets",
-    "value": "$160.06M",
-    "bar": 72.47,
-    "change": {
-     "text": "+$9.30M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1829,16 +1837,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "label": "2026-27 Cap Payroll",
@@ -1857,6 +1855,16 @@
      "dir": "up",
      "title": "vs 2025-26"
     }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$210.31M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$23.44M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
    }
   ]
  },
@@ -1865,15 +1873,15 @@
   "items": [
    {
     "q": "Who Is the Highest-Paid Player on the Brooklyn Nets?",
-    "a": "<p>Michael Porter Jr. has the largest current cap hit at $40,806,150. His listed cash salary is $40,806,150.</p>"
+    "a": "<p>Jordan Poole has the largest current cap hit at $34,044,642. His listed cash salary is $34,044,642.</p>"
    },
    {
     "q": "What Is the Brooklyn Nets Payroll?",
-    "a": "<p>The active roster cap payroll is $160,056,358 for 2026-27 in the 2026-12-01 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $164,794,850 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",
-    "a": "<p>Standard-roster cap charges equal 97.03% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+    "a": "<p>Standard-roster cap charges equal 99.90% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
    },
    {
     "q": "Are Future Contract Totals Fully Guaranteed?",

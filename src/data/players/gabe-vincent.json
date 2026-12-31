@@ -12,7 +12,7 @@
    "og:description": "Gabe Vincent earns $2,644,229 with the Sacramento Kings in 2026-27 on a one-year minimum deal signed in November, after three years with the Lakers.",
    "og:url": "https://nbasalaries.com/players/gabe-vincent/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T23:25:46+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629216.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-12-01T23:34:10+00:00",
-     "dateModified": "2026-12-02T23:25:46+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Gabe Vincent earns $2,644,229 with the Sacramento Kings in 2026-27 on a one-year minimum deal signed in November, after three years with the Lakers.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/gabe-vincent/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#372 in the NBA"
+    "note": "#369 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.36%",
+    "value": "1.37%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#11 within Sacramento Kings"
+    "note": "#10 within Sacramento Kings"
    },
    {
     "label": "Career base pay",
@@ -339,7 +339,7 @@
    "color": "#5A2D81",
    "salary": "$2,644,229",
    "cap": "1.60%",
-   "payroll": "1.36%",
+   "payroll": "1.37%",
    "delta": {
     "salary": -8855771,
     "cap": -5.833348482891752,
@@ -364,10 +364,10 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -441,8 +441,8 @@
        }
       },
       "payroll": {
-       "v": "1.36%",
-       "n": 1.3574492570991,
+       "v": "1.37%",
+       "n": 1.3725258367551,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -785,7 +785,7 @@
  },
  "salary": {
   "heading": "What Is Gabe Vincent’s Salary at Sacramento in 2026-27?",
-  "html": "<p>Vincent earns <strong>$2.64m</strong> in 2026-27 on a one-year minimum contract with <a href=\"/teams/sacramento-kings/\">Sacramento</a>, signed on November 23, eleventh at the club. The figure is the veteran minimum for a player with his service, prorated from the signing date.</p><p>His cap hit is <strong>$1.97m</strong>, which is <strong>1.01%</strong> of the club’s <strong>$194.79m</strong> payroll. His career earnings come to about <strong>$39.66m</strong> across eight seasons.</p>",
+  "html": "<p>Vincent earns <strong>$2.64m</strong> in 2026-27 on a one-year minimum contract with <a href=\"/teams/sacramento-kings/\">Sacramento</a>, signed on November 23, tenth at the club. The figure is the veteran minimum for a player with his service, prorated from the signing date.</p><p>His cap hit is <strong>$1.97m</strong>, which is <strong>1.02%</strong> of the club’s <strong>$192.65m</strong> payroll. His career earnings come to about <strong>$39.66m</strong> across eight seasons.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -837,8 +837,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.3574492570991,
-    "value": "1.36%",
+    "share": 1.3725258367551,
+    "value": "1.37%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -846,7 +846,7 @@
     }
    }
   ],
-  "copy": "<p>Vincent's <strong>$2.64m</strong> takes up <strong>1.60%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$1.97m</strong> cap hit is <strong>1.01%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Vincent's <strong>$2.64m</strong> takes up <strong>1.60%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$1.97m</strong> cap hit is <strong>1.02%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

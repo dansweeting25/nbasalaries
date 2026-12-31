@@ -12,7 +12,7 @@
    "og:description": "Drake Powell's salary at the Nets is $3,540,600 for 2026-27, with a team option for 2027-28. The deal is worth $16,723,992 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/drake-powell/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:01:48+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642962.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:58:44+00:00",
-     "dateModified": "2026-12-01T23:01:48+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Drake Powell's salary at the Nets is $3,540,600 for 2026-27, with a team option for 2027-28. The deal is worth $16,723,992 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/drake-powell/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#312 in the NBA"
+    "note": "#310 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.21%",
+    "value": "2.15%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#000000",
    "salary": "$3,540,600",
    "cap": "2.15%",
-   "payroll": "2.21%",
+   "payroll": "2.15%",
    "delta": {
     "salary": 168360,
     "cap": -0.034279366276986245,
@@ -266,12 +266,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "2.21%",
-       "n": 2.2120958168997,
+       "v": "2.15%",
+       "n": 2.148489470393,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "What Is Drake Powell’s Salary in 2026-27?",
-  "html": "<p>Powell earns <strong>$3.54m</strong> in 2026-27, up from <strong>$3.37m</strong> as a rookie. He’s twelfth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$6.91m</strong> across two seasons. The salary accounts for <strong>2.21%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Powell earns <strong>$3.54m</strong> in 2026-27, up from <strong>$3.37m</strong> as a rookie. He’s twelfth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll.</p><p>His career earnings come to <strong>$6.91m</strong> across two seasons. The salary accounts for <strong>2.15%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.2120958168997,
-    "value": "2.21%",
+    "share": 2.148489470393,
+    "value": "2.15%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Powell's <strong>$3.54m</strong> takes up <strong>2.15%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.21%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Powell's <strong>$3.54m</strong> takes up <strong>2.15%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.15%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

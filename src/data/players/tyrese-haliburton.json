@@ -12,7 +12,7 @@
    "og:description": "How much is Tyrese Haliburton's salary? $48,924,624 at the Indiana Pacers for 2026-27, due for free agency in 2029, on a deal worth $244,623,120.",
    "og:url": "https://nbasalaries.com/players/tyrese-haliburton/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630169.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:44:58+00:00",
-     "dateModified": "2026-09-21T20:34:20+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "How much is Tyrese Haliburton's salary? $48,924,624 at the Indiana Pacers for 2026-27, due for free agency in 2029, on a deal worth $244,623,120.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/tyrese-haliburton/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "23.72%",
+    "value": "23.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -324,7 +324,7 @@
    "color": "#002D62",
    "salary": "$48,924,624",
    "cap": "29.66%",
-   "payroll": "23.72%",
+   "payroll": "23.53%",
    "delta": {
     "salary": 3374112,
     "cap": 0.20379005382533322,
@@ -492,8 +492,8 @@
        }
       },
       "payroll": {
-       "v": "23.72%",
-       "n": 23.715288246287,
+       "v": "23.53%",
+       "n": 23.533826076353,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -665,7 +665,7 @@
  },
  "salary": {
   "heading": "How Much Is Tyrese Haliburton’s Salary at Indiana?",
-  "html": "<p>Haliburton earns <strong>$48.92m</strong> in 2026-27, level with Siakam at the top of the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$45.55m</strong> last season.</p><p>His career earnings come to <strong>$154.53m</strong> across seven seasons. The salary is <strong>23.72%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Haliburton earns <strong>$48.92m</strong> in 2026-27, level with Siakam at the top of the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$45.55m</strong> last season.</p><p>His career earnings come to <strong>$154.53m</strong> across seven seasons. The salary is <strong>23.53%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -717,8 +717,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 23.715288246287,
-    "value": "23.72%",
+    "share": 23.533826076353,
+    "value": "23.53%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -726,7 +726,7 @@
     }
    }
   ],
-  "copy": "<p>Haliburton's <strong>$48.92m</strong> takes up <strong>29.66%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.72%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Haliburton's <strong>$48.92m</strong> takes up <strong>29.66%</strong> of the <strong>$164.96m</strong> salary cap and <strong>23.53%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

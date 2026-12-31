@@ -12,7 +12,7 @@
    "og:description": "Saddiq Bey is paid a salary of $6,440,678 by the New Orleans Pelicans in 2026-27, before his three-year, $55,500,000 extension starts in 2027-28.",
    "og:url": "https://nbasalaries.com/players/saddiq-bey/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-12T00:12:57+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630180.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:37:51+00:00",
-     "dateModified": "2026-10-12T00:12:57+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Saddiq Bey is paid a salary of $6,440,678 by the New Orleans Pelicans in 2026-27, before his three-year, $55,500,000 extension starts in 2027-28.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/saddiq-bey/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#223 in the NBA"
+    "note": "#222 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.28%",
+    "value": "3.30%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -324,7 +324,7 @@
    "color": "#0C2340",
    "salary": "$6,440,678",
    "cap": "3.90%",
-   "payroll": "3.28%",
+   "payroll": "3.30%",
    "delta": {
     "salary": 322034,
     "cap": -0.052158858131701624,
@@ -342,9 +342,9 @@
   },
   "players": [
    "zion-williamson",
-   "jordan-poole",
-   "dejounte-murray",
-   "trey-murphy-iii",
+   "michael-porter-jr",
+   "jalen-green",
+   "terance-mann",
    "herbert-jones",
    "jeremiah-fears",
    "bennedict-mathurin",
@@ -492,8 +492,8 @@
        }
       },
       "payroll": {
-       "v": "3.28%",
-       "n": 3.2772663120424,
+       "v": "3.30%",
+       "n": 3.3037817568495,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -664,7 +664,7 @@
  },
  "salary": {
   "heading": "What Is Saddiq Bey’s Salary in 2026-27?",
-  "html": "<p>Bey earns <strong>$6.44m</strong> in 2026-27, eighth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the last year of his contract. It rises from <strong>$6.12m</strong> last season.</p><p>His career earnings reach <strong>$32.03m</strong> across seven seasons. The salary is <strong>3.28%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Bey earns <strong>$6.44m</strong> in 2026-27, eighth at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the last year of his contract. It rises from <strong>$6.12m</strong> last season.</p><p>His career earnings reach <strong>$32.03m</strong> across seven seasons. The salary is <strong>3.30%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -716,8 +716,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.2772663120424,
-    "value": "3.28%",
+    "share": 3.3037817568495,
+    "value": "3.30%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -725,7 +725,7 @@
     }
    }
   ],
-  "copy": "<p>Bey's <strong>$6.44m</strong> takes up <strong>3.9%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.28%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Bey's <strong>$6.44m</strong> takes up <strong>3.9%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.30%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

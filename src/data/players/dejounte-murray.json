@@ -1,18 +1,18 @@
 {
  "slug": "dejounte-murray",
  "meta": {
-  "title": "Dejounte Murray Salary 2026 | New Orleans Pelicans",
-  "description": "Dejounte Murray's salary is $28,767,536 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $114,238,204 in total.",
+  "title": "Dejounte Murray Salary 2026-27 | Phoenix Suns Contract",
+  "description": "Dejounte Murray's salary is $28,767,536 with the Phoenix Suns in 2026-27, after a December trade from New Orleans, on a contract worth $114,238,204 in total.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/dejounte-murray/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Dejounte Murray Salary 2026 | New Orleans Pelicans",
-   "og:description": "Dejounte Murray's salary is $28,767,536 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $114,238,204 in total.",
+   "og:title": "Dejounte Murray Salary 2026-27 | Phoenix Suns Contract",
+   "og:description": "Dejounte Murray's salary is $28,767,536 with the Phoenix Suns in 2026-27, after a December trade from New Orleans, on a contract worth $114,238,204 in total.",
    "og:url": "https://nbasalaries.com/players/dejounte-murray/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T23:09:15+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/dejounte-murray/",
      "url": "https://nbasalaries.com/players/dejounte-murray/",
-     "name": "Dejounte Murray Salary 2026 | New Orleans Pelicans",
+     "name": "Dejounte Murray Salary 2026-27 | Phoenix Suns Contract",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:35:38+00:00",
-     "dateModified": "2026-09-21T23:09:15+00:00",
-     "description": "Dejounte Murray's salary is $28,767,536 with the New Orleans Pelicans in 2026-27, due for free agency in 2028, on a contract worth $114,238,204 in total.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Dejounte Murray's salary is $28,767,536 with the Phoenix Suns in 2026-27, after a December trade from New Orleans, on a contract worth $114,238,204 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/dejounte-murray/#breadcrumb"
      },
@@ -114,9 +114,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
-     "name": "New Orleans Pelicans",
-     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+     "@id": "https://nbasalaries.com/teams/phoenix-suns/#team",
+     "name": "Phoenix Suns",
+     "url": "https://nbasalaries.com/teams/phoenix-suns/",
      "sport": "Basketball"
     },
     {
@@ -140,7 +140,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
+      "@id": "https://nbasalaries.com/teams/phoenix-suns/#team"
      }
     }
    ]
@@ -148,17 +148,17 @@
  },
  "name": "Dejounte Murray",
  "wpId": 1338,
- "accent": "#0C2340",
- "accentText": "#0C2340",
+ "accent": "#1D1160",
+ "accentText": "#1D1160",
  "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627749.png",
  "nbaId": "1627749",
  "team": {
-  "slug": "new-orleans-pelicans",
-  "name": "New Orleans Pelicans"
+  "slug": "phoenix-suns",
+  "name": "Phoenix Suns"
  },
  "identity": [
   "Guard",
-  "#5"
+  "#4"
  ],
  "ticker": {
   "rate": 0.91221258244546,
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "14.64%",
+    "value": "15.37%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#3 within New Orleans Pelicans"
+    "note": "#2 within Phoenix Suns"
    },
    {
     "label": "Career base pay",
@@ -379,12 +379,12 @@
   },
   {
    "season": "2026-27",
-   "team": "New Orleans Pelicans",
-   "teamSlug": "new-orleans-pelicans",
-   "color": "#0C2340",
+   "team": "Phoenix Suns",
+   "teamSlug": "phoenix-suns",
+   "color": "#1D1160",
    "salary": "$28,767,536",
    "cap": "17.44%",
-   "payroll": "14.64%",
+   "payroll": "15.37%",
    "delta": {
     "salary": -2033567,
     "cap": -2.4780465578509236,
@@ -395,24 +395,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More New Orleans Pelicans Salaries",
+  "heading": "More Phoenix Suns Salaries",
   "cta": {
-   "href": "/teams/new-orleans-pelicans/",
-   "text": "New Orleans Pelicans"
+   "href": "/teams/phoenix-suns/",
+   "text": "Phoenix Suns"
   },
   "players": [
-   "zion-williamson",
-   "jordan-poole",
-   "trey-murphy-iii",
-   "herbert-jones",
-   "jeremiah-fears",
-   "bennedict-mathurin",
-   "saddiq-bey",
-   "derik-queen",
-   "deandre-jordan",
-   "yves-missi",
-   "aj-johnson",
-   "trendon-watford"
+   "devin-booker",
+   "miles-bridges",
+   "dillon-brooks",
+   "mark-williams",
+   "collin-gillespie",
+   "khaman-maluach",
+   "luke-kennard",
+   "jordan-goodwin",
+   "koa-peat",
+   "ryan-dunn",
+   "jamaree-bouyea",
+   "oso-ighodaro"
   ]
  },
  "leagueCarousel": {
@@ -438,7 +438,7 @@
  },
  "history": {
   "heading": "Dejounte Murray’s Career Earnings Since 2016",
-  "intro": "<p>Murray has signed three contracts in eleven seasons, two at San Antonio and one at Atlanta.</p>",
+  "intro": "<p>Murray has signed three contracts in eleven seasons, two at San Antonio and one at Atlanta. Phoenix has paid the current one since trading for him in December 2026.</p>",
   "stints": [
    {
     "years": "2024-25 to 2027-28",
@@ -531,8 +531,8 @@
      {
       "season": "2026-27",
       "age": "30",
-      "team": "new-orleans-pelicans",
-      "short": "NOP",
+      "team": "phoenix-suns",
+      "short": "PHX",
       "salary": {
        "v": "$28,767,536",
        "n": 28767536,
@@ -552,8 +552,8 @@
        }
       },
       "payroll": {
-       "v": "14.64%",
-       "n": 14.638036028702,
+       "v": "15.37%",
+       "n": 15.374423678953,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -881,7 +881,7 @@
  },
  "salary": {
   "heading": "What Is Dejounte Murray’s 2026-27 Salary?",
-  "html": "<p>Murray earns <strong>$28.77m</strong> in 2026-27, third at <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> and the third year of his extension. His base salary rises 8% a year, and the <strong>$30.8m</strong> listed for last season is higher because it counts part of his 15% trade bonus, which this season’s figure does not.</p><p>His career earnings reach <strong>$159.95m</strong> across eleven seasons. The salary is <strong>14.64%</strong> of the club’s <strong>$196.53m</strong> payroll.</p>",
+  "html": "<p>Murray earns <strong>$28.77m</strong> in 2026-27, second at <a href=\"/teams/phoenix-suns/\">Phoenix</a> and the third year of his extension. His base salary rises 8% a year, and the <strong>$30.8m</strong> listed for last season is higher because it counts part of his 15% trade bonus, which this season’s figure does not.</p><p><a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> traded him to Phoenix on December 3, 2026, with two second-round picks, for <a href=\"/players/jalen-green/\">Jalen Green</a> and cash. His career earnings reach <strong>$159.95m</strong> across eleven seasons. The salary is <strong>15.37%</strong> of the club’s <strong>$187.11m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -915,8 +915,8 @@
   ]
  },
  "contract": {
-  "heading": "What Does Dejounte Murray’s Contract With the Pelicans Include?",
-  "html": "<p>Murray is in the third year of a four-year extension worth <strong>$114.24m</strong> that he signed with <a href=\"/teams/atlanta-hawks/\">Atlanta</a> in 2023 under Bird rights, of which <strong>$111.1m</strong> is guaranteed.</p><p>A 15% trade bonus worth <strong>$12.05m</strong> was triggered when New Orleans acquired him and is spread across the contract. The last season is a player option.</p>"
+  "heading": "What Does Dejounte Murray’s Contract With the Suns Include?",
+  "html": "<p>Murray is in the third year of a four-year extension worth <strong>$114.24m</strong> that he signed with <a href=\"/teams/atlanta-hawks/\">Atlanta</a> in 2023 under Bird rights, of which <strong>$111.1m</strong> is guaranteed.</p><p>A 15% trade bonus worth <strong>$12.05m</strong> was triggered when New Orleans acquired him and is spread across the contract. Phoenix took the deal on in December 2026. The last season is a player option.</p>"
  },
  "proportions": {
   "heading": "Dejounte Murray’s Salary As a Percentage of Cap and Payroll",
@@ -933,8 +933,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 14.638036028702,
-    "value": "14.64%",
+    "share": 15.374423678953,
+    "value": "15.37%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -942,7 +942,7 @@
     }
    }
   ],
-  "copy": "<p>Murray's <strong>$28.77m</strong> takes up <strong>17.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>14.64%</strong> of the Pelicans' <strong>$196.53m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Murray's <strong>$28.77m</strong> takes up <strong>17.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>15.37%</strong> of the Suns' <strong>$187.11m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -986,7 +986,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Dejounte Murray",
-   "value": "#5",
+   "value": "#4",
    "facts": [
     [
      "Position",
@@ -1006,7 +1006,7 @@
     ],
     [
      "Team",
-     "New Orleans Pelicans"
+     "Phoenix Suns"
     ]
    ]
   }
@@ -1022,8 +1022,8 @@
   "sources": ""
  },
  "why": {
-  "heading": "Why Did the Pelicans Extend Dejounte Murray?",
-  "html": "<p>Murray is paid <strong>$28.77m</strong> because he was an All-Star and led the league in steals, and Atlanta extended him at that level before trading him.</p><ul><li>He led the league in steals per game in 2021-22 and was an All-Star that season.</li><li>San Antonio extended him at <strong>$64m</strong> over four years in 2019, which took him from <strong>$2.32m</strong> to <strong>$14.29m</strong>.</li><li>A 15% trade bonus worth <strong>$12.05m</strong> was triggered by the move to New Orleans.</li><li>He went 29th in 2016, so the rookie scale paid him only <strong>$6.36m</strong> across four years.</li><li>The last season is a player option, so nothing past 2026-27 is settled.</li></ul><p>He was the 29th pick in 2016 and has earned <strong>$159.95m</strong>.</p>",
+  "heading": "Why Is Dejounte Murray Paid $28.77m?",
+  "html": "<p>Murray is paid <strong>$28.77m</strong> because he was an All-Star and led the league in steals, and Atlanta extended him at that level before trading him.</p><ul><li>He led the league in steals per game in 2021-22 and was an All-Star that season.</li><li>San Antonio extended him at <strong>$64m</strong> over four years in 2019, which took him from <strong>$2.32m</strong> to <strong>$14.29m</strong>.</li><li>A 15% trade bonus worth <strong>$12.05m</strong> was triggered by the move to New Orleans.</li><li>He went 29th in 2016, so the rookie scale paid him only <strong>$6.36m</strong> across four years.</li><li>Phoenix is the fourth club to have him, and the second to take on this contract since Atlanta signed it.</li><li>The last season is a player option, so nothing past 2026-27 is settled.</li></ul><p>He was the 29th pick in 2016 and has earned <strong>$159.95m</strong>.</p>",
   "sources": ""
  },
  "methodology": {

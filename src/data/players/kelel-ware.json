@@ -12,7 +12,7 @@
    "og:description": "Kel'el Ware's salary is $4,654,920 with the Milwaukee Bucks in 2026-27, running to free agency in 2028, on a contract worth $20,466,072 in total.",
    "og:url": "https://nbasalaries.com/players/kelel-ware/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:05:18+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642276.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:21:05+00:00",
-     "dateModified": "2026-12-01T23:05:18+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Kel'el Ware's salary is $4,654,920 with the Milwaukee Bucks in 2026-27, running to free agency in 2028, on a contract worth $20,466,072 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/kelel-ware/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#272 in the NBA"
+    "note": "#271 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.90%",
+    "value": "3.21%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#11 within Milwaukee Bucks"
+    "note": "#10 within Milwaukee Bucks"
    },
    {
     "label": "Career base pay",
@@ -264,7 +264,7 @@
    "color": "#00471B",
    "salary": "$4,654,920",
    "cap": "2.82%",
-   "payroll": "2.90%",
+   "payroll": "3.21%",
    "delta": {
     "salary": 211560,
     "cap": -0.051396800183932445,
@@ -284,7 +284,6 @@
    "tyler-herro",
    "myles-turner",
    "kyle-kuzma",
-   "gary-trent-jr",
    "caris-levert",
    "aj-green",
    "brayden-burries",
@@ -292,7 +291,8 @@
    "ousmane-dieng",
    "nate-ament",
    "ryan-rollins",
-   "kasparas-jakucionis"
+   "kasparas-jakucionis",
+   "jericho-sims"
   ]
  },
  "leagueCarousel": {
@@ -432,8 +432,8 @@
        }
       },
       "payroll": {
-       "v": "2.90%",
-       "n": 2.9022078793399,
+       "v": "3.21%",
+       "n": 3.2060362400586,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -449,7 +449,7 @@
  },
  "salary": {
   "heading": "What Is Kel’el Ware’s 2026-27 Salary?",
-  "html": "<p>Ware earns <strong>$4.65m</strong> in 2026-27, eleventh at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the third year of his rookie contract. It rises from <strong>$4.44m</strong> at <a href=\"/teams/miami-heat/\">Miami</a> last season.</p><p>His career earnings come to <strong>$13.33m</strong> across three seasons. The salary is <strong>2.90%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "html": "<p>Ware earns <strong>$4.65m</strong> in 2026-27, tenth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the third year of his rookie contract. It rises from <strong>$4.44m</strong> at <a href=\"/teams/miami-heat/\">Miami</a> last season.</p><p>His career earnings come to <strong>$13.33m</strong> across three seasons. The salary is <strong>3.21%</strong> of the club’s <strong>$145.19m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -501,8 +501,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.9022078793399,
-    "value": "2.90%",
+    "share": 3.2060362400586,
+    "value": "3.21%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -510,7 +510,7 @@
     }
    }
   ],
-  "copy": "<p>Ware's <strong>$4.65m</strong> takes up <strong>2.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.90%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Ware's <strong>$4.65m</strong> takes up <strong>2.82%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.21%</strong> of the Bucks' <strong>$145.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

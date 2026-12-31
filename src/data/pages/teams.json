@@ -12,7 +12,8 @@
    "og:url": "https://nbasalaries.com/teams/",
    "og:site_name": "NBA Salaries",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
-   "og:image:type": "image/png"
+   "og:image:type": "image/png",
+   "article:modified_time": "2026-12-31T12:00:00+00:00"
   },
   "twitter": {
    "twitter:card": "summary_large_image",
@@ -42,7 +43,8 @@
      "inLanguage": "en-US",
      "mainEntity": {
       "@id": "https://nbasalaries.com/teams/#list"
-     }
+     },
+     "dateModified": "2026-12-31T12:00:00+00:00"
     },
     {
      "@type": "ImageObject",
@@ -131,14 +133,14 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "url": "https://nbasalaries.com/teams/oklahoma-city-thunder/",
-       "name": "Oklahoma City Thunder"
+       "url": "https://nbasalaries.com/teams/orlando-magic/",
+       "name": "Orlando Magic"
       },
       {
        "@type": "ListItem",
        "position": 4,
-       "url": "https://nbasalaries.com/teams/denver-nuggets/",
-       "name": "Denver Nuggets"
+       "url": "https://nbasalaries.com/teams/oklahoma-city-thunder/",
+       "name": "Oklahoma City Thunder"
       },
       {
        "@type": "ListItem",
@@ -149,122 +151,122 @@
       {
        "@type": "ListItem",
        "position": 6,
-       "url": "https://nbasalaries.com/teams/orlando-magic/",
-       "name": "Orlando Magic"
-      },
-      {
-       "@type": "ListItem",
-       "position": 7,
-       "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
-       "name": "Philadelphia 76ers"
-      },
-      {
-       "@type": "ListItem",
-       "position": 8,
-       "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
-       "name": "Cleveland Cavaliers"
-      },
-      {
-       "@type": "ListItem",
-       "position": 9,
-       "url": "https://nbasalaries.com/teams/miami-heat/",
-       "name": "Miami Heat"
-      },
-      {
-       "@type": "ListItem",
-       "position": 10,
-       "url": "https://nbasalaries.com/teams/indiana-pacers/",
-       "name": "Indiana Pacers"
-      },
-      {
-       "@type": "ListItem",
-       "position": 11,
-       "url": "https://nbasalaries.com/teams/toronto-raptors/",
-       "name": "Toronto Raptors"
-      },
-      {
-       "@type": "ListItem",
-       "position": 12,
-       "url": "https://nbasalaries.com/teams/houston-rockets/",
-       "name": "Houston Rockets"
-      },
-      {
-       "@type": "ListItem",
-       "position": 13,
-       "url": "https://nbasalaries.com/teams/boston-celtics/",
-       "name": "Boston Celtics"
-      },
-      {
-       "@type": "ListItem",
-       "position": 14,
-       "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
-       "name": "San Antonio Spurs"
-      },
-      {
-       "@type": "ListItem",
-       "position": 15,
-       "url": "https://nbasalaries.com/teams/los-angeles-lakers/",
-       "name": "Los Angeles Lakers"
-      },
-      {
-       "@type": "ListItem",
-       "position": 16,
-       "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
-       "name": "New Orleans Pelicans"
-      },
-      {
-       "@type": "ListItem",
-       "position": 17,
-       "url": "https://nbasalaries.com/teams/sacramento-kings/",
-       "name": "Sacramento Kings"
-      },
-      {
-       "@type": "ListItem",
-       "position": 18,
-       "url": "https://nbasalaries.com/teams/washington-wizards/",
-       "name": "Washington Wizards"
-      },
-      {
-       "@type": "ListItem",
-       "position": 19,
-       "url": "https://nbasalaries.com/teams/atlanta-hawks/",
-       "name": "Atlanta Hawks"
-      },
-      {
-       "@type": "ListItem",
-       "position": 20,
-       "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
-       "name": "Portland Trail Blazers"
-      },
-      {
-       "@type": "ListItem",
-       "position": 21,
-       "url": "https://nbasalaries.com/teams/detroit-pistons/",
-       "name": "Detroit Pistons"
-      },
-      {
-       "@type": "ListItem",
-       "position": 22,
        "url": "https://nbasalaries.com/teams/phoenix-suns/",
        "name": "Phoenix Suns"
       },
       {
        "@type": "ListItem",
-       "position": 23,
-       "url": "https://nbasalaries.com/teams/utah-jazz/",
-       "name": "Utah Jazz"
+       "position": 7,
+       "url": "https://nbasalaries.com/teams/cleveland-cavaliers/",
+       "name": "Cleveland Cavaliers"
       },
       {
        "@type": "ListItem",
-       "position": 24,
+       "position": 8,
+       "url": "https://nbasalaries.com/teams/denver-nuggets/",
+       "name": "Denver Nuggets"
+      },
+      {
+       "@type": "ListItem",
+       "position": 9,
+       "url": "https://nbasalaries.com/teams/indiana-pacers/",
+       "name": "Indiana Pacers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 10,
+       "url": "https://nbasalaries.com/teams/philadelphia-76ers/",
+       "name": "Philadelphia 76ers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 11,
+       "url": "https://nbasalaries.com/teams/miami-heat/",
+       "name": "Miami Heat"
+      },
+      {
+       "@type": "ListItem",
+       "position": 12,
+       "url": "https://nbasalaries.com/teams/toronto-raptors/",
+       "name": "Toronto Raptors"
+      },
+      {
+       "@type": "ListItem",
+       "position": 13,
+       "url": "https://nbasalaries.com/teams/los-angeles-lakers/",
+       "name": "Los Angeles Lakers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 14,
+       "url": "https://nbasalaries.com/teams/houston-rockets/",
+       "name": "Houston Rockets"
+      },
+      {
+       "@type": "ListItem",
+       "position": 15,
+       "url": "https://nbasalaries.com/teams/boston-celtics/",
+       "name": "Boston Celtics"
+      },
+      {
+       "@type": "ListItem",
+       "position": 16,
+       "url": "https://nbasalaries.com/teams/atlanta-hawks/",
+       "name": "Atlanta Hawks"
+      },
+      {
+       "@type": "ListItem",
+       "position": 17,
+       "url": "https://nbasalaries.com/teams/san-antonio-spurs/",
+       "name": "San Antonio Spurs"
+      },
+      {
+       "@type": "ListItem",
+       "position": 18,
+       "url": "https://nbasalaries.com/teams/sacramento-kings/",
+       "name": "Sacramento Kings"
+      },
+      {
+       "@type": "ListItem",
+       "position": 19,
+       "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
+       "name": "New Orleans Pelicans"
+      },
+      {
+       "@type": "ListItem",
+       "position": 20,
+       "url": "https://nbasalaries.com/teams/detroit-pistons/",
+       "name": "Detroit Pistons"
+      },
+      {
+       "@type": "ListItem",
+       "position": 21,
+       "url": "https://nbasalaries.com/teams/washington-wizards/",
+       "name": "Washington Wizards"
+      },
+      {
+       "@type": "ListItem",
+       "position": 22,
+       "url": "https://nbasalaries.com/teams/portland-trail-blazers/",
+       "name": "Portland Trail Blazers"
+      },
+      {
+       "@type": "ListItem",
+       "position": 23,
        "url": "https://nbasalaries.com/teams/los-angeles-clippers/",
        "name": "LA Clippers"
       },
       {
        "@type": "ListItem",
-       "position": 25,
+       "position": 24,
        "url": "https://nbasalaries.com/teams/dallas-mavericks/",
        "name": "Dallas Mavericks"
+      },
+      {
+       "@type": "ListItem",
+       "position": 25,
+       "url": "https://nbasalaries.com/teams/milwaukee-bucks/",
+       "name": "Milwaukee Bucks"
       }
      ]
     }
@@ -293,7 +295,7 @@
     ],
     [
      "Average Payroll",
-     "$197.71M"
+     "$197.76M"
     ],
     [
      "Median Payroll",
@@ -304,7 +306,7 @@
   {
    "type": "updated",
    "label": "Last Updated:",
-   "date": "December 2, 2026",
+   "date": "December 31, 2026",
    "datetime": null
   },
   {
@@ -346,7 +348,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026-27, an average of <strong>$197.71M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
+   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026-27, an average of <strong>$197.76M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
   },
   {
    "type": "anchor",
@@ -381,20 +383,20 @@
      "color": "#0077C0"
     },
     {
-     "href": "/teams/denver-nuggets/",
-     "name": "Denver Nuggets",
-     "value": "$218.13M",
-     "bar": 98.76,
-     "sub": "Northwest Division",
-     "color": "#0E2240"
-    },
-    {
      "href": "/teams/oklahoma-city-thunder/",
      "name": "Oklahoma City Thunder",
      "value": "$217.65M",
      "bar": 98.55,
      "sub": "Northwest Division",
      "color": "#007AC1"
+    },
+    {
+     "href": "/teams/minnesota-timberwolves/",
+     "name": "Minnesota Timberwolves",
+     "value": "$215.33M",
+     "bar": 97.49,
+     "sub": "Northwest Division",
+     "color": "#0C2340"
     }
    ],
    "note": ""
@@ -406,7 +408,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026-27 at <strong>$220,861,653</strong>, ahead of Golden State Warriors, Orlando Magic, Denver Nuggets, and Oklahoma City Thunder.</p><p>Those five alone account for $1.10B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
+   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026-27 at <strong>$220,861,653</strong>, ahead of Golden State Warriors, Orlando Magic, Oklahoma City Thunder, and Minnesota Timberwolves.</p><p>Those five alone account for $1.09B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
   },
   {
    "type": "anchor",
@@ -419,20 +421,12 @@
   },
   {
    "type": "html",
-   "html": "<p>The <strong>Brooklyn Nets</strong> run the smallest payroll in the league at <strong>$160,056,358</strong>, followed by Memphis Grizzlies, Chicago Bulls, Charlotte Hornets, and LA Clippers.</p><p>Low payrolls usually mean young rosters on rookie-scale contracts and cap space saved for future signings. The gap between the highest and lowest spending team is $60.81M.</p>"
+   "html": "<p>The <strong>Memphis Grizzlies</strong> run the smallest payroll in the league at <strong>$161,792,655</strong>, followed by Brooklyn Nets, Chicago Bulls, Charlotte Hornets, and Utah Jazz.</p><p>Low payrolls usually mean young rosters on rookie-scale contracts and cap space saved for future signings. The gap between the highest and lowest spending team is $59.07M.</p>"
   },
   {
    "type": "bars",
    "title": "Lowest 5 Payrolls, 2026-27",
    "items": [
-    {
-     "href": "/teams/brooklyn-nets/",
-     "name": "Brooklyn Nets",
-     "value": "$160.06M",
-     "bar": 72.47,
-     "sub": "Atlantic Division",
-     "color": "#000000"
-    },
     {
      "href": "/teams/memphis-grizzlies/",
      "name": "Memphis Grizzlies",
@@ -442,10 +436,18 @@
      "color": "#5D76A9"
     },
     {
+     "href": "/teams/brooklyn-nets/",
+     "name": "Brooklyn Nets",
+     "value": "$164.79M",
+     "bar": 74.61,
+     "sub": "Atlantic Division",
+     "color": "#000000"
+    },
+    {
      "href": "/teams/chicago-bulls/",
      "name": "Chicago Bulls",
-     "value": "$165.77M",
-     "bar": 75.06,
+     "value": "$166.19M",
+     "bar": 75.24,
      "sub": "Central Division",
      "color": "#CE1141"
     },
@@ -458,12 +460,12 @@
      "color": "#1D1160"
     },
     {
-     "href": "/teams/los-angeles-clippers/",
-     "name": "LA Clippers",
-     "value": "$183.07M",
-     "bar": 82.89,
-     "sub": "Pacific Division",
-     "color": "#C8102E"
+     "href": "/teams/utah-jazz/",
+     "name": "Utah Jazz",
+     "value": "$183.58M",
+     "bar": 83.12,
+     "sub": "Northwest Division",
+     "color": "#002B5C"
     }
    ],
    "note": "Bars are drawn against the highest payroll in the league."

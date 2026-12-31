@@ -12,7 +12,7 @@
    "og:description": "Isaiah Jackson's salary is $7,000,000 with the Clippers in 2026-27, running to free agency in 2028, on a contract worth $21,000,000 in total.",
    "og:url": "https://nbasalaries.com/players/isaiah-jackson/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:12:57+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630543.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T21:42:08+00:00",
-     "dateModified": "2026-10-22T01:12:57+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Isaiah Jackson's salary is $7,000,000 with the Clippers in 2026-27, running to free agency in 2028, on a contract worth $21,000,000 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/isaiah-jackson/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#218 in the NBA"
+    "note": "#217 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.87%",
+    "value": "3.68%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -309,7 +309,7 @@
    "color": "#C8102E",
    "salary": "$7,000,000",
    "cap": "4.24%",
-   "payroll": "3.87%",
+   "payroll": "3.68%",
    "delta": {
     "salary": -600000,
     "cap": -0.6709907628000229,
@@ -328,16 +328,16 @@
   "players": [
    "darius-garland",
    "brandon-ingram",
+   "aaron-gordon",
    "max-strus",
-   "rui-hachimura",
-   "derrick-jones-jr",
    "keaton-wagler",
    "brook-lopez",
+   "zeke-nnaji",
    "gradey-dick",
    "bradley-beal",
-   "kris-dunn",
    "jordan-miller",
-   "yanic-konan-niederhauser"
+   "yanic-konan-niederhauser",
+   "kobe-sanders"
   ]
  },
  "leagueCarousel": {
@@ -444,8 +444,8 @@
        }
       },
       "payroll": {
-       "v": "3.87%",
-       "n": 3.8692067500456,
+       "v": "3.68%",
+       "n": 3.6803490653359,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -617,7 +617,7 @@
  },
  "salary": {
   "heading": "What Is Isaiah Jackson’s Salary at the Clippers in 2026-27?",
-  "html": "<p>Jackson earns <strong>$7m</strong> in 2026-27, ninth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It falls from <strong>$7.6m</strong> last season, because the contract pays less each year.</p><p>His career earnings come to <strong>$26.76m</strong> across six seasons. The salary is <strong>3.87%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "html": "<p>Jackson earns <strong>$7m</strong> in 2026-27, ninth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll. It falls from <strong>$7.6m</strong> last season, because the contract pays less each year.</p><p>His career earnings come to <strong>$26.76m</strong> across six seasons. The salary is <strong>3.68%</strong> of the club’s <strong>$190.20m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -669,8 +669,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.8692067500456,
-    "value": "3.87%",
+    "share": 3.6803490653359,
+    "value": "3.68%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -678,7 +678,7 @@
     }
    }
   ],
-  "copy": "<p>Jackson's <strong>$7m</strong> takes up <strong>4.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.87%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Jackson's <strong>$7m</strong> takes up <strong>4.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.68%</strong> of the Clippers' <strong>$190.20m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

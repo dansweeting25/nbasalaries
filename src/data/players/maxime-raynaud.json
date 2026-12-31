@@ -12,7 +12,7 @@
    "og:description": "See Maxime Raynaud's $2,150,918 salary at the Sacramento Kings for 2026-27, running to free agency in 2028, plus the $5,949,689 contract behind it.",
    "og:url": "https://nbasalaries.com/players/maxime-raynaud/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:11:16+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642875.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:50:21+00:00",
-     "dateModified": "2026-12-02T00:11:16+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Maxime Raynaud's $2,150,918 salary at the Sacramento Kings for 2026-27, running to free agency in 2028, plus the $5,949,689 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/maxime-raynaud/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#417 in the NBA"
+    "note": "#415 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.10%",
+    "value": "1.12%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#13 within Sacramento Kings"
+    "note": "#12 within Sacramento Kings"
    },
    {
     "label": "Career base pay",
@@ -249,7 +249,7 @@
    "color": "#5A2D81",
    "salary": "$2,150,918",
    "cap": "1.30%",
-   "payroll": "1.10%",
+   "payroll": "1.12%",
    "delta": {
     "salary": 878048,
     "cap": 0.48081390789338796,
@@ -274,10 +274,10 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
-   "daeqwon-plowden"
+   "daeqwon-plowden",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "1.10%",
-       "n": 1.1042016562034,
+       "v": "1.12%",
+       "n": 1.1164655284174,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "How Much Is Maxime Raynaud’s Salary in 2026-27?",
-  "html": "<p>Raynaud earns <strong>$2.15m</strong> in 2026-27, thirteenth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the second year of his rookie contract. It rises from <strong>$1.27m</strong> last season.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, both at Sacramento. The salary is <strong>1.1%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>Raynaud earns <strong>$2.15m</strong> in 2026-27, twelfth at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the second year of his rookie contract. It rises from <strong>$1.27m</strong> last season.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, both at Sacramento. The salary is <strong>1.12%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.1042016562034,
-    "value": "1.10%",
+    "share": 1.1164655284174,
+    "value": "1.12%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Raynaud's <strong>$2.15m</strong> takes up <strong>1.3%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.1%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Raynaud's <strong>$2.15m</strong> takes up <strong>1.3%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.12%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

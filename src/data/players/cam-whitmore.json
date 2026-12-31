@@ -12,7 +12,7 @@
    "og:description": "Cam Whitmore earns a $678,882 salary on a two-way contract with the Denver Nuggets in 2026-27. See his full contract history and career earnings.",
    "og:url": "https://nbasalaries.com/players/cam-whitmore/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-12T02:19:28+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641715.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-10-11T23:29:25+00:00",
-     "dateModified": "2026-10-12T02:19:28+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Cam Whitmore earns a $678,882 salary on a two-way contract with the Denver Nuggets in 2026-27. See his full contract history and career earnings.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/cam-whitmore/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#439 in the NBA"
+    "note": "#438 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.31%",
+    "value": "0.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#0E2240",
    "salary": "$678,882",
    "cap": "0.41%",
-   "payroll": "0.31%",
+   "payroll": "0.33%",
    "delta": {
     "salary": -2860878,
     "cap": -1.8773880705240438,
@@ -298,14 +298,14 @@
   "players": [
    "nikola-jokic",
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
    "tyus-jones",
-   "demar-derozan",
    "marvin-bagley-iii",
    "daron-holmes-ii"
   ]
@@ -381,8 +381,8 @@
        }
       },
       "payroll": {
-       "v": "0.31%",
-       "n": 0.31218633385725,
+       "v": "0.33%",
+       "n": 0.32999108329661,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -521,7 +521,7 @@
  },
  "salary": {
   "heading": "What Is Cam Whitmore’s Salary in 2026-27?",
-  "html": "<p>Whitmore earns <strong>$679k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/denver-nuggets/\">Denver</a>. Cleveland, which waived him in August, still owes him the <strong>$5.46m</strong> he was due this season, spread over three years.</p><p>His career earnings come to <strong>$10.82m</strong> across four seasons. Two-way contracts sit outside the salary cap, so his salary is not counted in the Nuggets’ <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Whitmore earns <strong>$679k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/denver-nuggets/\">Denver</a>. Cleveland, which waived him in August, still owes him the <strong>$5.46m</strong> he was due this season, spread over three years.</p><p>His career earnings come to <strong>$10.82m</strong> across four seasons. Two-way contracts sit outside the salary cap, so his salary is not counted in the Nuggets’ <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -573,8 +573,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.31218633385725,
-    "value": "0.31%",
+    "share": 0.32999108329661,
+    "value": "0.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -582,7 +582,7 @@
     }
    }
   ],
-  "copy": "<p>Whitmore's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Nuggets' <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Whitmore's <strong>$679k</strong> takes up <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Nuggets' <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

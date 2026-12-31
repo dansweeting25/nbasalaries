@@ -12,7 +12,7 @@
    "og:description": "Robert Williams III's salary is $14,000,000 at the Trail Blazers for 2026-27, on a Veteran Extension contract with 2027-28 also under contract.",
    "og:url": "https://nbasalaries.com/players/robert-williams-iii/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:40:16+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629057.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:38:26+00:00",
-     "dateModified": "2026-09-21T22:40:16+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Robert Williams III's salary is $14,000,000 at the Trail Blazers for 2026-27, on a Veteran Extension contract with 2027-28 also under contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/robert-williams-iii/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#134 in the NBA"
+    "note": "#133 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "7.30%",
+    "value": "7.24%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -354,7 +354,7 @@
    "color": "#E03A3E",
    "salary": "$14,000,000",
    "cap": "8.49%",
-   "payroll": "7.30%",
+   "payroll": "7.24%",
    "delta": {
     "salary": 714287,
     "cap": -0.10413856712041003,
@@ -456,8 +456,8 @@
        }
       },
       "payroll": {
-       "v": "7.30%",
-       "n": 7.2983324389488,
+       "v": "7.24%",
+       "n": 7.2409434430027,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -785,7 +785,7 @@
  },
  "salary": {
   "heading": "What Is Robert Williams III’s Salary at Portland in 2026-27?",
-  "html": "<p>Williams earns <strong>$14m</strong> in 2026-27, fifth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the first year of a three-year extension. It rises from <strong>$13.29m</strong> last season.</p><p>His career earnings come to <strong>$71.51m</strong> across nine seasons. The salary is <strong>7.30%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Williams earns <strong>$14m</strong> in 2026-27, fifth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the first year of a three-year extension. It rises from <strong>$13.29m</strong> last season.</p><p>His career earnings come to <strong>$71.51m</strong> across nine seasons. The salary is <strong>7.24%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -837,8 +837,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 7.2983324389488,
-    "value": "7.30%",
+    "share": 7.2409434430027,
+    "value": "7.24%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -846,7 +846,7 @@
     }
    }
   ],
-  "copy": "<p>Williams's <strong>$14m</strong> takes up <strong>8.49%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.30%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Williams's <strong>$14m</strong> takes up <strong>8.49%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.24%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

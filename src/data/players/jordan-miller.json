@@ -12,7 +12,7 @@
    "og:description": "See Jordan Miller's $5,300,000 salary at the LA Clippers for 2026-27, running to free agency in 2029, plus the $15,300,000 contract behind it.",
    "og:url": "https://nbasalaries.com/players/jordan-miller/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:14:58+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641757.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T21:44:38+00:00",
-     "dateModified": "2026-10-22T01:14:58+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Jordan Miller's $5,300,000 salary at the LA Clippers for 2026-27, running to free agency in 2029, plus the $15,300,000 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jordan-miller/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#260 in the NBA"
+    "note": "#259 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.93%",
+    "value": "2.79%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#12 within LA Clippers"
+    "note": "#11 within LA Clippers"
    },
    {
     "label": "Career base pay",
@@ -249,7 +249,7 @@
    "color": "#C8102E",
    "salary": "$5,300,000",
    "cap": "3.21%",
-   "payroll": "2.93%",
+   "payroll": "2.79%",
    "delta": {
     "salary": null,
     "cap": null,
@@ -268,16 +268,16 @@
   "players": [
    "darius-garland",
    "brandon-ingram",
+   "aaron-gordon",
    "max-strus",
-   "rui-hachimura",
-   "derrick-jones-jr",
    "keaton-wagler",
    "brook-lopez",
+   "zeke-nnaji",
    "gradey-dick",
    "isaiah-jackson",
    "bradley-beal",
-   "kris-dunn",
-   "yanic-konan-niederhauser"
+   "yanic-konan-niederhauser",
+   "kobe-sanders"
   ]
  },
  "leagueCarousel": {
@@ -351,8 +351,8 @@
        }
       },
       "payroll": {
-       "v": "2.93%",
-       "n": 2.929542253606,
+       "v": "2.79%",
+       "n": 2.7865500066115,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -425,7 +425,7 @@
  },
  "salary": {
   "heading": "How Much Is Jordan Miller’s Salary at the Clippers?",
-  "html": "<p>Miller earns <strong>$5.3m</strong> in 2026-27, twelfth on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the first year of a new contract.</p><p>His published career earnings come to <strong>$6.35m</strong>, most of which arrives this season. The salary is <strong>2.93%</strong> of the club’s <strong>$180.92m</strong> payroll.</p>",
+  "html": "<p>Miller earns <strong>$5.3m</strong> in 2026-27, eleventh on the <a href=\"/teams/los-angeles-clippers/\">Clippers</a> payroll and the first year of a new contract.</p><p>His published career earnings come to <strong>$6.35m</strong>, most of which arrives this season. The salary is <strong>2.79%</strong> of the club’s <strong>$190.20m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -477,8 +477,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.929542253606,
-    "value": "2.93%",
+    "share": 2.7865500066115,
+    "value": "2.79%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -486,7 +486,7 @@
     }
    }
   ],
-  "copy": "<p>Miller's <strong>$5.3m</strong> takes up <strong>3.21%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.93%</strong> of the Clippers' <strong>$180.92m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Miller's <strong>$5.3m</strong> takes up <strong>3.21%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.79%</strong> of the Clippers' <strong>$190.20m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

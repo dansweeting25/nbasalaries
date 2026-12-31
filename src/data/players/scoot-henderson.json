@@ -12,7 +12,7 @@
    "og:description": "Scoot Henderson earns a $13,585,523 salary at the Trail Blazers in 2026-27, due for free agency in 2027. The full deal is worth $44,363,603.",
    "og:url": "https://nbasalaries.com/players/scoot-henderson/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:40:30+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630703.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:38:28+00:00",
-     "dateModified": "2026-09-21T22:40:30+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Scoot Henderson earns a $13,585,523 salary at the Trail Blazers in 2026-27, due for free agency in 2027. The full deal is worth $44,363,603.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/scoot-henderson/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#139 in the NBA"
+    "note": "#138 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "7.08%",
+    "value": "7.03%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#E03A3E",
    "salary": "$13,585,523",
    "cap": "8.24%",
-   "payroll": "7.08%",
+   "payroll": "7.03%",
    "delta": {
     "salary": 2837483,
     "cap": 1.2855493710657928,
@@ -480,8 +480,8 @@
        }
       },
       "payroll": {
-       "v": "7.08%",
-       "n": 7.0822616579275,
+       "v": "7.03%",
+       "n": 7.0265716919009,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -497,7 +497,7 @@
  },
  "salary": {
   "heading": "How Much Is Scoot Henderson Paid in 2026-27?",
-  "html": "<p>Henderson earns <strong>$13.59m</strong> in 2026-27, sixth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the last year of his rookie contract. It rises from <strong>$10.75m</strong> last season.</p><p>His career earnings come to <strong>$44.36m</strong> across four seasons, all at Portland. The salary is <strong>7.08%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Henderson earns <strong>$13.59m</strong> in 2026-27, sixth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the last year of his rookie contract. It rises from <strong>$10.75m</strong> last season.</p><p>His career earnings come to <strong>$44.36m</strong> across four seasons, all at Portland. The salary is <strong>7.03%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -549,8 +549,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 7.0822616579275,
-    "value": "7.08%",
+    "share": 7.0265716919009,
+    "value": "7.03%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -558,7 +558,7 @@
     }
    }
   ],
-  "copy": "<p>Henderson's <strong>$13.59m</strong> takes up <strong>8.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.08%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Henderson's <strong>$13.59m</strong> takes up <strong>8.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.03%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

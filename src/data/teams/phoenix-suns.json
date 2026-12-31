@@ -1,18 +1,18 @@
 {
  "slug": "phoenix-suns",
  "meta": {
-  "title": "Phoenix Suns Salaries 2026-27, $190.6M Squad Spending",
-  "description": "The Phoenix Suns rank twenty-second in the NBA for payroll for 2026-27 at $190,579,034. See all Phoenix Suns salaries, led by Devin Booker on $57,078,728.",
+  "title": "Phoenix Suns Salaries 2026-27, $187.1M Squad Spending",
+  "description": "The Phoenix Suns rank twenty-third in the NBA for payroll for 2026-27 at $187,112,939. See all Phoenix Suns salaries, led by Devin Booker on $57,078,728.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/teams/phoenix-suns/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Phoenix Suns Salaries 2026-27, $190.6M Squad Spending",
-   "og:description": "The Phoenix Suns rank twenty-second in the NBA for payroll for 2026-27 at $190,579,034. See all Phoenix Suns salaries, led by Devin Booker on $57,078,728.",
+   "og:title": "Phoenix Suns Salaries 2026-27, $187.1M Squad Spending",
+   "og:description": "The Phoenix Suns rank twenty-third in the NBA for payroll for 2026-27 at $187,112,939. See all Phoenix Suns salaries, led by Devin Booker on $57,078,728.",
    "og:url": "https://nbasalaries.com/teams/phoenix-suns/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-11T23:05:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/phoenix-suns-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/teams/phoenix-suns/",
      "url": "https://nbasalaries.com/teams/phoenix-suns/",
-     "name": "Phoenix Suns Salaries 2026-27, $190.6M Squad Spending",
+     "name": "Phoenix Suns Salaries 2026-27, $187.1M Squad Spending",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/phoenix-suns-logo.png",
      "datePublished": "2026-09-14T04:53:43+00:00",
-     "dateModified": "2026-10-11T23:05:34+00:00",
-     "description": "The Phoenix Suns rank twenty-second in the NBA for payroll for 2026-27 at $190,579,034. See all Phoenix Suns salaries, led by Devin Booker on $57,078,728.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "The Phoenix Suns rank twenty-third in the NBA for payroll for 2026-27 at $187,112,939. See all Phoenix Suns salaries, led by Devin Booker on $57,078,728.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/phoenix-suns/#breadcrumb"
      },
@@ -154,6 +154,12 @@
       },
       {
        "@type": "Person",
+       "@id": "https://nbasalaries.com/players/dejounte-murray/#player",
+       "name": "Dejounte Murray",
+       "url": "https://nbasalaries.com/players/dejounte-murray/"
+      },
+      {
+       "@type": "Person",
        "@id": "https://nbasalaries.com/players/devin-booker/#player",
        "name": "Devin Booker",
        "url": "https://nbasalaries.com/players/devin-booker/"
@@ -175,12 +181,6 @@
        "@id": "https://nbasalaries.com/players/duop-reath/#player",
        "name": "Duop Reath",
        "url": "https://nbasalaries.com/players/duop-reath/"
-      },
-      {
-       "@type": "Person",
-       "@id": "https://nbasalaries.com/players/jalen-green/#player",
-       "name": "Jalen Green",
-       "url": "https://nbasalaries.com/players/jalen-green/"
       },
       {
        "@type": "Person",
@@ -263,34 +263,34 @@
  "stats": [
   {
    "label": "Active cap payroll",
-   "value": "$190.58M",
-   "note": "#22 of 30 NBA teams"
+   "value": "$187.11M",
+   "note": "#23 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
-   "value": "$213.78M",
+   "value": "$210.31M",
    "note": "vs. 2025-26",
    "change": {
-    "text": "+$26.91M",
+    "text": "+$23.44M",
     "dir": "up"
    }
   },
   {
    "label": "Share of salary cap",
-   "value": "129.59%",
+   "value": "127.49%",
    "note": "vs. 2025-26",
    "change": {
-    "text": "+8.76 pp",
+    "text": "+6.66 pp",
     "dir": "up"
    }
   },
   {
    "label": "Top-three salary share",
-   "value": "60.95%",
+   "value": "60.23%",
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-10-21. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "How Has the Suns’ Payroll Changed Over Time?",
   "intro": "<p>Track Phoenix Suns payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -333,7 +333,7 @@
    },
    {
     "season": "2026-27",
-    "payroll": 213776085,
+    "payroll": 210309990,
     "cap": 164961000,
     "tax": 200428000,
     "cash": null,
@@ -373,7 +373,7 @@
    [
     "2026-27",
     {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -383,10 +383,10 @@
  },
  "roster": {
   "heading": "Phoenix Suns Salaries by Player in 2026-27",
-  "intro": "<p>Phoenix Suns have 14 standard contracts in this snapshot, with $190.58M in active cap charges. Devin Booker carries the largest cap hit at $57.08M.</p>",
+  "intro": "<p>Phoenix Suns have 14 standard contracts in this snapshot, with $187.11M in active cap charges. Devin Booker carries the largest cap hit at $57.08M.</p>",
   "players": [
    "devin-booker",
-   "jalen-green",
+   "dejounte-murray",
    "miles-bridges",
    "dillon-brooks",
    "mark-williams",
@@ -461,21 +461,21 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
+    "value": "$196.40M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "los-angeles-clippers",
-    "value": "$183.07M",
+    "value": "$192.35M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "−$7.05M",
-     "dir": "down",
+     "text": "+$2.23M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    }
@@ -483,43 +483,43 @@
  },
  "cap": {
   "heading": "Where Do the Suns Sit Against the Salary Cap?",
-  "prose": "<p>Phoenix Suns salaries for 2026-27 add up to a cap payroll of <strong>$213.78 million</strong>, putting the club <strong>$48.82 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$23.20 million</strong> in dead cap on top of a standard roster of <strong>$190.58 million</strong>.</p><p>Devin Booker leads the roster on <strong>$57.08 million</strong>, with Jalen Green at <strong>$36.00 million</strong> and Miles Bridges at <strong>$22.83 million</strong>, roughly <strong>60.8%</strong> of the roster total. Tax salary is <strong>$13.35 million</strong> above the <strong>$200.43 million</strong> luxury-tax line and apron salary is <strong>$4.76 million</strong> over the <strong>$209.02 million</strong> first apron, <strong>$7.91 million</strong> short of the <strong>$221.69 million</strong> second apron.</p>",
-  "intro": "<p>The Phoenix Suns standard roster accounts for $190.58M. Add $23.20M in dead cap to reach $213.78M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "prose": "<p>Phoenix Suns salaries for 2026-27 add up to a cap payroll of <strong>$210.31 million</strong>, putting the club <strong>$45.35 million</strong> above the <strong>$164.96 million</strong> salary cap. That figure includes <strong>$23.20 million</strong> in dead cap on top of a standard roster of <strong>$187.11 million</strong>.</p><p>Devin Booker is the largest salary at <strong>$57.08 million</strong>, followed by Dejounte Murray on <strong>$32.79 million</strong> and Miles Bridges on <strong>$22.83 million</strong>, about <strong>60.2%</strong> of the roster total between them. Tax salary is <strong>$9.88 million</strong> above the <strong>$200.43 million</strong> luxury-tax line and apron salary is <strong>$1.29 million</strong> over the <strong>$209.02 million</strong> first apron, <strong>$11.38 million</strong> short of the <strong>$221.69 million</strong> second apron.</p>",
+  "intro": "<p>The Phoenix Suns standard roster accounts for $187.11M. Add $23.20M in dead cap to reach $210.31M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
     "label": "Salary Cap",
     "value": "$164.96M",
     "fill": 100,
-    "status": "$48.82M above",
+    "status": "$45.35M above",
     "basis": "Using cap payroll before holds"
    },
    {
     "label": "Luxury-Tax Line",
     "value": "$200.43M",
     "fill": 100,
-    "status": "$13.35M above",
+    "status": "$9.88M above",
     "basis": "Using tax salary"
    },
    {
     "label": "First Apron",
     "value": "$209.02M",
     "fill": 100,
-    "status": "$4.76M above",
+    "status": "$1.29M above",
     "basis": "Using apron salary"
    },
    {
     "label": "Second Apron",
     "value": "$221.69M",
-    "fill": 96.431928493455,
-    "status": "$7.91M below",
+    "fill": 94.868412980522,
+    "status": "$11.38M below",
     "basis": "Using apron salary"
    }
   ],
   "tax": {
    "heading": "Estimated Luxury-Tax Bill",
-   "bill": "$44.61M",
+   "bill": "$30.60M",
    "rate": "Repeater rates",
-   "text": "<p>Based on $213,776,085 in tax salary, $13,348,085 above the tax line. This is an estimate, not the final season-end assessment.</p>",
+   "text": "<p>Based on $210,309,990 in tax salary, $9,881,990 above the tax line. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
      "2022-23",
@@ -547,14 +547,9 @@
      "$18,192,000"
     ],
     [
-     "$6.06M–$12.13M above tax",
+     "$6.06M–$9.88M above tax",
      "$3.25 per $1",
-     "$19,708,000"
-    ],
-    [
-     "$12.13M–$13.35M above tax",
-     "$5.50 per $1",
-     "$6,710,468"
+     "$12,408,468"
     ]
    ]
   },
@@ -572,11 +567,11 @@
     "html": "<p>Phoenix reached the NBA Finals in 1976, 1993 and 2021.</p>"
    }
   ],
-  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $172.33M to $214.37M. The current roster puts 60.95% of active cap payroll into its three largest contracts.</p>"
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $172.33M to $214.37M. The current roster puts 60.23% of active cap payroll into its three largest contracts.</p>"
  },
  "contracts": {
   "heading": "Phoenix Suns’ Contracts Beyond 2026-27",
-  "prose": "<p>Phoenix Suns’ contracts beyond 2026-27 are led by Booker. His designated veteran extension, worth <strong>$220.44 million</strong>, ends in 2027-28, and a further <strong>$132.59 million</strong> maximum extension then takes him to <strong>2029-30</strong>, with a player option in the final year. Jalen Green’s rookie extension, worth <strong>$105.33 million</strong>, ends in 2027-28.</p><p>Two deals come off after this season, those of Miles Bridges and Jamaree Bouyea. Dillon Brooks signed a <strong>$73.00 million</strong> extension in August that also runs to 2029-30, as do the deals of Collin Gillespie, Jordan Goodwin and Koa Peat, and Oso Ighodaro’s new extension runs a season beyond that.</p><p>For each player’s 2026-27 figure, see the full list of Phoenix Suns salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>Phoenix Suns’ contracts beyond 2026-27 are led by Booker. His designated veteran extension, worth <strong>$220.44 million</strong>, ends in 2027-28, and a further <strong>$132.59 million</strong> maximum extension then takes him to <strong>2029-30</strong>, with a player option in the final year. Dejounte Murray’s extension, worth <strong>$114.24 million</strong>, came over from New Orleans in the December trade for Jalen Green and ends in 2027-28.</p><p>Two deals come off after this season, those of Miles Bridges and Jamaree Bouyea. Dillon Brooks signed a <strong>$73.00 million</strong> extension in August that also runs to 2029-30, as do the deals of Collin Gillespie, Jordan Goodwin and Koa Peat, and Oso Ighodaro’s new extension runs a season beyond that.</p><p>For each player’s 2026-27 figure, see the full list of Phoenix Suns salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -647,36 +642,6 @@
        "Protected salary: $67,914,000"
       ]
      },
-     null,
-     null
-    ]
-   },
-   {
-    "slug": "jalen-green",
-    "name": "Jalen Green",
-    "pos": "SG",
-    "cells": [
-     {
-      "kind": "ng",
-      "value": "$36.25M",
-      "badge": "",
-      "detail": [
-       "$36,251,166 scheduled cap charge.",
-       "Protected salary: $36,000,000"
-      ]
-     },
-     {
-      "kind": "po",
-      "value": "$36.00M",
-      "badge": "PO",
-      "detail": [
-       "$36,000,000 scheduled cap charge.",
-       "Player option.",
-       "Protected salary: $36,000,000"
-      ]
-     },
-     null,
-     null,
      null,
      null
     ]
@@ -1122,6 +1087,36 @@
      null,
      null
     ]
+   },
+   {
+    "slug": "dejounte-murray",
+    "name": "Dejounte Murray",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$32.79M",
+      "badge": "",
+      "detail": [
+       "$32,785,071 scheduled cap charge.",
+       "Protected salary: $28,767,536"
+      ]
+     },
+     {
+      "kind": "po",
+      "value": "$30.75M",
+      "badge": "PO",
+      "detail": [
+       "$30,751,504 scheduled cap charge.",
+       "Player option.",
+       "Protected salary: $30,751,504"
+      ]
+     },
+     null,
+     null,
+     null,
+     null
+    ]
    }
   ],
   "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
@@ -1132,16 +1127,12 @@
   "seasons": [
    {
     "season": "2027-28",
-    "value": "$176.21M",
-    "rank": "#21 of 30",
+    "value": "$170.96M",
+    "rank": "#20 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
       "$232.70M"
-     ],
-     [
-      "new-york-knicks",
-      "$221.29M"
      ],
      [
       "cleveland-cavaliers",
@@ -1154,6 +1145,10 @@
      [
       "indiana-pacers",
       "$211.51M"
+     ],
+     [
+      "new-york-knicks",
+      "$209.38M"
      ],
      [
       "philadelphia-76ers",
@@ -1188,10 +1183,6 @@
       "$190.27M"
      ],
      [
-      "denver-nuggets",
-      "$189.98M"
-     ],
-     [
       "washington-wizards",
       "$189.86M"
      ],
@@ -1213,11 +1204,19 @@
      ],
      [
       "new-orleans-pelicans",
-      "$180.35M"
+      "$172.28M"
      ],
      [
       "phoenix-suns",
-      "$176.21M"
+      "$170.96M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$165.17M"
+     ],
+     [
+      "denver-nuggets",
+      "$161.98M"
      ],
      [
       "chicago-bulls",
@@ -1228,12 +1227,12 @@
       "$138.77M"
      ],
      [
-      "los-angeles-clippers",
-      "$137.16M"
-     ],
-     [
       "golden-state-warriors",
       "$135.55M"
+     ],
+     [
+      "brooklyn-nets",
+      "$131.83M"
      ],
      [
       "charlotte-hornets",
@@ -1244,16 +1243,12 @@
       "$123.54M"
      ],
      [
-      "brooklyn-nets",
-      "$118.83M"
-     ],
-     [
       "memphis-grizzlies",
       "$108.25M"
      ],
      [
       "milwaukee-bucks",
-      "$90.82M"
+      "$74.42M"
      ]
     ]
    },
@@ -1273,6 +1268,10 @@
      [
       "philadelphia-76ers",
       "$208.57M"
+     ],
+     [
+      "new-york-knicks",
+      "$197.76M"
      ],
      [
       "orlando-magic",
@@ -1307,10 +1306,6 @@
       "$158.76M"
      ],
      [
-      "new-york-knicks",
-      "$144.73M"
-     ],
-     [
       "phoenix-suns",
       "$144.18M"
      ],
@@ -1321,10 +1316,6 @@
      [
       "houston-rockets",
       "$123.30M"
-     ],
-     [
-      "denver-nuggets",
-      "$122.32M"
      ],
      [
       "miami-heat",
@@ -1339,10 +1330,6 @@
       "$94.46M"
      ],
      [
-      "new-orleans-pelicans",
-      "$90.64M"
-     ],
-     [
       "dallas-mavericks",
       "$89.41M"
      ],
@@ -1351,12 +1338,20 @@
       "$88.44M"
      ],
      [
-      "milwaukee-bucks",
-      "$84.93M"
+      "denver-nuggets",
+      "$85.22M"
      ],
      [
       "charlotte-hornets",
       "$84.58M"
+     ],
+     [
+      "brooklyn-nets",
+      "$77.41M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$68.53M"
      ],
      [
       "chicago-bulls",
@@ -1367,8 +1362,12 @@
       "$66.74M"
      ],
      [
-      "brooklyn-nets",
-      "$46.41M"
+      "los-angeles-clippers",
+      "$63.76M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$59.64M"
      ],
      [
       "sacramento-kings",
@@ -1377,10 +1376,6 @@
      [
       "memphis-grizzlies",
       "$36.88M"
-     ],
-     [
-      "los-angeles-clippers",
-      "$26.67M"
      ]
     ]
    },
@@ -1426,6 +1421,10 @@
       "$121.84M"
      ],
      [
+      "new-york-knicks",
+      "$108.09M"
+     ],
+     [
       "utah-jazz",
       "$102.82M"
      ],
@@ -1450,14 +1449,6 @@
       "$57.02M"
      ],
      [
-      "new-york-knicks",
-      "$51.12M"
-     ],
-     [
-      "milwaukee-bucks",
-      "$49.02M"
-     ],
-     [
       "portland-trail-blazers",
       "$47.33M"
      ],
@@ -1472,6 +1463,10 @@
      [
       "new-orleans-pelicans",
       "$41.09M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$33.02M"
      ],
      [
       "miami-heat",
@@ -1515,7 +1510,7 @@
  },
  "peers": {
   "heading": "How Do the Suns Rank Against NBA Payrolls?",
-  "intro": "<p>Phoenix Suns rank #7 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
+  "intro": "<p>Phoenix Suns rank #6 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1548,16 +1543,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "bar": 98.76,
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "bar": 98.55,
@@ -1579,10 +1564,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
-    "bar": 96.79,
+    "value": "$210.31M",
+    "bar": 95.22,
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1594,6 +1579,26 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$208.84M",
+    "bar": 94.56,
+    "change": {
+     "text": "+$21.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$207.89M",
+    "bar": 94.13,
+    "change": {
+     "text": "+$20.98M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1613,16 +1618,6 @@
     "bar": 93.55,
     "change": {
      "text": "+$20.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "indiana-pacers",
-    "value": "$206.30M",
-    "bar": 93.41,
-    "change": {
-     "text": "+$19.39M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1689,20 +1684,20 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
-    "bar": 89.71,
+    "value": "$196.40M",
+    "bar": 88.92,
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
-    "value": "$196.67M",
-    "bar": 89.05,
+    "value": "$195.10M",
+    "bar": 88.33,
     "change": {
-     "text": "+$9.07M",
+     "text": "+$7.49M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1729,10 +1724,20 @@
    },
    {
     "slug": "portland-trail-blazers",
-    "value": "$192.09M",
-    "bar": 86.97,
+    "value": "$193.61M",
+    "bar": 87.66,
     "change": {
-     "text": "+$4.90M",
+     "text": "+$6.42M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$192.35M",
+    "bar": 87.09,
+    "change": {
+     "text": "+$2.23M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1768,16 +1773,6 @@
     }
    },
    {
-    "slug": "los-angeles-clippers",
-    "value": "$183.07M",
-    "bar": 82.89,
-    "change": {
-     "text": "−$7.05M",
-     "dir": "down",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
     "bar": 77.3,
@@ -1789,11 +1784,21 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
-    "bar": 75.06,
+    "value": "$166.19M",
+    "bar": 75.24,
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$164.79M",
+    "bar": 74.61,
+    "change": {
+     "text": "+$14.04M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1803,16 +1808,6 @@
     "bar": 73.26,
     "change": {
      "text": "+$3.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "brooklyn-nets",
-    "value": "$160.06M",
-    "bar": 72.47,
-    "change": {
-     "text": "+$9.30M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1853,16 +1848,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "label": "2026-27 Cap Payroll",
@@ -1881,6 +1866,16 @@
      "dir": "up",
      "title": "vs 2025-26"
     }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$210.31M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$23.44M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
    }
   ]
  },
@@ -1893,11 +1888,11 @@
    },
    {
     "q": "What Is the Phoenix Suns Payroll?",
-    "a": "<p>The active roster cap payroll is $190,579,034 for 2026-27 in the 2026-10-21 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $187,112,939 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",
-    "a": "<p>Standard-roster cap charges equal 115.53% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+    "a": "<p>Standard-roster cap charges equal 113.43% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
    },
    {
     "q": "Are Future Contract Totals Fully Guaranteed?",

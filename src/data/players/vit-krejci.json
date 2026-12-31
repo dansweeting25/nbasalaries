@@ -12,7 +12,7 @@
    "og:description": "What is Vít Krejčí's salary? He earns $2,667,944 at the Portland Trail Blazers in 2026-27, with a team option for 2027-28, on a $10,185,213 contract.",
    "og:url": "https://nbasalaries.com/players/vit-krejci/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:42:30+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630249.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:40:49+00:00",
-     "dateModified": "2026-09-21T22:42:30+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "What is Vít Krejčí's salary? He earns $2,667,944 at the Portland Trail Blazers in 2026-27, with a team option for 2027-28, on a $10,185,213 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/vit-krejci/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#368 in the NBA"
+    "note": "#365 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.39%",
+    "value": "1.38%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#E03A3E",
    "salary": "$2,667,944",
    "cap": "1.62%",
-   "payroll": "1.39%",
+   "payroll": "1.38%",
    "delta": {
     "salary": 318366,
     "cap": 0.09800113684873324,
@@ -462,8 +462,8 @@
        }
       },
       "payroll": {
-       "v": "1.39%",
-       "n": 1.3908244457499,
+       "v": "1.38%",
+       "n": 1.3798879723642,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "How Much Are the Trail Blazers Paying Vít Krejčí in 2026-27?",
-  "html": "<p>Krejčí earns <strong>$2.67m</strong> in 2026-27, twelfth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of a four-year contract. It rises from <strong>$2.35m</strong> last season.</p><p>His published career earnings come to <strong>$9.67m</strong> across six seasons. The salary is <strong>1.39%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Krejčí earns <strong>$2.67m</strong> in 2026-27, twelfth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of a four-year contract. It rises from <strong>$2.35m</strong> last season.</p><p>His published career earnings come to <strong>$9.67m</strong> across six seasons. The salary is <strong>1.38%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.3908244457499,
-    "value": "1.39%",
+    "share": 1.3798879723642,
+    "value": "1.38%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Krejčí's <strong>$2.67m</strong> takes up <strong>1.62%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.39%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Krejčí's <strong>$2.67m</strong> takes up <strong>1.62%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.38%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

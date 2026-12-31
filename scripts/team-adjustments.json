@@ -1,0 +1,22 @@
+{
+  "_about": "Used by scripts/refresh.mjs. snapshot: the day every roster was last checked against its source. tax and apron: what a team's tax salary and apron salary add to its cap payroll (rookie-minimum tax charges; unlikely bonuses and similar). Update them when a player who carries one is traded.",
+  "_snapshot": "2026-12-31",
+  "atlanta-hawks": { "tax": 0, "apron": 1196262 },
+  "brooklyn-nets": { "tax": 0, "apron": 4250000 },
+  "charlotte-hornets": { "tax": 0, "apron": 500000 },
+  "chicago-bulls": { "tax": 0, "apron": 2315117 },
+  "dallas-mavericks": { "tax": 264305, "apron": 1608890 },
+  "denver-nuggets": { "tax": 1091658, "apron": 5029158 },
+  "golden-state-warriors": { "tax": 0, "apron": 500000 },
+  "indiana-pacers": { "tax": 0, "apron": 480000 },
+  "los-angeles-clippers": { "tax": 0, "apron": 1680000 },
+  "memphis-grizzlies": { "tax": 0, "apron": 2350000 },
+  "milwaukee-bucks": { "tax": 0, "apron": 4775000 },
+  "minnesota-timberwolves": { "tax": 0, "apron": 1750000 },
+  "new-orleans-pelicans": { "tax": 0, "apron": 232804 },
+  "oklahoma-city-thunder": { "tax": 0, "apron": 500000 },
+  "orlando-magic": { "tax": 0, "apron": 1324430 },
+  "sacramento-kings": { "tax": 0, "apron": 3850000 },
+  "san-antonio-spurs": { "tax": 0, "apron": 2700000 },
+  "toronto-raptors": { "tax": 264305, "apron": 6862514 }
+}

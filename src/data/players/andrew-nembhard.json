@@ -12,7 +12,7 @@
    "og:description": "Andrew Nembhard is paid a salary of $19,550,160 by the Indiana Pacers in 2026-27, fully guaranteed, as part of a contract worth $58,650,480.",
    "og:url": "https://nbasalaries.com/players/andrew-nembhard/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629614.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:46:17+00:00",
-     "dateModified": "2026-09-21T20:34:20+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Andrew Nembhard is paid a salary of $19,550,160 by the Indiana Pacers in 2026-27, fully guaranteed, as part of a contract worth $58,650,480.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/andrew-nembhard/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "9.48%",
+    "value": "9.40%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#002D62",
    "salary": "$19,550,160",
    "cap": "11.85%",
-   "payroll": "9.48%",
+   "payroll": "9.40%",
    "delta": {
     "salary": 1448160,
     "cap": 0.14601534578248554,
@@ -429,8 +429,8 @@
        }
       },
       "payroll": {
-       "v": "9.48%",
-       "n": 9.4765711364697,
+       "v": "9.40%",
+       "n": 9.4040592975201,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "How Much Is Andrew Nembhard’s Salary at Indiana?",
-  "html": "<p>Nembhard earns <strong>$19.55m</strong> in 2026-27, level with Zubac as the third largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$18.1m</strong> last season.</p><p>His career earnings come to <strong>$44.05m</strong> across five seasons, all at Indiana. The salary is <strong>9.48%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Nembhard earns <strong>$19.55m</strong> in 2026-27, level with Zubac as the third largest salary on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$18.1m</strong> last season.</p><p>His career earnings come to <strong>$44.05m</strong> across five seasons, all at Indiana. The salary is <strong>9.40%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 9.4765711364697,
-    "value": "9.48%",
+    "share": 9.4040592975201,
+    "value": "9.40%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Nembhard's <strong>$19.55m</strong> takes up <strong>11.85%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.48%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Nembhard's <strong>$19.55m</strong> takes up <strong>11.85%</strong> of the <strong>$164.96m</strong> salary cap and <strong>9.40%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "Danny Wolf takes a $2,941,440 salary from the Nets this season, running to free agency in 2029. His current deal is worth $14,384,200 over its full term.",
    "og:url": "https://nbasalaries.com/players/danny-wolf/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:02:18+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642874.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:00:37+00:00",
-     "dateModified": "2026-12-01T23:02:18+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Danny Wolf takes a $2,941,440 salary from the Nets this season, running to free agency in 2029. His current deal is worth $14,384,200 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/danny-wolf/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#350 in the NBA"
+    "note": "#347 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.84%",
+    "value": "1.78%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -249,7 +249,7 @@
    "color": "#000000",
    "salary": "$2,941,440",
    "cap": "1.78%",
-   "payroll": "1.84%",
+   "payroll": "1.78%",
    "delta": {
     "salary": 140160,
     "cap": -0.028290371005999404,
@@ -266,12 +266,12 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
-   "moritz-wagner",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "1.84%",
-       "n": 1.8377526745923,
+       "v": "1.78%",
+       "n": 1.7849101473741,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "What Is Danny Wolf’s 2026-27 Salary?",
-  "html": "<p>Wolf earns <strong>$2.94m</strong> in 2026-27, up from <strong>$2.80m</strong> as a rookie. He’s fifteenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll and the last player on it with a guaranteed standard contract.</p><p>His career earnings come to <strong>$5.74m</strong> across two seasons. The salary is <strong>1.84%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Wolf earns <strong>$2.94m</strong> in 2026-27, up from <strong>$2.80m</strong> as a rookie. He’s fifteenth on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> payroll and the last player on it with a guaranteed standard contract.</p><p>His career earnings come to <strong>$5.74m</strong> across two seasons. The salary is <strong>1.78%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.8377526745923,
-    "value": "1.84%",
+    "share": 1.7849101473741,
+    "value": "1.78%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Wolf's <strong>$2.94m</strong> takes up <strong>1.78%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.84%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Wolf's <strong>$2.94m</strong> takes up <strong>1.78%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.78%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

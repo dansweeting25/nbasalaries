@@ -2,3 +2,30 @@
 # src/worker.ts: they need the query string or a case change, which this file cannot express.
 /players/ / 301
 /players / 301
+
+# Players without a team, sent to the last club that had them. Temporary (302): when one signs again, move his file back
+# from src/data/inactive and delete his lines here.
+/players/demar-derozan/ /teams/denver-nuggets/ 302
+/players/demar-derozan /teams/denver-nuggets/ 302
+/players/mason-plumlee/ /teams/sacramento-kings/ 302
+/players/mason-plumlee /teams/sacramento-kings/ 302
+/players/kobe-bufkin/ /teams/utah-jazz/ 302
+/players/kobe-bufkin /teams/utah-jazz/ 302
+/players/kevin-mccullar-jr/ /teams/toronto-raptors/ 302
+/players/kevin-mccullar-jr /teams/toronto-raptors/ 302
+/players/reece-beekman/ /teams/washington-wizards/ 302
+/players/reece-beekman /teams/washington-wizards/ 302
+/players/tony-bradley/ /teams/utah-jazz/ 302
+/players/tony-bradley /teams/utah-jazz/ 302
+/players/trey-alexander/ /teams/utah-jazz/ 302
+/players/trey-alexander /teams/utah-jazz/ 302
+/players/blake-hinson/ /teams/utah-jazz/ 302
+/players/blake-hinson /teams/utah-jazz/ 302
+/players/riley-minix/ /teams/cleveland-cavaliers/ 302
+/players/riley-minix /teams/cleveland-cavaliers/ 302
+/players/keshon-gilbert/ /teams/atlanta-hawks/ 302
+/players/keshon-gilbert /teams/atlanta-hawks/ 302
+/players/otega-oweh/ /teams/oklahoma-city-thunder/ 302
+/players/otega-oweh /teams/oklahoma-city-thunder/ 302
+/players/enrique-freeman/ /teams/minnesota-timberwolves/ 302
+/players/enrique-freeman /teams/minnesota-timberwolves/ 302

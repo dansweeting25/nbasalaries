@@ -1,18 +1,18 @@
 {
  "slug": "indiana-pacers",
  "meta": {
-  "title": "Indiana Pacers Salaries 2026-27 and $206.30M Roster Costs",
-  "description": "The Pacers rank tenth in the NBA for payroll for 2026-27 at $206,299,934. See all Indiana Pacers salaries, with Pascal Siakam top on $48,924,624.",
+  "title": "Indiana Pacers Salaries 2026-27 and $207.89M Roster Costs",
+  "description": "The Pacers rank sixth in the NBA for payroll for 2026-27 at $207,890,650. See all Indiana Pacers salaries, with Pascal Siakam top on $48,924,624.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/teams/indiana-pacers/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Indiana Pacers Salaries 2026-27 and $206.30M Roster Costs",
-   "og:description": "The Pacers rank tenth in the NBA for payroll for 2026-27 at $206,299,934. See all Indiana Pacers salaries, with Pascal Siakam top on $48,924,624.",
+   "og:title": "Indiana Pacers Salaries 2026-27 and $207.89M Roster Costs",
+   "og:description": "The Pacers rank sixth in the NBA for payroll for 2026-27 at $207,890,650. See all Indiana Pacers salaries, with Pascal Siakam top on $48,924,624.",
    "og:url": "https://nbasalaries.com/teams/indiana-pacers/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-08T19:26:09+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/indiana-pacers-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/teams/indiana-pacers/",
      "url": "https://nbasalaries.com/teams/indiana-pacers/",
-     "name": "Indiana Pacers Salaries 2026-27 and $206.30M Roster Costs",
+     "name": "Indiana Pacers Salaries 2026-27 and $207.89M Roster Costs",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/indiana-pacers-logo.png",
      "datePublished": "2026-09-14T00:40:36+00:00",
-     "dateModified": "2026-10-08T19:26:09+00:00",
-     "description": "The Pacers rank tenth in the NBA for payroll for 2026-27 at $206,299,934. See all Indiana Pacers salaries, with Pascal Siakam top on $48,924,624.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "The Pacers rank sixth in the NBA for payroll for 2026-27 at $207,890,650. See all Indiana Pacers salaries, with Pascal Siakam top on $48,924,624.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/indiana-pacers/#breadcrumb"
      },
@@ -166,6 +166,12 @@
       },
       {
        "@type": "Person",
+       "@id": "https://nbasalaries.com/players/blake-wesley/#player",
+       "name": "Blake Wesley",
+       "url": "https://nbasalaries.com/players/blake-wesley/"
+      },
+      {
+       "@type": "Person",
        "@id": "https://nbasalaries.com/players/braden-smith/#player",
        "name": "Braden Smith",
        "url": "https://nbasalaries.com/players/braden-smith/"
@@ -263,34 +269,34 @@
  "stats": [
   {
    "label": "Active cap payroll",
-   "value": "$206.30M",
-   "note": "#10 of 30 NBA teams"
+   "value": "$207.89M",
+   "note": "#6 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
-   "value": "$206.30M",
+   "value": "$207.89M",
    "note": "vs. 2025-26",
    "change": {
-    "text": "+$19.39M",
+    "text": "+$20.98M",
     "dir": "up"
    }
   },
   {
    "label": "Share of salary cap",
-   "value": "125.06%",
+   "value": "126.02%",
    "note": "vs. 2025-26",
    "change": {
-    "text": "+4.20 pp",
+    "text": "+5.16 pp",
     "dir": "up"
    }
   },
   {
    "label": "Top-three salary share",
-   "value": "57.29%",
+   "value": "56.85%",
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Offseason snapshot: 2026-09-13. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "The Pacers Payroll, Season by Season",
   "intro": "<p>Track Indiana Pacers payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -333,7 +339,7 @@
    },
    {
     "season": "2026-27",
-    "payroll": 206299934,
+    "payroll": 207890650,
     "cap": 164961000,
     "tax": 200428000,
     "cash": null,
@@ -373,7 +379,7 @@
    [
     "2026-27",
     {
-     "text": "+$19.39M",
+     "text": "+$20.98M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -383,7 +389,7 @@
  },
  "roster": {
   "heading": "Indiana Pacers Salaries by Player in 2026-27",
-  "intro": "<p>Indiana Pacers have 14 standard contracts in this snapshot, with $206.30M in active cap charges. Pascal Siakam carries the largest cap hit at $48.92M.</p>",
+  "intro": "<p>Indiana Pacers have 15 standard contracts in this snapshot, with $207.89M in active cap charges. Pascal Siakam carries the largest cap hit at $48.92M.</p>",
   "players": [
    "pascal-siakam",
    "tyrese-haliburton",
@@ -398,7 +404,8 @@
    "larry-nance-jr",
    "jay-huff",
    "quenton-jackson",
-   "johnny-furphy"
+   "johnny-furphy",
+   "blake-wesley"
   ],
   "extra": {
    "summary": "Two-Way and Other Roster Contracts 3 Players",
@@ -471,10 +478,10 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
+    "value": "$166.19M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
      "title": "vs 2025-26"
     }
@@ -483,43 +490,43 @@
  },
  "cap": {
   "heading": "Where Does the Pacers’ Payroll Sit Against the Salary Cap?",
-  "prose": "<p>Indiana Pacers salaries put <strong>$206.30 million</strong> on the books for 2026-27, which is <strong>$41.34 million</strong> above the <strong>$164.96 million</strong> salary cap.</p><p>Pascal Siakam and Tyrese Haliburton are both paid <strong>$48.92 million</strong>, and Andrew Nembhard and Ivica Zubac <strong>$19.55 million</strong> each. The top three salaries make up about <strong>56.9%</strong> of the roster total. Tax salary is <strong>$5.87 million</strong> above the <strong>$200.43 million</strong> luxury-tax line while apron salary stays <strong>$2.24 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
-  "intro": "<p>The Indiana Pacers standard roster accounts for $206.30M. Add $0.00M in dead cap to reach $206.30M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
+  "prose": "<p>Indiana Pacers salaries put <strong>$207.89 million</strong> on the books for 2026-27, which is <strong>$42.93 million</strong> above the <strong>$164.96 million</strong> salary cap.</p><p>Pascal Siakam and Tyrese Haliburton are both paid <strong>$48.92 million</strong>, and Andrew Nembhard and Ivica Zubac <strong>$19.55 million</strong> each. The top three salaries make up about <strong>56.5%</strong> of the roster total. Tax salary is <strong>$7.46 million</strong> above the <strong>$200.43 million</strong> luxury-tax line while apron salary stays <strong>$0.64 million</strong> under the <strong>$209.02 million</strong> first apron.</p>",
+  "intro": "<p>The Indiana Pacers standard roster accounts for $207.89M. Add $0.00M in dead cap to reach $207.89M before cap holds. Holds are separate accounting charges, not signed salary payments.</p>",
   "thresholds": [
    {
     "label": "Salary Cap",
     "value": "$164.96M",
     "fill": 100,
-    "status": "$41.34M above",
+    "status": "$42.93M above",
     "basis": "Using cap payroll before holds"
    },
    {
     "label": "Luxury-Tax Line",
     "value": "$200.43M",
     "fill": 100,
-    "status": "$5.87M above",
+    "status": "$7.46M above",
     "basis": "Using tax salary"
    },
    {
     "label": "First Apron",
     "value": "$209.02M",
-    "fill": 98.930667176997,
-    "status": "$2.24M below",
+    "fill": 99.691720689903,
+    "status": "$0.64M below",
     "basis": "Using apron salary"
    },
    {
     "label": "Second Apron",
     "value": "$221.69M",
-    "fill": 93.276045397544,
-    "status": "$14.91M below",
+    "fill": 93.993599054519,
+    "status": "$13.32M below",
     "basis": "Using apron salary"
    }
   ],
   "tax": {
    "heading": "Estimated Luxury-Tax Bill",
-   "bill": "$5.87M",
+   "bill": "$7.81M",
    "rate": "Standard tax rates",
-   "text": "<p>Based on $206,299,934 in tax salary, $5,871,934 above the tax line. This is an estimate, not the final season-end assessment.</p>",
+   "text": "<p>Based on $207,890,650 in tax salary, $7,462,650 above the tax line. This is an estimate, not the final season-end assessment.</p>",
    "history": [
     [
      "2022-23",
@@ -542,9 +549,14 @@
    "bandsTitle": "How the Tax Estimate Is Calculated",
    "bands": [
     [
-     "$0.00M–$5.87M above tax",
+     "$0.00M–$6.06M above tax",
      "$1.00 per $1",
-     "$5,871,934"
+     "$6,064,000"
+    ],
+    [
+     "$6.06M–$7.46M above tax",
+     "$1.25 per $1",
+     "$1,748,313"
     ]
    ]
   },
@@ -562,11 +574,11 @@
     "html": "<p>Indiana won ABA championships in 1970, 1972 and 1973 before joining the NBA in 1976.</p>"
    }
   ],
-  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $122.17M to $186.91M. The current roster puts 57.29% of active cap payroll into its three largest contracts.</p>"
+  "after": "<h3>The Payroll Over Time</h3><p>Across the four completed seasons shown, cap payroll ranged from $122.17M to $186.91M. The current roster puts 56.85% of active cap payroll into its three largest contracts.</p>"
  },
  "contracts": {
   "heading": "What Contracts Do the Pacers Have on the Books?",
-  "prose": "<p>The contracts the Pacers have on the books are led by Haliburton, whose designated rookie extension is worth <strong>$244.62 million</strong> and runs to <strong>2028-29</strong>. Siakam is signed through 2027-28 at <strong>$188.95 million</strong> and Nembhard to the same season at <strong>$58.65 million</strong>.</p><p>Three deals end after this one: Jarace Walker, Ben Sheppard and Larry Nance Jr. Aaron Nesmith’s <strong>$40.39 million</strong> extension starts next season and takes him to 2028-29, the same season as T.J. McConnell.</p><p>For each player’s 2026-27 figure, see the full list of Indiana Pacers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
+  "prose": "<p>The contracts the Pacers have on the books are led by Haliburton, whose designated rookie extension is worth <strong>$244.62 million</strong> and runs to <strong>2028-29</strong>. Siakam is signed through 2027-28 at <strong>$188.95 million</strong> and Nembhard to the same season at <strong>$58.65 million</strong>.</p><p>Four deals end after this one: Jarace Walker, Ben Sheppard, Larry Nance Jr. and Blake Wesley, who signed a minimum contract on December 20. Aaron Nesmith’s <strong>$40.39 million</strong> extension starts next season and takes him to 2028-29, the same season as T.J. McConnell.</p><p>For each player’s 2026-27 figure, see the full list of Indiana Pacers salaries in the <a href=\"#team-roster\">roster table</a>.</p>",
   "lead": "<p>See how far each current player’s deal runs. Scheduled seasons can include options and non-guaranteed pay; they are not all firm guarantees.</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>",
   "legend": [
    [
@@ -1003,6 +1015,27 @@
      null,
      null
     ]
+   },
+   {
+    "slug": "blake-wesley",
+    "name": "Blake Wesley",
+    "pos": "PG",
+    "cells": [
+     {
+      "kind": "ng",
+      "value": "$1.59M",
+      "badge": "",
+      "detail": [
+       "$1,590,716 scheduled cap charge.",
+       "Protected salary: $0"
+      ]
+     },
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
    }
   ],
   "after": "<p>Swipe Left or Right to Explore Tap a Season for Contract Details</p><p>PO = player option. TO = team option. EST = estimated future amount, which can change with the eventual salary cap or contract conditions. A dash means no scheduled salary in this snapshot, not a prediction of retirement or a zero-value contract.</p>"
@@ -1014,15 +1047,11 @@
    {
     "season": "2027-28",
     "value": "$211.51M",
-    "rank": "#5 of 30",
+    "rank": "#4 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
       "$232.70M"
-     ],
-     [
-      "new-york-knicks",
-      "$221.29M"
      ],
      [
       "cleveland-cavaliers",
@@ -1035,6 +1064,10 @@
      [
       "indiana-pacers",
       "$211.51M"
+     ],
+     [
+      "new-york-knicks",
+      "$209.38M"
      ],
      [
       "philadelphia-76ers",
@@ -1069,10 +1102,6 @@
       "$190.27M"
      ],
      [
-      "denver-nuggets",
-      "$189.98M"
-     ],
-     [
       "washington-wizards",
       "$189.86M"
      ],
@@ -1094,11 +1123,19 @@
      ],
      [
       "new-orleans-pelicans",
-      "$180.35M"
+      "$172.28M"
      ],
      [
       "phoenix-suns",
-      "$176.21M"
+      "$170.96M"
+     ],
+     [
+      "los-angeles-clippers",
+      "$165.17M"
+     ],
+     [
+      "denver-nuggets",
+      "$161.98M"
      ],
      [
       "chicago-bulls",
@@ -1109,12 +1146,12 @@
       "$138.77M"
      ],
      [
-      "los-angeles-clippers",
-      "$137.16M"
-     ],
-     [
       "golden-state-warriors",
       "$135.55M"
+     ],
+     [
+      "brooklyn-nets",
+      "$131.83M"
      ],
      [
       "charlotte-hornets",
@@ -1125,23 +1162,19 @@
       "$123.54M"
      ],
      [
-      "brooklyn-nets",
-      "$118.83M"
-     ],
-     [
       "memphis-grizzlies",
       "$108.25M"
      ],
      [
       "milwaukee-bucks",
-      "$90.82M"
+      "$74.42M"
      ]
     ]
    },
    {
     "season": "2028-29",
     "value": "$88.44M",
-    "rank": "#22 of 30",
+    "rank": "#20 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1154,6 +1187,10 @@
      [
       "philadelphia-76ers",
       "$208.57M"
+     ],
+     [
+      "new-york-knicks",
+      "$197.76M"
      ],
      [
       "orlando-magic",
@@ -1188,10 +1225,6 @@
       "$158.76M"
      ],
      [
-      "new-york-knicks",
-      "$144.73M"
-     ],
-     [
       "phoenix-suns",
       "$144.18M"
      ],
@@ -1202,10 +1235,6 @@
      [
       "houston-rockets",
       "$123.30M"
-     ],
-     [
-      "denver-nuggets",
-      "$122.32M"
      ],
      [
       "miami-heat",
@@ -1220,10 +1249,6 @@
       "$94.46M"
      ],
      [
-      "new-orleans-pelicans",
-      "$90.64M"
-     ],
-     [
       "dallas-mavericks",
       "$89.41M"
      ],
@@ -1232,12 +1257,20 @@
       "$88.44M"
      ],
      [
-      "milwaukee-bucks",
-      "$84.93M"
+      "denver-nuggets",
+      "$85.22M"
      ],
      [
       "charlotte-hornets",
       "$84.58M"
+     ],
+     [
+      "brooklyn-nets",
+      "$77.41M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$68.53M"
      ],
      [
       "chicago-bulls",
@@ -1248,8 +1281,12 @@
       "$66.74M"
      ],
      [
-      "brooklyn-nets",
-      "$46.41M"
+      "los-angeles-clippers",
+      "$63.76M"
+     ],
+     [
+      "new-orleans-pelicans",
+      "$59.64M"
      ],
      [
       "sacramento-kings",
@@ -1258,10 +1295,6 @@
      [
       "memphis-grizzlies",
       "$36.88M"
-     ],
-     [
-      "los-angeles-clippers",
-      "$26.67M"
      ]
     ]
    },
@@ -1307,6 +1340,10 @@
       "$121.84M"
      ],
      [
+      "new-york-knicks",
+      "$108.09M"
+     ],
+     [
       "utah-jazz",
       "$102.82M"
      ],
@@ -1331,14 +1368,6 @@
       "$57.02M"
      ],
      [
-      "new-york-knicks",
-      "$51.12M"
-     ],
-     [
-      "milwaukee-bucks",
-      "$49.02M"
-     ],
-     [
       "portland-trail-blazers",
       "$47.33M"
      ],
@@ -1353,6 +1382,10 @@
      [
       "new-orleans-pelicans",
       "$41.09M"
+     ],
+     [
+      "milwaukee-bucks",
+      "$33.02M"
      ],
      [
       "miami-heat",
@@ -1396,7 +1429,7 @@
  },
  "peers": {
   "heading": "How Much Do the Pacers Spend Compared With Other NBA Teams?",
-  "intro": "<p>Indiana Pacers rank #11 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
+  "intro": "<p>Indiana Pacers rank #9 of 30 by 2026-27 cap payroll. Each bar is drawn to scale, and the change compares with the same measure for 2025-26.</p>",
   "rows": [
    {
     "slug": "new-york-knicks",
@@ -1429,16 +1462,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "bar": 98.76,
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "bar": 98.55,
@@ -1460,10 +1483,10 @@
    },
    {
     "slug": "phoenix-suns",
-    "value": "$213.78M",
-    "bar": 96.79,
+    "value": "$210.31M",
+    "bar": 95.22,
     "change": {
-     "text": "+$26.91M",
+     "text": "+$23.44M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1475,6 +1498,26 @@
     "change": {
      "text": "−$3.17M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "denver-nuggets",
+    "value": "$208.84M",
+    "bar": 94.56,
+    "change": {
+     "text": "+$21.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "indiana-pacers",
+    "value": "$207.89M",
+    "bar": 94.13,
+    "change": {
+     "text": "+$20.98M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1494,16 +1537,6 @@
     "bar": 93.55,
     "change": {
      "text": "+$20.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "indiana-pacers",
-    "value": "$206.30M",
-    "bar": 93.41,
-    "change": {
-     "text": "+$19.39M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1570,20 +1603,20 @@
    },
    {
     "slug": "sacramento-kings",
-    "value": "$198.13M",
-    "bar": 89.71,
+    "value": "$196.40M",
+    "bar": 88.92,
     "change": {
-     "text": "+$10.28M",
+     "text": "+$8.55M",
      "dir": "up",
      "title": "vs 2025-26"
     }
    },
    {
     "slug": "new-orleans-pelicans",
-    "value": "$196.67M",
-    "bar": 89.05,
+    "value": "$195.10M",
+    "bar": 88.33,
     "change": {
-     "text": "+$9.07M",
+     "text": "+$7.49M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1610,10 +1643,20 @@
    },
    {
     "slug": "portland-trail-blazers",
-    "value": "$192.09M",
-    "bar": 86.97,
+    "value": "$193.61M",
+    "bar": 87.66,
     "change": {
-     "text": "+$4.90M",
+     "text": "+$6.42M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "los-angeles-clippers",
+    "value": "$192.35M",
+    "bar": 87.09,
+    "change": {
+     "text": "+$2.23M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1649,16 +1692,6 @@
     }
    },
    {
-    "slug": "los-angeles-clippers",
-    "value": "$183.07M",
-    "bar": 82.89,
-    "change": {
-     "text": "−$7.05M",
-     "dir": "down",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "charlotte-hornets",
     "value": "$170.73M",
     "bar": 77.3,
@@ -1670,11 +1703,21 @@
    },
    {
     "slug": "chicago-bulls",
-    "value": "$165.77M",
-    "bar": 75.06,
+    "value": "$166.19M",
+    "bar": 75.24,
     "change": {
-     "text": "−$17.11M",
+     "text": "−$16.70M",
      "dir": "down",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "brooklyn-nets",
+    "value": "$164.79M",
+    "bar": 74.61,
+    "change": {
+     "text": "+$14.04M",
+     "dir": "up",
      "title": "vs 2025-26"
     }
    },
@@ -1684,16 +1727,6 @@
     "bar": 73.26,
     "change": {
      "text": "+$3.15M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "brooklyn-nets",
-    "value": "$160.06M",
-    "bar": 72.47,
-    "change": {
-     "text": "+$9.30M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1734,16 +1767,6 @@
     }
    },
    {
-    "slug": "denver-nuggets",
-    "value": "$218.13M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$30.91M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "oklahoma-city-thunder",
     "value": "$217.65M",
     "label": "2026-27 Cap Payroll",
@@ -1762,6 +1785,16 @@
      "dir": "up",
      "title": "vs 2025-26"
     }
+   },
+   {
+    "slug": "phoenix-suns",
+    "value": "$210.31M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$23.44M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
    }
   ]
  },
@@ -1774,11 +1807,11 @@
    },
    {
     "q": "What Is the Indiana Pacers Payroll?",
-    "a": "<p>The active roster cap payroll is $206,299,934 for 2026-27 in the 2026-09-13 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $207,890,650 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",
-    "a": "<p>Standard-roster cap charges equal 125.06% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
+    "a": "<p>Standard-roster cap charges equal 126.02% of the NBA’s $164,961,000 salary cap. This can exceed 100% because NBA rules allow certain exceptions.</p>"
    },
    {
     "q": "Are Future Contract Totals Fully Guaranteed?",

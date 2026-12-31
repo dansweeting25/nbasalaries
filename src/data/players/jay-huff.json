@@ -12,7 +12,7 @@
    "og:description": "Jay Huff's 2026-27 salary at the Pacers is $2,667,944, running to free agency in 2028. See the full contract, worth $10,110,640, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/jay-huff/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-11-15T12:49:43+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630643.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:54:17+00:00",
-     "dateModified": "2026-11-15T12:49:43+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jay Huff's 2026-27 salary at the Pacers is $2,667,944, running to free agency in 2028. See the full contract, worth $10,110,640, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jay-huff/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#368 in the NBA"
+    "note": "#365 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.29%",
+    "value": "1.28%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -264,7 +264,7 @@
    "color": "#002D62",
    "salary": "$2,667,944",
    "cap": "1.62%",
-   "payroll": "1.29%",
+   "payroll": "1.28%",
    "delta": {
     "salary": 318366,
     "cap": 0.09800113684873324,
@@ -432,8 +432,8 @@
        }
       },
       "payroll": {
-       "v": "1.29%",
-       "n": 1.2932355082576,
+       "v": "1.28%",
+       "n": 1.2833400636344,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -449,7 +449,7 @@
  },
  "salary": {
   "heading": "How Much Is Jay Huff’s Salary at Indiana?",
-  "html": "<p>Huff earns <strong>$2.67m</strong> in 2026-27, twelfth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$2.35m</strong> last season.</p><p>His career earnings come to <strong>$7.11m</strong>, all of it in the last three seasons. The salary is <strong>1.29%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Huff earns <strong>$2.67m</strong> in 2026-27, twelfth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$2.35m</strong> last season.</p><p>His career earnings come to <strong>$7.11m</strong>, all of it in the last three seasons. The salary is <strong>1.28%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -501,8 +501,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.2932355082576,
-    "value": "1.29%",
+    "share": 1.2833400636344,
+    "value": "1.28%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -510,7 +510,7 @@
     }
    }
   ],
-  "copy": "<p>Huff's <strong>$2.67m</strong> takes up <strong>1.62%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.29%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Huff's <strong>$2.67m</strong> takes up <strong>1.62%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.28%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

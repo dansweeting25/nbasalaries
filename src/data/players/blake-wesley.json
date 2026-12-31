@@ -1,0 +1,746 @@
+{
+ "slug": "blake-wesley",
+ "meta": {
+  "title": "Blake Wesley Salary 2026-27: Pacers Minimum Contract",
+  "description": "Blake Wesley earns $1,705,149 with the Indiana Pacers in 2026-27 on a one-year minimum deal signed on December 20, after a 10-day contract with the Clippers.",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "canonical": "https://nbasalaries.com/players/blake-wesley/",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Blake Wesley Salary 2026-27: Pacers Minimum Contract",
+   "og:description": "Blake Wesley earns $1,705,149 with the Indiana Pacers in 2026-27 on a one-year minimum deal signed on December 20, after a 10-day contract with the Clippers.",
+   "og:url": "https://nbasalaries.com/players/blake-wesley/",
+   "og:site_name": "NBA Salaries",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631104.png",
+   "og:image:type": "image/png"
+  },
+  "twitter": {
+   "twitter:card": "summary_large_image",
+   "twitter:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631104.png"
+  },
+  "ld": {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://nbasalaries.com/players/blake-wesley/",
+     "url": "https://nbasalaries.com/players/blake-wesley/",
+     "name": "Blake Wesley Salary 2026-27: Pacers Minimum Contract",
+     "isPartOf": {
+      "@id": "https://nbasalaries.com/#website"
+     },
+     "datePublished": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "Blake Wesley earns $1,705,149 with the Indiana Pacers in 2026-27 on a one-year minimum deal signed on December 20, after a 10-day contract with the Clippers.",
+     "breadcrumb": {
+      "@id": "https://nbasalaries.com/players/blake-wesley/#breadcrumb"
+     },
+     "inLanguage": "en-US",
+     "potentialAction": [
+      {
+       "@type": "ReadAction",
+       "target": [
+        "https://nbasalaries.com/players/blake-wesley/"
+       ]
+      }
+     ],
+     "mainEntity": {
+      "@id": "https://nbasalaries.com/players/blake-wesley/#player"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://nbasalaries.com/players/blake-wesley/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Home",
+       "item": "https://nbasalaries.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Players",
+       "item": "https://nbasalaries.com/players/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Blake Wesley"
+      }
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://nbasalaries.com/#website",
+     "url": "https://nbasalaries.com/",
+     "name": "NBA Salaries",
+     "description": "",
+     "potentialAction": [
+      {
+       "@type": "SearchAction",
+       "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://nbasalaries.com/?s={search_term_string}"
+       },
+       "query-input": {
+        "@type": "PropertyValueSpecification",
+        "valueRequired": true,
+        "valueName": "search_term_string"
+       }
+      }
+     ],
+     "inLanguage": "en-US",
+     "publisher": {
+      "@id": "https://nbasalaries.com/#organization"
+     }
+    },
+    {
+     "@type": "Organization",
+     "@id": "https://nbasalaries.com/#organization",
+     "name": "NBA Salaries",
+     "url": "https://nbasalaries.com/",
+     "description": "Independent research on NBA player salaries, contracts and team payrolls.",
+     "logo": {
+      "@type": "ImageObject",
+      "@id": "https://nbasalaries.com/#logo",
+      "url": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "contentUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
+      "caption": "NBA Salaries"
+     }
+    },
+    {
+     "@type": "SportsTeam",
+     "@id": "https://nbasalaries.com/teams/indiana-pacers/#team",
+     "name": "Indiana Pacers",
+     "url": "https://nbasalaries.com/teams/indiana-pacers/",
+     "sport": "Basketball"
+    },
+    {
+     "@type": "Person",
+     "@id": "https://nbasalaries.com/players/blake-wesley/#player",
+     "name": "Blake Wesley",
+     "url": "https://nbasalaries.com/players/blake-wesley/",
+     "image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631104.png",
+     "sameAs": [
+      "https://www.nba.com/player/1631104/"
+     ],
+     "birthDate": "2003-03-16",
+     "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Guard",
+      "estimatedSalary": {
+       "@type": "MonetaryAmount",
+       "currency": "USD",
+       "value": 1705149
+      }
+     },
+     "jobTitle": "Professional Basketball Player",
+     "memberOf": {
+      "@id": "https://nbasalaries.com/teams/indiana-pacers/#team"
+     }
+    }
+   ]
+  }
+ },
+ "name": "Blake Wesley",
+ "wpId": 2307,
+ "accent": "#002D62",
+ "accentText": "#002D62",
+ "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631104.png",
+ "nbaId": "1631104",
+ "team": {
+  "slug": "indiana-pacers",
+  "name": "Indiana Pacers"
+ },
+ "identity": [
+  "Guard",
+  "#8"
+ ],
+ "ticker": {
+  "rate": 0.054069920091324,
+  "base": 14281755,
+  "annual": 1705149,
+  "start": 1782864000000,
+  "end": 1814400000000,
+  "labels": [
+   "Since This Page Loaded, Blake Wesley Has Earned",
+   "Estimated Cumulative Career Earnings"
+  ],
+  "career": "$14,281,755",
+  "note": "The visit counter spreads annual base salary over 365 days and starts when this page loads. The cumulative estimate adds this season’s salary accrued evenly from 1 July 2026 to $14,281,755 in scheduled base pay through 2026-27. It stops adding this season’s pay on 1 July 2027. The counters are illustrations, not a payment schedule.",
+  "sources": [
+   {
+    "href": "https://www.salaryswish.com/players/blake-wesley",
+    "text": "SalarySwish · Base Salary History"
+   }
+  ]
+ },
+ "metrics": {
+  "heading": "Blake Wesley’s Salary At A Glance",
+  "stats": [
+   {
+    "label": "2026 salary",
+    "value": "$1.71M",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#424 in the NBA"
+   },
+   {
+    "label": "Share of salary cap",
+    "value": "1.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "Based on the league salary cap"
+   },
+   {
+    "label": "Share of team payroll",
+    "value": "0.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    },
+    "note": "#15 within Indiana Pacers"
+   },
+   {
+    "label": "Career base pay",
+    "value": "$14.28M",
+    "change": {
+     "text": "+$1,705,149",
+     "dir": "up"
+    },
+    "note": "Scheduled base pay · through 2025-26"
+   }
+  ]
+ },
+ "graphHeading": "Visualizing Blake Wesley’s Salary Trajectory",
+ "graphIntro": "<p>See how Wesley's pay has moved from <strong>$1.99m</strong> as a rookie in 2022-23 to a peak of <strong>$2.62m</strong> in 2024-25 and <strong>$1.71m</strong> this season.</p>",
+ "graph": [
+  {
+   "season": "2022-23",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$1,987,900",
+   "cap": "1.61%",
+   "payroll": "Not verified",
+   "draft": "2022 round 1, 25 overall",
+   "delta": {
+    "salary": null,
+    "cap": null,
+    "payroll": null,
+    "previous": ""
+   }
+  },
+  {
+   "season": "2023-24",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,087,200",
+   "cap": "1.53%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 99300,
+    "cap": -0.07314902705453319,
+    "payroll": null,
+    "previous": "2022-23"
+   }
+  },
+  {
+   "season": "2024-25",
+   "team": "San Antonio Spurs",
+   "teamSlug": "san-antonio-spurs",
+   "color": "#C4CED4",
+   "salary": "$2,624,280",
+   "cap": "1.87%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": 537080,
+    "cap": 0.3321768596219852,
+    "payroll": null,
+    "previous": "2023-24"
+   }
+  },
+  {
+   "season": "2025-26",
+   "team": "Portland Trail Blazers",
+   "teamSlug": "portland-trail-blazers",
+   "color": "#E03A3E",
+   "salary": "$2,378,870",
+   "cap": "1.54%",
+   "payroll": "Not verified",
+   "delta": {
+    "salary": -245410,
+    "cap": -0.32838770444405885,
+    "payroll": null,
+    "previous": "2024-25"
+   }
+  },
+  {
+   "season": "2026-27",
+   "team": "Indiana Pacers",
+   "teamSlug": "indiana-pacers",
+   "color": "#002D62",
+   "salary": "$1,705,149",
+   "cap": "1.03%",
+   "payroll": "0.82%",
+   "delta": {
+    "salary": -673721,
+    "cap": -0.5045901395926478,
+    "payroll": null,
+    "previous": "2025-26"
+   }
+  }
+ ],
+ "graphTitle": "Salary Through the Seasons",
+ "teamCarousel": {
+  "heading": "More Indiana Pacers Salaries",
+  "cta": {
+   "href": "/teams/indiana-pacers/",
+   "text": "Indiana Pacers"
+  },
+  "players": [
+   "pascal-siakam",
+   "tyrese-haliburton",
+   "andrew-nembhard",
+   "ivica-zubac",
+   "obi-toppin",
+   "aaron-nesmith",
+   "tj-mcconnell",
+   "jarace-walker",
+   "kelly-oubre-jr",
+   "ben-sheppard",
+   "larry-nance-jr",
+   "jay-huff"
+  ]
+ },
+ "leagueCarousel": {
+  "heading": "Explore the NBA’s Top Earners",
+  "cta": {
+   "href": "/",
+   "text": "Explore 2026 Player Salaries"
+  },
+  "players": [
+   "stephen-curry",
+   "nikola-jokic",
+   "jayson-tatum",
+   "giannis-antetokounmpo",
+   "anthony-davis",
+   "joel-embiid",
+   "devin-booker",
+   "karl-anthony-towns",
+   "jaylen-brown",
+   "jimmy-butler",
+   "paul-george",
+   "kawhi-leonard"
+  ]
+ },
+ "history": {
+  "heading": "Blake Wesley’s Career Earnings",
+  "intro": "<p>Wesley has signed with San Antonio, Portland, the Clippers and Indiana in five seasons. His rookie contract ended in a buyout at Washington in July 2025, and the Clippers deal was a 10-day contract in October 2026.</p>",
+  "stints": [
+   {
+    "years": "2026-27",
+    "team": "Indiana Pacers",
+    "short": "IND",
+    "tagline": "2026 Free Agent",
+    "range": "$1,705,149 – $1,705,149",
+    "facts": [
+     [
+      "Signed",
+      "20 Dec 2026"
+     ],
+     [
+      "Signing Mechanism",
+      "minimum salary exception"
+     ],
+     [
+      "Contract Base Value",
+      "$1,705,149"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2026-27",
+      "age": "23",
+      "team": "indiana-pacers",
+      "short": "IND",
+      "salary": {
+       "v": "$1,705,149",
+       "n": 1705149,
+       "ch": {
+        "text": "−$673,721",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "cap": {
+       "v": "1.03%",
+       "n": 1.033667957881,
+       "ch": {
+        "text": "−0.50 pp",
+        "dir": "down",
+        "title": "vs 2025-26"
+       }
+      },
+      "payroll": {
+       "v": "0.82%",
+       "n": 0.82021437712567,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ],
+    "open": true
+   },
+   {
+    "years": "2025-26",
+    "team": "Portland Trail Blazers",
+    "short": "POR",
+    "tagline": "2025 Free Agent",
+    "range": "$2,378,870 – $2,378,870",
+    "facts": [
+     [
+      "Signed",
+      "Jul 2025"
+     ],
+     [
+      "Signing Mechanism",
+      "veteran minimum"
+     ],
+     [
+      "Contract Base Value",
+      "$2,378,870"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2025-26",
+      "age": "22",
+      "team": "portland-trail-blazers",
+      "short": "POR",
+      "salary": {
+       "v": "$2,378,870",
+       "n": 2378870,
+       "ch": {
+        "text": "−$245,410",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "cap": {
+       "v": "1.54%",
+       "n": 1.5382580974736,
+       "ch": {
+        "text": "−0.33 pp",
+        "dir": "down",
+        "title": "vs 2024-25"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "years": "2022-23 to 2025-26",
+    "team": "San Antonio Spurs",
+    "short": "SAS",
+    "tagline": "2022 Rookie",
+    "range": "$1,987,900 – $2,624,280",
+    "facts": [
+     [
+      "Signed",
+      "Jul 2022"
+     ],
+     [
+      "Signing Mechanism",
+      "rookie scale"
+     ],
+     [
+      "Contract Base Value",
+      "$11,425,708"
+     ]
+    ],
+    "context": "",
+    "rows": [
+     {
+      "season": "2022-23",
+      "age": "19",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$1,987,900",
+       "n": 1987900,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "cap": {
+       "v": "1.61%",
+       "n": 1.6076179693502,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2023-24",
+      "age": "20",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,087,200",
+       "n": 2087200,
+       "ch": {
+        "text": "+$99,300",
+        "dir": "up",
+        "title": "vs 2022-23"
+       }
+      },
+      "cap": {
+       "v": "1.53%",
+       "n": 1.5344689422957,
+       "ch": {
+        "text": "−0.07 pp",
+        "dir": "down",
+        "title": "vs 2022-23"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     },
+     {
+      "season": "2024-25",
+      "age": "21",
+      "team": "san-antonio-spurs",
+      "short": "SAS",
+      "salary": {
+       "v": "$2,624,280",
+       "n": 2624280,
+       "ch": {
+        "text": "+$537,080",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "cap": {
+       "v": "1.87%",
+       "n": 1.8666458019177,
+       "ch": {
+        "text": "+0.33 pp",
+        "dir": "up",
+        "title": "vs 2023-24"
+       }
+      },
+      "payroll": {
+       "v": "—",
+       "n": -1,
+       "ch": {
+        "text": "—",
+        "dir": "none",
+        "title": "Previous-season comparison unavailable"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "sources": ""
+ },
+ "salary": {
+  "heading": "What Is Blake Wesley’s Salary at Indiana in 2026-27?",
+  "html": "<p>Wesley earns <strong>$1.71m</strong> in 2026-27 on a one-year minimum contract with <a href=\"/teams/indiana-pacers/\">Indiana</a>, signed on December 20, fifteenth at the club. The figure is the veteran minimum for a player with his service, prorated from the signing date.</p><p>His cap hit is <strong>$1.59m</strong>, which is <strong>0.77%</strong> of the club’s <strong>$207.89m</strong> payroll. His career earnings come to about <strong>$14.28m</strong> across five seasons, including a <strong>$3.35m</strong> buyout from <a href=\"/teams/washington-wizards/\">Washington</a>.</p>",
+  "sources": ""
+ },
+ "whatsNext": {
+  "heading": "What’s Next for Blake Wesley Beyond 2026?",
+  "html": "<p>The contract runs for this season only. Minimum deals signed during the season become fully guaranteed on January 10, 2027 if the player is still on the roster, and he becomes a free agent in the summer of 2027 at 24.</p>"
+ },
+ "time": {
+  "heading": "How Much Does Blake Wesley Earn Over Time?",
+  "intro": "<p>A <strong>$1.71m</strong> season is hard to picture, so here's what it comes to over smaller stretches of time.</p>",
+  "stats": [
+   {
+    "label": "Per Month",
+    "value": "$142,096"
+   },
+   {
+    "label": "Per Week",
+    "value": "$32,791"
+   },
+   {
+    "label": "Per Day",
+    "value": "$4,672"
+   },
+   {
+    "label": "Per Hour",
+    "value": "$195"
+   },
+   {
+    "label": "Per Minute",
+    "value": "$3"
+   }
+  ]
+ },
+ "contract": {
+  "heading": "What Are the Terms of Blake Wesley’s Contract?",
+  "html": "<p>Wesley signed a one-year contract with Indiana on December 20, 2026 worth <strong>$1.71m</strong>, the veteran minimum prorated from the signing date. None of it was guaranteed when he signed.</p><p>Because it is a one-year minimum deal for a veteran, it counts against the cap at the two-year rate of <strong>$1.59m</strong>, and the league covers the rest.</p>"
+ },
+ "proportions": {
+  "heading": "Blake Wesley’s Salary As a Percentage of Cap and Payroll",
+  "donuts": [
+   {
+    "label": "Salary Cap",
+    "share": 1.033667957881,
+    "value": "1.03%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   },
+   {
+    "label": "Team Payroll",
+    "share": 0.82021437712567,
+    "value": "0.82%",
+    "change": {
+     "text": "—",
+     "dir": "none",
+     "title": "Previous-season comparison unavailable"
+    }
+   }
+  ],
+  "copy": "<p>Wesley's <strong>$1.71m</strong> takes up <strong>1.03%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$1.59m</strong> cap hit is <strong>0.77%</strong> of the Pacers' <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "sources": ""
+ },
+ "cards": [
+  {
+   "label": "Current Contract",
+   "active": true,
+   "title": "2026 Free Agent",
+   "value": "$1,705,149",
+   "facts": [
+    [
+     "Status",
+     "Signed"
+    ],
+    [
+     "Signed / Agreed",
+     "20 Dec 2026"
+    ],
+    [
+     "Starts",
+     "20 Dec 2026"
+    ],
+    [
+     "Ends",
+     "30 Jun 2027"
+    ],
+    [
+     "Duration",
+     "2026-27"
+    ],
+    [
+     "Signing Mechanism",
+     "minimum salary exception"
+    ],
+    [
+     "Guaranteed",
+     "$0"
+    ]
+   ]
+  },
+  {
+   "label": "Player Essentials",
+   "active": false,
+   "title": "Blake Wesley",
+   "value": "#8",
+   "facts": [
+    [
+     "Position",
+     "Guard"
+    ],
+    [
+     "Height",
+     "6-4"
+    ],
+    [
+     "College",
+     "Notre Dame"
+    ],
+    [
+     "Draft",
+     "2022 · Round 1 · No. 25"
+    ],
+    [
+     "Team",
+     "Indiana Pacers"
+    ]
+   ]
+  }
+ ],
+ "worth": {
+  "heading": "What Is Blake Wesley’s Net Worth in 2026?",
+  "html": "<p>Wesley’s net worth is estimated at around <strong>$5.71m</strong>, taken from about <strong>$14.28m</strong> in career earnings. No outlet publishes a verified figure for him.</p><p>He was born in South Bend, Indiana, and played one season there at Notre Dame before <a href=\"/teams/san-antonio-spurs/\">San Antonio</a> took him 25th in 2022.</p>",
+  "stat": {
+   "label": "Estimated Net Worth",
+   "value": "$6M",
+   "note": "Estimated from career earnings"
+  },
+  "sources": ""
+ },
+ "why": {
+  "heading": "Why Is Blake Wesley Paid the Veteran Minimum?",
+  "html": "<p>Wesley is paid <strong>$1.71m</strong> because that is the prorated league minimum for a player with his service, and he was still a free agent two months into the season.</p><ul><li>San Antonio took him 25th in 2022, and he played three seasons there.</li><li>Washington acquired him in July 2025 and bought him out for <strong>$3.35m</strong>.</li><li><a href=\"/teams/portland-trail-blazers/\">Portland</a> signed him for the 2025-26 season at <strong>$2.38m</strong>.</li><li>The <a href=\"/teams/los-angeles-clippers/\">Clippers</a> waived him from training camp in October 2026, then gave him a 10-day contract worth <strong>$150,898</strong>.</li><li>His cap hit is <strong>$1.59m</strong>, because a one-year minimum deal for a veteran counts at the two-year rate.</li></ul><p>Indiana is the fifth NBA club to pay him.</p>",
+  "sources": ""
+ },
+ "methodology": {
+  "heading": "Methodology",
+  "summary": "Methodology & Notes",
+  "html": "<p>Gross scheduled base pay in USD. Career totals sum completed-season base salaries and are not cash received or net worth. Time figures spread annual pay across 365 days. Cap shares use each season’s league cap. Current payroll shares use the active-roster base total, excluding cap holds. A dash means no comparable payroll total was verified. Upcoming contracted pay is dotted, and player options remain conditional.</p><p><a href=\"https://www.salaryswish.com/salary-cap\">SalarySwish · League Cap History</a></p>"
+ }
+}

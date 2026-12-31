@@ -12,7 +12,7 @@
    "og:description": "How much is Shaedon Sharpe's salary? $20,089,287 at the Trail Blazers for 2026-27, due for free agency in 2030, on a deal worth $90,000,000.",
    "og:url": "https://nbasalaries.com/players/shaedon-sharpe/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T22:39:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631101.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:35:27+00:00",
-     "dateModified": "2026-09-21T22:39:34+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "How much is Shaedon Sharpe's salary? $20,089,287 at the Trail Blazers for 2026-27, due for free agency in 2030, on a deal worth $90,000,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/shaedon-sharpe/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "10.47%",
+    "value": "10.39%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#E03A3E",
    "salary": "$20,089,287",
    "cap": "12.18%",
-   "payroll": "10.47%",
+   "payroll": "10.39%",
    "delta": {
     "salary": 11689304,
     "cap": 6.746489777182809,
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "10.47%",
-       "n": 10.472735356247,
+       "v": "10.39%",
+       "n": 10.390385069804,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "What Is Shaedon Sharpe’s Salary in 2026-27?",
-  "html": "<p>Sharpe earns <strong>$20.09m</strong> in 2026-27, third at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the first year of a four-year extension. It rises from <strong>$8.4m</strong> last season.</p><p>His career earnings come to <strong>$47.43m</strong> across five seasons, all at Portland. The salary is <strong>10.47%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Sharpe earns <strong>$20.09m</strong> in 2026-27, third at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the first year of a four-year extension. It rises from <strong>$8.4m</strong> last season.</p><p>His career earnings come to <strong>$47.43m</strong> across five seasons, all at Portland. The salary is <strong>10.39%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 10.472735356247,
-    "value": "10.47%",
+    "share": 10.390385069804,
+    "value": "10.39%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Sharpe's <strong>$20.09m</strong> takes up <strong>12.18%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.47%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Sharpe's <strong>$20.09m</strong> takes up <strong>12.18%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.39%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

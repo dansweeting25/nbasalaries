@@ -12,7 +12,7 @@
    "og:description": "Larry Nance Jr.'s salary is $3,876,529 with the Indiana Pacers in 2026-27, due for free agency in 2027, on a contract worth $3,876,529 in total.",
    "og:url": "https://nbasalaries.com/players/larry-nance-jr/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:18+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626204.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:54:16+00:00",
-     "dateModified": "2026-09-21T20:34:18+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Larry Nance Jr.'s salary is $3,876,529 with the Indiana Pacers in 2026-27, due for free agency in 2027, on a contract worth $3,876,529 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/larry-nance-jr/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#289 in the NBA"
+    "note": "#288 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.88%",
+    "value": "1.86%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -399,7 +399,7 @@
    "color": "#002D62",
    "salary": "$3,876,529",
    "cap": "2.35%",
-   "payroll": "1.88%",
+   "payroll": "1.86%",
    "delta": {
     "salary": 1580255,
     "cap": 0.8651182418998595,
@@ -501,8 +501,8 @@
        }
       },
       "payroll": {
-       "v": "1.88%",
-       "n": 1.8790742802661,
+       "v": "1.86%",
+       "n": 1.8646961756096,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -977,7 +977,7 @@
  },
  "salary": {
   "heading": "What Is Larry Nance Jr.’s Salary With the Pacers?",
-  "html": "<p>Nance earns <strong>$3.88m</strong> in 2026-27, eleventh on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$2.3m</strong> at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> last season.</p><p>His career earnings reach <strong>$78.66m</strong> across twelve seasons. The salary is <strong>1.88%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Nance earns <strong>$3.88m</strong> in 2026-27, eleventh on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll. It rises from <strong>$2.3m</strong> at <a href=\"/teams/cleveland-cavaliers/\">Cleveland</a> last season.</p><p>His career earnings reach <strong>$78.66m</strong> across twelve seasons. The salary is <strong>1.86%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1029,8 +1029,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.8790742802661,
-    "value": "1.88%",
+    "share": 1.8646961756096,
+    "value": "1.86%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1038,7 +1038,7 @@
     }
    }
   ],
-  "copy": "<p>Nance's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.88%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Nance's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.86%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

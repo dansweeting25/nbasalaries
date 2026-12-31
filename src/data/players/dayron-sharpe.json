@@ -12,7 +12,7 @@
    "og:description": "Day'Ron Sharpe takes a $10,000,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $20,000,000 over its full term.",
    "og:url": "https://nbasalaries.com/players/dayron-sharpe/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:49+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630549.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:45:17+00:00",
-     "dateModified": "2026-09-21T20:34:49+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Day'Ron Sharpe takes a $10,000,000 salary from the Nets this season, due for free agency in 2028. His current deal is worth $20,000,000 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/dayron-sharpe/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#173 in the NBA"
+    "note": "#172 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "6.25%",
+    "value": "6.07%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -309,7 +309,7 @@
    "color": "#000000",
    "salary": "$10,000,000",
    "cap": "6.06%",
-   "payroll": "6.25%",
+   "payroll": "6.07%",
    "delta": {
     "salary": 3750000,
     "cap": 2.0205767374847676,
@@ -326,11 +326,11 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
-   "moritz-wagner",
+   "trey-murphy-iii",
    "keon-ellis",
+   "moritz-wagner",
    "mikel-brown-jr",
    "egor-demin",
    "noah-clowney",
@@ -411,8 +411,8 @@
        }
       },
       "payroll": {
-       "v": "6.25%",
-       "n": 6.2477992907973,
+       "v": "6.07%",
+       "n": 6.0681507947609,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -641,7 +641,7 @@
  },
  "salary": {
   "heading": "How Much Is Day’Ron Sharpe’s Salary in 2026-27?",
-  "html": "<p>Sharpe earns <strong>$10m</strong> in 2026-27, up from <strong>$6.25m</strong> last season. That’s a 60% rise, and it comes from a new contract rather than a scheduled increase.</p><p>He’s been paid about <strong>$26.57m</strong> across six seasons, all of them in <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>. This year’s salary is <strong>6.25%</strong> of the club’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Sharpe earns <strong>$10m</strong> in 2026-27, up from <strong>$6.25m</strong> last season. That’s a 60% rise, and it comes from a new contract rather than a scheduled increase.</p><p>He’s been paid about <strong>$26.57m</strong> across six seasons, all of them in <a href=\"/teams/brooklyn-nets/\">Brooklyn</a>. This year’s salary is <strong>6.07%</strong> of the club’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -693,8 +693,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 6.2477992907973,
-    "value": "6.25%",
+    "share": 6.0681507947609,
+    "value": "6.07%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -702,7 +702,7 @@
     }
    }
   ],
-  "copy": "<p>Sharpe's <strong>$10m</strong> takes up <strong>6.06%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.25%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Sharpe's <strong>$10m</strong> takes up <strong>6.06%</strong> of the <strong>$164.96m</strong> salary cap and <strong>6.07%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

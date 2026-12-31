@@ -12,7 +12,7 @@
    "og:description": "Jarace Walker's salary for 2026-27 is $8,478,542 at the Indiana Pacers, before free agency in 2027. The contract is worth $27,566,102 across its full term.",
    "og:url": "https://nbasalaries.com/players/jarace-walker/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:20+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641716.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-14T00:51:28+00:00",
-     "dateModified": "2026-09-21T20:34:20+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Jarace Walker's salary for 2026-27 is $8,478,542 at the Indiana Pacers, before free agency in 2027. The contract is worth $27,566,102 across its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/jarace-walker/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#195 in the NBA"
+    "note": "#194 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "4.11%",
+    "value": "4.08%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -279,7 +279,7 @@
    "color": "#002D62",
    "salary": "$8,478,542",
    "cap": "5.14%",
-   "payroll": "4.11%",
+   "payroll": "4.08%",
    "delta": {
     "salary": 1813022,
     "cap": 0.8295736408222147,
@@ -480,8 +480,8 @@
        }
       },
       "payroll": {
-       "v": "4.11%",
-       "n": 4.1098132392035,
+       "v": "4.08%",
+       "n": 4.0783661987684,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -497,7 +497,7 @@
  },
  "salary": {
   "heading": "How Much Are the Pacers Paying Jarace Walker in 2026-27?",
-  "html": "<p>Walker earns <strong>$8.48m</strong> in 2026-27, eighth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the last year of his rookie contract. It rises from <strong>$6.67m</strong> last season.</p><p>His career earnings come to <strong>$27.57m</strong> across four seasons, all at Indiana. The salary is <strong>4.11%</strong> of the club’s <strong>$206.30m</strong> payroll.</p>",
+  "html": "<p>Walker earns <strong>$8.48m</strong> in 2026-27, eighth on the <a href=\"/teams/indiana-pacers/\">Indiana</a> payroll and the last year of his rookie contract. It rises from <strong>$6.67m</strong> last season.</p><p>His career earnings come to <strong>$27.57m</strong> across four seasons, all at Indiana. The salary is <strong>4.08%</strong> of the club’s <strong>$207.89m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -549,8 +549,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 4.1098132392035,
-    "value": "4.11%",
+    "share": 4.0783661987684,
+    "value": "4.08%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -558,7 +558,7 @@
     }
    }
   ],
-  "copy": "<p>Walker's <strong>$8.48m</strong> takes up <strong>5.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.11%</strong> of Indiana's <strong>$206.30m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Walker's <strong>$8.48m</strong> takes up <strong>5.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.08%</strong> of Indiana's <strong>$207.89m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

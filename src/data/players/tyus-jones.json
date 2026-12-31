@@ -12,7 +12,7 @@
    "og:description": "Tyus Jones's salary at the Nuggets is $3,876,529 for 2026-27, due for free agency in 2027. The deal is worth $3,876,529 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/tyus-jones/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:31+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626145.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T23:50:13+00:00",
-     "dateModified": "2026-09-21T20:34:31+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Tyus Jones's salary at the Nuggets is $3,876,529 for 2026-27, due for free agency in 2027. The deal is worth $3,876,529 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/tyus-jones/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#289 in the NBA"
+    "note": "#288 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.78%",
+    "value": "1.88%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#9 within Denver Nuggets"
+    "note": "#10 within Denver Nuggets"
    },
    {
     "label": "Career base pay",
@@ -399,7 +399,7 @@
    "color": "#0E2240",
    "salary": "$3,876,529",
    "cap": "2.35%",
-   "payroll": "1.78%",
+   "payroll": "1.88%",
    "delta": {
     "salary": 3876529,
     "cap": 2.3499669618879615,
@@ -418,16 +418,16 @@
   "players": [
    "nikola-jokic",
    "jamal-murray",
-   "aaron-gordon",
    "cameron-johnson",
    "christian-braun",
-   "zeke-nnaji",
+   "rui-hachimura",
+   "derrick-jones-jr",
    "spencer-jones",
+   "kris-dunn",
    "julian-strawther",
-   "demar-derozan",
    "marvin-bagley-iii",
    "daron-holmes-ii",
-   "trevon-brazile"
+   "alpha-diallo"
   ]
  },
  "leagueCarousel": {
@@ -501,8 +501,8 @@
        }
       },
       "payroll": {
-       "v": "1.78%",
-       "n": 1.7826358286143,
+       "v": "1.88%",
+       "n": 1.8843039057461,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1001,7 +1001,7 @@
  },
  "salary": {
   "heading": "What Is Tyus Jones’s 2026-27 Salary?",
-  "html": "<p>Jones earns <strong>$3.88m</strong> in 2026-27 at the veteran minimum, ninth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. He was paid <strong>$15m</strong> in 2022-23, which is close to four times the figure.</p><p>His career earnings come to <strong>$65.47m</strong> across twelve seasons at five clubs. The salary is <strong>1.78%</strong> of Denver’s <strong>$217.46m</strong> payroll.</p>",
+  "html": "<p>Jones earns <strong>$3.88m</strong> in 2026-27 at the veteran minimum, tenth on the <a href=\"/teams/denver-nuggets/\">Denver</a> payroll. He was paid <strong>$15m</strong> in 2022-23, which is close to four times the figure.</p><p>His career earnings come to <strong>$65.47m</strong> across twelve seasons at five clubs. The salary is <strong>1.88%</strong> of Denver’s <strong>$205.73m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1053,8 +1053,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.7826358286143,
-    "value": "1.78%",
+    "share": 1.8843039057461,
+    "value": "1.88%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1062,7 +1062,7 @@
     }
    }
   ],
-  "copy": "<p>Jones's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.78%</strong> of Denver's <strong>$217.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Jones's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.88%</strong> of Denver's <strong>$205.73m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -1143,7 +1143,7 @@
  },
  "why": {
   "heading": "Why Is Tyus Jones on $3.88m in 2026-27?",
-  "html": "<p>Jones is paid <strong>$3.88m</strong> because he is a backup point guard in his thirties, and the veteran minimum is what that job pays now.</p><ul><li>He has one of the best assist to turnover ratios in league history, which is the skill clubs keep signing him for.</li><li>He is listed at 6’0″, and his defense is the reason he has never held a starting job for long.</li><li>He was paid <strong>$15m</strong> at <a href=\"/teams/memphis-grizzlies/\">Memphis</a> in 2022-23 and has not been near that figure since.</li><li>Veteran minimum contracts are partly reimbursed by the league, so they cost a club less than the listed number.</li><li>He turned 30 in May, which is the age at which backup guards stop getting multi-year offers.</li></ul><p>He and <a href=\"/players/demar-derozan/\">DeMar DeRozan</a> are paid exactly the same figure this season.</p>",
+  "html": "<p>Jones is paid <strong>$3.88m</strong> because he is a backup point guard in his thirties, and the veteran minimum is what that job pays now.</p><ul><li>He has one of the best assist to turnover ratios in league history, which is the skill clubs keep signing him for.</li><li>He is listed at 6’0″, and his defense is the reason he has never held a starting job for long.</li><li>He was paid <strong>$15m</strong> at <a href=\"/teams/memphis-grizzlies/\">Memphis</a> in 2022-23 and has not been near that figure since.</li><li>Veteran minimum contracts are partly reimbursed by the league, so they cost a club less than the listed number.</li><li>He turned 30 in May, which is the age at which backup guards stop getting multi-year offers.</li></ul><p>He is one of several veterans at Denver on the league minimum this season.</p>",
   "sources": ""
  },
  "methodology": {

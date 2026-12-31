@@ -12,7 +12,7 @@
    "og:description": "See Donovan Clingan's $7,519,920 salary at the Trail Blazers for 2026-27, due for free agency in 2028, plus the $31,085,018 contract behind it.",
    "og:url": "https://nbasalaries.com/players/donovan-clingan/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-01T23:08:34+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642270.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:38:32+00:00",
-     "dateModified": "2026-12-01T23:08:34+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Donovan Clingan's $7,519,920 salary at the Trail Blazers for 2026-27, due for free agency in 2028, plus the $31,085,018 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/donovan-clingan/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#210 in the NBA"
+    "note": "#208 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.92%",
+    "value": "3.89%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -264,7 +264,7 @@
    "color": "#E03A3E",
    "salary": "$7,519,920",
    "cap": "4.56%",
-   "payroll": "3.92%",
+   "payroll": "3.89%",
    "delta": {
     "salary": 341520,
     "cap": -0.08319236394011487,
@@ -432,8 +432,8 @@
        }
       },
       "payroll": {
-       "v": "3.92%",
-       "n": 3.9202054338785,
+       "v": "3.89%",
+       "n": 3.8893796725646,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -449,7 +449,7 @@
  },
  "salary": {
   "heading": "How Much Is Donovan Clingan Paid in 2026-27?",
-  "html": "<p>Clingan earns <strong>$7.52m</strong> in 2026-27, ninth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of his rookie contract. It rises from <strong>$7.18m</strong> last season.</p><p>His career earnings come to <strong>$21.53m</strong> across three seasons, all at Portland. The salary is <strong>3.92%</strong> of the club’s <strong>$191.82m</strong> payroll.</p>",
+  "html": "<p>Clingan earns <strong>$7.52m</strong> in 2026-27, ninth at <a href=\"/teams/portland-trail-blazers/\">Portland</a> and the third year of his rookie contract. It rises from <strong>$7.18m</strong> last season.</p><p>His career earnings come to <strong>$21.53m</strong> across three seasons, all at Portland. The salary is <strong>3.89%</strong> of the club’s <strong>$193.34m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -501,8 +501,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.9202054338785,
-    "value": "3.92%",
+    "share": 3.8893796725646,
+    "value": "3.89%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -510,7 +510,7 @@
     }
    }
   ],
-  "copy": "<p>Clingan's <strong>$7.52m</strong> takes up <strong>4.56%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.92%</strong> of the Blazers' <strong>$191.82m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Clingan's <strong>$7.52m</strong> takes up <strong>4.56%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.89%</strong> of the Blazers' <strong>$193.34m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

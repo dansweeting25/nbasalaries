@@ -12,7 +12,7 @@
    "og:description": "Ousmane Dieng's 2026-27 salary at the Bucks is $5,750,000, due for free agency in 2029. See the full contract, worth $17,250,000, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/ousmane-dieng/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:49:06+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631172.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:21:02+00:00",
-     "dateModified": "2026-10-22T01:49:06+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Ousmane Dieng's 2026-27 salary at the Bucks is $5,750,000, due for free agency in 2029. See the full contract, worth $17,250,000, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/ousmane-dieng/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#245 in the NBA"
+    "note": "#244 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.58%",
+    "value": "3.96%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#9 within Milwaukee Bucks"
+    "note": "#8 within Milwaukee Bucks"
    },
    {
     "label": "Career base pay",
@@ -294,7 +294,7 @@
    "color": "#00471B",
    "salary": "$5,750,000",
    "cap": "3.49%",
-   "payroll": "3.58%",
+   "payroll": "3.96%",
    "delta": {
     "salary": -920882,
     "cap": -0.8279463865122567,
@@ -314,7 +314,6 @@
    "tyler-herro",
    "myles-turner",
    "kyle-kuzma",
-   "gary-trent-jr",
    "caris-levert",
    "aj-green",
    "brayden-burries",
@@ -322,7 +321,8 @@
    "nate-ament",
    "kelel-ware",
    "ryan-rollins",
-   "kasparas-jakucionis"
+   "kasparas-jakucionis",
+   "jericho-sims"
   ]
  },
  "leagueCarousel": {
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "3.58%",
-       "n": 3.5849585613081,
+       "v": "3.96%",
+       "n": 3.9602632011586,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -569,7 +569,7 @@
  },
  "salary": {
   "heading": "How Much Are the Bucks Paying Ousmane Dieng in 2026-27?",
-  "html": "<p>Dieng earns <strong>$5.75m</strong> in 2026-27, ninth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the first year of a new contract. It falls from <strong>$6.67m</strong> last season.</p><p>His career earnings reach <strong>$26.82m</strong> across five seasons. The salary is <strong>3.58%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "html": "<p>Dieng earns <strong>$5.75m</strong> in 2026-27, eighth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the first year of a new contract. It falls from <strong>$6.67m</strong> last season.</p><p>His career earnings reach <strong>$26.82m</strong> across five seasons. The salary is <strong>3.96%</strong> of the club’s <strong>$145.19m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -621,8 +621,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.5849585613081,
-    "value": "3.58%",
+    "share": 3.9602632011586,
+    "value": "3.96%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -630,7 +630,7 @@
     }
    }
   ],
-  "copy": "<p>Dieng's <strong>$5.75m</strong> takes up <strong>3.49%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.58%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Dieng's <strong>$5.75m</strong> takes up <strong>3.49%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.96%</strong> of the Bucks' <strong>$145.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

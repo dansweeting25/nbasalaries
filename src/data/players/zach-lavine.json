@@ -12,7 +12,7 @@
    "og:description": "Zach LaVine's salary is $48,967,380 with the Sacramento Kings in 2026-27, due for free agency in 2027, on a contract worth $215,159,700 in total.",
    "og:url": "https://nbasalaries.com/players/zach-lavine/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-02T00:08:03+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203897.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T00:43:02+00:00",
-     "dateModified": "2026-12-02T00:08:03+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Zach LaVine's salary is $48,967,380 with the Sacramento Kings in 2026-27, due for free agency in 2027, on a contract worth $215,159,700 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/zach-lavine/#breadcrumb"
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "25.14%",
+    "value": "25.42%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
    "color": "#5A2D81",
    "salary": "$48,967,380",
    "cap": "29.68%",
-   "payroll": "25.14%",
+   "payroll": "25.42%",
    "delta": {
     "salary": 1467720,
     "cap": -1.030676357133089,
@@ -438,11 +438,11 @@
    "darius-acuff-jr",
    "precious-achiuwa",
    "ben-simmons",
-   "mason-plumlee",
    "alex-karaban",
    "gabe-vincent",
    "daeqwon-plowden",
-   "maxime-raynaud"
+   "maxime-raynaud",
+   "dylan-cardwell"
   ]
  },
  "leagueCarousel": {
@@ -648,8 +648,8 @@
        }
       },
       "payroll": {
-       "v": "25.14%",
-       "n": 25.138039709529,
+       "v": "25.42%",
+       "n": 25.417236634272,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -977,7 +977,7 @@
  },
  "salary": {
   "heading": "How Much Is Zach LaVine’s Salary at Sacramento?",
-  "html": "<p>LaVine earns <strong>$48.97m</strong> in 2026-27, the largest salary at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the last year of a five-year maximum contract. It rises from <strong>$47.5m</strong> last season.</p><p>His career earnings come to <strong>$305.81m</strong> across thirteen seasons. The salary is <strong>25.14%</strong> of the club’s <strong>$194.79m</strong> payroll.</p>",
+  "html": "<p>LaVine earns <strong>$48.97m</strong> in 2026-27, the largest salary at <a href=\"/teams/sacramento-kings/\">Sacramento</a> and the last year of a five-year maximum contract. It rises from <strong>$47.5m</strong> last season.</p><p>His career earnings come to <strong>$305.81m</strong> across thirteen seasons. The salary is <strong>25.42%</strong> of the club’s <strong>$192.65m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1029,8 +1029,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 25.138039709529,
-    "value": "25.14%",
+    "share": 25.417236634272,
+    "value": "25.42%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1038,7 +1038,7 @@
     }
    }
   ],
-  "copy": "<p>LaVine's <strong>$48.97m</strong> takes up <strong>29.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.14%</strong> of the Kings' <strong>$194.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>LaVine's <strong>$48.97m</strong> takes up <strong>29.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.42%</strong> of the Kings' <strong>$192.65m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

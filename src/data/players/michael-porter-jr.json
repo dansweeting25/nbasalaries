@@ -1,18 +1,18 @@
 {
  "slug": "michael-porter-jr",
  "meta": {
-  "title": "Michael Porter Jr. Salary 2026 | $40.81M at Brooklyn",
-  "description": "See Michael Porter Jr.'s $40,806,150 salary at the Nets for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
+  "title": "Michael Porter Jr. Salary 2026-27 | $40.81M at New Orleans",
+  "description": "See Michael Porter Jr.'s $40,806,150 salary at the Pelicans for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/michael-porter-jr/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Michael Porter Jr. Salary 2026 | $40.81M at Brooklyn",
-   "og:description": "See Michael Porter Jr.'s $40,806,150 salary at the Nets for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
+   "og:title": "Michael Porter Jr. Salary 2026-27 | $40.81M at New Orleans",
+   "og:description": "See Michael Porter Jr.'s $40,806,150 salary at the Pelicans for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
    "og:url": "https://nbasalaries.com/players/michael-porter-jr/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:52+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png",
    "og:image:type": "image/png"
   },
@@ -27,13 +27,13 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/michael-porter-jr/",
      "url": "https://nbasalaries.com/players/michael-porter-jr/",
-     "name": "Michael Porter Jr. Salary 2026 | $40.81M at Brooklyn",
+     "name": "Michael Porter Jr. Salary 2026-27 | $40.81M at New Orleans",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:42:50+00:00",
-     "dateModified": "2026-09-21T20:34:52+00:00",
-     "description": "See Michael Porter Jr.'s $40,806,150 salary at the Nets for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
+     "dateModified": "2026-12-31T12:00:00+00:00",
+     "description": "See Michael Porter Jr.'s $40,806,150 salary at the Pelicans for 2026-27, the final season of the deal, plus the $179,299,750 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/michael-porter-jr/#breadcrumb"
      },
@@ -114,9 +114,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team",
-     "name": "Brooklyn Nets",
-     "url": "https://nbasalaries.com/teams/brooklyn-nets/",
+     "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team",
+     "name": "New Orleans Pelicans",
+     "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
      "sport": "Basketball"
     },
     {
@@ -140,7 +140,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/brooklyn-nets/#team"
+      "@id": "https://nbasalaries.com/teams/new-orleans-pelicans/#team"
      }
     }
    ]
@@ -148,17 +148,17 @@
  },
  "name": "Michael Porter Jr.",
  "wpId": 948,
- "accent": "#000000",
- "accentText": "#000000",
+ "accent": "#0C2340",
+ "accentText": "#0C2340",
  "headshot": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629008.png",
  "nbaId": "1629008",
  "team": {
-  "slug": "brooklyn-nets",
-  "name": "Brooklyn Nets"
+  "slug": "new-orleans-pelicans",
+  "name": "New Orleans Pelicans"
  },
  "identity": [
   "Forward",
-  "#17"
+  "#5"
  ],
  "ticker": {
   "rate": 1.2939545281583,
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "25.49%",
+    "value": "20.93%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#1 within Brooklyn Nets"
+    "note": "#2 within New Orleans Pelicans"
    },
    {
     "label": "Career base pay",
@@ -349,12 +349,12 @@
   },
   {
    "season": "2026-27",
-   "team": "Brooklyn Nets",
-   "teamSlug": "brooklyn-nets",
-   "color": "#000000",
+   "team": "New Orleans Pelicans",
+   "teamSlug": "new-orleans-pelicans",
+   "color": "#0C2340",
    "salary": "$40,806,150",
    "cap": "24.74%",
-   "payroll": "25.49%",
+   "payroll": "20.93%",
    "delta": {
     "salary": 2473100,
     "cap": -0.05060453054138492,
@@ -365,24 +365,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More Brooklyn Nets Salaries",
+  "heading": "More New Orleans Pelicans Salaries",
   "cta": {
-   "href": "/teams/brooklyn-nets/",
-   "text": "Brooklyn Nets"
+   "href": "/teams/new-orleans-pelicans/",
+   "text": "New Orleans Pelicans"
   },
   "players": [
-   "julius-randle",
+   "zion-williamson",
+   "jalen-green",
    "terance-mann",
-   "dayron-sharpe",
-   "keon-ellis",
-   "moritz-wagner",
-   "mikel-brown-jr",
-   "egor-demin",
-   "noah-clowney",
-   "josh-minott",
-   "nolan-traore",
-   "drake-powell",
-   "ben-saraf"
+   "herbert-jones",
+   "jeremiah-fears",
+   "bennedict-mathurin",
+   "saddiq-bey",
+   "derik-queen",
+   "deandre-jordan",
+   "yves-missi",
+   "aj-johnson",
+   "trendon-watford"
   ]
  },
  "leagueCarousel": {
@@ -408,7 +408,7 @@
  },
  "history": {
   "heading": "Michael Porter Jr.’s Career Earnings Since 2018",
-  "intro": "<p>Porter has signed two contracts, and this section covers both.</p>",
+  "intro": "<p>Porter has signed two contracts, both at Denver. New Orleans has paid the second since trading for him in December 2026.</p>",
   "stints": [
    {
     "years": "2022-23 to 2026-27",
@@ -567,8 +567,8 @@
      {
       "season": "2026-27",
       "age": "28",
-      "team": "brooklyn-nets",
-      "short": "BKN",
+      "team": "new-orleans-pelicans",
+      "short": "NOP",
       "salary": {
        "v": "$40,806,150",
        "n": 40806150,
@@ -588,8 +588,8 @@
        }
       },
       "payroll": {
-       "v": "25.49%",
-       "n": 25.494863503017,
+       "v": "20.93%",
+       "n": 20.931742580092,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -761,7 +761,7 @@
  },
  "salary": {
   "heading": "What Is Michael Porter Jr.’s Salary in 2026-27?",
-  "html": "<p>Porter earns <strong>$40.81m</strong> in 2026-27, up from <strong>$38.33m</strong> last season and the final year of his contract. He’s the highest paid player in the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> squad by <strong>$7.47m</strong>.</p><p>He’s been paid about <strong>$194.39m</strong> across nine seasons. This year’s salary takes up <strong>25.49%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll, so a quarter of what the club spends goes to one player whose deal expires in June.</p>",
+  "html": "<p>Porter earns <strong>$40.81m</strong> in 2026-27, up from <strong>$38.33m</strong> last season and the final year of his contract. He’s second on the <a href=\"/teams/new-orleans-pelicans/\">New Orleans</a> payroll, <strong>$1.36m</strong> behind <a href=\"/players/zion-williamson/\">Zion Williamson</a>.</p><p><a href=\"/teams/brooklyn-nets/\">Brooklyn</a> traded him to New Orleans with <a href=\"/players/terance-mann/\">Terance Mann</a> and four draft picks on December 11, 2026, for <a href=\"/players/trey-murphy-iii/\">Trey Murphy III</a> and <a href=\"/players/jordan-poole/\">Jordan Poole</a>. He’s been paid about <strong>$194.39m</strong> across nine seasons. This year’s salary takes up <strong>20.93%</strong> of the club’s <strong>$194.95m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -795,8 +795,8 @@
   ]
  },
  "contract": {
-  "heading": "How Much Is Michael Porter Jr.’s Contract Worth at Brooklyn?",
-  "html": "<p>Porter signed a five-year designated rookie extension on September 29, 2021 worth <strong>$179.30m</strong>, fully guaranteed. This is its last season.</p><p>The designated rookie tag lets a club pay a player above the standard extension maximum, and a team can only carry one such contract at a time. He signed it having played 28 games across his first two seasons, which is about as early as a club can commit that much money.</p>"
+  "heading": "How Much Is Michael Porter Jr.’s Contract Worth?",
+  "html": "<p>Porter signed a five-year designated rookie extension on September 29, 2021 with <a href=\"/teams/denver-nuggets/\">Denver</a> worth <strong>$179.30m</strong>, fully guaranteed. Brooklyn took it on in 2025 and New Orleans in December 2026. This is its last season.</p><p>The designated rookie tag lets a club pay a player above the standard extension maximum, and a team can only carry one such contract at a time. He signed it having played 28 games across his first two seasons, which is about as early as a club can commit that much money.</p>"
  },
  "proportions": {
   "heading": "Michael Porter Jr.’s Salary As a Percentage of Cap and Payroll",
@@ -813,8 +813,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 25.494863503017,
-    "value": "25.49%",
+    "share": 20.931742580092,
+    "value": "20.93%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -822,7 +822,7 @@
     }
    }
   ],
-  "copy": "<p>Porter's <strong>$40.81m</strong> takes up <strong>24.74%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.49%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Porter's <strong>$40.81m</strong> takes up <strong>24.74%</strong> of the <strong>$164.96m</strong> salary cap and <strong>20.93%</strong> of the Pelicans' <strong>$194.95m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -866,7 +866,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Michael Porter Jr.",
-   "value": "#17",
+   "value": "#5",
    "facts": [
     [
      "Position",
@@ -886,7 +886,7 @@
     ],
     [
      "Team",
-     "Brooklyn Nets"
+     "New Orleans Pelicans"
     ]
    ]
   }
@@ -903,7 +903,7 @@
  },
  "why": {
   "heading": "Why Is Michael Porter Jr. Paid $40.81m on His Rookie Extension?",
-  "html": "<p>Porter is paid <strong>$40.81m</strong> because a club decided in 2021 that he would become a franchise scorer, and the contract has run its full term regardless of what happened next.</p><ul><li>He’s one of the most accurate high-volume three-point shooters in the league at 6’10”, which is a combination almost nobody else offers.</li><li>He rebounds well for a wing, so he can play next to a single big man without the club losing the glass.</li><li>Back surgery cost him most of two seasons early on, and the designated extension was signed with that already on the record.</li><li>He isn’t a primary creator, so the money assumes he’s the second or third option rather than the first.</li><li>The deal expires next summer, which makes him the largest piece of cap flexibility Brooklyn has.</li></ul><p>He reaches unrestricted free agency at 29, which is the age most players sign their largest contract.</p>",
+  "html": "<p>Porter is paid <strong>$40.81m</strong> because a club decided in 2021 that he would become a franchise scorer, and the contract has run its full term regardless of what happened next.</p><ul><li>He’s one of the most accurate high-volume three-point shooters in the league at 6’10”, which is a combination almost nobody else offers.</li><li>He rebounds well for a wing, so he can play next to a single big man without the club losing the glass.</li><li>Back surgery cost him most of two seasons early on, and the designated extension was signed with that already on the record.</li><li>He isn’t a primary creator, so the money assumes he’s the second or third option rather than the first.</li><li>The deal expires next summer, so New Orleans has no commitment to him beyond this season.</li></ul><p>He reaches unrestricted free agency at 29, which is the age most players sign their largest contract.</p>",
   "sources": ""
  },
  "methodology": {

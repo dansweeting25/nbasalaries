@@ -12,7 +12,7 @@
    "og:description": "Keon Ellis is paid a salary of $9,000,000 by the Brooklyn Nets in 2026-27, with 2027-28 also under contract, as part of a contract worth $18,000,000.",
    "og:url": "https://nbasalaries.com/players/keon-ellis/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-21T20:34:49+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631165.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T22:51:18+00:00",
-     "dateModified": "2026-09-21T20:34:49+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "Keon Ellis is paid a salary of $9,000,000 by the Brooklyn Nets in 2026-27, with 2027-28 also under contract, as part of a contract worth $18,000,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/keon-ellis/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#186 in the NBA"
+    "note": "#185 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,7 +204,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "5.62%",
+    "value": "5.46%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -294,7 +294,7 @@
    "color": "#000000",
    "salary": "$9,000,000",
    "cap": "5.46%",
-   "payroll": "5.62%",
+   "payroll": "5.46%",
    "delta": {
     "salary": 6698413,
     "cap": 3.967550729400675,
@@ -311,9 +311,9 @@
    "text": "Brooklyn Nets"
   },
   "players": [
-   "michael-porter-jr",
+   "jordan-poole",
    "julius-randle",
-   "terance-mann",
+   "trey-murphy-iii",
    "dayron-sharpe",
    "moritz-wagner",
    "mikel-brown-jr",
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "5.62%",
-       "n": 5.6230193617176,
+       "v": "5.46%",
+       "n": 5.4613357152848,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -617,7 +617,7 @@
  },
  "salary": {
   "heading": "How Much Are the Nets Paying Keon Ellis in 2026-27?",
-  "html": "<p>Ellis earns <strong>$9m</strong> in 2026-27, up from <strong>$2.30m</strong> last season. That’s close to a fourfold rise and the largest proportional jump on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> roster.</p><p>He’s been paid about <strong>$13.42m</strong> across five seasons, and two of those produced no published salary because he was on two-way contracts. This year alone accounts for two thirds of the total, and it’s <strong>5.62%</strong> of Brooklyn’s <strong>$160.06m</strong> payroll.</p>",
+  "html": "<p>Ellis earns <strong>$9m</strong> in 2026-27, up from <strong>$2.30m</strong> last season. That’s close to a fourfold rise and the largest proportional jump on the <a href=\"/teams/brooklyn-nets/\">Brooklyn</a> roster.</p><p>He’s been paid about <strong>$13.42m</strong> across five seasons, and two of those produced no published salary because he was on two-way contracts. This year alone accounts for two thirds of the total, and it’s <strong>5.46%</strong> of Brooklyn’s <strong>$164.79m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -669,8 +669,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 5.6230193617176,
-    "value": "5.62%",
+    "share": 5.4613357152848,
+    "value": "5.46%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -678,7 +678,7 @@
     }
    }
   ],
-  "copy": "<p>Ellis's <strong>$9m</strong> takes up <strong>5.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.62%</strong> of Brooklyn's <strong>$160.06m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Ellis's <strong>$9m</strong> takes up <strong>5.46%</strong> of the <strong>$164.96m</strong> salary cap and <strong>5.46%</strong> of Brooklyn's <strong>$164.79m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

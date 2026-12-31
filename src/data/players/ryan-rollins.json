@@ -12,7 +12,7 @@
    "og:description": "See Ryan Rollins's $4,000,000 salary at the Milwaukee Bucks for 2026-27, running to free agency in 2028, plus the $12,000,000 contract behind it.",
    "og:url": "https://nbasalaries.com/players/ryan-rollins/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T01:51:17+00:00",
+   "article:modified_time": "2026-12-31T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1631157.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-16T23:23:29+00:00",
-     "dateModified": "2026-10-22T01:51:17+00:00",
+     "dateModified": "2026-12-31T12:00:00+00:00",
      "description": "See Ryan Rollins's $4,000,000 salary at the Milwaukee Bucks for 2026-27, running to free agency in 2028, plus the $12,000,000 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/ryan-rollins/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#283 in the NBA"
+    "note": "#282 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.49%",
+    "value": "2.75%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#12 within Milwaukee Bucks"
+    "note": "#11 within Milwaukee Bucks"
    },
    {
     "label": "Career base pay",
@@ -279,7 +279,7 @@
    "color": "#00471B",
    "salary": "$4,000,000",
    "cap": "2.42%",
-   "payroll": "2.49%",
+   "payroll": "2.75%",
    "delta": {
     "salary": 0,
     "cap": -0.16172022548951626,
@@ -299,7 +299,6 @@
    "tyler-herro",
    "myles-turner",
    "kyle-kuzma",
-   "gary-trent-jr",
    "caris-levert",
    "aj-green",
    "brayden-burries",
@@ -307,7 +306,8 @@
    "ousmane-dieng",
    "nate-ament",
    "kelel-ware",
-   "kasparas-jakucionis"
+   "kasparas-jakucionis",
+   "jericho-sims"
   ]
  },
  "leagueCarousel": {
@@ -414,8 +414,8 @@
        }
       },
       "payroll": {
-       "v": "2.49%",
-       "n": 2.4938842165622,
+       "v": "2.75%",
+       "n": 2.7549657051538,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -545,7 +545,7 @@
  },
  "salary": {
   "heading": "How Much Are the Bucks Paying Ryan Rollins in 2026-27?",
-  "html": "<p>Rollins earns <strong>$4m</strong> in 2026-27, twelfth at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the second year of his contract. It is the same figure he was paid last season.</p><p>His published career earnings come to <strong>$10.74m</strong> across five seasons. The salary is <strong>2.49%</strong> of the club’s <strong>$160.39m</strong> payroll.</p>",
+  "html": "<p>Rollins earns <strong>$4m</strong> in 2026-27, eleventh at <a href=\"/teams/milwaukee-bucks/\">Milwaukee</a> and the second year of his contract. It is the same figure he was paid last season.</p><p>His published career earnings come to <strong>$10.74m</strong> across five seasons. The salary is <strong>2.75%</strong> of the club’s <strong>$145.19m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -597,8 +597,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.4938842165622,
-    "value": "2.49%",
+    "share": 2.7549657051538,
+    "value": "2.75%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -606,7 +606,7 @@
     }
    }
   ],
-  "copy": "<p>Rollins's <strong>$4m</strong> takes up <strong>2.42%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.49%</strong> of the Bucks' <strong>$160.39m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Rollins's <strong>$4m</strong> takes up <strong>2.42%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.75%</strong> of the Bucks' <strong>$145.19m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
