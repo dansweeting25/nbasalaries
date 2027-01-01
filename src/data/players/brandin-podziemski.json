@@ -12,7 +12,7 @@
    "og:description": "Brandin Podziemski's 2026-27 salary at the Golden State Warriors is $5,679,459, before his five-year, $110,000,000 extension starts in 2027-28.",
    "og:url": "https://nbasalaries.com/players/brandin-podziemski/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641764.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:42:54+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Brandin Podziemski's 2026-27 salary at the Golden State Warriors is $5,679,459, before his five-year, $110,000,000 extension starts in 2027-28.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/brandin-podziemski/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.57%",
+    "value": "2.59%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#9 within Golden State Warriors"
+    "note": "#7 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -279,7 +279,7 @@
    "color": "#1D428A",
    "salary": "$5,679,459",
    "cap": "3.44%",
-   "payroll": "2.57%",
+   "payroll": "2.59%",
    "delta": {
     "salary": 1991499,
     "cap": 1.0581500112599294,
@@ -297,17 +297,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "gui-santos",
    "gary-payton-ii",
    "georges-niang",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -480,8 +480,8 @@
        }
       },
       "payroll": {
-       "v": "2.57%",
-       "n": 2.5717711127382,
+       "v": "2.59%",
+       "n": 2.5919822980684,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -496,7 +496,7 @@
  },
  "salary": {
   "heading": "What Is Brandin Podziemski’s Salary in 2026-27?",
-  "html": "<p>Podziemski earns <strong>$5.68m</strong> in 2026-27, up from <strong>$3.69m</strong> last season and the last year of his rookie contract. He’s ninth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>His career earnings come to <strong>$16.24m</strong> across four seasons, which is the full value of the deal because he’s played every year of it with the club that drafted him. This season takes up <strong>2.57%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Podziemski earns <strong>$5.68m</strong> in 2026-27, up from <strong>$3.69m</strong> last season and the last year of his rookie contract. He’s seventh on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>His career earnings come to <strong>$16.24m</strong> across four seasons, which is the full value of the deal because he’s played every year of it with the club that drafted him. This season takes up <strong>2.59%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -548,8 +548,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.5717711127382,
-    "value": "2.57%",
+    "share": 2.5919822980684,
+    "value": "2.59%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -557,7 +557,7 @@
     }
    }
   ],
-  "copy": "<p>Podziemski's <strong>$5.68m</strong> takes up <strong>3.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.57%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Podziemski's <strong>$5.68m</strong> takes up <strong>3.44%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.59%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

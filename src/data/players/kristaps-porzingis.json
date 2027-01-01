@@ -1,18 +1,18 @@
 {
  "slug": "kristaps-porzingis",
  "meta": {
-  "title": "What Is Kristaps Porziņģis's Salary? Warriors Pay 2026",
-  "description": "How much is Kristaps Porziņģis's salary? $20,000,000 at the Warriors for 2026-27, with a player option for 2027-28, on a deal worth $40,000,000.",
+  "title": "What Is Kristaps Porziņģis's Salary? Wizards Pay 2026",
+  "description": "How much is Kristaps Porziņģis's salary? $20,000,000 at the Wizards for 2026-27, with a player option for 2027-28, on a deal worth $40,000,000.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/kristaps-porzingis/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "What Is Kristaps Porziņģis's Salary? Warriors Pay 2026",
-   "og:description": "How much is Kristaps Porziņģis's salary? $20,000,000 at the Warriors for 2026-27, with a player option for 2027-28, on a deal worth $40,000,000.",
+   "og:title": "What Is Kristaps Porziņģis's Salary? Wizards Pay 2026",
+   "og:description": "How much is Kristaps Porziņģis's salary? $20,000,000 at the Wizards for 2026-27, with a player option for 2027-28, on a deal worth $40,000,000.",
    "og:url": "https://nbasalaries.com/players/kristaps-porzingis/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-20T23:21:10+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/kristaps-porzingis-00-hero-headshot.png",
    "og:image:width": "1040",
    "og:image:height": "760",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/kristaps-porzingis/",
      "url": "https://nbasalaries.com/players/kristaps-porzingis/",
-     "name": "What Is Kristaps Porziņģis's Salary? Warriors Pay 2026",
+     "name": "What Is Kristaps Porziņģis's Salary? Wizards Pay 2026",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/kristaps-porzingis-00-hero-headshot.png",
      "datePublished": "2026-09-12T21:44:44+00:00",
-     "dateModified": "2026-09-20T23:21:10+00:00",
-     "description": "How much is Kristaps Porziņģis's salary? $20,000,000 at the Warriors for 2026-27, with a player option for 2027-28, on a deal worth $40,000,000.",
+     "dateModified": "2027-01-01T12:00:00+00:00",
+     "description": "How much is Kristaps Porziņģis's salary? $20,000,000 at the Wizards for 2026-27, with a player option for 2027-28, on a deal worth $40,000,000.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/kristaps-porzingis/#breadcrumb"
      },
@@ -133,9 +133,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
-     "name": "Golden State Warriors",
-     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
      "sport": "Basketball"
     },
     {
@@ -159,7 +159,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
      }
     }
    ]
@@ -167,17 +167,16 @@
  },
  "name": "Kristaps Porziņģis",
  "wpId": 775,
- "accent": "#1D428A",
- "accentText": "#1D428A",
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
  "headshot": "https://nbasalaries.com/wp-content/uploads/2026/09/kristaps-porzingis-00-hero-headshot.png",
  "nbaId": null,
  "team": {
-  "slug": "golden-state-warriors",
-  "name": "Golden State Warriors"
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
  },
  "identity": [
-  "Center",
-  "#7"
+  "Center"
  ],
  "ticker": {
   "rate": 0.63419583967529,
@@ -223,13 +222,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "9.06%",
+    "value": "10.35%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#4 within Golden State Warriors"
+    "note": "#3 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -413,12 +412,12 @@
   },
   {
    "season": "2026-27",
-   "team": "Golden State Warriors",
-   "teamSlug": "golden-state-warriors",
-   "color": "#1D428A",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
    "salary": "$20,000,000",
    "cap": "12.12%",
-   "payroll": "9.06%",
+   "payroll": "10.35%",
    "delta": {
     "salary": -10731707,
     "cap": -7.748087182786515,
@@ -428,9 +427,9 @@
   },
   {
    "season": "2027-28",
-   "team": "Golden State Warriors",
-   "teamSlug": "golden-state-warriors",
-   "color": "#1D428A",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
    "salary": "$20,000,000",
    "cap": "Not verified",
    "payroll": "Not verified",
@@ -445,24 +444,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More Golden State Warriors Salaries",
+  "heading": "More Washington Wizards Salaries",
   "cta": {
-   "href": "/teams/golden-state-warriors/",
-   "text": "Golden State Warriors"
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
   },
   "players": [
-   "stephen-curry",
-   "jimmy-butler",
+   "trae-young",
    "draymond-green",
+   "aj-dybantsa",
    "moses-moody",
-   "al-horford",
-   "yaxel-lendeborg",
-   "deanthony-melton",
-   "brandin-podziemski",
-   "gui-santos",
-   "gary-payton-ii",
-   "georges-niang",
-   "charles-bassey"
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -488,7 +487,7 @@
  },
  "history": {
   "heading": "Kristaps Porziņģis’s Career Earnings Since 2015",
-  "intro": "<p>This section explores the major NBA contracts Porziņģis has signed since the Knicks selected him fourth overall in the 2015 draft.</p>",
+  "intro": "<p>This section explores the major NBA contracts Porziņģis has signed since the Knicks selected him fourth overall in the 2015 draft. Washington has paid the latest one since trading for him on December 31, 2026.</p>",
   "stints": [
    {
     "years": "2026-27 to 2027-28",
@@ -515,8 +514,8 @@
      {
       "season": "2026-27",
       "age": "31",
-      "team": "golden-state-warriors",
-      "short": "GSW",
+      "team": "washington-wizards",
+      "short": "WAS",
       "salary": {
        "v": "$20,000,000",
        "n": 20000000,
@@ -536,8 +535,8 @@
        }
       },
       "payroll": {
-       "v": "9.06%",
-       "n": 9.0563946768106,
+       "v": "10.35%",
+       "n": 10.353632779651,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -548,8 +547,8 @@
      {
       "season": "2027-28",
       "age": "32",
-      "team": "golden-state-warriors",
-      "short": "GSW",
+      "team": "washington-wizards",
+      "short": "WAS",
       "salary": {
        "v": "$20,000,000",
        "n": 20000000,
@@ -1021,12 +1020,12 @@
  },
  "salary": {
   "heading": "How Much Is Kristaps Porziņģis’s Salary in 2026-27?",
-  "html": "<p>Kristaps Porziņģis is scheduled to earn <strong>$20 million</strong> with <a href=\"/teams/golden-state-warriors/\">Golden State</a> in 2026-27, a cut of <strong>$10.73 million</strong>, or about <strong>35%</strong>, from 2025-26. His availability is central to understanding that drop. Hoops Wire reported that injuries and illness limited him to 32 games in 2025-26. That gives the lower salary important context: Golden State’s paying for his shooting and rim protection while taking on uncertainty over how often he can play. It’s a reasonable interpretation of the deal, rather than a confirmed account of the negotiations.</p><p>He’s staying with the Warriors after joining them during the previous season, so the cut isn’t caused by the trade itself. His old contract expired and the new agreement sets a lower annual price, with a player option giving him a chance to reconsider after one season. His scheduled career base pay through 2026-27 totals <strong>$256.38 million</strong>, and his current salary represents <strong>9.06%</strong> of Golden State’s listed active-roster base payroll.</p>",
+  "html": "<p>Porziņģis earns <strong>$20m</strong> in 2026-27, third on the <a href=\"/teams/washington-wizards/\">Washington</a> payroll. It is a cut of <strong>$10.73m</strong>, or about <strong>35%</strong>, from last season, when Hoops Wire reported that injuries and illness limited him to 32 games.</p><p><a href=\"/teams/golden-state-warriors/\">Golden State</a> traded him to the Wizards with <a href=\"/players/draymond-green/\">Draymond Green</a>, <a href=\"/players/moses-moody/\">Moses Moody</a> and a 2032 first-round pick on December 31, 2026, for <a href=\"/players/anthony-davis/\">Anthony Davis</a>. His career base pay through this season totals <strong>$256.38m</strong>. The salary is <strong>10.35%</strong> of the club’s <strong>$193.17m</strong> payroll.</p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.salaryswish.com/players/kristaps-porzingis\">SalarySwish · Base Salary and Contracts</a> — Scheduled base pay and agreement details.</li><li><a href=\"https://hoopswire.com/warriors-agree-to-new-deal-with-kristaps-porzingis/\">Hoops Wire · Porziņģis re-signing and availability</a> — Reports 32 appearances in 2025-26 and the lower-value agreement. The connection between availability risk and the negotiated price is editorial interpretation.</li></ul></details>"
  },
  "whatsNext": {
   "heading": "What’s Next for Kristaps Porziņģis Beyond 2026?",
-  "html": "<p>Porziņģis is under contract for <strong>$20 million</strong> in 2026-27 and has a <strong>$20 million</strong> player option for 2027-28. He can exercise that option and stay with Golden State through 2027-28, or decline it after 2026-27 and become an unrestricted free agent. His health, availability, and fit in the Warriors’ frontcourt will shape that decision.</p>"
+  "html": "<p>Porziņģis is not expected to play out the contract at Washington. ESPN reported on December 31, 2026 that he and the Wizards would finalize a buyout in the coming days.</p><p>Until that happens he is due <strong>$20m</strong> this season and holds a <strong>$20m</strong> player option for 2027-28, <strong>$3m</strong> of it guaranteed.</p>"
  },
  "time": {
   "heading": "How Much Does Kristaps Porziņģis Earn Over Time?",
@@ -1055,8 +1054,8 @@
   ]
  },
  "contract": {
-  "heading": "What Is Kristaps Porziņģis’s Contract With the Warriors?",
-  "html": "<p>Porziņģis signed with Golden State on June 30, 2026, using the Bird Exception. The agreement is worth <strong>$40 million</strong> in scheduled base salary across 2026-27 and 2027-28, with a <strong>$20 million</strong> salary in each season.</p><p>The agreement lists <strong>$23 million</strong> guaranteed: the full <strong>$20 million</strong> first season and <strong>$3 million</strong> of the option season. Porziņģis holds a player option for 2027-28, so he can choose whether to remain with the Warriors for the second <strong>$20 million</strong> season or enter free agency after 2026-27.</p>"
+  "heading": "What Is Kristaps Porziņģis’s Contract With the Wizards?",
+  "html": "<p>Porziņģis signed a two-year, <strong>$40m</strong> contract with Golden State on June 30, 2026, using the Bird Exception. It pays <strong>$20m</strong> in each season, and Washington took it on in the December trade.</p><p>The agreement lists <strong>$23m</strong> guaranteed: all of this season and <strong>$3m</strong> of 2027-28, which is a player option with a deadline of June 29, 2027.</p>"
  },
  "proportions": {
   "heading": "Kristaps Porziņģis’s Salary As a Percentage of Cap and Payroll",
@@ -1073,8 +1072,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 9.0563946768106,
-    "value": "9.06%",
+    "share": 10.353632779651,
+    "value": "10.35%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1082,7 +1081,7 @@
     }
    }
   ],
-  "copy": "<p>Porziņģis’ <strong>$20 million</strong> salary equals <strong>12.1%</strong> of the <strong>$164.96 million</strong> NBA salary cap and <strong>9.06%</strong> of Golden State’s <strong>$220.84 million</strong> active-roster base payroll. The cap is a benchmark, though teams can spend above it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Porziņģis's <strong>$20m</strong> takes up <strong>12.12%</strong> of the <strong>$164.96m</strong> salary cap and <strong>10.35%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.salaryswish.com/players/kristaps-porzingis\">SalarySwish · Base Salary and Contracts</a> — Scheduled base pay and agreement details.</li><li><a href=\"https://www.salaryswish.com/teams/warriors\">SalarySwish · Warriors Payroll</a> — Active-roster base payroll, checked September 12, 2026. Historical gaps remain where comparable base totals were not verified.</li></ul></details>"
  },
  "cards": [
@@ -1126,7 +1125,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Kristaps Porziņģis",
-   "value": "#7",
+   "value": "",
    "facts": [
     [
      "Position",
@@ -1146,7 +1145,7 @@
     ],
     [
      "Team",
-     "Golden State Warriors"
+     "Washington Wizards"
     ]
    ]
   }

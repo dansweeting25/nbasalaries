@@ -12,7 +12,7 @@
    "og:description": "How much is Malevy Leons's salary? $678,882 at the Golden State Warriors for 2026-27, on a two-way contract. See the contract terms in full.",
    "og:url": "https://nbasalaries.com/players/malevy-leons/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642502.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:54:48+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "How much is Malevy Leons's salary? $678,882 at the Golden State Warriors for 2026-27, on a two-way contract. See the contract terms in full.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/malevy-leons/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#438 in the NBA"
+    "note": "#436 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -210,7 +210,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#16 within Golden State Warriors"
+    "note": "#14 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -267,17 +267,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
    "gary-payton-ii",
-   "georges-niang"
+   "georges-niang",
+   "charles-bassey",
+   "brandon-williams"
   ]
  },
  "leagueCarousel": {
@@ -352,7 +352,7 @@
       },
       "payroll": {
        "v": "0.31%",
-       "n": 0.30741116654913,
+       "n": 0.30982706741563,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -425,7 +425,7 @@
  },
  "salary": {
   "heading": "How Much Are the Warriors Paying Malevy Leons in 2026-27?",
-  "html": "<p>Leons earns <strong>$678.88k</strong> in 2026-27 on a two-way contract. Every two-way in the league is written at the same rate, so the figure is set by the league and not negotiated. He’s one of three players on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> roster on that kind of deal.</p><p>The only other figure on his career record is <strong>$126.36k</strong> from 2024-25, earned on a rest-of-season deal. Two-way contracts don’t count against the salary cap, so his pay sits outside the club’s <strong>$220.84m</strong> payroll entirely.</p>",
+  "html": "<p>Leons earns <strong>$678.88k</strong> in 2026-27 on a two-way contract. Every two-way in the league is written at the same rate, so the figure is set by the league and not negotiated. He’s one of three players on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> roster on that kind of deal.</p><p>The only other figure on his career record is <strong>$126.36k</strong> from 2024-25, earned on a rest-of-season deal. Two-way contracts don’t count against the salary cap, so his pay sits outside the club’s <strong>$219.12m</strong> payroll entirely.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -477,7 +477,7 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.30741116654913,
+    "share": 0.30982706741563,
     "value": "0.31%",
     "change": {
      "text": "—",
@@ -486,7 +486,7 @@
     }
    }
   ],
-  "copy": "<p>Leons's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Golden State's <strong>$220.84m</strong> payroll. That's the point of the contract from a club's side.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Leons's <strong>$678.88k</strong> is <strong>0.41%</strong> of the <strong>$164.96m</strong> salary cap, though two-way salaries don't count against it and sit outside Golden State's <strong>$219.12m</strong> payroll. That's the point of the contract from a club's side.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

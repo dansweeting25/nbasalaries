@@ -2,17 +2,17 @@
  "name": "index",
  "meta": {
   "title": "NBA Player Salaries and Contracts 2026 | $417k to $62.6M",
-  "description": "All 525 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+  "description": "All 523 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/",
   "og": {
    "og:locale": "en_US",
    "og:type": "website",
    "og:title": "NBA Player Salaries and Contracts 2026 | $417k to $62.6M",
-   "og:description": "All 525 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+   "og:description": "All 523 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
    "og:url": "https://nbasalaries.com/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
    "og:image:type": "image/png"
   },
@@ -32,8 +32,8 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-01-09T20:16:04+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
-     "description": "All 525 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
+     "dateModified": "2027-01-01T12:00:00+00:00",
+     "description": "All 523 NBA player salaries for 2026-27, with contract deep dives covering cap shares, payroll percentages and player comparisons, at NBA Salaries.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/#breadcrumb"
      },
@@ -276,26 +276,26 @@
    "items": [
     [
      "Players",
-     "525"
+     "523"
     ],
     [
      "Combined Salary",
-     "$5.85B"
+     "$5.84B"
     ],
     [
      "Average Salary",
-     "$11.13M"
+     "$11.16M"
     ],
     [
      "Median Salary",
-     "$5.03M"
+     "$5.15M"
     ]
    ]
   },
   {
    "type": "updated",
    "label": "Last Updated:",
-   "date": "December 31, 2026",
+   "date": "January 1, 2027",
    "datetime": null
   },
   {
@@ -337,7 +337,7 @@
   },
   {
    "type": "html",
-   "html": "<p>NBA players earn an average of <strong>$11.13M</strong> in 2026-27, but the typical player makes far less: the median salary is <strong>$5.03M</strong>. Pay ranges from $417,473 on a two-way contract to $62.59M for Stephen Curry, and the league’s 525 players earn $5.85B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
+   "html": "<p>NBA players earn an average of <strong>$11.16M</strong> in 2026-27, but the typical player makes far less: the median salary is <strong>$5.15M</strong>. Pay ranges from $417,473 on a two-way contract to $62.59M for Stephen Curry, and the league’s 523 players earn $5.84B combined.</p><p>Salaries are shaped by the collective bargaining agreement. First-round picks are paid on a rookie scale, minimum salaries rise with years of service, and the largest contracts are limited to a share of the salary cap: 25%, 30%, or 35% depending on experience.</p>"
   },
   {
    "type": "anchor",
@@ -368,8 +368,8 @@
      "name": "Anthony Davis",
      "value": "$58.46M",
      "bar": 93.4,
-     "sub": "Washington Wizards",
-     "color": "#002B5C"
+     "sub": "Golden State Warriors",
+     "color": "#1D428A"
     },
     {
      "href": "/players/giannis-antetokounmpo/",
@@ -420,7 +420,7 @@
      "href": "/players/alpha-diallo/",
      "name": "Alpha Diallo",
      "value": "$1.36M",
-     "bar": 12.2,
+     "bar": 12.16,
      "sub": "Denver Nuggets",
      "color": "#0E2240"
     },
@@ -428,7 +428,7 @@
      "href": "/players/bogoljub-markovic/",
      "name": "Bogoljub Marković",
      "value": "$1.36M",
-     "bar": 12.2,
+     "bar": 12.16,
      "sub": "Milwaukee Bucks",
      "color": "#00471B"
     },
@@ -436,7 +436,7 @@
      "href": "/players/bruce-thornton/",
      "name": "Bruce Thornton",
      "value": "$1.36M",
-     "bar": 12.2,
+     "bar": 12.16,
      "sub": "Houston Rockets",
      "color": "#CE1141"
     },
@@ -444,7 +444,7 @@
      "href": "/players/emanuel-sharp/",
      "name": "Emanuel Sharp",
      "value": "$1.36M",
-     "bar": 12.2,
+     "bar": 12.16,
      "sub": "Sacramento Kings",
      "color": "#5A2D81"
     },
@@ -452,12 +452,12 @@
      "href": "/players/henri-veesaar/",
      "name": "Henri Veesaar",
      "value": "$1.36M",
-     "bar": 12.2,
+     "bar": 12.16,
      "sub": "Atlanta Hawks",
      "color": "#E03A3E"
     }
    ],
-   "note": "Bars are drawn against the league average salary of $11.13M."
+   "note": "Bars are drawn against the league average salary of $11.16M."
   },
   {
    "type": "anchor",
@@ -552,7 +552,7 @@
     {
      "type": "faq",
      "q": "What Is the Average NBA Salary?",
-     "a": "<p>The average NBA salary for 2026-27 is $11.13M across the 525 players in our database, including two-way contracts. The median is much lower at $5.03M, because a small group of maximum contracts pulls the average up.</p>"
+     "a": "<p>The average NBA salary for 2026-27 is $11.16M across the 523 players in our database, including two-way contracts. The median is much lower at $5.15M, because a small group of maximum contracts pulls the average up.</p>"
     },
     {
      "type": "faq",

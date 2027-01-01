@@ -12,7 +12,7 @@
    "og:description": "Minnesota Timberwolves salaries add up to $213,272,416 for 2026-27. See every contract on the roster, led by Anthony Edwards on $48,924,624.",
    "og:url": "https://nbasalaries.com/teams/minnesota-timberwolves/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/minesota-timberwolves-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -41,7 +41,7 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/minesota-timberwolves-logo.png",
      "datePublished": "2026-09-14T04:53:39+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Minnesota Timberwolves salaries add up to $213,272,416 for 2026-27. See every contract on the roster, led by Anthony Edwards on $48,924,624.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/minnesota-timberwolves/#breadcrumb"
@@ -290,7 +290,7 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2027-01-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "What Has the Minnesota Timberwolves’ Payroll Been Season by Season?",
   "intro": "<p>Track Minnesota Timberwolves payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -1137,10 +1137,6 @@
       "$190.27M"
      ],
      [
-      "washington-wizards",
-      "$189.86M"
-     ],
-     [
       "utah-jazz",
       "$189.12M"
      ],
@@ -1169,8 +1165,16 @@
       "$165.17M"
      ],
      [
+      "golden-state-warriors",
+      "$164.91M"
+     ],
+     [
       "denver-nuggets",
       "$161.98M"
+     ],
+     [
+      "washington-wizards",
+      "$157.50M"
      ],
      [
       "chicago-bulls",
@@ -1179,10 +1183,6 @@
      [
       "atlanta-hawks",
       "$138.77M"
-     ],
-     [
-      "golden-state-warriors",
-      "$135.55M"
      ],
      [
       "brooklyn-nets",
@@ -1477,21 +1477,21 @@
     }
    },
    {
-    "slug": "golden-state-warriors",
-    "value": "$220.84M",
-    "bar": 99.99,
-    "change": {
-     "text": "+$15.72M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "orlando-magic",
     "value": "$220.30M",
     "bar": 99.74,
     "change": {
      "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$219.12M",
+    "bar": 99.21,
+    "change": {
+     "text": "+$14.00M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1637,6 +1637,16 @@
     }
    },
    {
+    "slug": "washington-wizards",
+    "value": "$197.22M",
+    "bar": 89.3,
+    "change": {
+     "text": "+$10.52M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
     "slug": "sacramento-kings",
     "value": "$196.40M",
     "bar": 88.92,
@@ -1662,16 +1672,6 @@
     "bar": 88.06,
     "change": {
      "text": "+$8.52M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "washington-wizards",
-    "value": "$194.46M",
-    "bar": 88.05,
-    "change": {
-     "text": "+$7.76M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1782,21 +1782,21 @@
     }
    },
    {
-    "slug": "golden-state-warriors",
-    "value": "$220.84M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$15.72M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "orlando-magic",
     "value": "$220.30M",
     "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$219.12M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$14.00M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1842,7 +1842,7 @@
    },
    {
     "q": "What Is the Minnesota Timberwolves Payroll?",
-    "a": "<p>The active roster cap payroll is $213,272,416 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $213,272,416 for 2026-27 in the 2027-01-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

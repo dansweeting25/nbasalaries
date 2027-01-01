@@ -12,7 +12,7 @@
    "og:description": "Khris Middleton is paid a salary of $5,591,122 by the Wizards in 2026-27, due for free agency in 2029, as part of a contract worth $17,612,034.",
    "og:url": "https://nbasalaries.com/players/khris-middleton/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/203114.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:26:10+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Khris Middleton is paid a salary of $5,591,122 by the Wizards in 2026-27, due for free agency in 2029, as part of a contract worth $17,612,034.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/khris-middleton/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.88%",
+    "value": "2.89%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#9 within Washington Wizards"
+    "note": "#11 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -444,7 +444,7 @@
    "color": "#002B5C",
    "salary": "$5,591,122",
    "cap": "3.39%",
-   "payroll": "2.88%",
+   "payroll": "2.89%",
    "delta": {
     "salary": -27705174,
     "cap": -18.141155393280457,
@@ -461,18 +461,18 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
    "trae-young",
+   "draymond-green",
+   "kristaps-porzingis",
    "aj-dybantsa",
+   "moses-moody",
    "alex-sarr",
    "bilal-coulibaly",
    "tre-johnson",
    "deandre-ayton",
    "tre-mann",
    "bub-carrington",
-   "will-riley",
-   "kyshawn-george",
-   "anthony-gill"
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -546,8 +546,8 @@
        }
       },
       "payroll": {
-       "v": "2.88%",
-       "n": 2.8751668219879,
+       "v": "2.89%",
+       "n": 2.8944212007114,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1121,7 +1121,7 @@
  },
  "salary": {
   "heading": "What Is Khris Middleton’s Salary in 2026-27?",
-  "html": "<p>Middleton earns <strong>$5.59m</strong> in 2026-27, ninth at <a href=\"/teams/washington-wizards/\">Washington</a> on a new three-year contract. It falls from <strong>$33.3m</strong> last season.</p><p>His career earnings come to <strong>$295.79m</strong> across fifteen seasons. The salary is <strong>2.88%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "html": "<p>Middleton earns <strong>$5.59m</strong> in 2026-27, eleventh at <a href=\"/teams/washington-wizards/\">Washington</a> on a new three-year contract. It falls from <strong>$33.3m</strong> last season.</p><p>His career earnings come to <strong>$295.79m</strong> across fifteen seasons. The salary is <strong>2.89%</strong> of the club’s <strong>$193.17m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1173,8 +1173,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.8751668219879,
-    "value": "2.88%",
+    "share": 2.8944212007114,
+    "value": "2.89%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1182,7 +1182,7 @@
     }
    }
   ],
-  "copy": "<p>Middleton's <strong>$5.59m</strong> takes up <strong>3.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.88%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Middleton's <strong>$5.59m</strong> takes up <strong>3.39%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.89%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

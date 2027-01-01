@@ -12,7 +12,7 @@
    "og:description": "How much is Stephen Curry's salary? $62,587,158 at the Golden State Warriors for 2026-27, before a two-year, $115,856,000 extension starts in 2027-28.",
    "og:url": "https://nbasalaries.com/players/stephen-curry/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-12T00:06:49+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/stephen-curry-00-hero-headshot.png",
    "og:image:width": "1040",
    "og:image:height": "760",
@@ -41,7 +41,7 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/stephen-curry-00-hero-headshot.png",
      "datePublished": "2026-09-10T00:29:33+00:00",
-     "dateModified": "2026-10-12T00:06:49+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "How much is Stephen Curry's salary? $62,587,158 at the Golden State Warriors for 2026-27, before a two-year, $115,856,000 extension starts in 2027-28.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/stephen-curry/#breadcrumb"
@@ -223,7 +223,7 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "28.34%",
+    "value": "28.56%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -508,7 +508,7 @@
    "color": "#1D428A",
    "salary": "$62,587,158",
    "cap": "37.94%",
-   "payroll": "28.34%",
+   "payroll": "28.56%",
    "delta": {
     "salary": 2980341,
     "cap": -0.6032126619240046,
@@ -525,10 +525,8 @@
    "text": "Golden State Warriors"
   },
   "players": [
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
@@ -536,7 +534,9 @@
    "gui-santos",
    "gary-payton-ii",
    "georges-niang",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -610,8 +610,8 @@
        }
       },
       "payroll": {
-       "v": "28.34%",
-       "n": 28.340700227395,
+       "v": "28.56%",
+       "n": 28.563425780943,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1283,7 +1283,7 @@
  },
  "salary": {
   "heading": "How Much Is Stephen Curry’s Salary in 2026-27?",
-  "html": "<p>Stephen Curry is scheduled to earn <strong>$62,587,158</strong> in 2026-27, the final season of his current deal with the <a href=\"/teams/golden-state-warriors/\">Golden State Warriors</a>. That’s <strong>$2,980,341</strong> more than his <strong>$59,606,817</strong> base salary in 2025-26. It also makes him Golden State’s highest-paid player in 2026-27, which reflects how heavily the Warriors still rely on their lead guard and primary offensive creator.</p><p>Curry’s scheduled career base pay through 2026-27 totals <strong>$535,699,872</strong>. His 2026-27 salary accounts for <strong>28.34%</strong> of Golden State’s listed <strong>$220,838,432</strong> active-roster base payroll and <strong>37.9%</strong> of the <strong>$164,961,000</strong> salary cap. The cap is a league benchmark, although NBA teams can spend above it through rules including Bird rights.</p>",
+  "html": "<p>Stephen Curry is scheduled to earn <strong>$62,587,158</strong> in 2026-27, the final season of his current deal with the <a href=\"/teams/golden-state-warriors/\">Golden State Warriors</a>. That’s <strong>$2,980,341</strong> more than his <strong>$59,606,817</strong> base salary in 2025-26. It also makes him Golden State’s highest-paid player in 2026-27, which reflects how heavily the Warriors still rely on their lead guard and primary offensive creator.</p><p>Curry’s scheduled career base pay through 2026-27 totals <strong>$535,699,872</strong>. His 2026-27 salary accounts for <strong>28.56%</strong> of Golden State’s listed <strong>$219,116,427</strong> active-roster base payroll and <strong>37.9%</strong> of the <strong>$164,961,000</strong> salary cap. The cap is a league benchmark, although NBA teams can spend above it through rules including Bird rights.</p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.salaryswish.com/players/stephen-curry\">SalarySwish · Base Salary and Contracts</a> — Scheduled base pay and agreement details.</li></ul></details>"
  },
  "whatsNext": {
@@ -1335,8 +1335,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 28.340700227395,
-    "value": "28.34%",
+    "share": 28.563425780943,
+    "value": "28.56%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1344,7 +1344,7 @@
     }
    }
   ],
-  "copy": "<p>Curry’s <strong>$62,587,158</strong> salary equals <strong>37.9%</strong> of the <strong>$164,961,000</strong> cap and <strong>28.34%</strong> of Golden State’s listed <strong>$220,838,432</strong> active-roster base payroll. The cap is a league benchmark, though teams can spend above it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Curry’s <strong>$62,587,158</strong> salary equals <strong>37.9%</strong> of the <strong>$164,961,000</strong> cap and <strong>28.56%</strong> of Golden State’s listed <strong>$219,116,427</strong> active-roster base payroll. The cap is a league benchmark, though teams can spend above it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.salaryswish.com/players/stephen-curry\">SalarySwish · Base Salary and Contracts</a> — Scheduled base pay and agreement details.</li><li><a href=\"https://www.salaryswish.com/teams/warriors\">SalarySwish · Warriors Payroll</a> — Active-roster base payroll, checked September 12, 2026. Historical gaps remain where comparable base totals were not verified.</li></ul></details>"
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "De'Anthony Melton's salary is $6,064,000 at the Golden State Warriors for 2026-27, on a Free Agent contract with a player option for 2027-28.",
    "og:url": "https://nbasalaries.com/players/deanthony-melton/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629001.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:44:11+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "De'Anthony Melton's salary is $6,064,000 at the Golden State Warriors for 2026-27, on a Free Agent contract with a player option for 2027-28.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/deanthony-melton/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.75%",
+    "value": "2.77%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#8 within Golden State Warriors"
+    "note": "#6 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -354,7 +354,7 @@
    "color": "#1D428A",
    "salary": "$6,064,000",
    "cap": "3.68%",
-   "payroll": "2.75%",
+   "payroll": "2.77%",
    "delta": {
     "salary": 2983079,
     "cap": 1.6837922861077406,
@@ -372,17 +372,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "brandin-podziemski",
    "gui-santos",
    "gary-payton-ii",
    "georges-niang",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -456,8 +456,8 @@
        }
       },
       "payroll": {
-       "v": "2.75%",
-       "n": 2.745898866009,
+       "v": "2.77%",
+       "n": 2.7674784967172,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -833,7 +833,7 @@
  },
  "salary": {
   "heading": "What Is De’Anthony Melton’s 2026-27 Salary?",
-  "html": "<p>Melton earns <strong>$6.06m</strong> in 2026-27, nearly double the <strong>$3.08m</strong> he was on last season. He’s eighth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and sits just below <a href=\"/players/yaxel-lendeborg/\">Yaxel Lendeborg</a>, who is eight years younger and in his first NBA season.</p><p>His career earnings come to about <strong>$58.96m</strong> across nine seasons. This year’s salary is <strong>2.75%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Melton earns <strong>$6.06m</strong> in 2026-27, nearly double the <strong>$3.08m</strong> he was on last season. He’s sixth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and sits just below <a href=\"/players/yaxel-lendeborg/\">Yaxel Lendeborg</a>, who is eight years younger and in his first NBA season.</p><p>His career earnings come to about <strong>$58.96m</strong> across nine seasons. This year’s salary is <strong>2.77%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -885,8 +885,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.745898866009,
-    "value": "2.75%",
+    "share": 2.7674784967172,
+    "value": "2.77%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -894,7 +894,7 @@
     }
    }
   ],
-  "copy": "<p>Melton's <strong>$6.06m</strong> takes up <strong>3.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.75%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Melton's <strong>$6.06m</strong> takes up <strong>3.68%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.77%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

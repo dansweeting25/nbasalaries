@@ -12,7 +12,7 @@
    "og:description": "Bilal Coulibaly is paid a salary of $9,240,012 by the Washington Wizards in 2026-27, the final season of the deal, as part of a contract worth $30,075,132.",
    "og:url": "https://nbasalaries.com/players/bilal-coulibaly/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641731.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:22:52+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Bilal Coulibaly is paid a salary of $9,240,012 by the Washington Wizards in 2026-27, the final season of the deal, as part of a contract worth $30,075,132.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/bilal-coulibaly/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "4.75%",
+    "value": "4.78%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#5 within Washington Wizards"
+    "note": "#7 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -279,7 +279,7 @@
    "color": "#002B5C",
    "salary": "$9,240,012",
    "cap": "5.60%",
-   "payroll": "4.75%",
+   "payroll": "4.78%",
    "delta": {
     "salary": 1964412,
     "cap": 0.8966812790309966,
@@ -296,18 +296,18 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
    "trae-young",
+   "draymond-green",
+   "kristaps-porzingis",
    "aj-dybantsa",
+   "moses-moody",
    "alex-sarr",
    "tre-johnson",
    "deandre-ayton",
    "tre-mann",
    "khris-middleton",
    "bub-carrington",
-   "will-riley",
-   "kyshawn-george",
-   "anthony-gill"
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -480,8 +480,8 @@
        }
       },
       "payroll": {
-       "v": "4.75%",
-       "n": 4.7515643438241,
+       "v": "4.78%",
+       "n": 4.7833845563785,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -497,7 +497,7 @@
  },
  "salary": {
   "heading": "What Is Bilal Coulibaly’s Salary in 2026-27?",
-  "html": "<p>Coulibaly earns <strong>$9.24m</strong> in 2026-27, fifth at <a href=\"/teams/washington-wizards/\">Washington</a> and the last year of his rookie contract. It rises from <strong>$7.28m</strong> last season.</p><p>His career earnings come to <strong>$30.08m</strong> across four seasons, all at Washington. The salary is <strong>4.75%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "html": "<p>Coulibaly earns <strong>$9.24m</strong> in 2026-27, seventh at <a href=\"/teams/washington-wizards/\">Washington</a> and the last year of his rookie contract. It rises from <strong>$7.28m</strong> last season.</p><p>His career earnings come to <strong>$30.08m</strong> across four seasons, all at Washington. The salary is <strong>4.78%</strong> of the club’s <strong>$193.17m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -549,8 +549,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 4.7515643438241,
-    "value": "4.75%",
+    "share": 4.7833845563785,
+    "value": "4.78%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -558,7 +558,7 @@
     }
    }
   ],
-  "copy": "<p>Coulibaly's <strong>$9.24m</strong> takes up <strong>5.6%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.75%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Coulibaly's <strong>$9.24m</strong> takes up <strong>5.6%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.78%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

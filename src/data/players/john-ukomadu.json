@@ -12,7 +12,7 @@
    "og:description": "John Ukomadu earns a prorated $487,703 salary with the Washington Wizards in 2026-27, the first season of a two-year two-way contract signed in December.",
    "og:url": "https://nbasalaries.com/players/john-ukomadu/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642578.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-12-31T12:00:00+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "John Ukomadu earns a prorated $487,703 salary with the Washington Wizards in 2026-27, the first season of a two-year two-way contract signed in December.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/john-ukomadu/#breadcrumb"
@@ -189,7 +189,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#523 in the NBA"
+    "note": "#521 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -250,18 +250,18 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
    "trae-young",
+   "draymond-green",
+   "kristaps-porzingis",
    "aj-dybantsa",
+   "moses-moody",
    "alex-sarr",
    "bilal-coulibaly",
    "tre-johnson",
    "deandre-ayton",
    "tre-mann",
    "khris-middleton",
-   "bub-carrington",
-   "will-riley",
-   "kyshawn-george"
+   "bub-carrington"
   ]
  },
  "leagueCarousel": {
@@ -336,7 +336,7 @@
       },
       "payroll": {
        "v": "0.25%",
-       "n": 0.2507953653281,
+       "n": 0.25247488837671,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -352,7 +352,7 @@
  },
  "salary": {
   "heading": "What Is John Ukomadu’s Salary in 2026-27?",
-  "html": "<p>Ukomadu earns <strong>$488k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/washington-wizards/\">Washington</a>, the two-way rate prorated from his December 8 signing.</p><p>It is his first NBA salary. Two-way contracts sit outside the salary cap, so his salary is not counted in the Wizards’ <strong>$194.46m</strong> payroll.</p>",
+  "html": "<p>Ukomadu earns <strong>$488k</strong> in 2026-27 on a two-way contract with <a href=\"/teams/washington-wizards/\">Washington</a>, the two-way rate prorated from his December 8 signing.</p><p>It is his first NBA salary. Two-way contracts sit outside the salary cap, so his salary is not counted in the Wizards’ <strong>$193.17m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -404,7 +404,7 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.2507953653281,
+    "share": 0.25247488837671,
     "value": "0.25%",
     "change": {
      "text": "—",
@@ -413,7 +413,7 @@
     }
    }
   ],
-  "copy": "<p>Ukomadu's <strong>$488k</strong> takes up <strong>0.30%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Ukomadu's <strong>$488k</strong> takes up <strong>0.30%</strong> of the <strong>$164.96m</strong> salary cap. Two-way contracts sit outside the salary cap, so it is not part of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

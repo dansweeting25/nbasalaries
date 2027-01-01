@@ -2,17 +2,17 @@
  "name": "about",
  "meta": {
   "title": "About NBA Salaries | Who We Are and How We Research",
-  "description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 525 players and all 30 teams for the 2026-27 season.",
+  "description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 523 players and all 30 teams for the 2026-27 season.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/about/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
    "og:title": "About NBA Salaries | Who We Are and How We Research",
-   "og:description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 525 players and all 30 teams for the 2026-27 season.",
+   "og:description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 523 players and all 30 teams for the 2026-27 season.",
    "og:url": "https://nbasalaries.com/about/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
    "og:image:type": "image/png"
   },
@@ -32,8 +32,8 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T13:19:14+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
-     "description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 525 players and all 30 teams for the 2026-27 season.",
+     "dateModified": "2027-01-01T12:00:00+00:00",
+     "description": "NBA Salaries is an independent database of player salaries, contracts and team payrolls, covering 523 players and all 30 teams for the 2026-27 season.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/about/#breadcrumb"
      },

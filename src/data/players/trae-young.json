@@ -12,7 +12,7 @@
    "og:description": "Trae Young's salary at the Washington Wizards is $49,488,300 for 2026-27, fully guaranteed. The deal is worth $212,799,690 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/trae-young/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-10-22T02:37:50+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629027.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:22:49+00:00",
-     "dateModified": "2026-10-22T02:37:50+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Trae Young's salary at the Washington Wizards is $49,488,300 for 2026-27, fully guaranteed. The deal is worth $212,799,690 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/trae-young/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "25.45%",
+    "value": "25.62%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#2 within Washington Wizards"
+    "note": "#1 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -354,7 +354,7 @@
    "color": "#002B5C",
    "salary": "$49,488,300",
    "cap": "30.00%",
-   "payroll": "25.45%",
+   "payroll": "25.62%",
    "delta": {
     "salary": 3094200,
     "cap": 0,
@@ -371,8 +371,10 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
+   "draymond-green",
+   "kristaps-porzingis",
    "aj-dybantsa",
+   "moses-moody",
    "alex-sarr",
    "bilal-coulibaly",
    "tre-johnson",
@@ -380,9 +382,7 @@
    "tre-mann",
    "khris-middleton",
    "bub-carrington",
-   "will-riley",
-   "kyshawn-george",
-   "anthony-gill"
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -456,8 +456,8 @@
        }
       },
       "payroll": {
-       "v": "25.45%",
-       "n": 25.448759343221,
+       "v": "25.62%",
+       "n": 25.61918425446,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -785,7 +785,7 @@
  },
  "salary": {
   "heading": "What Is Trae Young’s Salary With the Wizards?",
-  "html": "<p>Young earns <strong>$49.49m</strong> in 2026-27, second at <a href=\"/teams/washington-wizards/\">Washington</a> and the first year of a new four-year contract. It rises from <strong>$46.39m</strong> last season.</p><p>His career earnings come to <strong>$242.6m</strong> across nine seasons. The salary is <strong>25.45%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "html": "<p>Young earns <strong>$49.49m</strong> in 2026-27, the largest salary at <a href=\"/teams/washington-wizards/\">Washington</a> and the first year of a new four-year contract. It rises from <strong>$46.39m</strong> last season.</p><p>His career earnings come to <strong>$242.6m</strong> across nine seasons. The salary is <strong>25.62%</strong> of the club’s <strong>$193.17m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -837,8 +837,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 25.448759343221,
-    "value": "25.45%",
+    "share": 25.61918425446,
+    "value": "25.62%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -846,7 +846,7 @@
     }
    }
   ],
-  "copy": "<p>Young's <strong>$49.49m</strong> takes up <strong>30%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.45%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Young's <strong>$49.49m</strong> takes up <strong>30%</strong> of the <strong>$164.96m</strong> salary cap and <strong>25.62%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

@@ -12,7 +12,7 @@
    "og:description": "Gary Payton II is paid a salary of $3,876,529 by the Golden State Warriors in 2026-27, fully guaranteed, as part of a contract worth $3,876,529.",
    "og:url": "https://nbasalaries.com/players/gary-payton-ii/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627780.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:48:51+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Gary Payton II is paid a salary of $3,876,529 by the Golden State Warriors in 2026-27, fully guaranteed, as part of a contract worth $3,876,529.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/gary-payton-ii/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.76%",
+    "value": "1.77%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#11 within Golden State Warriors"
+    "note": "#9 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -384,7 +384,7 @@
    "color": "#1D428A",
    "salary": "$3,876,529",
    "cap": "2.35%",
-   "payroll": "1.76%",
+   "payroll": "1.77%",
    "delta": {
     "salary": 1580255,
     "cap": 0.8651182418998595,
@@ -402,17 +402,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
    "georges-niang",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -486,8 +486,8 @@
        }
       },
       "payroll": {
-       "v": "1.76%",
-       "n": 1.7553688300051,
+       "v": "1.77%",
+       "n": 1.7691640252969,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1025,7 +1025,7 @@
  },
  "salary": {
   "heading": "How Much Are the Warriors Paying Gary Payton II in 2026-27?",
-  "html": "<p>Payton earns <strong>$3.88m</strong> in 2026-27 on a one-year veteran minimum contract, up from <strong>$2.30m</strong> last season. He’s eleventh on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll, level with <a href=\"/players/georges-niang/\">Georges Niang</a> on exactly the same figure.</p><p>His career earnings come to about <strong>$35.67m</strong> across eleven seasons, and three of those seasons produced no published salary at all. This year’s figure is <strong>1.76%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Payton earns <strong>$3.88m</strong> in 2026-27 on a one-year veteran minimum contract, up from <strong>$2.30m</strong> last season. He’s ninth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll, level with <a href=\"/players/georges-niang/\">Georges Niang</a> on exactly the same figure.</p><p>His career earnings come to about <strong>$35.67m</strong> across eleven seasons, and three of those seasons produced no published salary at all. This year’s figure is <strong>1.77%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1077,8 +1077,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.7553688300051,
-    "value": "1.76%",
+    "share": 1.7691640252969,
+    "value": "1.77%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1086,7 +1086,7 @@
     }
    }
   ],
-  "copy": "<p>Payton's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.76%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Payton's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.77%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

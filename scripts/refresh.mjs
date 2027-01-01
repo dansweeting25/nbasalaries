@@ -81,6 +81,7 @@ function taxBill(over, repeater) {
 for (const x of all) {
   const { lt, t, d, active, dead, prev, payroll } = x;
   const was = { active: num(d['Active Roster Payroll'].v), payroll: lt.payroll, rank: Number(t.stats[0].note.match(/#(\d+)/)[1]), lines: t.cap.thresholds.map((h) => h.status), count: t.roster.players.length + (t.roster.extra?.players?.length || 0) };
+  x.was = was;
   const change = payroll - prev;
   const share = (payroll / CAP) * 100;
   const pp = share - (prev / CAP_PREV) * 100;
@@ -202,6 +203,11 @@ for (const lp of league.players) {
         const v = pct((near / x.active) * 100);
         return Math.abs(v.slice(0, -1) - sh) < 0.0051 && mn === `$${pay}m` ? m : `${v}${mid}${mn}`;
       }).replace(/\$[\d.]+m(?=<\/strong> payroll)/g, mn);
+      // Older pages write the payroll out in full ("$220,838,432 active-roster base payroll").
+      if (/active-roster base payroll/.test(o[k]) && x.was.active !== x.active) {
+        o[k] = o[k].split(usd(x.was.active)).join(usd(x.active)).split(mil(x.was.active)).join(mil(x.active));
+        for (const v of [lp.salary, charge]) o[k] = o[k].split(pct((v / x.was.active) * 100)).join(pct((v / x.active) * 100));
+      }
     }
     if (wasPlace && wasPlace !== inTeam) {
       const old = p.salary.html;

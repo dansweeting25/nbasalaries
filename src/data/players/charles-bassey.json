@@ -12,7 +12,7 @@
    "og:description": "Charles Bassey's salary is $2,845,883 with the Golden State Warriors in 2026-27, due for free agency in 2027, on a contract worth $2,845,883 in total.",
    "og:url": "https://nbasalaries.com/players/charles-bassey/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629646.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:50:09+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Charles Bassey's salary is $2,845,883 with the Golden State Warriors in 2026-27, due for free agency in 2027, on a contract worth $2,845,883 in total.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/charles-bassey/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#353 in the NBA"
+    "note": "#351 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.29%",
+    "value": "1.30%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#13 within Golden State Warriors"
+    "note": "#11 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -309,7 +309,7 @@
    "color": "#1D428A",
    "salary": "$2,845,883",
    "cap": "1.73%",
-   "payroll": "1.29%",
+   "payroll": "1.30%",
    "delta": {
     "salary": 2845883,
     "cap": 1.725185346839556,
@@ -327,17 +327,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
    "gary-payton-ii",
-   "georges-niang"
+   "georges-niang",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -411,8 +411,8 @@
        }
       },
       "payroll": {
-       "v": "1.29%",
-       "n": 1.2886719826013,
+       "v": "1.30%",
+       "n": 1.2987994733959,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -713,7 +713,7 @@
  },
  "salary": {
   "heading": "What Is Charles Bassey’s 2026-27 Salary?",
-  "html": "<p>Bassey earns <strong>$2.85m</strong> in 2026-27, his first guaranteed money since 2024-25. He’s thirteenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>His career earnings come to about <strong>$8.46m</strong> across six seasons, and last season produced no published season total at all because he was paid through six separate short contracts. This year’s salary is <strong>1.29%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Bassey earns <strong>$2.85m</strong> in 2026-27, his first guaranteed money since 2024-25. He’s eleventh on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>His career earnings come to about <strong>$8.46m</strong> across six seasons, and last season produced no published season total at all because he was paid through six separate short contracts. This year’s salary is <strong>1.30%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -765,8 +765,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.2886719826013,
-    "value": "1.29%",
+    "share": 1.2987994733959,
+    "value": "1.30%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -774,7 +774,7 @@
     }
    }
   ],
-  "copy": "<p>Bassey's <strong>$2.85m</strong> takes up <strong>1.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.29%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Bassey's <strong>$2.85m</strong> takes up <strong>1.73%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.30%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -855,7 +855,7 @@
  },
  "why": {
   "heading": "Why Do the Warriors Pay Charles Bassey $2.85m?",
-  "html": "<p>Bassey is on a partially guaranteed minimum because rim protection has value and everything else about his situation works against him.</p><ul><li>He blocks shots and finishes around the basket at a high rate, which is enough to keep clubs calling.</li><li>He went 53rd in 2021, so nobody was ever obliged to guarantee him anything.</li><li>A serious knee injury in 2024 cost him most of a season, and he’s been on short contracts ever since.</li><li>He doesn’t shoot from outside, and centers who can’t stretch the floor are the easiest players for a club to replace cheaply.</li><li>Golden State already has <a href=\"/players/al-horford/\">Al Horford</a> and <a href=\"/players/draymond-green/\">Draymond Green</a> taking minutes at that position, so the role he’s competing for is a small one.</li></ul><p>Half the contract being guaranteed is more security than he’s had in two years.</p>",
+  "html": "<p>Bassey is on a partially guaranteed minimum because rim protection has value and everything else about his situation works against him.</p><ul><li>He blocks shots and finishes around the basket at a high rate, which is enough to keep clubs calling.</li><li>He went 53rd in 2021, so nobody was ever obliged to guarantee him anything.</li><li>A serious knee injury in 2024 cost him most of a season, and he’s been on short contracts ever since.</li><li>He doesn’t shoot from outside, and centers who can’t stretch the floor are the easiest players for a club to replace cheaply.</li><li>Golden State already has <a href=\"/players/al-horford/\">Al Horford</a> and <a href=\"/players/anthony-davis/\">Anthony Davis</a> taking minutes at that position, so the role he’s competing for is a small one.</li></ul><p>Half the contract being guaranteed is more security than he’s had in two years.</p>",
   "sources": ""
  },
  "methodology": {

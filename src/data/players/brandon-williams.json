@@ -12,7 +12,7 @@
    "og:description": "Brandon Williams takes a $2,625,627 salary from the Golden State Warriors this season. His current deal is worth $2,625,627 over its full term.",
    "og:url": "https://nbasalaries.com/players/brandon-williams/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630314.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:51:26+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Brandon Williams takes a $2,625,627 salary from the Golden State Warriors this season. His current deal is worth $2,625,627 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/brandon-williams/#breadcrumb"
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#370 in the NBA"
+    "note": "#368 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.19%",
+    "value": "1.20%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#14 within Golden State Warriors"
+    "note": "#12 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -294,7 +294,7 @@
    "color": "#1D428A",
    "salary": "$2,625,627",
    "cap": "1.59%",
-   "payroll": "1.19%",
+   "payroll": "1.20%",
    "delta": {
     "salary": 354892,
     "cap": 0.12333096709196156,
@@ -312,17 +312,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
    "gary-payton-ii",
-   "georges-niang"
+   "georges-niang",
+   "charles-bassey",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -396,8 +396,8 @@
        }
       },
       "payroll": {
-       "v": "1.19%",
-       "n": 1.1889357193045,
+       "v": "1.20%",
+       "n": 1.1982793969162,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -641,7 +641,7 @@
  },
  "salary": {
   "heading": "What Is Brandon Williams’s Salary With the Warriors?",
-  "html": "<p>Williams earns <strong>$2.63m</strong> in 2026-27, up from <strong>$2.27m</strong> last season. He’s fourteenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>None of it is guaranteed. His career earnings come to about <strong>$4.90m</strong> across five seasons, and three of those produced no published salary. The figure is <strong>1.19%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Williams earns <strong>$2.63m</strong> in 2026-27, up from <strong>$2.27m</strong> last season. He’s twelfth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll.</p><p>None of it is guaranteed. His career earnings come to about <strong>$4.90m</strong> across five seasons, and three of those produced no published salary. The figure is <strong>1.20%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -693,8 +693,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.1889357193045,
-    "value": "1.19%",
+    "share": 1.1982793969162,
+    "value": "1.20%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -702,7 +702,7 @@
     }
    }
   ],
-  "copy": "<p>Williams's <strong>$2.63m</strong> takes up <strong>1.59%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.19%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Williams's <strong>$2.63m</strong> takes up <strong>1.59%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.20%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

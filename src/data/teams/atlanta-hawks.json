@@ -2,17 +2,17 @@
  "slug": "atlanta-hawks",
  "meta": {
   "title": "Atlanta Hawks Salaries and Roster 2026-27, $193.49M Payroll",
-  "description": "The Atlanta Hawks rank eighteenth in the NBA for payroll in 2026-27, at $193,491,432. Browse all 18 Atlanta Hawks salaries, led by Jalen Johnson.",
+  "description": "The Atlanta Hawks rank seventeenth in the NBA for payroll in 2026-27, at $193,491,432. Browse all 18 Atlanta Hawks salaries, led by Jalen Johnson.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/teams/atlanta-hawks/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
    "og:title": "Atlanta Hawks Salaries and Roster 2026-27, $193.49M Payroll",
-   "og:description": "The Atlanta Hawks rank eighteenth in the NBA for payroll in 2026-27, at $193,491,432. Browse all 18 Atlanta Hawks salaries, led by Jalen Johnson.",
+   "og:description": "The Atlanta Hawks rank seventeenth in the NBA for payroll in 2026-27, at $193,491,432. Browse all 18 Atlanta Hawks salaries, led by Jalen Johnson.",
    "og:url": "https://nbasalaries.com/teams/atlanta-hawks/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/07/atlanta-hawks-logo.png",
    "og:image:width": "500",
    "og:image:height": "500",
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/07/atlanta-hawks-logo.png",
      "datePublished": "2026-09-14T04:53:33+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
-     "description": "The Atlanta Hawks rank eighteenth in the NBA for payroll in 2026-27, at $193,491,432. Browse all 18 Atlanta Hawks salaries, led by Jalen Johnson.",
+     "dateModified": "2027-01-01T12:00:00+00:00",
+     "description": "The Atlanta Hawks rank seventeenth in the NBA for payroll in 2026-27, at $193,491,432. Browse all 18 Atlanta Hawks salaries, led by Jalen Johnson.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/teams/atlanta-hawks/#breadcrumb"
      },
@@ -270,7 +270,7 @@
   {
    "label": "Active cap payroll",
    "value": "$193.49M",
-   "note": "#18 of 30 NBA teams"
+   "note": "#17 of 30 NBA teams"
   },
   {
    "label": "Cap payroll incl. dead cap",
@@ -296,7 +296,7 @@
    "note": "Of active roster cap payroll"
   }
  ],
- "snapshotNote": "2026-27 · USD · Season snapshot: 2026-12-31. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
+ "snapshotNote": "2026-27 · USD · Season snapshot: 2027-01-01. Historical changes compare cap payroll including dead cap; active roster payroll is shown separately.",
  "history": {
   "heading": "What Has the Atlanta Hawks’ Payroll Been Season by Season?",
   "intro": "<p>Track Atlanta Hawks payroll in dollars and as a share of the league’s salary cap. Comparing cap share helps put different seasons on the same scale.</p><p>Tap or hover a season for its details. Past seasons use historical cap payroll; 2026-27 is the current active roster plus dead cap. Future transactions can change the current-season figure.</p>",
@@ -468,10 +468,10 @@
    },
    {
     "slug": "washington-wizards",
-    "value": "$194.46M",
+    "value": "$197.22M",
     "label": "2026-27 Cap Payroll",
     "change": {
-     "text": "+$7.76M",
+     "text": "+$10.52M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1139,7 +1139,7 @@
    {
     "season": "2027-28",
     "value": "$138.77M",
-    "rank": "#24 of 30",
+    "rank": "#25 of 30",
     "list": [
      [
       "oklahoma-city-thunder",
@@ -1194,10 +1194,6 @@
       "$190.27M"
      ],
      [
-      "washington-wizards",
-      "$189.86M"
-     ],
-     [
       "utah-jazz",
       "$189.12M"
      ],
@@ -1226,8 +1222,16 @@
       "$165.17M"
      ],
      [
+      "golden-state-warriors",
+      "$164.91M"
+     ],
+     [
       "denver-nuggets",
       "$161.98M"
+     ],
+     [
+      "washington-wizards",
+      "$157.50M"
      ],
      [
       "chicago-bulls",
@@ -1236,10 +1240,6 @@
      [
       "atlanta-hawks",
       "$138.77M"
-     ],
-     [
-      "golden-state-warriors",
-      "$135.55M"
      ],
      [
       "brooklyn-nets",
@@ -1534,21 +1534,21 @@
     }
    },
    {
-    "slug": "golden-state-warriors",
-    "value": "$220.84M",
-    "bar": 99.99,
-    "change": {
-     "text": "+$15.72M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "orlando-magic",
     "value": "$220.30M",
     "bar": 99.74,
     "change": {
      "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$219.12M",
+    "bar": 99.21,
+    "change": {
+     "text": "+$14.00M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1694,6 +1694,16 @@
     }
    },
    {
+    "slug": "washington-wizards",
+    "value": "$197.22M",
+    "bar": 89.3,
+    "change": {
+     "text": "+$10.52M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
     "slug": "sacramento-kings",
     "value": "$196.40M",
     "bar": 88.92,
@@ -1719,16 +1729,6 @@
     "bar": 88.06,
     "change": {
      "text": "+$8.52M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
-    "slug": "washington-wizards",
-    "value": "$194.46M",
-    "bar": 88.05,
-    "change": {
-     "text": "+$7.76M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1839,21 +1839,21 @@
     }
    },
    {
-    "slug": "golden-state-warriors",
-    "value": "$220.84M",
-    "label": "2026-27 Cap Payroll",
-    "change": {
-     "text": "+$15.72M",
-     "dir": "up",
-     "title": "vs 2025-26"
-    }
-   },
-   {
     "slug": "orlando-magic",
     "value": "$220.30M",
     "label": "2026-27 Cap Payroll",
     "change": {
      "text": "+$32.63M",
+     "dir": "up",
+     "title": "vs 2025-26"
+    }
+   },
+   {
+    "slug": "golden-state-warriors",
+    "value": "$219.12M",
+    "label": "2026-27 Cap Payroll",
+    "change": {
+     "text": "+$14.00M",
      "dir": "up",
      "title": "vs 2025-26"
     }
@@ -1899,7 +1899,7 @@
    },
    {
     "q": "What Is the Atlanta Hawks Payroll?",
-    "a": "<p>The active roster cap payroll is $193,491,432 for 2026-27 in the 2026-12-31 snapshot. Dead cap and cap holds are separate.</p>"
+    "a": "<p>The active roster cap payroll is $193,491,432 for 2026-27 in the 2027-01-01 snapshot. Dead cap and cap holds are separate.</p>"
    },
    {
     "q": "How Much of the Salary Cap Does the Roster Use?",

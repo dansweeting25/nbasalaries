@@ -12,7 +12,7 @@
    "og:description": "Will Riley's salary is $3,688,320 at the Wizards in 2026-27, with a team option for 2027-28. The $17,220,192 deal carries $7,200,840 guaranteed.",
    "og:url": "https://nbasalaries.com/players/will-riley/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642860.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:26:13+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Will Riley's salary is $3,688,320 at the Wizards in 2026-27, with a team option for 2027-28. The $17,220,192 deal carries $7,200,840 guaranteed.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/will-riley/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.90%",
+    "value": "1.91%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#11 within Washington Wizards"
+    "note": "#13 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -249,7 +249,7 @@
    "color": "#002B5C",
    "salary": "$3,688,320",
    "cap": "2.24%",
-   "payroll": "1.90%",
+   "payroll": "1.91%",
    "delta": {
     "salary": 175800,
     "cap": -0.0354407376387158,
@@ -266,18 +266,18 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
    "trae-young",
+   "draymond-green",
+   "kristaps-porzingis",
    "aj-dybantsa",
+   "moses-moody",
    "alex-sarr",
    "bilal-coulibaly",
    "tre-johnson",
    "deandre-ayton",
    "tre-mann",
    "khris-middleton",
-   "bub-carrington",
-   "kyshawn-george",
-   "anthony-gill"
+   "bub-carrington"
   ]
  },
  "leagueCarousel": {
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "1.90%",
-       "n": 1.8966739221349,
+       "v": "1.91%",
+       "n": 1.9093755426921,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "How Much Is Will Riley’s Salary at Washington?",
-  "html": "<p>Riley earns <strong>$3.69m</strong> in 2026-27, eleventh at <a href=\"/teams/washington-wizards/\">Washington</a> and the second year of his rookie contract. It rises from <strong>$3.51m</strong> last season.</p><p>His career earnings come to <strong>$7.2m</strong> across two seasons, both at Washington. The salary is <strong>1.90%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "html": "<p>Riley earns <strong>$3.69m</strong> in 2026-27, thirteenth at <a href=\"/teams/washington-wizards/\">Washington</a> and the second year of his rookie contract. It rises from <strong>$3.51m</strong> last season.</p><p>His career earnings come to <strong>$7.2m</strong> across two seasons, both at Washington. The salary is <strong>1.91%</strong> of the club’s <strong>$193.17m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.8966739221349,
-    "value": "1.90%",
+    "share": 1.9093755426921,
+    "value": "1.91%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Riley's <strong>$3.69m</strong> takes up <strong>2.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.90%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Riley's <strong>$3.69m</strong> takes up <strong>2.24%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.91%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

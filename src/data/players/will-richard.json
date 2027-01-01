@@ -12,7 +12,7 @@
    "og:description": "What is Will Richard's salary? He earns $2,150,917 at the Golden State Warriors in 2026-27, running to free agency in 2029, on a $8,685,386 contract.",
    "og:url": "https://nbasalaries.com/players/will-richard/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642954.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:54:47+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "What is Will Richard's salary? He earns $2,150,917 at the Golden State Warriors in 2026-27, running to free agency in 2029, on a $8,685,386 contract.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/will-richard/#breadcrumb"
@@ -158,7 +158,7 @@
  },
  "identity": [
   "Guard",
-  "#3"
+  "#7"
  ],
  "ticker": {
   "rate": 0.068205130644343,
@@ -190,7 +190,7 @@
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#416 in the NBA"
+    "note": "#414 in the NBA"
    },
    {
     "label": "Share of salary cap",
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "0.97%",
+    "value": "0.98%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#15 within Golden State Warriors"
+    "note": "#13 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -249,7 +249,7 @@
    "color": "#1D428A",
    "salary": "$2,150,917",
    "cap": "1.30%",
-   "payroll": "0.97%",
+   "payroll": "0.98%",
    "delta": {
     "salary": 878047,
     "cap": 0.4808133016894971,
@@ -267,17 +267,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
+   "gary-payton-ii",
    "georges-niang",
-   "gary-payton-ii"
+   "charles-bassey",
+   "brandon-williams"
   ]
  },
  "leagueCarousel": {
@@ -384,8 +384,8 @@
        }
       },
       "payroll": {
-       "v": "0.97%",
-       "n": 0.97397766345307,
+       "v": "0.98%",
+       "n": 0.98163201611534,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -401,7 +401,7 @@
  },
  "salary": {
   "heading": "What Is Will Richard’s Salary With the Warriors?",
-  "html": "<p>Richard earns <strong>$2.15m</strong> in 2026-27, up from <strong>$1.27m</strong> as a rookie. He’s fifteenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and the lowest paid player on the roster with a guaranteed salary.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, which is the guaranteed portion of his contract. This year’s figure is <strong>0.97%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Richard earns <strong>$2.15m</strong> in 2026-27, up from <strong>$1.27m</strong> as a rookie. He’s thirteenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and the lowest paid player on the roster with a guaranteed salary.</p><p>His career earnings come to <strong>$3.42m</strong> across two seasons, which is the guaranteed portion of his contract. This year’s figure is <strong>0.98%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -453,8 +453,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 0.97397766345307,
-    "value": "0.97%",
+    "share": 0.98163201611534,
+    "value": "0.98%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -462,7 +462,7 @@
     }
    }
   ],
-  "copy": "<p>Richard's <strong>$2.15m</strong> takes up <strong>1.30%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.97%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Richard's <strong>$2.15m</strong> takes up <strong>1.30%</strong> of the <strong>$164.96m</strong> salary cap and <strong>0.98%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
@@ -506,7 +506,7 @@
    "label": "Player Essentials",
    "active": false,
    "title": "Will Richard",
-   "value": "#3",
+   "value": "#7",
    "facts": [
     [
      "Position",

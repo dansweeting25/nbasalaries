@@ -12,7 +12,7 @@
    "og:description": "See Georges Niang's $3,876,529 salary at the Golden State Warriors for 2026-27, due for free agency in 2027, plus the $3,876,529 contract behind it.",
    "og:url": "https://nbasalaries.com/players/georges-niang/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1627777.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:48:53+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "See Georges Niang's $3,876,529 salary at the Golden State Warriors for 2026-27, due for free agency in 2027, plus the $3,876,529 contract behind it.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/georges-niang/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "1.76%",
+    "value": "1.77%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#11 within Golden State Warriors"
+    "note": "#9 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -384,7 +384,7 @@
    "color": "#1D428A",
    "salary": "$3,876,529",
    "cap": "2.35%",
-   "payroll": "1.76%",
+   "payroll": "1.77%",
    "delta": {
     "salary": -4323471,
     "cap": -2.9524314034214205,
@@ -402,17 +402,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
    "gary-payton-ii",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -486,8 +486,8 @@
        }
       },
       "payroll": {
-       "v": "1.76%",
-       "n": 1.7553688300051,
+       "v": "1.77%",
+       "n": 1.7691640252969,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -953,7 +953,7 @@
  },
  "salary": {
   "heading": "What Is Georges Niang’s Salary With the Warriors?",
-  "html": "<p>Niang earns <strong>$3.88m</strong> in 2026-27, down from <strong>$8.20m</strong> last season. That’s the largest fall on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> roster, and it comes from a three-year contract expiring and the minimum being what replaced it.</p><p>His career earnings come to about <strong>$41.77m</strong> across eleven seasons. This year’s salary is <strong>1.76%</strong> of Golden State’s <strong>$220.84m</strong> payroll, and only <strong>$1.84m</strong> of it is guaranteed.</p>",
+  "html": "<p>Niang earns <strong>$3.88m</strong> in 2026-27, down from <strong>$8.20m</strong> last season. That’s the largest fall on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> roster, and it comes from a three-year contract expiring and the minimum being what replaced it.</p><p>His career earnings come to about <strong>$41.77m</strong> across eleven seasons. This year’s salary is <strong>1.77%</strong> of Golden State’s <strong>$219.12m</strong> payroll, and only <strong>$1.84m</strong> of it is guaranteed.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1005,8 +1005,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 1.7553688300051,
-    "value": "1.76%",
+    "share": 1.7691640252969,
+    "value": "1.77%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1014,7 +1014,7 @@
     }
    }
   ],
-  "copy": "<p>Niang's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.76%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Niang's <strong>$3.88m</strong> takes up <strong>2.35%</strong> of the <strong>$164.96m</strong> salary cap and <strong>1.77%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

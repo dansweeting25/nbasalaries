@@ -12,7 +12,7 @@
    "og:description": "Gui Santos takes a $4,629,630 salary from the Warriors this season, due for free agency in 2029. His current deal is worth $15,000,000 over its full term.",
    "og:url": "https://nbasalaries.com/players/gui-santos/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630611.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:44:12+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Gui Santos takes a $4,629,630 salary from the Warriors this season, due for free agency in 2029. His current deal is worth $15,000,000 over its full term.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/gui-santos/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "2.10%",
+    "value": "2.11%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#10 within Golden State Warriors"
+    "note": "#8 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -279,7 +279,7 @@
    "color": "#1D428A",
    "salary": "$4,629,630",
    "cap": "2.81%",
-   "payroll": "2.10%",
+   "payroll": "2.11%",
    "delta": {
     "salary": 2407953,
     "cap": 1.3698879506706236,
@@ -297,17 +297,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "al-horford",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gary-payton-ii",
    "georges-niang",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -381,8 +381,8 @@
        }
       },
       "payroll": {
-       "v": "2.10%",
-       "n": 2.0963878243801,
+       "v": "2.11%",
+       "n": 2.1128630397026,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -521,7 +521,7 @@
  },
  "salary": {
   "heading": "What Is Gui Santos’s Salary With the Warriors?",
-  "html": "<p>Santos earns <strong>$4.63m</strong> in 2026-27, more than double the <strong>$2.22m</strong> he was on last season. He’s tenth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and the first season of a new extension is what moved him.</p><p>His career earnings come to <strong>$9.77m</strong> across four seasons, and nearly half of that is this year alone. The salary accounts for <strong>2.10%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Santos earns <strong>$4.63m</strong> in 2026-27, more than double the <strong>$2.22m</strong> he was on last season. He’s eighth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll and the first season of a new extension is what moved him.</p><p>His career earnings come to <strong>$9.77m</strong> across four seasons, and nearly half of that is this year alone. The salary accounts for <strong>2.11%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -573,8 +573,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 2.0963878243801,
-    "value": "2.10%",
+    "share": 2.1128630397026,
+    "value": "2.11%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -582,7 +582,7 @@
     }
    }
   ],
-  "copy": "<p>Santos's <strong>$4.63m</strong> takes up <strong>2.81%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.10%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Santos's <strong>$4.63m</strong> takes up <strong>2.81%</strong> of the <strong>$164.96m</strong> salary cap and <strong>2.11%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

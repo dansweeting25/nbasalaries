@@ -13,7 +13,7 @@
    "og:site_name": "NBA Salaries",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/nba-salaries-basketball-logo-7-e1789225545313.png",
    "og:image:type": "image/png",
-   "article:modified_time": "2026-12-31T12:00:00+00:00"
+   "article:modified_time": "2027-01-01T12:00:00+00:00"
   },
   "twitter": {
    "twitter:card": "summary_large_image",
@@ -44,7 +44,7 @@
      "mainEntity": {
       "@id": "https://nbasalaries.com/teams/#list"
      },
-     "dateModified": "2026-12-31T12:00:00+00:00"
+     "dateModified": "2027-01-01T12:00:00+00:00"
     },
     {
      "@type": "ImageObject",
@@ -127,14 +127,14 @@
       {
        "@type": "ListItem",
        "position": 2,
-       "url": "https://nbasalaries.com/teams/golden-state-warriors/",
-       "name": "Golden State Warriors"
+       "url": "https://nbasalaries.com/teams/orlando-magic/",
+       "name": "Orlando Magic"
       },
       {
        "@type": "ListItem",
        "position": 3,
-       "url": "https://nbasalaries.com/teams/orlando-magic/",
-       "name": "Orlando Magic"
+       "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+       "name": "Golden State Warriors"
       },
       {
        "@type": "ListItem",
@@ -223,26 +223,26 @@
       {
        "@type": "ListItem",
        "position": 18,
+       "url": "https://nbasalaries.com/teams/washington-wizards/",
+       "name": "Washington Wizards"
+      },
+      {
+       "@type": "ListItem",
+       "position": 19,
        "url": "https://nbasalaries.com/teams/sacramento-kings/",
        "name": "Sacramento Kings"
       },
       {
        "@type": "ListItem",
-       "position": 19,
+       "position": 20,
        "url": "https://nbasalaries.com/teams/new-orleans-pelicans/",
        "name": "New Orleans Pelicans"
       },
       {
        "@type": "ListItem",
-       "position": 20,
+       "position": 21,
        "url": "https://nbasalaries.com/teams/detroit-pistons/",
        "name": "Detroit Pistons"
-      },
-      {
-       "@type": "ListItem",
-       "position": 21,
-       "url": "https://nbasalaries.com/teams/washington-wizards/",
-       "name": "Washington Wizards"
       },
       {
        "@type": "ListItem",
@@ -295,7 +295,7 @@
     ],
     [
      "Average Payroll",
-     "$197.76M"
+     "$197.80M"
     ],
     [
      "Median Payroll",
@@ -306,7 +306,7 @@
   {
    "type": "updated",
    "label": "Last Updated:",
-   "date": "December 31, 2026",
+   "date": "January 1, 2027",
    "datetime": null
   },
   {
@@ -348,7 +348,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026-27, an average of <strong>$197.76M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
+   "html": "<p>The 30 NBA teams carry <strong>$5.93B</strong> in cap payroll for 2026-27, an average of <strong>$197.80M</strong> per team and a median of <strong>$198.69M</strong>. The salary cap is $164,961,000, the luxury-tax line sits at $200,428,000, and the two aprons follow at $209,015,000 and $221,686,000.</p><p>Cap payroll counts the active roster plus dead money. Teams can spend past the cap using exceptions such as Bird rights, but every dollar above the tax line carries a penalty, and the aprons restrict trades, signings and draft picks. 13 teams are above the tax line this season, while 2 are still under the cap.</p>"
   },
   {
    "type": "anchor",
@@ -367,20 +367,20 @@
      "color": "#006BB6"
     },
     {
-     "href": "/teams/golden-state-warriors/",
-     "name": "Golden State Warriors",
-     "value": "$220.84M",
-     "bar": 99.99,
-     "sub": "Pacific Division",
-     "color": "#1D428A"
-    },
-    {
      "href": "/teams/orlando-magic/",
      "name": "Orlando Magic",
      "value": "$220.30M",
      "bar": 99.74,
      "sub": "Southeast Division",
      "color": "#0077C0"
+    },
+    {
+     "href": "/teams/golden-state-warriors/",
+     "name": "Golden State Warriors",
+     "value": "$219.12M",
+     "bar": 99.21,
+     "sub": "Pacific Division",
+     "color": "#1D428A"
     },
     {
      "href": "/teams/oklahoma-city-thunder/",
@@ -408,7 +408,7 @@
   },
   {
    "type": "html",
-   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026-27 at <strong>$220,861,653</strong>, ahead of Golden State Warriors, Orlando Magic, Oklahoma City Thunder, and Minnesota Timberwolves.</p><p>Those five alone account for $1.09B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
+   "html": "<p>The <strong>New York Knicks</strong> carry the biggest payroll in 2026-27 at <strong>$220,861,653</strong>, ahead of Orlando Magic, Golden State Warriors, Oklahoma City Thunder, and Minnesota Timberwolves.</p><p>Those five alone account for $1.09B, and each sits above the luxury-tax line, so their spending costs far more than the payroll figure alone.</p>"
   },
   {
    "type": "anchor",

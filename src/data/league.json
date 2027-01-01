@@ -209,11 +209,11 @@
    "pos": "C",
    "posShort": "C",
    "nba": "203076",
-   "accent": "#002B5C",
-   "team": "washington-wizards",
-   "tid": 1155,
-   "conference": "Eastern",
-   "division": "Southeast",
+   "accent": "#1D428A",
+   "team": "golden-state-warriors",
+   "tid": 304,
+   "conference": "Western",
+   "division": "Pacific",
    "salary": 58456566,
    "change": 4330116,
    "changeChip": {
@@ -6774,11 +6774,11 @@
    "pos": "F",
    "posShort": "F",
    "nba": "203110",
-   "accent": "#1D428A",
-   "team": "golden-state-warriors",
-   "tid": 304,
-   "conference": "Western",
-   "division": "Pacific",
+   "accent": "#002B5C",
+   "team": "washington-wizards",
+   "tid": 1155,
+   "conference": "Eastern",
+   "division": "Southeast",
    "salary": 27678571,
    "change": 1785714,
    "changeChip": {
@@ -9198,11 +9198,11 @@
    "pos": "C",
    "posShort": "C",
    "nba": "204001",
-   "accent": "#1D428A",
-   "team": "golden-state-warriors",
-   "tid": 304,
-   "conference": "Western",
-   "division": "Pacific",
+   "accent": "#002B5C",
+   "team": "washington-wizards",
+   "tid": 1155,
+   "conference": "Eastern",
+   "division": "Southeast",
    "salary": 20000000,
    "change": -10731707,
    "changeChip": {
@@ -14732,11 +14732,11 @@
    "pos": "G",
    "posShort": "G",
    "nba": "1630541",
-   "accent": "#1D428A",
-   "team": "golden-state-warriors",
-   "tid": 304,
-   "conference": "Western",
-   "division": "Pacific",
+   "accent": "#002B5C",
+   "team": "washington-wizards",
+   "tid": 1155,
+   "conference": "Eastern",
+   "division": "Southeast",
    "salary": 12500000,
    "change": 925925,
    "changeChip": {
@@ -33455,107 +33455,6 @@
    "nameHtml": "Tarris| Reed Jr."
   },
   {
-   "id": 2261,
-   "slug": "anthony-gill",
-   "name": "Anthony Gill",
-   "pos": "F",
-   "posShort": "F",
-   "nba": "1630264",
-   "accent": "#002B5C",
-   "team": "washington-wizards",
-   "tid": 1155,
-   "conference": "Eastern",
-   "division": "Southeast",
-   "salary": 3066143,
-   "change": 769869,
-   "changeChip": {
-    "text": "+$770k",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "1.86%",
-   "capChip": {
-    "text": "+0.37 pp",
-    "dir": "up"
-   },
-   "age": "34",
-   "through": "2026-27",
-   "option": "",
-   "career": "$13.85M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$3,066,143",
-     "ch": {
-      "text": "+$770k",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "$2,296,274"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "1.86%",
-     "ch": {
-      "text": "+0.37 pp",
-      "dir": "up"
-     }
-    },
-    {
-     "k": "Age",
-     "v": "34"
-    },
-    {
-     "k": "Position",
-     "v": "Forward"
-    },
-    {
-     "k": "Height",
-     "v": "6-8"
-    },
-    {
-     "k": "Nationality",
-     "v": "USA"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$3,066,143"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "Not Confirmed"
-    },
-    {
-     "k": "Contract Type",
-     "v": "Free Agent"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2026-27"
-    },
-    {
-     "k": "Option",
-     "v": "None"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2027"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$13,849,727"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$5,540,000"
-    }
-   ],
-   "nameHtml": "Anthony| Gill"
-  },
-  {
    "id": 1099,
    "slug": "jaesean-tate",
    "name": "Jae'Sean Tate",
@@ -34153,100 +34052,6 @@
     }
    ],
    "nameHtml": "Tarik| Biberovic"
-  },
-  {
-   "id": 1552,
-   "slug": "tristan-vukcevic",
-   "name": "Tristan Vukcevic",
-   "pos": "C",
-   "posShort": "C",
-   "nba": "1641774",
-   "accent": "#002B5C",
-   "team": "washington-wizards",
-   "tid": 1155,
-   "conference": "Eastern",
-   "division": "Southeast",
-   "salary": 3000000,
-   "change": null,
-   "changeChip": {
-    "text": "New",
-    "dir": "none",
-    "title": "No 2025-26 figure on record"
-   },
-   "cap": "1.82%",
-   "capChip": null,
-   "age": "23",
-   "through": "2027-28",
-   "option": "OPT",
-   "career": "$5.42M",
-   "details": [
-    {
-     "k": "Salary 2026-27",
-     "v": "$3,000,000",
-     "ch": {
-      "text": "New",
-      "dir": "none",
-      "title": "No 2025-26 figure on record"
-     }
-    },
-    {
-     "k": "Salary 2025-26",
-     "v": "None on Record"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "1.82%"
-    },
-    {
-     "k": "Age",
-     "v": "23"
-    },
-    {
-     "k": "Position",
-     "v": "Centre"
-    },
-    {
-     "k": "Height",
-     "v": "7-0"
-    },
-    {
-     "k": "Nationality",
-     "v": "Italy"
-    },
-    {
-     "k": "Contract Value",
-     "v": "$8,857,143"
-    },
-    {
-     "k": "Guaranteed",
-     "v": "$5,857,143"
-    },
-    {
-     "k": "Contract Type",
-     "v": "rest-of-season"
-    },
-    {
-     "k": "Contract Through",
-     "v": "2027-28"
-    },
-    {
-     "k": "Option",
-     "v": "2027-28: Club Option (deadline 6/29/27)"
-    },
-    {
-     "k": "Free Agency",
-     "v": "2028"
-    },
-    {
-     "k": "Career Earnings",
-     "v": "$5,424,892"
-    },
-    {
-     "k": "Net Worth",
-     "v": "$2,170,000"
-    }
-   ],
-   "nameHtml": "Tristan| Vukcevic"
   },
   {
    "id": 883,
@@ -52213,101 +52018,6 @@
    ]
   },
   {
-   "id": 304,
-   "slug": "golden-state-warriors",
-   "name": "Golden State Warriors",
-   "nbaTeamId": "1610612744",
-   "accent": "#1D428A",
-   "conference": "Western",
-   "division": "Pacific",
-   "logo": "/wp-content/uploads/2026/07/golden-state-warriors-logo-150x150.png",
-   "payroll": 220838432,
-   "change": 15723929,
-   "changeChip": {
-    "text": "+$15.72M",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "133.87%",
-   "capChip": {
-    "text": "+1.24 pp",
-    "dir": "up"
-   },
-   "tax": "$86.23M",
-   "dead": "None",
-   "top": {
-    "name": "Stephen Curry",
-    "value": "$62.59M"
-   },
-   "details": [
-    {
-     "k": "Cap Payroll 2026-27",
-     "v": "$220,838,432",
-     "ch": {
-      "text": "+$15.72M",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Cap Payroll 2025-26",
-     "v": "$205,114,503"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "133.87%",
-     "ch": {
-      "text": "+1.24 pp",
-      "dir": "up"
-     }
-    },
-    {
-     "k": "Active Roster Payroll",
-     "v": "$220,838,432"
-    },
-    {
-     "k": "Dead Cap",
-     "v": "None"
-    },
-    {
-     "k": "Cap Holds",
-     "v": "$33,498,979"
-    },
-    {
-     "k": "Tax Salary",
-     "v": "$220,838,432"
-    },
-    {
-     "k": "Versus Tax Line",
-     "v": "$20.41M Above"
-    },
-    {
-     "k": "Est. Luxury-Tax Bill",
-     "v": "$86,226,416"
-    },
-    {
-     "k": "Top Salary",
-     "v": "Stephen Curry · $62.59M"
-    },
-    {
-     "k": "Conference",
-     "v": "Western"
-    },
-    {
-     "k": "Division",
-     "v": "Pacific"
-    },
-    {
-     "k": "Arena",
-     "v": "Chase Center"
-    },
-    {
-     "k": "Founded",
-     "v": "1946"
-    }
-   ]
-  },
-  {
    "id": 1147,
    "slug": "orlando-magic",
    "name": "Orlando Magic",
@@ -52399,6 +52109,101 @@
     {
      "k": "Founded",
      "v": "1989"
+    }
+   ]
+  },
+  {
+   "id": 304,
+   "slug": "golden-state-warriors",
+   "name": "Golden State Warriors",
+   "nbaTeamId": "1610612744",
+   "accent": "#1D428A",
+   "conference": "Western",
+   "division": "Pacific",
+   "logo": "/wp-content/uploads/2026/07/golden-state-warriors-logo-150x150.png",
+   "payroll": 219116427,
+   "change": 14001924,
+   "changeChip": {
+    "text": "+$14.00M",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "132.83%",
+   "capChip": {
+    "text": "+0.20 pp",
+    "dir": "up"
+   },
+   "tax": "$74.60M",
+   "dead": "None",
+   "top": {
+    "name": "Stephen Curry",
+    "value": "$62.59M"
+   },
+   "details": [
+    {
+     "k": "Cap Payroll 2026-27",
+     "v": "$219,116,427",
+     "ch": {
+      "text": "+$14.00M",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Cap Payroll 2025-26",
+     "v": "$205,114,503"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "132.83%",
+     "ch": {
+      "text": "+0.20 pp",
+      "dir": "up"
+     }
+    },
+    {
+     "k": "Active Roster Payroll",
+     "v": "$219,116,427"
+    },
+    {
+     "k": "Dead Cap",
+     "v": "None"
+    },
+    {
+     "k": "Cap Holds",
+     "v": "$33,498,979"
+    },
+    {
+     "k": "Tax Salary",
+     "v": "$219,116,427"
+    },
+    {
+     "k": "Versus Tax Line",
+     "v": "$18.69M Above"
+    },
+    {
+     "k": "Est. Luxury-Tax Bill",
+     "v": "$74,602,882"
+    },
+    {
+     "k": "Top Salary",
+     "v": "Stephen Curry · $62.59M"
+    },
+    {
+     "k": "Conference",
+     "v": "Western"
+    },
+    {
+     "k": "Division",
+     "v": "Pacific"
+    },
+    {
+     "k": "Arena",
+     "v": "Chase Center"
+    },
+    {
+     "k": "Founded",
+     "v": "1946"
     }
    ]
   },
@@ -53733,6 +53538,101 @@
    ]
   },
   {
+   "id": 1155,
+   "slug": "washington-wizards",
+   "name": "Washington Wizards",
+   "nbaTeamId": "1610612764",
+   "accent": "#002B5C",
+   "conference": "Eastern",
+   "division": "Southeast",
+   "logo": "/wp-content/uploads/2026/07/washington-wizards-logo-150x150.png",
+   "payroll": 197224699,
+   "change": 10521951,
+   "changeChip": {
+    "text": "+$10.52M",
+    "dir": "up",
+    "title": "vs 2025-26"
+   },
+   "cap": "119.56%",
+   "capChip": {
+    "text": "−1.17 pp",
+    "dir": "down"
+   },
+   "tax": "None",
+   "dead": "$4.06M",
+   "top": {
+    "name": "Trae Young",
+    "value": "$49.49M"
+   },
+   "details": [
+    {
+     "k": "Cap Payroll 2026-27",
+     "v": "$197,224,699",
+     "ch": {
+      "text": "+$10.52M",
+      "dir": "up",
+      "title": "vs 2025-26"
+     }
+    },
+    {
+     "k": "Cap Payroll 2025-26",
+     "v": "$186,702,748"
+    },
+    {
+     "k": "Share of Salary Cap",
+     "v": "119.56%",
+     "ch": {
+      "text": "−1.17 pp",
+      "dir": "down"
+     }
+    },
+    {
+     "k": "Active Roster Payroll",
+     "v": "$193,168,914"
+    },
+    {
+     "k": "Dead Cap",
+     "v": "$4,055,785"
+    },
+    {
+     "k": "Cap Holds",
+     "v": "$51,251,951"
+    },
+    {
+     "k": "Tax Salary",
+     "v": "$197,224,699"
+    },
+    {
+     "k": "Versus Tax Line",
+     "v": "$3.20M Below"
+    },
+    {
+     "k": "Est. Luxury-Tax Bill",
+     "v": "None"
+    },
+    {
+     "k": "Top Salary",
+     "v": "Trae Young · $49.49M"
+    },
+    {
+     "k": "Conference",
+     "v": "Eastern"
+    },
+    {
+     "k": "Division",
+     "v": "Southeast"
+    },
+    {
+     "k": "Arena",
+     "v": "Capital One Arena"
+    },
+    {
+     "k": "Founded",
+     "v": "1961"
+    }
+   ]
+  },
+  {
    "id": 1151,
    "slug": "sacramento-kings",
    "name": "Sacramento Kings",
@@ -54014,101 +53914,6 @@
     {
      "k": "Founded",
      "v": "1941"
-    }
-   ]
-  },
-  {
-   "id": 1155,
-   "slug": "washington-wizards",
-   "name": "Washington Wizards",
-   "nbaTeamId": "1610612764",
-   "accent": "#002B5C",
-   "conference": "Eastern",
-   "division": "Southeast",
-   "logo": "/wp-content/uploads/2026/07/washington-wizards-logo-150x150.png",
-   "payroll": 194462525,
-   "change": 7759777,
-   "changeChip": {
-    "text": "+$7.76M",
-    "dir": "up",
-    "title": "vs 2025-26"
-   },
-   "cap": "117.88%",
-   "capChip": {
-    "text": "−2.84 pp",
-    "dir": "down"
-   },
-   "tax": "None",
-   "dead": "None",
-   "top": {
-    "name": "Anthony Davis",
-    "value": "$58.46M"
-   },
-   "details": [
-    {
-     "k": "Cap Payroll 2026-27",
-     "v": "$194,462,525",
-     "ch": {
-      "text": "+$7.76M",
-      "dir": "up",
-      "title": "vs 2025-26"
-     }
-    },
-    {
-     "k": "Cap Payroll 2025-26",
-     "v": "$186,702,748"
-    },
-    {
-     "k": "Share of Salary Cap",
-     "v": "117.88%",
-     "ch": {
-      "text": "−2.84 pp",
-      "dir": "down"
-     }
-    },
-    {
-     "k": "Active Roster Payroll",
-     "v": "$194,462,525"
-    },
-    {
-     "k": "Dead Cap",
-     "v": "None"
-    },
-    {
-     "k": "Cap Holds",
-     "v": "$51,251,951"
-    },
-    {
-     "k": "Tax Salary",
-     "v": "$194,462,525"
-    },
-    {
-     "k": "Versus Tax Line",
-     "v": "$5.97M Below"
-    },
-    {
-     "k": "Est. Luxury-Tax Bill",
-     "v": "None"
-    },
-    {
-     "k": "Top Salary",
-     "v": "Anthony Davis · $58.46M"
-    },
-    {
-     "k": "Conference",
-     "v": "Eastern"
-    },
-    {
-     "k": "Division",
-     "v": "Southeast"
-    },
-    {
-     "k": "Arena",
-     "v": "Capital One Arena"
-    },
-    {
-     "k": "Founded",
-     "v": "1961"
     }
    ]
   },

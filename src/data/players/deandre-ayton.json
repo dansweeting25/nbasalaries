@@ -12,7 +12,7 @@
    "og:description": "Deandre Ayton's salary at the Washington Wizards is $8,104,000 for 2026-27, fully guaranteed. The deal is worth $16,208,000 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/deandre-ayton/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629028.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:22:54+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Deandre Ayton's salary at the Washington Wizards is $8,104,000 for 2026-27, fully guaranteed. The deal is worth $16,208,000 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/deandre-ayton/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "4.17%",
+    "value": "4.20%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#7 within Washington Wizards"
+    "note": "#9 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -339,7 +339,7 @@
    "color": "#002B5C",
    "salary": "$8,104,000",
    "cap": "4.91%",
-   "payroll": "4.17%",
+   "payroll": "4.20%",
    "delta": {
     "salary": null,
     "cap": null,
@@ -356,18 +356,18 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
    "trae-young",
+   "draymond-green",
+   "kristaps-porzingis",
    "aj-dybantsa",
+   "moses-moody",
    "alex-sarr",
    "bilal-coulibaly",
    "tre-johnson",
    "tre-mann",
    "khris-middleton",
    "bub-carrington",
-   "will-riley",
-   "kyshawn-george",
-   "anthony-gill"
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -441,8 +441,8 @@
        }
       },
       "payroll": {
-       "v": "4.17%",
-       "n": 4.1673839214008,
+       "v": "4.20%",
+       "n": 4.1952920023146,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -737,7 +737,7 @@
  },
  "salary": {
   "heading": "What Is Deandre Ayton’s 2026-27 Salary?",
-  "html": "<p>Ayton earns <strong>$8.1m</strong> in 2026-27, seventh at <a href=\"/teams/washington-wizards/\">Washington</a> on a contract signed with the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> and now paid here.</p><p>His career earnings come to <strong>$145.86m</strong> across nine seasons. The salary is <strong>4.17%</strong> of the club’s <strong>$194.46m</strong> payroll.</p>",
+  "html": "<p>Ayton earns <strong>$8.1m</strong> in 2026-27, ninth at <a href=\"/teams/washington-wizards/\">Washington</a> on a contract signed with the <a href=\"/teams/los-angeles-lakers/\">Lakers</a> and now paid here.</p><p>His career earnings come to <strong>$145.86m</strong> across nine seasons. The salary is <strong>4.20%</strong> of the club’s <strong>$193.17m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -789,8 +789,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 4.1673839214008,
-    "value": "4.17%",
+    "share": 4.1952920023146,
+    "value": "4.20%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -798,7 +798,7 @@
     }
    }
   ],
-  "copy": "<p>Ayton's <strong>$8.1m</strong> takes up <strong>4.91%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.17%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Ayton's <strong>$8.1m</strong> takes up <strong>4.91%</strong> of the <strong>$164.96m</strong> salary cap and <strong>4.20%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

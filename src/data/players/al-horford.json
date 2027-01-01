@@ -12,7 +12,7 @@
    "og:description": "Al Horford's 2026-27 salary at the Warriors is $6,822,000, with a player option for 2027-28. See the full contract, worth $13,985,100, and its guarantees.",
    "og:url": "https://nbasalaries.com/players/al-horford/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/201143.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-13T21:42:51+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "Al Horford's 2026-27 salary at the Warriors is $6,822,000, with a player option for 2027-28. See the full contract, worth $13,985,100, and its guarantees.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/al-horford/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "3.09%",
+    "value": "3.11%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#6 within Golden State Warriors"
+    "note": "#4 within Golden State Warriors"
    },
    {
     "label": "Career base pay",
@@ -519,7 +519,7 @@
    "color": "#1D428A",
    "salary": "$6,822,000",
    "cap": "4.14%",
-   "payroll": "3.09%",
+   "payroll": "3.11%",
    "delta": {
     "salary": 1137000,
     "cap": 0.4594089531540648,
@@ -537,17 +537,17 @@
   },
   "players": [
    "stephen-curry",
+   "anthony-davis",
    "jimmy-butler",
-   "draymond-green",
-   "kristaps-porzingis",
-   "moses-moody",
    "yaxel-lendeborg",
    "deanthony-melton",
    "brandin-podziemski",
    "gui-santos",
    "gary-payton-ii",
    "georges-niang",
-   "charles-bassey"
+   "charles-bassey",
+   "brandon-williams",
+   "will-richard"
   ]
  },
  "leagueCarousel": {
@@ -621,8 +621,8 @@
        }
       },
       "payroll": {
-       "v": "3.09%",
-       "n": 3.0891362242601,
+       "v": "3.11%",
+       "n": 3.1134133088068,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1409,7 +1409,7 @@
  },
  "salary": {
   "heading": "How Much Is Al Horford’s Salary at Golden State?",
-  "html": "<p>Horford earns <strong>$6.82m</strong> in 2026-27, up from <strong>$5.69m</strong> last season. He’s sixth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll in his twentieth year, and the four players above him are all at least fourteen years younger.</p><p>He’s been paid about <strong>$301.74m</strong> across those twenty seasons, which puts him third on this roster for career earnings behind <a href=\"/players/stephen-curry/\">Stephen Curry</a> and <a href=\"/players/jimmy-butler/\">Jimmy Butler</a>. His salary this year takes up <strong>3.09%</strong> of Golden State’s <strong>$220.84m</strong> payroll.</p>",
+  "html": "<p>Horford earns <strong>$6.82m</strong> in 2026-27, up from <strong>$5.69m</strong> last season. He’s fourth on the <a href=\"/teams/golden-state-warriors/\">Golden State</a> payroll in his twentieth year, behind <a href=\"/players/stephen-curry/\">Stephen Curry</a>, <a href=\"/players/anthony-davis/\">Anthony Davis</a> and <a href=\"/players/jimmy-butler/\">Jimmy Butler</a>.</p><p>He’s been paid about <strong>$301.74m</strong> across those twenty seasons, which puts him fourth on this roster for career earnings, behind the same three. His salary this year takes up <strong>3.11%</strong> of Golden State’s <strong>$219.12m</strong> payroll.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -1461,8 +1461,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 3.0891362242601,
-    "value": "3.09%",
+    "share": 3.1134133088068,
+    "value": "3.11%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1470,7 +1470,7 @@
     }
    }
   ],
-  "copy": "<p>Horford's <strong>$6.82m</strong> takes up <strong>4.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.09%</strong> of Golden State's <strong>$220.84m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Horford's <strong>$6.82m</strong> takes up <strong>4.14%</strong> of the <strong>$164.96m</strong> salary cap and <strong>3.11%</strong> of Golden State's <strong>$219.12m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [

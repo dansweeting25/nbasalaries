@@ -1,18 +1,18 @@
 {
  "slug": "draymond-green",
  "meta": {
-  "title": "Draymond Green Salary 2026 | Warriors Deal and Pay",
-  "description": "How much is Draymond Green's salary? $27,678,571 at the Golden State Warriors for 2026-27, before free agency in 2027. See the contract terms in full.",
+  "title": "Draymond Green Salary 2026 | Wizards Contract and Pay",
+  "description": "How much is Draymond Green's salary? $27,678,571 at the Washington Wizards for 2026-27, after a December trade and before free agency in 2027.",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "canonical": "https://nbasalaries.com/players/draymond-green/",
   "og": {
    "og:locale": "en_US",
    "og:type": "article",
-   "og:title": "Draymond Green Salary 2026 | Warriors Deal and Pay",
-   "og:description": "How much is Draymond Green's salary? $27,678,571 at the Golden State Warriors for 2026-27, before free agency in 2027. See the contract terms in full.",
+   "og:title": "Draymond Green Salary 2026 | Wizards Contract and Pay",
+   "og:description": "How much is Draymond Green's salary? $27,678,571 at the Washington Wizards for 2026-27, after a December trade and before free agency in 2027.",
    "og:url": "https://nbasalaries.com/players/draymond-green/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-09-20T23:18:34+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://nbasalaries.com/wp-content/uploads/2026/09/draymond-green-00-hero-headshot.png",
    "og:image:width": "1040",
    "og:image:height": "760",
@@ -29,7 +29,7 @@
      "@type": "WebPage",
      "@id": "https://nbasalaries.com/players/draymond-green/",
      "url": "https://nbasalaries.com/players/draymond-green/",
-     "name": "Draymond Green Salary 2026 | Warriors Deal and Pay",
+     "name": "Draymond Green Salary 2026 | Wizards Contract and Pay",
      "isPartOf": {
       "@id": "https://nbasalaries.com/#website"
      },
@@ -41,8 +41,8 @@
      },
      "thumbnailUrl": "https://nbasalaries.com/wp-content/uploads/2026/09/draymond-green-00-hero-headshot.png",
      "datePublished": "2026-09-12T21:44:44+00:00",
-     "dateModified": "2026-09-20T23:18:34+00:00",
-     "description": "How much is Draymond Green's salary? $27,678,571 at the Golden State Warriors for 2026-27, before free agency in 2027. See the contract terms in full.",
+     "dateModified": "2027-01-01T12:00:00+00:00",
+     "description": "How much is Draymond Green's salary? $27,678,571 at the Washington Wizards for 2026-27, after a December trade and before free agency in 2027.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/draymond-green/#breadcrumb"
      },
@@ -133,9 +133,9 @@
     },
     {
      "@type": "SportsTeam",
-     "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team",
-     "name": "Golden State Warriors",
-     "url": "https://nbasalaries.com/teams/golden-state-warriors/",
+     "@id": "https://nbasalaries.com/teams/washington-wizards/#team",
+     "name": "Washington Wizards",
+     "url": "https://nbasalaries.com/teams/washington-wizards/",
      "sport": "Basketball"
     },
     {
@@ -159,7 +159,7 @@
      },
      "jobTitle": "Professional Basketball Player",
      "memberOf": {
-      "@id": "https://nbasalaries.com/teams/golden-state-warriors/#team"
+      "@id": "https://nbasalaries.com/teams/washington-wizards/#team"
      }
     }
    ]
@@ -167,13 +167,13 @@
  },
  "name": "Draymond Green",
  "wpId": 774,
- "accent": "#1D428A",
- "accentText": "#1D428A",
+ "accent": "#002B5C",
+ "accentText": "#002B5C",
  "headshot": "https://nbasalaries.com/wp-content/uploads/2026/09/draymond-green-00-hero-headshot.png",
  "nbaId": null,
  "team": {
-  "slug": "golden-state-warriors",
-  "name": "Golden State Warriors"
+  "slug": "washington-wizards",
+  "name": "Washington Wizards"
  },
  "identity": [
   "Forward",
@@ -223,13 +223,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "12.53%",
+    "value": "14.33%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#3 within Golden State Warriors"
+    "note": "#2 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -458,12 +458,12 @@
   },
   {
    "season": "2026-27",
-   "team": "Golden State Warriors",
-   "teamSlug": "golden-state-warriors",
-   "color": "#1D428A",
+   "team": "Washington Wizards",
+   "teamSlug": "washington-wizards",
+   "color": "#002B5C",
    "salary": "$27,678,571",
    "cap": "16.78%",
-   "payroll": "12.53%",
+   "payroll": "14.33%",
    "delta": {
     "salary": 1785714,
     "cap": 0.03565710617652584,
@@ -474,24 +474,24 @@
  ],
  "graphTitle": "Salary Through the Seasons",
  "teamCarousel": {
-  "heading": "More Golden State Warriors Salaries",
+  "heading": "More Washington Wizards Salaries",
   "cta": {
-   "href": "/teams/golden-state-warriors/",
-   "text": "Golden State Warriors"
+   "href": "/teams/washington-wizards/",
+   "text": "Washington Wizards"
   },
   "players": [
-   "stephen-curry",
-   "jimmy-butler",
+   "trae-young",
    "kristaps-porzingis",
+   "aj-dybantsa",
    "moses-moody",
-   "al-horford",
-   "yaxel-lendeborg",
-   "deanthony-melton",
-   "brandin-podziemski",
-   "gui-santos",
-   "gary-payton-ii",
-   "georges-niang",
-   "charles-bassey"
+   "alex-sarr",
+   "bilal-coulibaly",
+   "tre-johnson",
+   "deandre-ayton",
+   "tre-mann",
+   "khris-middleton",
+   "bub-carrington",
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -517,7 +517,7 @@
  },
  "history": {
   "heading": "Draymond Green’s Career Earnings Since 2012",
-  "intro": "<p>This section explores the major contracts Green has signed with Golden State, beginning with the second-round deal that launched his NBA career.</p>",
+  "intro": "<p>This section explores the major contracts Green has signed with Golden State, beginning with the second-round deal that launched his NBA career. Washington has paid the latest one since trading for him on December 31, 2026.</p>",
   "stints": [
    {
     "years": "2026-27",
@@ -544,8 +544,8 @@
      {
       "season": "2026-27",
       "age": "36",
-      "team": "golden-state-warriors",
-      "short": "GSW",
+      "team": "washington-wizards",
+      "short": "WAS",
       "salary": {
        "v": "$27,678,571",
        "n": 27678571,
@@ -565,8 +565,8 @@
        }
       },
       "payroll": {
-       "v": "12.53%",
-       "n": 12.533403153306,
+       "v": "14.33%",
+       "n": 14.328687999975,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -1140,12 +1140,12 @@
  },
  "salary": {
   "heading": "How Much Is Draymond Green’s Salary in 2026-27?",
-  "html": "<p>Draymond Green is scheduled to earn <strong>$27,678,571</strong> in 2026-27 with the <a href=\"/teams/golden-state-warriors/\">Golden State Warriors</a>. That’s <strong>$1,785,714</strong> more than his <strong>$25,892,857</strong> base salary in 2025-26. Green is a veteran frontcourt leader rather than a high-volume scorer, and his one-year salary reflects Golden State’s decision to retain his defense, passing, and familiarity with its core.</p><p>His scheduled career base pay through 2026-27 totals <strong>$256,720,879</strong>. Green’s 2026-27 salary accounts for <strong>12.53%</strong> of the Warriors’ listed active-roster base payroll of <strong>$220,838,432</strong>. He was the No. 35 pick in the 2012 draft and has spent his entire NBA career with Golden State.</p>",
+  "html": "<p>Green earns <strong>$27.68m</strong> in 2026-27, second at <a href=\"/teams/washington-wizards/\">Washington</a> behind <a href=\"/players/trae-young/\">Trae Young</a>. That is <strong>$1.79m</strong> more than his <strong>$25.89m</strong> salary last season.</p><p><a href=\"/teams/golden-state-warriors/\">Golden State</a> traded him to the Wizards with <a href=\"/players/kristaps-porzingis/\">Kristaps Porziņģis</a>, <a href=\"/players/moses-moody/\">Moses Moody</a> and a 2032 first-round pick on December 31, 2026, for <a href=\"/players/anthony-davis/\">Anthony Davis</a>. His contract carries a 15% trade bonus on the salary he had left, worth about <strong>$2.43m</strong>, which takes his cap hit at Washington to <strong>$30.11m</strong>, or <strong>15.59%</strong> of the club’s <strong>$193.17m</strong> payroll.</p><p>His career base pay reaches <strong>$256.72m</strong> across fifteen seasons, before the bonus.</p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.salaryswish.com/players/draymond-green\">SalarySwish · Base Salary and Contracts</a> — Scheduled base pay and agreement details.</li></ul></details>"
  },
  "whatsNext": {
   "heading": "What’s Next for Draymond Green Beyond 2026?",
-  "html": "<p>Green’s <strong>$27,678,571</strong> contract ends after 2026-27, when he’s scheduled to become an unrestricted free agent. The Warriors can negotiate another deal, Green can test free agency, or he can decide to retire. His next contract decision follows a one-year agreement rather than the 2026-27 player option he declined.</p>"
+  "html": "<p>The contract ends after 2026-27, and Green becomes an unrestricted free agent in the summer of 2027 at 37.</p><p>He may not finish the season at Washington. When the trade went through, the Wizards let him stay away from the team while they looked for another club to take him.</p>"
  },
  "time": {
   "heading": "How Much Does Draymond Green Earn Over Time?",
@@ -1174,8 +1174,8 @@
   ]
  },
  "contract": {
-  "heading": "What Is Draymond Green’s Contract With the Warriors?",
-  "html": "<p>Green signed a one-year, <strong>$27,678,571</strong> contract with Golden State on July 29, 2026. The deal covers the 2026-27 season, carries a matching <strong>$27,678,571</strong> in guaranteed base salary, and was completed using Bird rights.</p><p>He had declined the 2026-27 player option in his prior agreement before signing this replacement contract. The new deal expires after the season, so Green is set to reach unrestricted free agency in 2027 unless he and the Warriors agree to another contract.</p>"
+  "heading": "What Is Draymond Green’s Contract With the Wizards?",
+  "html": "<p>Green signed a one-year, <strong>$27.68m</strong> contract with Golden State on July 29, 2026, fully guaranteed, after declining his player option for the same season. Washington took it on in the trade for <a href=\"/players/anthony-davis/\">Anthony Davis</a> on December 31.</p><p>A player on a one-year deal with his own club can normally block a trade. Green waived that right when he signed, and the contract pays him a 15% trade bonus instead. It expires after this season.</p>"
  },
  "proportions": {
   "heading": "Draymond Green’s Salary As a Percentage of Cap and Payroll",
@@ -1192,8 +1192,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 12.533403153306,
-    "value": "12.53%",
+    "share": 14.328687999975,
+    "value": "14.33%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -1201,7 +1201,7 @@
     }
    }
   ],
-  "copy": "<p>Green’s <strong>$27,678,571</strong> salary equals <strong>16.8%</strong> of the <strong>$164,961,000</strong> cap and <strong>12.53%</strong> of Golden State’s <strong>$220,838,432</strong> active-roster base payroll. The cap is a benchmark, though teams can spend above it in some circumstances.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Green's <strong>$27.68m</strong> takes up <strong>16.78%</strong> of the <strong>$164.96m</strong> salary cap, and his <strong>$30.11m</strong> cap hit is <strong>15.59%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.salaryswish.com/players/draymond-green\">SalarySwish · Base Salary and Contracts</a> — Scheduled base pay and agreement details.</li><li><a href=\"https://www.salaryswish.com/teams/warriors\">SalarySwish · Warriors Payroll</a> — Active-roster base payroll, checked September 12, 2026. Historical gaps remain where comparable base totals were not verified.</li></ul></details>"
  },
  "cards": [
@@ -1265,7 +1265,7 @@
     ],
     [
      "Team",
-     "Golden State Warriors"
+     "Washington Wizards"
     ]
    ]
   }
@@ -1282,7 +1282,7 @@
  },
  "why": {
   "heading": "Why Is Draymond Green on a One-Year Deal?",
-  "html": "<p>Green’s one-year deal reflects the specific on-court functions he has performed for Golden State rather than scoring volume alone.</p><ul><li>He won the 2016-17 Defensive Player of the Year award, demonstrating the elite defensive level that has defined his role.</li><li>He has contributed to four Warriors championship teams, giving the roster a veteran familiar with the demands of deep postseason runs.</li><li>His 5.5 assists per game in 2025-26 highlight his ability to facilitate offense from the frontcourt.</li><li>His 5.5 rebounds per game in 2025-26 support his usefulness in smaller lineups and his work around the basket.</li><li>He has spent his entire NBA career with Golden State, providing continuity in the team’s defensive communication and established system.</li></ul><p>For the Warriors, Green remains a distinctive connector whose defense, passing, and institutional knowledge fit the roster’s identity.</p>",
+  "html": "<p>Green’s one-year deal reflects the specific on-court functions he has performed for Golden State rather than scoring volume alone.</p><ul><li>He won the 2016-17 Defensive Player of the Year award, demonstrating the elite defensive level that has defined his role.</li><li>He has contributed to four Warriors championship teams, giving the roster a veteran familiar with the demands of deep postseason runs.</li><li>His 5.5 assists per game in 2025-26 highlight his ability to facilitate offense from the frontcourt.</li><li>His 5.5 rebounds per game in 2025-26 support his usefulness in smaller lineups and his work around the basket.</li><li>He had spent his entire NBA career with Golden State until the December trade, providing continuity in the team’s defensive communication and established system.</li></ul><p>Golden State signed him for that role in July, then used the contract to match salaries in the trade for <a href=\"/players/anthony-davis/\">Anthony Davis</a>.</p>",
   "sources": "<details><summary>Sources &amp; Methodology · Checked 12 September 2026</summary><ul><li><a href=\"https://www.nba.com/news/draymond-green-warriors-free-agency-2026\">NBA.com: Draymond Green 2026 Free Agency</a> —</li><li><a href=\"https://www.nba.com/player/203110/draymond-green/bio\">NBA.com: Draymond Green Biography</a> —</li></ul></details>"
  },
  "methodology": {

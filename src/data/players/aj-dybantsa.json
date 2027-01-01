@@ -12,7 +12,7 @@
    "og:description": "AJ Dybantsa's salary at the Wizards is $14,748,000 for 2026-27, due for free agency in 2030. The deal is worth $66,914,054 in total. Full breakdown here.",
    "og:url": "https://nbasalaries.com/players/aj-dybantsa/",
    "og:site_name": "NBA Salaries",
-   "article:modified_time": "2026-12-31T12:00:00+00:00",
+   "article:modified_time": "2027-01-01T12:00:00+00:00",
    "og:image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1643407.png",
    "og:image:type": "image/png"
   },
@@ -32,7 +32,7 @@
       "@id": "https://nbasalaries.com/#website"
      },
      "datePublished": "2026-09-17T01:22:50+00:00",
-     "dateModified": "2026-12-31T12:00:00+00:00",
+     "dateModified": "2027-01-01T12:00:00+00:00",
      "description": "AJ Dybantsa's salary at the Wizards is $14,748,000 for 2026-27, due for free agency in 2030. The deal is worth $66,914,054 in total. Full breakdown here.",
      "breadcrumb": {
       "@id": "https://nbasalaries.com/players/aj-dybantsa/#breadcrumb"
@@ -204,13 +204,13 @@
    },
    {
     "label": "Share of team payroll",
-    "value": "7.58%",
+    "value": "7.63%",
     "change": {
      "text": "—",
      "dir": "none",
      "title": "Previous-season comparison unavailable"
     },
-    "note": "#3 within Washington Wizards"
+    "note": "#4 within Washington Wizards"
    },
    {
     "label": "Career base pay",
@@ -233,7 +233,7 @@
    "color": "#002B5C",
    "salary": "$14,748,000",
    "cap": "8.94%",
-   "payroll": "7.58%",
+   "payroll": "7.63%",
    "draft": "2026 round 1, 1 overall",
    "delta": {
     "salary": null,
@@ -251,8 +251,10 @@
    "text": "Washington Wizards"
   },
   "players": [
-   "anthony-davis",
    "trae-young",
+   "draymond-green",
+   "kristaps-porzingis",
+   "moses-moody",
    "alex-sarr",
    "bilal-coulibaly",
    "tre-johnson",
@@ -260,9 +262,7 @@
    "tre-mann",
    "khris-middleton",
    "bub-carrington",
-   "will-riley",
-   "kyshawn-george",
-   "anthony-gill"
+   "will-riley"
   ]
  },
  "leagueCarousel": {
@@ -336,8 +336,8 @@
        }
       },
       "payroll": {
-       "v": "7.58%",
-       "n": 7.5839805124406,
+       "v": "7.63%",
+       "n": 7.6347688117147,
        "ch": {
         "text": "—",
         "dir": "none",
@@ -353,7 +353,7 @@
  },
  "salary": {
   "heading": "How Much Is AJ Dybantsa’s Salary in 2026-27?",
-  "html": "<p>Dybantsa earns <strong>$14.75m</strong> in 2026-27, third at <a href=\"/teams/washington-wizards/\">Washington</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>7.58%</strong> of the club’s <strong>$194.46m</strong> payroll and <strong>8.94%</strong> of the salary cap.</p>",
+  "html": "<p>Dybantsa earns <strong>$14.75m</strong> in 2026-27, fourth at <a href=\"/teams/washington-wizards/\">Washington</a> and the first year of his rookie contract. It is his first NBA season.</p><p>The salary is <strong>7.63%</strong> of the club’s <strong>$193.17m</strong> payroll and <strong>8.94%</strong> of the salary cap.</p>",
   "sources": ""
  },
  "whatsNext": {
@@ -405,8 +405,8 @@
    },
    {
     "label": "Team Payroll",
-    "share": 7.5839805124406,
-    "value": "7.58%",
+    "share": 7.6347688117147,
+    "value": "7.63%",
     "change": {
      "text": "—",
      "dir": "none",
@@ -414,7 +414,7 @@
     }
    }
   ],
-  "copy": "<p>Dybantsa's <strong>$14.75m</strong> takes up <strong>8.94%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.58%</strong> of the Wizards' <strong>$194.46m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
+  "copy": "<p>Dybantsa's <strong>$14.75m</strong> takes up <strong>8.94%</strong> of the <strong>$164.96m</strong> salary cap and <strong>7.63%</strong> of the Wizards' <strong>$193.17m</strong> payroll. The cap is a benchmark, and clubs are allowed to spend past it under certain rules.</p><p><a href=\"https://www.nba.com/news/free-agency-explained\">How Do Salary Caps Work in the NBA?</a></p>",
   "sources": ""
  },
  "cards": [
